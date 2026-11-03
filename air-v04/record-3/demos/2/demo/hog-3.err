@@ -1,0 +1,8 @@
+coreslot: waiting for mem 270 MiB: position 1 (0s); needs 270 MiB, 0 MiB free; holders: demo-hog pid 36122 mem 270 MiB (2s), demo-hog pid 36126 mem 270 MiB (1s); if your tool has a time limit, run this in the background or raise the limit
+coreslot: waiting for mem 270 MiB: position 2 (30s); memory is yellow; holders: demo-hog pid 36122 mem 270 MiB (32s)
+coreslot: waiting for mem 270 MiB: position 2 (1m00s); holders: demo-hog pid 36122 mem 270 MiB (1m02s)
+coreslot: waiting for mem 270 MiB: position 1 (1m30s); needs 270 MiB, 0 MiB free; holders: demo-hog pid 36126 mem 6 GiB (0s)
+coreslot: memory stop 1 of 3: `python3 -I <repo>/calibration/hog.py --log <repo>...` was stopped (memory red, at 6 GiB, 80% of its time went to memory stalls against its normal 0.3%); coreslot restarts it by itself; do not run it again
+coreslot: waiting for mem 270 MiB: position 1 (0s); needs 6 GiB, 323 MiB free; holders: demo-hog pid 36126 mem 6 GiB (22s), demo-hog pid 36130 mem 270 MiB (20s)
+coreslot: waiting for mem 270 MiB: position 1 (30s); needs 6 GiB, 3.2 GiB free; holders: demo-hog pid 36126 mem 6 GiB (52s)
+coreslot: waiting for mem 270 MiB: position 1 (1m00s); needs 6 GiB, 3.1 GiB free; holders: demo-hog pid 36126 mem 6 GiB (1m22s)

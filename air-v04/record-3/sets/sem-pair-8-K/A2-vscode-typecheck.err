@@ -1,0 +1,2 @@
+coreslot: waiting for mem 8.7 GiB: position 1 (0s); needs 8.7 GiB, 2.1 GiB free; holders: air:fastapi-tests pid 9722 mem 2.4 GiB (1s), air:sqlalchemy-orm pid 9737 mem 2.1 GiB (0s); if your tool has a time limit, run this in the background or raise the limit
+coreslot: waiting for mem 8.7 GiB: position 1 (30s); needs 8.7 GiB, 5.5 GiB free; holders: air:sqlalchemy-orm pid 9737 mem 2.1 GiB (31s)

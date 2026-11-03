@@ -1,0 +1,33 @@
+{"t_ns": 81650862767083, "event": "start", "threads": 1, "step_mib": 256, "hold_s": 3600.0, "page_bytes": 16384}
+{"t_ns": 81650923530125, "event": "grow", "hot_mib": 256}
+{"t_ns": 81651929354458, "event": "rate", "hot_mib": 256, "touches_s": 2428198}
+{"t_ns": 81652931321166, "event": "rate", "hot_mib": 256, "touches_s": 2309428}
+{"t_ns": 81653937354416, "event": "rate", "hot_mib": 256, "touches_s": 2342865}
+{"t_ns": 81654947365666, "event": "rate", "hot_mib": 256, "touches_s": 2325714}
+{"t_ns": 81655957373625, "event": "rate", "hot_mib": 256, "touches_s": 2303939}
+{"t_ns": 81656964627583, "event": "rate", "hot_mib": 256, "touches_s": 2333086}
+{"t_ns": 81657968671875, "event": "rate", "hot_mib": 256, "touches_s": 2322600}
+{"t_ns": 81658978680000, "event": "rate", "hot_mib": 256, "touches_s": 2299979}
+{"t_ns": 81659988692916, "event": "rate", "hot_mib": 256, "touches_s": 2355415}
+{"t_ns": 81660997956208, "event": "rate", "hot_mib": 256, "touches_s": 2318532}
+{"t_ns": 81662007966625, "event": "rate", "hot_mib": 256, "touches_s": 2311850}
+{"t_ns": 81663016751125, "event": "rate", "hot_mib": 256, "touches_s": 2358311}
+{"t_ns": 81664025635375, "event": "rate", "hot_mib": 256, "touches_s": 2329285}
+{"t_ns": 81665035269625, "event": "rate", "hot_mib": 256, "touches_s": 2310735}
+{"t_ns": 81666043869125, "event": "rate", "hot_mib": 256, "touches_s": 2348803}
+{"t_ns": 81667053884041, "event": "rate", "hot_mib": 256, "touches_s": 2341546}
+{"t_ns": 81668063901916, "event": "rate", "hot_mib": 256, "touches_s": 2305906}
+{"t_ns": 81669072924958, "event": "rate", "hot_mib": 256, "touches_s": 2345831}
+{"t_ns": 81670081195708, "event": "rate", "hot_mib": 256, "touches_s": 2328737}
+{"t_ns": 81671091212666, "event": "rate", "hot_mib": 256, "touches_s": 2319761}
+{"t_ns": 81672097852375, "event": "rate", "hot_mib": 256, "touches_s": 2364309}
+{"t_ns": 81673107859208, "event": "rate", "hot_mib": 256, "touches_s": 2319779}
+{"t_ns": 81674117870791, "event": "rate", "hot_mib": 256, "touches_s": 2317793}
+{"t_ns": 81675127884625, "event": "rate", "hot_mib": 256, "touches_s": 2358392}
+{"t_ns": 81676136386791, "event": "rate", "hot_mib": 256, "touches_s": 2327216}
+{"t_ns": 81677146394916, "event": "rate", "hot_mib": 256, "touches_s": 2314824}
+{"t_ns": 81678156404000, "event": "rate", "hot_mib": 256, "touches_s": 2378195}
+{"t_ns": 81679164466625, "event": "rate", "hot_mib": 256, "touches_s": 2335180}
+{"t_ns": 81680174475458, "event": "rate", "hot_mib": 256, "touches_s": 2316809}
+{"t_ns": 81681184483666, "event": "rate", "hot_mib": 256, "touches_s": 2359383}
+{"t_ns": 81681184545041, "event": "stop", "reason": "time", "hot_mib": 256}

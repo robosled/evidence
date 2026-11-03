@@ -1,0 +1,2 @@
+coreslot: waiting for mem 8.6 GiB: position 3 (0s); needs 8.6 GiB, 0 MiB free; holders: air:vscode-typecheck pid 98799 mem 8.6 GiB (0s); if your tool has a time limit, run this in the background or raise the limit
+coreslot: waiting for mem 8.6 GiB: position 1 (30s); needs 8.6 GiB, 5.9 GiB free; holders: air:sqlalchemy-orm pid 98803 mem 2.1 GiB (21s)
