@@ -111,6 +111,7 @@ jobs:
           fi
           # sshd answers the E step's probe; the runner's own processes are kept out of the kernel's OOM choice
           systemctl is-active ssh || sudo systemctl start ssh || { sudo apt-get install -yq openssh-server && sudo systemctl start ssh; }
+          pgrep -a -x -P 1 sshd || { echo "no sshd listener under PID 1: every swapless E trial would fail"; exit 1; }
           # a shorter OOM report, so the kernel's "Killed process" line reaches the job log before the runner stops
           sudo sysctl -qw vm.oom_dump_tasks=0
           for p in $(pgrep -f 'Runner\.Listener|Runner\.Worker|provjobd|hosted-compute|runsvc'); do
@@ -145,7 +146,11 @@ jobs:
 
       - name: Verdict
         if: always()
-        run: cat "$HOME/burnin/out/${{ matrix.arch }}-${{ matrix.part }}/verdict.md" >> "$GITHUB_STEP_SUMMARY" || true
+        env:
+          PART: ${{ matrix.part }}
+        run: |
+          [ "$PART" = E-noswap ] && echo "E without swap on a hosted runner: the kit runs in its own scope with OOMPolicy=continue, as logind gives a login session scope; the runner's own service stops on the first kernel OOM kill (systemd's default OOMPolicy=stop). A row of its own, beside machines run from a login session." >> "$GITHUB_STEP_SUMMARY"
+          cat "$HOME/burnin/out/${{ matrix.arch }}-${{ matrix.part }}/verdict.md" >> "$GITHUB_STEP_SUMMARY" || true
 
       - uses: actions/upload-artifact@v4
         if: always()
