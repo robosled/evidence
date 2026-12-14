@@ -30,6 +30,7 @@ ap.add_argument("--tag", required=True)
 ap.add_argument("--checks", required=True)
 ap.add_argument("--killtree", required=True)
 ap.add_argument("--coreslot", required=True)
+ap.add_argument("--name", default="coreslot", help="the client's name, the prefix of its memory stop lines")
 ap.add_argument("--tmp", required=True)
 ap.add_argument("--limit", type=float, default=600)
 ap.add_argument("--stagger", type=float, default=3)
@@ -169,7 +170,7 @@ for x in agents:
                  "limit_kill_at": round(x["kill_mono"] - x["arrival_mono"], 3) if x["kill_mono"] else None,
                  "timed_out": x["kill_mono"] is not None or dur >= a.limit,
                  "guard_killed": x["guard_killed"],
-                 "memory_stops": len(re.findall(r"(?:coreslot|robosled): memory stop \d+ of \d+", text)),
+                 "memory_stops": len(re.findall(re.escape(a.name) + r": memory stop \d+ of \d+", text)),
                  "gave_up": "gave up" in text and x["rc"] == 75})
 line = {"tag": a.tag, "arm": a.arm, "order": a.order, "t0": rows[0]["arrive"], "t1": max(r["end"] for r in rows),
         "survivors_killed": survivors, "guard": guard["fired"], "mlocked": MLOCKED, "agents": rows}

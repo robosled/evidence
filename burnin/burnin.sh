@@ -27,7 +27,7 @@ d.update((k, v(x)) for k, x in (p.split("=", 1) for p in a[2:])); print(json.dum
 set_run() {  # set_run ARM TAG CHECK...: one set through setrun.py, 600 s limit, guard 128 MiB for 60 s
   local arm=$1 tag=$2; shift 2
   python3 -I "$HERE/setrun.py" --out "$OUT" --arm "$arm" --tag "$tag" --checks "$HERE/checks.sh" \
-    --killtree "$HERE/killtree.py" --coreslot "$BIN" --tmp "$R/tmp" --limit 600 --stagger 3 \
+    --killtree "$HERE/killtree.py" --coreslot "$BIN" --name "$NAME" --tmp "$R/tmp" --limit 600 --stagger 3 \
     --guard-avail-mib 128 --guard-hold-s 60 "$@" >> "$OUT/sets.log" 2>&1
   say "$(tail -1 "$OUT/sets.log")"
 }
@@ -136,8 +136,9 @@ step_D() {  # step_D MODE: PAIRS pairs, K against F, F first in odd pairs, each 
   done
   "$BIN" doctor > "$OUT/D-$mode-doctor.txt" 2>&1; ev D rc name="doctor-after-D-$mode" rc=$?
 }
-probe() {  # every 5 s: seconds until sshd's banner arrives on 127.0.0.1:22 (61 when none in 60 s)
-  python3 -I -c 'import socket,time
+probe() {  # every 5 s: seconds until sshd's banner arrives on 127.0.0.1:22 (61 when none in 60 s); exec, so $! is
+  # the python3 itself and the trial's kill reaches it
+  exec python3 -I -c 'import socket,time
 while True:
     t = time.time()
     try:
@@ -166,16 +167,18 @@ step_E() {  # step_E MODE: TRIALS trials of three hogs, oldest first, 1 s apart,
     done
     ev E taught mode="$mode" n="$n" taught=$taught
     sleep 30; mib=$(awk '/^(MemAvailable|SwapFree):/{s+=$2} END{print int(s/1024*0.4)}' /proc/meminfo)
-    sshd0=$(pgrep -f '^sshd'); kmsg | wc -l > "$d/kmsg0"
+    sshd0=$(pgrep -x -P 1 sshd)  # the listener: per-connection children come and go
+    boot0=$(cut -d' ' -f1 /proc/uptime); oom0=$(awk '$1=="oom_kill"{print $2}' /proc/vmstat)
     probe "$d/ssh.txt" & pp=$!; e_guard "$d" & gp=$!; t0=$(now); hp=()
     for i in 1 2 3; do
       BURNIN_AGENT=burnin-E-$i env "$SV=$st" "$BIN" run --restart=yes --label burnin:hog -- python3 -I "$HERE/hog.py" "$d/hog-$i.log" "$mib" 60 > "$d/hog-$i.out" 2>&1 &
       hp+=($!); sleep 1
     done
     rc=""; for p in "${hp[@]}"; do wait "$p"; rc+="${rc:+,}$?"; done
-    kill "$gp" "$pp" 2>/dev/null; sleep 5; kmsg | tail -n +$(( $(cat "$d/kmsg0") + 1 )) > "$d/dmesg.txt"
+    kill "$gp" "$pp" 2>/dev/null; sleep 5; kmsg > "$d/dmesg.txt"  # verdict.py takes the lines stamped after since_boot
     lost=""; for p in $sshd0; do [ -d "/proc/$p" ] || lost+="${lost:+,}$p"; done
-    ev E trial mode="$mode" n="$n" hog_mib="$mib" t0="$t0" t1="$(now)" rc="[$rc]" sshd_lost="[$lost]" \
+    ev E trial mode="$mode" n="$n" hog_mib="$mib" t0="$t0" t1="$(now)" rc="[$rc]" sshd_lost="[$lost]" since_boot="$boot0" \
+      oom_kills=$(( $(awk '$1=="oom_kill"{print $2}' /proc/vmstat) - oom0 )) \
       ssh_s="$(sort -n "$d/ssh.txt" 2>/dev/null | tail -1 | grep . || echo null)" guard="$(cat "$d/guard" 2>/dev/null || echo null)"
     say "E $mode trial $n: hog $mib MiB, exits $rc, attempts $(grep -c ^start "$d"/hog-?.log | tr '\n' ' ')"
     sleep 60
@@ -204,3 +207,4 @@ if [ -z "$SKIP_SWAP" ] && [[ $STEPS =~ [DE] ]]; then
   swap_off
 fi
 want F && run_step F step_F
+exit 0

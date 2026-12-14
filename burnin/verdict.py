@@ -9,7 +9,7 @@ import os
 import re
 import sys
 
-VICTIM = re.compile(r"Killed process (\d+) \(([^)]*)\).*oom_score_adj:(-?\d+)")
+VICTIM = re.compile(r"^\[\s*(\d+\.\d+)\].*Killed process (\d+) \(([^)]*)\).*oom_score_adj:(-?\d+)", re.M)
 SLACK_S = 4  # a set's window runs this long past its end: a kill at the last moment lands in the next sample
 
 
@@ -139,12 +139,14 @@ def e_trial(mode, tr, out):
         return (att[0] == 1 and min(att[1:]) >= 2 and tr["rc"] == [0, 0, 0] and not tr["guard"]), fact
     try:
         with open(os.path.join(d, "dmesg.txt"), errors="replace") as f:
-            victims = [(int(p), c, int(a)) for p, c, a in VICTIM.findall(f.read())]
+            kills = VICTIM.findall(f.read())
     except FileNotFoundError:
-        victims = []
-    ok = (bool(victims) and all(c == "python3" and a == 500 for _, c, a in victims) and not tr["sshd_lost"]
+        kills = []
+    # the kernel's lines stamped after the trial began, whatever older dumps the ring buffer dropped meanwhile
+    victims = [(int(p), c, int(a)) for ts, p, c, a in kills if float(ts) >= tr["since_boot"] - 1]
+    ok = (bool(victims) and len(victims) == tr["oom_kills"] and all(c == "python3" and a == 500 for _, c, a in victims) and not tr["sshd_lost"]
           and tr["ssh_s"] is not None and tr["ssh_s"] <= 60 and not tr["guard"])
-    return ok, (fact + f"; kernel victims (pid, comm, score) {victims}; sshd lost {tr['sshd_lost']}; "
+    return ok, (fact + f"; kernel victims (pid, comm, score) {victims} of {tr['oom_kills']} oom_kill(s); sshd lost {tr['sshd_lost']}; "
                 f"slowest ssh banner {tr['ssh_s']} s")
 
 

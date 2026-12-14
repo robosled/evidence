@@ -2,6 +2,7 @@
 """Tests of verdict.py on synthetic records: python3 -I test_verdict.py"""
 import json
 import os
+import subprocess
 import sys
 import tempfile
 import unittest
@@ -43,7 +44,8 @@ class Verdict(unittest.TestCase):
                 with open(os.path.join(d, f"hog-{i}.log"), "w") as f:
                     f.write("start 100 0\n")
             ev = [{"step": "E", "what": "trial", "mode": "noswap", "n": 1, "rc": [0, 137, 0],
-                   "sshd_lost": [], "ssh_s": 0.4, "guard": None}]
+                   "sshd_lost": [], "ssh_s": 0.4, "guard": None,
+                   "since_boot": 90.0, "oom_kills": 1}]
             with open(os.path.join(d, "dmesg.txt"), "w") as f:
                 f.write(KILL.format(t="91.2", pid=4242, comm="python3", adj=500))
             self.assertTrue(verdict.e_trial("noswap", ev[0], out)[0])
@@ -53,6 +55,22 @@ class Verdict(unittest.TestCase):
             with open(os.path.join(d, "dmesg.txt"), "w") as f:
                 f.write("")  # no kill at all: the load never reached the kernel's killer
             self.assertFalse(verdict.e_trial("noswap", ev[0], out)[0])
+
+    def test_victims_found_by_time_not_line_count(self):
+        """After step D's dumps fill the ring buffer, the trial's kill is the first line of the snapshot."""
+        with tempfile.TemporaryDirectory() as out:
+            d = os.path.join(out, "E-noswap-1")
+            os.makedirs(d)
+            tr = {"n": 1, "rc": [0, 137, 0], "sshd_lost": [], "ssh_s": 0.4, "guard": None, "since_boot": 900.0,
+                  "oom_kills": 1}
+            with open(os.path.join(d, "dmesg.txt"), "w") as f:
+                f.write(KILL.format(t="  912.5", pid=4242, comm="python3", adj=500) + "[  913.0] Mem-Info:\n" * 4000)
+            self.assertTrue(verdict.e_trial("noswap", tr, out)[0])
+            with open(os.path.join(d, "dmesg.txt"), "a") as f:  # an older kill, from step D, is not this trial's
+                f.write(KILL.format(t="  450.0", pid=812, comm="sshd", adj=0))
+            self.assertTrue(verdict.e_trial("noswap", tr, out)[0])
+            tr["oom_kills"] = 2  # the counter saw a kill whose line the snapshot lost
+            self.assertFalse(verdict.e_trial("noswap", tr, out)[0])
 
     def test_admission_arm_fails_on_oom_kill_delta(self):
         def run(oom_at):
@@ -79,6 +97,21 @@ class Verdict(unittest.TestCase):
             self.assertIn("| A smoke | PASS |", text)
             self.assertIn("| F cgroup | NOT RUN |", text)
 
+    @unittest.skipUnless(os.path.isdir("/proc/self"), "setrun.py reads /proc: run on Linux")
+    def test_setrun_counts_stops_of_its_name(self):
+        here = os.path.dirname(os.path.abspath(__file__))
+        with tempfile.TemporaryDirectory() as out:
+            stub = os.path.join(out, "checks.sh")
+            with open(stub, "w") as f:
+                f.write("#!/bin/sh\necho 'robosled: memory stop 1 of 3: a fixture line'\n")
+            os.chmod(stub, 0o755)
+            for name in ("robosled", "coreslot"):
+                subprocess.run([sys.executable, "-I", os.path.join(here, "setrun.py"), "--out", out, "--arm", "F",
+                                "--tag", name, "--checks", stub, "--killtree", os.path.join(here, "killtree.py"),
+                                "--coreslot", "/bin/false", "--name", name, "--tmp", out, "x"], check=True,
+                               capture_output=True)
+            got = {s["tag"]: s["agents"][0]["memory_stops"] for s in verdict.jl(os.path.join(out, "sets.jsonl"))}
+            self.assertEqual(got, {"robosled": 1, "coreslot": 0})
 
 if __name__ == "__main__":
     unittest.main()
