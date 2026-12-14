@@ -110,8 +110,9 @@ jobs:
           systemctl is-active ssh || sudo systemctl start ssh || { sudo apt-get install -yq openssh-server && sudo systemctl start ssh; }
           for p in $(pgrep -f 'Runner\.Listener|Runner\.Worker|provjobd|hosted-compute|runsvc'); do
             echo -1000 | sudo tee "/proc/$p/oom_score_adj" >/dev/null || true
+            echo "protected: $p $(cat "/proc/$p/comm") $(cat "/proc/$p/oom_score_adj")"
           done
-          ps -eo pid,oom_score_adj,rss,comm --sort=-rss | head -25
+          ps -eo pid,rss,comm --sort=-rss | head -25 || true
 
       - name: Set up the projects and tools
         run: ./burnin/setup-ubuntu.sh --install-tools
