@@ -19,7 +19,7 @@ memory
 [boot]
 systemd=true
 [user]
-default=runner
+default=<user>
 [automount]
 enabled=false
 mountFsTab=false

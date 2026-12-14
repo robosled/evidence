@@ -106,7 +106,7 @@ From `record/criteria.txt`:
 | 10 | K | 9 / 0 | 0 / 0 | F | 524.1 / 496.5 | 0.9473 | 279.6 / 214.0 | 8109 / 0 | 179.5 / 0.001 | 11 |
 
 - **Rounding.** Times, ratios and PSI seconds are computed with `criteria.py`'s own `figures()` and rounded against
-  Robosled: K's up, F's down, K/F up. K's PSI `some` is given to the millisecond; its largest is 0.1055 s, in pair
+  Robosled: K's up, F's down, K/F up. K's PSI `some` is given to the millisecond; its largest is 0.1056 s, in pair
   7. `criteria.txt` prints the times to the nearest second.
 - **K/F makespan:** median 0.9293, range 0.7701 to 0.9827. **Medians:** makespan F 537.6 s, K 499.1 s; mean time
   to verdict F 278.2 s, K 222.8 s.

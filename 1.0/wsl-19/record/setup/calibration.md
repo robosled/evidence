@@ -2,7 +2,9 @@
 
 The table the run was designed from, as committed in the private pre-registration before the run began. Each check
 ran alone under Robosled on this machine, in a scratch state directory. Peak is Robosled's measured memory peak of
-the check's process tree. `cal-*.out` beside this file hold the checks' own output.
+the check's process tree. `cal-*.out` beside this file hold the checks' own output
+from the calibration runs. The `tsc-vscode` row is not from those: it is the later alone run of the narrowed
+configuration, after the first smoke. The calibration run in `cal-tsc-vscode.out` type-checked an earlier, wider configuration.
 
 | Check | In the mix | Alone (s) | Peak (MiB) | CPU (s) |
 |---|---|---|---|---|

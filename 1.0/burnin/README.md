@@ -115,9 +115,10 @@ machines (see the machine table). The facts behind each cell are in the records'
   - **EC2 with swap:** F's swap grew by 4030 to 4095 MiB, memory PSI `some` reached 146 to 482 s per set, and 4 to 7
     checks failed. The kit's 128 MiB guard ended 4 of the 6 sets, and 4 to 6 of the failures in each of those were
     its kills.
-  - **WSL2, with its swap partition:** the kit's 128 MiB guard ended all 3 F sets, after F's swap had grown by 8098
-    to 8117 MiB and memory PSI `some` had reached 69.8 to 153.3 s, and killed the 13 checks still running in each; the
-    other 2 had exited 0. Those kills are all of F's failures there: no check failed by itself and the kernel killed nothing.
+  - **WSL2, with its swap partition:** the kit's 128 MiB guard ended all 3 F sets and killed the 13 checks still
+    running in each; the other 2 had exited 0. When it fired, memory PSI `some` stood at 60.9, 61.3 and 62.6 s. The
+    sets' totals, 69.8 to 153.3 s, and their swap growth of 8098 to 8117 MiB include the 7.9 to 92.3 s its kills took
+    to finish. Those kills are all of F's failures there: no check failed by itself and the kernel killed nothing.
 - **E without swap.** Each of the 12 trials had exactly one kernel OOM victim, always a hog: a `python3` whose
   `oom_score_adj` is 500, the score Robosled gives a command run with `--restart=yes`. No sshd process was lost, and
   sshd's banner came within 0.09 s throughout.
@@ -129,10 +130,14 @@ machines (see the machine table). The facts behind each cell are in the records'
 - **E with swap.** In every trial all three hogs exited 0. The watchdog's stops differed by machine:
   - GitHub's x86_64 job, on its Hyper-V machine, and the WSL2 PC: hogs 2 and 3 were each stopped once and rerun,
     in every trial (`[1, 2, 2]` attempts). These two are the machines where the original wording also passes.
-  - The WSL2 PC's E-with-swap kernel logs also hold an out-of-memory kill from the wsl-19 run, about two hours
-    before the first trial on the same boot. `verdict.py` counts only the lines stamped after each trial began.
   - The other three: only hog 3, the youngest, was stopped and rerun (`[1, 1, 2]`). That one stop left
     enough memory for hogs 1 and 2 to finish.
+  - The rule for E with swap reads neither the kernel log nor the ssh probe. On the WSL2 PC, `events.jsonl`
+    records 0 out-of-memory kills in each trial. Its `dmesg.txt` files do hold one kill, from the wsl-19 run about
+    two hours before the first trial on the same boot.
+  - The WSL2 PC's ssh probe reads 61 throughout, which the kit writes when a connection fails. It took 20 readings
+    in each trial of 101 to 105 s, one every 5 s, so each attempt failed at once: nothing answered on port 22 of
+    127.0.0.1 inside the kit. sshd was not slow there; the probe measured nothing.
 - **F.** Inside a scope with `MemoryMax=8G`, Robosled's `headroom_mib` stayed within 244 to 8184 MiB, never above
   `memory.max` (8192). `memory.current` peaked at 7130 to 7947 MiB. No check failed, and a queue of up to 4
   formed.
@@ -185,6 +190,7 @@ replacement and how many times it was made:
 | the kit's directory on the WSL2 PC | `$HOME/burnin-1.0`, as on the EC2 hosts | 15 |
 | the EC2 hosts' names | `ec2-m7i-xlarge`, `ec2-m8g-xlarge` | 2 |
 | the WSL2 PC's host name, in `meta.txt` | `wsl-pc` | 2 |
+| the WSL2 PC's account name, in `meta.txt`'s copy of `wsl.conf` | `<user>` | 1 |
 | the set runner's earlier file name, in `meta.txt` | `setrun` | 3 |
 | the earlier wording of the amendment note | "the pre-registered rule" | 3 |
 | network interfaces' MAC addresses, in the kernel log | `<mac>` | 21 |
