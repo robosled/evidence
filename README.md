@@ -16,7 +16,7 @@ verdicts.
 
 ## The 1.0.0 candidate and release
 
-The 1.0 runs tested a release candidate, `C`. The release, `R`, is to be tagged from a commit whose build inputs are the
+The 1.0 runs tested a release candidate, `C`. The release, `R`, was tagged from a commit whose build inputs are the
 same as `C`'s.
 
 - **Candidate `C`:** `db1b9580883e820a50bc05c462899d8b599ea4c5` on `robosled/robosled`, built on 2026-12-14 by the
@@ -36,8 +36,27 @@ same as `C`'s.
   | linux amd64 | `75766b6adc0740a7ac0d7a531b908ab0ed2a36b55d0fb060d85f42dabfab1a7f` | `8ed260c6f872ff514ecd02c74ac156c925d88c760e25503c6ae01725db49ce61` |
   | linux arm64 | `d529bdc7bf66f703ca3bafe76479f7e700750e70f78b476baeb9ceb7fa5d1a8f` | `12a0dfb83f2f7b7a7746b7a0434bc68fd689abd791fd0c88e8a3a1aa90d32aeb` |
 
-- **Release `R`:** filled after the tag.
-- **The build-input diff from `C` to `R`, and the released binaries' sha256 compared with `C`'s:** filled after the tag.
+- **Release `R`:** [v1.0.0](https://github.com/robosled/robosled/releases/tag/v1.0.0), the annotated tag
+  `5561f78fa4e0ee402f5ea7e3e9c0ddd5e9442078` on `cd757143edb84a4943e19ef13b1565ef74d5110d`, the merge of the
+  release branch into `main`. It was built and published on 2026-12-14 by
+  [run 49290889386](https://github.com/robosled/robosled/actions/runs/49290889386) of the same release workflow,
+  whose `attest` job made the archives' build-provenance attestation.
+- **The build inputs from `C` to `R` did not change.** `git diff --stat db1b9580 cd757143` lists 16 files.
+  - One is under `crates/`: `crates/robosled/tests/agents_snippet.rs`, a new integration test, which `cargo build
+    --release` does not compile into the binary.
+  - `Cargo.toml`, `Cargo.lock`, `rust-toolchain.toml` and `.github/workflows/release.yml` are unchanged.
+  - The other 15 are documents (the README, `CHANGELOG.md`, `SECURITY.md`, files under `docs/`, `calibration/`
+    and `evidence/`, the agent skill and an integration's README), two images removed and one added,
+    and a new workflow, `.github/workflows/smoke.yml`, which the release workflow does not run.
+- **The released binaries are byte for byte the ones measured.** The `robosled` binary in each of the three
+  archives has the sha256 of `C`'s in the table above. The archives' own sha256 values differ from `C`'s; only the
+  binaries inside are identical. The release's `checksums.txt` gives the archives:
+
+  | Target | Archive sha256 | Binary sha256 |
+  |---|---|---|
+  | darwin arm64 | `6f4bbc795da1a8a2e070516da83e0cde2ad79f463fa8180e64d9f4903e59a638` | `67bc1314d13ec440a6b042f3e08d35401513c4a72b84b497b53fab9eae8f6cbe`, as `C`'s |
+  | linux amd64 | `e455b47f98bc41e0a8b3d79a0767f42fad29a5d8c2bf4895aa02735f3c57f9c1` | `8ed260c6f872ff514ecd02c74ac156c925d88c760e25503c6ae01725db49ce61`, as `C`'s |
+  | linux arm64 | `ecac02c051497a7a78bda64e0ded39a6c0e0349d9c25dae2dbe4037fbd127ab0` | `12a0dfb83f2f7b7a7746b7a0434bc68fd689abd791fd0c88e8a3a1aa90d32aeb`, as `C`'s |
 
 ## air-v04
 
