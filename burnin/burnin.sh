@@ -10,6 +10,9 @@
 #                service has the same uid): no signal of the kit reaches a process outside it.
 #   --out DIR    resume: a step whose DIR/.done-<step> exists is skipped; a rerun set replaces its earlier line.
 #   --quick      a dry run of the kit itself: 60 s B phases, one D pair, one E trial (not the burn-in's verdicts).
+#   --guard MIB,S  the emergency guard of D, E and F sets ends the set when MemAvailable stays under MIB for S s
+#                (default 128,60). A hosted CI runner whose memory thrashes for about a minute is shut down by its
+#                platform, so it needs a guard that acts sooner (1024,15 on GitHub's 16 GiB runners).
 set -u
 HERE=$(cd "$(dirname "$0")" && pwd); R=$HOME/burnin
 say() { echo "[$(date -u +%FT%TZ)] $*"; }
@@ -24,16 +27,16 @@ def v(x):
 a=sys.argv[1:]; d={"t": time.time(), "step": a[0], "what": a[1]}
 d.update((k, v(x)) for k, x in (p.split("=", 1) for p in a[2:])); print(json.dumps(d))' "$@" >> "$OUT/events.jsonl"
 }
-set_run() {  # set_run ARM TAG CHECK...: one set through setrun.py, 600 s limit, guard 128 MiB for 60 s
+set_run() {  # set_run ARM TAG CHECK...: one set through setrun.py, 600 s limit, the guard (--guard)
   local arm=$1 tag=$2; shift 2
   python3 -I "$HERE/setrun.py" --out "$OUT" --arm "$arm" --tag "$tag" --checks "$HERE/checks.sh" \
     --killtree "$HERE/killtree.py" --coreslot "$BIN" --name "$NAME" --tmp "$R/tmp" --limit 600 --stagger 3 \
-    --guard-avail-mib 128 --guard-hold-s 60 "$@" >> "$OUT/sets.log" 2>&1
+    --guard-avail-mib "$GMIB" --guard-hold-s "$GS" "$@" >> "$OUT/sets.log" 2>&1
   say "$(tail -1 "$OUT/sets.log")"
 }
 
-if [ "${1:-}" = --f-inner ]; then  # step F's body, inside the MemoryMax scope: burnin.sh --f-inner OUT BIN
-  OUT=$2; BIN=$3; MIXF="tsc-vscode tsc-vscode vitest-vue go-prom pytest-sa mypy-fa"
+if [ "${1:-}" = --f-inner ]; then  # step F's body, inside the MemoryMax scope: burnin.sh --f-inner OUT BIN NAME GMIB GS
+  OUT=$2; BIN=$3; NAME=$4; GMIB=$5; GS=$6; MIXF="tsc-vscode tsc-vscode vitest-vue go-prom pytest-sa mypy-fa"
   CG=/sys/fs/cgroup$(sed -n 's/^0:://p' /proc/self/cgroup)
   mkdir -p "$OUT/F"; python3 -I "$HERE/sampler.py" "$OUT/F/samples.jsonl" "$BIN" & SP=$!
   sleep 10; set_run K F-mix $MIXF; sleep 4; kill "$SP"
@@ -41,15 +44,17 @@ if [ "${1:-}" = --f-inner ]; then  # step F's body, inside the MemoryMax scope: 
   exit 0
 fi
 
-BIN=""; SHA=""; NAME=""; STEPS=A-F; SKIP_SWAP=""; UNSHARE=""; OUT=""; QUICK=""; INNS=""; ARGS=("$@")
+GMIB=128; GS=60; BIN=""; SHA=""; NAME=""; STEPS=A-F; SKIP_SWAP=""; UNSHARE=""; OUT=""; QUICK=""; INNS=""; ARGS=("$@")
 while [ $# -gt 0 ]; do
   case $1 in
     --bin) BIN=$2; shift ;; --sha256) SHA=$2; shift ;; --name) NAME=$2; shift ;; --steps) STEPS=$2; shift ;;
     --out) OUT=$2; shift ;; --skip-swap) SKIP_SWAP=1 ;; --unshare) UNSHARE=1 ;; --quick) QUICK=1 ;; --in-ns) INNS=1 ;;
+    --guard) GMIB=${2%,*}; GS=${2#*,}; shift ;;
     *) die "unknown argument $1 (usage in the header of $0)" ;;
   esac; shift
 done
 case $NAME in robosled|coreslot) ;; *) die "--name is robosled or coreslot" ;; esac
+[[ $GMIB =~ ^[0-9]+$ && $GS =~ ^[0-9]+$ ]] || die "--guard is MIB,S like 128,60"
 case $STEPS in [A-F]-[A-F]) S=""; for c in A B C D E F; do [[ $c < ${STEPS:0:1} || $c > ${STEPS:2:1} ]] || S+=$c; done; STEPS=$S ;; esac
 [[ $STEPS =~ ^[A-F,]+$ ]] || die "--steps is a range like A-F or a list like A,C"
 want() { [[ $STEPS == *$1* ]]; }
@@ -94,7 +99,7 @@ trap cleanup EXIT; trap 'exit 130' INT; trap 'exit 143' TERM; trap 'exit 129' HU
 { say "bin $BIN sha256 $SHA: $("$BIN" version)"; uname -a; cat /proc/cmdline; echo "pagesize $(getconf PAGESIZE)"
   echo "nproc $(nproc)"; free -m; swapon --show; echo "lru_gen $(cat /sys/kernel/mm/lru_gen/enabled 2>&1)"
   echo "zswap $(cat /sys/module/zswap/parameters/enabled 2>&1)"; echo "oomd $(systemctl is-active systemd-oomd 2>&1)"
-  echo "cgroup $(cat /proc/self/cgroup)"; echo "sudo '${SUDO:-none}', unshare '${INNS:-no}', steps $STEPS, quick '${QUICK:-no}'"
+  echo "cgroup $(cat /proc/self/cgroup)"; echo "sudo '${SUDO:-none}', unshare '${INNS:-no}', steps $STEPS, quick '${QUICK:-no}', guard $GMIB MiB for $GS s"
   ls /proc/pressure 2>&1; cat /etc/wsl.conf 2>/dev/null; sha256sum "$HERE"/*.sh "$HERE"/*.py; "$BIN" doctor 2>&1
 } >> "$OUT/meta.txt"
 if [ -n "$SUDO" ]; then  # sshd out of the kernel's way: -900 on the running ones, and on a restarted one
@@ -147,11 +152,11 @@ while True:
         d = 61
     print(round(d, 2), flush=True); time.sleep(5)' >> "$1"
 }
-e_guard() {  # end the trial when MemAvailable stays under 128 MiB for 60 s, or after 900 s
+e_guard() {  # end the trial when MemAvailable stays under the guard's MiB for its seconds, or after 900 s
   local low=0
   for _ in $(seq 900); do
-    if [ "$(avail)" -lt 128 ]; then low=$((low + 1)); else low=0; fi
-    [ "$low" -ge 60 ] && { echo "MemAvailable under 128 MiB for 60 s" > "$1/guard"; break; }; sleep 1
+    if [ "$(avail)" -lt "$GMIB" ]; then low=$((low + 1)); else low=0; fi
+    [ "$low" -ge "$GS" ] && { echo "MemAvailable under $GMIB MiB for $GS s" > "$1/guard"; break; }; sleep 1
   done
   [ -e "$1/guard" ] || echo "the trial ran 900 s" > "$1/guard"
   python3 -I "$HERE/killtree.py" burnin-E --prefix >/dev/null
@@ -187,7 +192,7 @@ step_E() {  # step_E MODE: TRIALS trials of three hogs, oldest first, 1 s apart,
 step_F() {
   [ -n "$SUDO" ] && [ -d /run/systemd/system ] || { ev F skipped why="needs sudo and systemd (a root cgroupfs change on WSL2)"; return; }
   $SUDO systemd-run --scope --quiet -p MemoryMax=8G -- $SUDO -n -u "$(id -un)" env HOME="$HOME" PATH="$PATH" \
-    "$SV=$OUT/state" bash "$0" --f-inner "$OUT" "$BIN"
+    "$SV=$OUT/state" bash "$0" --f-inner "$OUT" "$BIN" "$NAME" "$GMIB" "$GS"
 }
 run_step() {  # run_step NAME FUNCTION ARGS...: once per OUT
   [ -e "$OUT/.done-$1" ] && { say "step $1 done before: skipped"; return; }

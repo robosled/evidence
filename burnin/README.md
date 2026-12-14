@@ -21,7 +21,7 @@ steps):
 
 ```
 ./setup-ubuntu.sh --install-tools     # once: six public projects and their toolchains, all under ~/burnin
-./burnin.sh --bin PATH --sha256 HEX --name robosled [--steps A-F] [--skip-swap] [--out DIR] [--quick]
+./burnin.sh --bin PATH --sha256 HEX --name robosled [--steps A-F] [--skip-swap] [--out DIR] [--quick] [--guard MIB,S]
 ```
 
 It ends in `~/burnin/out/<name>.tar.gz` (the whole record) and `<name>/verdict.md`. It refuses a binary with
@@ -47,7 +47,8 @@ the kit makes with sudo and removes at the end. With `--skip-swap` they run once
 
 - The kit refuses to start while any `robosled` or `coreslot` process runs.
 - An emergency guard in every D and F set ends the set when `MemAvailable` stays under 128 MiB for 60 s; E has the
-  same rule plus a 900 s cap per trial. Both kill only processes marked by the kit's environment (`killtree.py`).
+  same rule plus a 900 s cap per trial. The workflow passes `--guard 1024,15` (1 GiB for 15 s): a GitHub-hosted runner
+  whose memory thrashes for about a minute is shut down by the platform, and its job's record with it. Both kill only processes marked by the kit's environment (`killtree.py`).
 - With sudo: `oom_score_adj` -900 on every running sshd and an `OOMScoreAdjust=-900` drop-in on `ssh.service`,
   removed at the end with the swapfile. On the runners the workflow also sets the runner's own processes to -1000,
   so a swapless step cannot end the job; the kit itself runs at 0, as from a login shell.

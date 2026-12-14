@@ -135,7 +135,7 @@ jobs:
           sudo dmesg -W -T | sed -u 's/^/kmsg: /' &
           while :; do echo "mem: $(date -u +%T) $(awk '/^(MemAvailable|SwapFree):/{printf "%s %d MiB ", $1, $2/1024}' /proc/meminfo)$(head -1 /proc/pressure/memory)"; sleep 5; done &
           echo 0 > /proc/self/oom_score_adj  # the kit runs as it would from a login shell, not with the runner's -1000
-          ./burnin/burnin.sh --bin "$BIN" --sha256 "$BIN_SHA" --name "$NAME" --steps "${{ matrix.steps }}" --skip-swap \
+          ./burnin/burnin.sh --bin "$BIN" --sha256 "$BIN_SHA" --name "$NAME" --steps "${{ matrix.steps }}" --skip-swap --guard 1024,15 \
             --out "$HOME/burnin/out/${{ matrix.arch }}-${{ matrix.part }}" ${QUICK:+--quick}
 
       - name: Verdict
