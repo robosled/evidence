@@ -12,7 +12,7 @@ verdicts.
 | [`1.0/air-16/`](1.0/air-16/) | 16 agents running real checks on a MacBook Air (M4, 16 GiB), with and without the 1.0.0 candidate: ten pre-registered pairs |
 | [`1.0/demo/`](1.0/demo/) | The watchdog demo on the same MacBook Air: three 6 GiB programs under one label, three times |
 | [`1.0/cost/`](1.0/cost/) | The watchdog's own CPU cost on the same MacBook Air, for 1, 4 and 8 concurrent runs |
-| [`air-v04/`](air-v04/) | The records of coreslot 0.4's three acceptance runs, 2026-11-02 and 2026-11-03 (see below) |
+| [`air-v04/`](air-v04/) | coreslot 0.4's three acceptance runs, 2026-11-02 and 2026-11-03: the records, the harness, the criteria and the write-up (see below) |
 
 ## The 1.0.0 candidate and release
 
@@ -61,8 +61,10 @@ same as `C`'s.
 ## air-v04
 
 `air-v04/record/`, `record-2/` and `record-3/` are the records of coreslot 0.4's acceptance runs. The pre-registered
-criteria, the scripts that compute the results and the write-ups are in the main repository, under
-[`evidence/air-v04`](https://github.com/robosled/robosled/tree/main/evidence/air-v04).
+criteria, the harness, the scripts that compute the results and the write-up ([`air-v04/README.md`](air-v04/README.md))
+sit beside them. They were moved here byte for byte from the main repository's `evidence/air-v04` at commit `ee3d209`;
+their own README still describes them from there, and its build command (`./cmd/coreslot`)
+names a Go tree the main repository no longer has.
 
 | Directory | Run | Criteria |
 |---|---|---|
@@ -77,11 +79,11 @@ for byte; `record-3/` was never merged there. In every record the machine's path
 - `<bin>` for the directory of the coreslot binary;
 - `~` for the home directory.
 
-To recompute a result, check out both repositories and point the main repository's scripts at a record:
+To recompute a result, from this repository's root:
 
 ```bash
-python3 evidence/air-v04/analyse.py ../evidence/air-v04/record
-python3 evidence/air-v04/criteria3.py ../evidence/air-v04/record-3
+python3 air-v04/analyse.py air-v04/record
+python3 air-v04/criteria3.py air-v04/record-3
 ```
 
 MIT License, as the main repository.
