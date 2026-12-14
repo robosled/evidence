@@ -1,0 +1,4 @@
+[2026-12-14T06:04:22Z] step E-noswap
+[2026-12-14T06:06:33Z] E noswap trial 1: hog 5851 MiB, exits 137,0,0, attempts $HOME/burnin/out/amd64-E-noswap/E-noswap-1/hog-1.log:1 $HOME/burnin/out/amd64-E-noswap/E-noswap-1/hog-2.log:1 $HOME/burnin/out/amd64-E-noswap/E-noswap-1/hog-3.log:1 
+[2026-12-14T06:09:43Z] E noswap trial 2: hog 5902 MiB, exits 0,137,0, attempts $HOME/burnin/out/amd64-E-noswap/E-noswap-2/hog-1.log:1 $HOME/burnin/out/amd64-E-noswap/E-noswap-2/hog-2.log:1 $HOME/burnin/out/amd64-E-noswap/E-noswap-2/hog-3.log:1 
+[2026-12-14T06:12:53Z] E noswap trial 3: hog 5901 MiB, exits 0,137,0, attempts $HOME/burnin/out/amd64-E-noswap/E-noswap-3/hog-1.log:1 $HOME/burnin/out/amd64-E-noswap/E-noswap-3/hog-2.log:1 $HOME/burnin/out/amd64-E-noswap/E-noswap-3/hog-3.log:1 

@@ -1,0 +1,317 @@
+........................................................................ [  1%]
+........................................................................ [  2%]
+........................................................................ [  4%]
+.................................................................s.s.s.. [  5%]
+........................................................................ [  6%]
+........................................................................ [  8%]
+..............................................................+++++++++++++++++++++++++++++++++++ Timeout ++++++++++++++++++++++++++++++++++++
+~~~~~~~~~ Stack of Thread-238 (run_blocking_portal) (262636830519712) ~~~~~~~~~~
+  File "$HOME/burnin/cache/uv-python/cpython-3.11.18-linux-aarch64-gnu/lib/python3.11/threading.py", line 1002, in _bootstrap
+    self._bootstrap_inner()
+  File "$HOME/burnin/cache/uv-python/cpython-3.11.18-linux-aarch64-gnu/lib/python3.11/threading.py", line 1045, in _bootstrap_inner
+    self.run()
+  File "$HOME/burnin/cache/uv-python/cpython-3.11.18-linux-aarch64-gnu/lib/python3.11/threading.py", line 982, in run
+    self._target(*self._args, **self._kwargs)
+  File "$HOME/burnin/venv-fa/lib/python3.11/site-packages/anyio/from_thread.py", line 639, in run_blocking_portal
+    run_eventloop(
+  File "$HOME/burnin/venv-fa/lib/python3.11/site-packages/anyio/_core/_eventloop.py", line 83, in run
+    return async_backend.run(func, args, {}, backend_options)
+  File "$HOME/burnin/venv-fa/lib/python3.11/site-packages/anyio/_backends/_asyncio.py", line 2620, in run
+    with Runner(debug=debug, loop_factory=loop_factory) as runner:
+  File "$HOME/burnin/cache/uv-python/cpython-3.11.18-linux-aarch64-gnu/lib/python3.11/asyncio/runners.py", line 59, in __enter__
+    self._lazy_init()
+  File "$HOME/burnin/cache/uv-python/cpython-3.11.18-linux-aarch64-gnu/lib/python3.11/asyncio/runners.py", line 137, in _lazy_init
+    self._loop = events.new_event_loop()
+  File "$HOME/burnin/cache/uv-python/cpython-3.11.18-linux-aarch64-gnu/lib/python3.11/asyncio/events.py", line 810, in new_event_loop
+    return get_event_loop_policy().new_event_loop()
+  File "$HOME/burnin/cache/uv-python/cpython-3.11.18-linux-aarch64-gnu/lib/python3.11/asyncio/events.py", line 699, in new_event_loop
+    return self._loop_factory()
+  File "$HOME/burnin/cache/uv-python/cpython-3.11.18-linux-aarch64-gnu/lib/python3.11/asyncio/unix_events.py", line 64, in __init__
+    super().__init__(selector)
+  File "$HOME/burnin/cache/uv-python/cpython-3.11.18-linux-aarch64-gnu/lib/python3.11/asyncio/selector_events.py", line 53, in __init__
+    selector = selectors.DefaultSelector()
+  File "$HOME/burnin/cache/uv-python/cpython-3.11.18-linux-aarch64-gnu/lib/python3.11/selectors.py", line 349, in __init__
+    self._selector = self._selector_cls()
++++++++++++++++++++++++++++++++++++ Timeout ++++++++++++++++++++++++++++++++++++
+F....................................................................... [ 10%]
+..................ssss.................................................. [ 12%]
+........................................................................ [ 13%]
+........................................................................ [ 14%]
+........................................................................ [ 16%]
+........................................................................ [ 17%]
+........................................................................ [ 19%]
+........................................................................ [ 20%]
+........................................................................ [ 21%]
+........................................................................ [ 23%]
+........................................................................ [ 24%]
+........................................................................ [ 26%]
+..........................................................+++++++++++++++++++++++++++++++++++ Timeout ++++++++++++++++++++++++++++++++++++
+~~~~~~~~~~~~ Stack of asyncio-portal-eedde9eff110 (262636830519712) ~~~~~~~~~~~~
+  File "$HOME/burnin/cache/uv-python/cpython-3.11.18-linux-aarch64-gnu/lib/python3.11/threading.py", line 1002, in _bootstrap
+    self._bootstrap_inner()
+  File "$HOME/burnin/cache/uv-python/cpython-3.11.18-linux-aarch64-gnu/lib/python3.11/threading.py", line 1045, in _bootstrap_inner
+    self.run()
+  File "$HOME/burnin/cache/uv-python/cpython-3.11.18-linux-aarch64-gnu/lib/python3.11/threading.py", line 982, in run
+    self._target(*self._args, **self._kwargs)
+  File "$HOME/burnin/venv-fa/lib/python3.11/site-packages/anyio/from_thread.py", line 639, in run_blocking_portal
+    run_eventloop(
+  File "$HOME/burnin/venv-fa/lib/python3.11/site-packages/anyio/_core/_eventloop.py", line 83, in run
+    return async_backend.run(func, args, {}, backend_options)
+  File "$HOME/burnin/venv-fa/lib/python3.11/site-packages/anyio/_backends/_asyncio.py", line 2621, in run
+    return runner.run(wrapper())
+  File "$HOME/burnin/cache/uv-python/cpython-3.11.18-linux-aarch64-gnu/lib/python3.11/asyncio/runners.py", line 118, in run
+    return self._loop.run_until_complete(task)
+  File "$HOME/burnin/cache/uv-python/cpython-3.11.18-linux-aarch64-gnu/lib/python3.11/asyncio/base_events.py", line 641, in run_until_complete
+    self.run_forever()
+  File "$HOME/burnin/cache/uv-python/cpython-3.11.18-linux-aarch64-gnu/lib/python3.11/asyncio/base_events.py", line 608, in run_forever
+    self._run_once()
+  File "$HOME/burnin/cache/uv-python/cpython-3.11.18-linux-aarch64-gnu/lib/python3.11/asyncio/base_events.py", line 1898, in _run_once
+    event_list = self._selector.select(timeout)
+  File "$HOME/burnin/cache/uv-python/cpython-3.11.18-linux-aarch64-gnu/lib/python3.11/selectors.py", line 468, in select
+    fd_event_list = self._selector.poll(timeout, max_ev)
++++++++++++++++++++++++++++++++++++ Timeout ++++++++++++++++++++++++++++++++++++
+F....................................................................... [ 28%]
+........................................................................ [ 29%]
+........................................................................ [ 31%]
+........................................................................ [ 32%]
+........................................................................ [ 34%]
+........................................................................ [ 35%]
+........................................................................ [ 36%]
+........................................................................ [ 38%]
+........................................................................ [ 39%]
+........................................................................ [ 40%]
+..............sss....................................................... [ 42%]
+........................................................................ [ 43%]
+........................................................................ [ 45%]
+........................................................................ [ 46%]
+........................................................................ [ 47%]
+........................................................................ [ 49%]
+........................................................................ [ 50%]
+........................................................................ [ 51%]
+........................................................................ [ 53%]
+........................................................................ [ 54%]
+........................................................................ [ 56%]
+........................................................................ [ 57%]
+........................................................................ [ 58%]
+........................................................................ [ 60%]
+........................................................................ [ 61%]
+........................................................................ [ 63%]
+........................................................................ [ 64%]
+........................................................................ [ 65%]
+......................s......................FF+++++++++++++++++++++++++++++++++++ Timeout ++++++++++++++++++++++++++++++++++++
+~~~~~~~~~~~~ Stack of asyncio-portal-eedde9eff110 (262636830519712) ~~~~~~~~~~~~
+  File "$HOME/burnin/cache/uv-python/cpython-3.11.18-linux-aarch64-gnu/lib/python3.11/threading.py", line 1002, in _bootstrap
+    self._bootstrap_inner()
+  File "$HOME/burnin/cache/uv-python/cpython-3.11.18-linux-aarch64-gnu/lib/python3.11/threading.py", line 1045, in _bootstrap_inner
+    self.run()
+  File "$HOME/burnin/cache/uv-python/cpython-3.11.18-linux-aarch64-gnu/lib/python3.11/threading.py", line 982, in run
+    self._target(*self._args, **self._kwargs)
+  File "$HOME/burnin/venv-fa/lib/python3.11/site-packages/anyio/from_thread.py", line 639, in run_blocking_portal
+    run_eventloop(
+  File "$HOME/burnin/venv-fa/lib/python3.11/site-packages/anyio/_core/_eventloop.py", line 83, in run
+    return async_backend.run(func, args, {}, backend_options)
+  File "$HOME/burnin/venv-fa/lib/python3.11/site-packages/anyio/_backends/_asyncio.py", line 2621, in run
+    return runner.run(wrapper())
+  File "$HOME/burnin/cache/uv-python/cpython-3.11.18-linux-aarch64-gnu/lib/python3.11/asyncio/runners.py", line 118, in run
+    return self._loop.run_until_complete(task)
+  File "$HOME/burnin/cache/uv-python/cpython-3.11.18-linux-aarch64-gnu/lib/python3.11/asyncio/base_events.py", line 641, in run_until_complete
+    self.run_forever()
+  File "$HOME/burnin/cache/uv-python/cpython-3.11.18-linux-aarch64-gnu/lib/python3.11/asyncio/base_events.py", line 608, in run_forever
+    self._run_once()
+  File "$HOME/burnin/cache/uv-python/cpython-3.11.18-linux-aarch64-gnu/lib/python3.11/asyncio/base_events.py", line 1898, in _run_once
+    event_list = self._selector.select(timeout)
+  File "$HOME/burnin/cache/uv-python/cpython-3.11.18-linux-aarch64-gnu/lib/python3.11/selectors.py", line 468, in select
+    fd_event_list = self._selector.poll(timeout, max_ev)
++++++++++++++++++++++++++++++++++++ Timeout ++++++++++++++++++++++++++++++++++++
+INTERNALERROR> Traceback (most recent call last):
+INTERNALERROR>   File "$HOME/burnin/venv-fa/lib/python3.11/site-packages/pluggy/_callers.py", line 43, in run_old_style_hookwrapper
+INTERNALERROR>     teardown.send(result)
+INTERNALERROR>   File "$HOME/burnin/venv-fa/lib/python3.11/site-packages/logfire/_internal/integrations/pytest.py", line 438, in pytest_runtest_makereport
+INTERNALERROR>     report: pytest.TestReport = outcome.get_result()
+INTERNALERROR>                                 ^^^^^^^^^^^^^^^^^^^^
+INTERNALERROR>   File "$HOME/burnin/venv-fa/lib/python3.11/site-packages/pluggy/_result.py", line 103, in get_result
+INTERNALERROR>     raise exc.with_traceback(tb)
+INTERNALERROR>   File "$HOME/burnin/venv-fa/lib/python3.11/site-packages/pluggy/_callers.py", line 38, in run_old_style_hookwrapper
+INTERNALERROR>     res = yield
+INTERNALERROR>           ^^^^^
+INTERNALERROR>   File "$HOME/burnin/venv-fa/lib/python3.11/site-packages/pluggy/_callers.py", line 139, in _multicall
+INTERNALERROR>     teardown.throw(exception)
+INTERNALERROR>   File "$HOME/burnin/venv-fa/lib/python3.11/site-packages/_pytest/skipping.py", line 280, in pytest_runtest_makereport
+INTERNALERROR>     rep = yield
+INTERNALERROR>           ^^^^^
+INTERNALERROR>   File "$HOME/burnin/venv-fa/lib/python3.11/site-packages/pluggy/_callers.py", line 121, in _multicall
+INTERNALERROR>     res = hook_impl.function(*args)
+INTERNALERROR>           ^^^^^^^^^^^^^^^^^^^^^^^^^
+INTERNALERROR>   File "$HOME/burnin/venv-fa/lib/python3.11/site-packages/_pytest/runner.py", line 385, in pytest_runtest_makereport
+INTERNALERROR>     return TestReport.from_item_and_call(item, call)
+INTERNALERROR>            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+INTERNALERROR>   File "$HOME/burnin/venv-fa/lib/python3.11/site-packages/_pytest/reports.py", line 438, in from_item_and_call
+INTERNALERROR>     longrepr = _format_failed_longrepr(item, call, excinfo)
+INTERNALERROR>                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+INTERNALERROR>   File "$HOME/burnin/venv-fa/lib/python3.11/site-packages/_pytest/reports.py", line 263, in _format_failed_longrepr
+INTERNALERROR>     longrepr = item.repr_failure(excinfo)
+INTERNALERROR>                ^^^^^^^^^^^^^^^^^^^^^^^^^^
+INTERNALERROR>   File "$HOME/burnin/venv-fa/lib/python3.11/site-packages/_pytest/python.py", line 1749, in repr_failure
+INTERNALERROR>     return self._repr_failure_py(excinfo, style=style)
+INTERNALERROR>            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+INTERNALERROR>   File "$HOME/burnin/venv-fa/lib/python3.11/site-packages/_pytest/nodes.py", line 448, in _repr_failure_py
+INTERNALERROR>     return excinfo.getrepr(
+INTERNALERROR>            ^^^^^^^^^^^^^^^^
+INTERNALERROR>   File "$HOME/burnin/venv-fa/lib/python3.11/site-packages/_pytest/_code/code.py", line 774, in getrepr
+INTERNALERROR>     return fmt.repr_excinfo(self)
+INTERNALERROR>            ^^^^^^^^^^^^^^^^^^^^^^
+INTERNALERROR>   File "$HOME/burnin/venv-fa/lib/python3.11/site-packages/_pytest/_code/code.py", line 1224, in repr_excinfo
+INTERNALERROR>     reprtraceback = self.repr_traceback(excinfo_)
+INTERNALERROR>                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+INTERNALERROR>   File "$HOME/burnin/venv-fa/lib/python3.11/site-packages/_pytest/_code/code.py", line 1131, in repr_traceback
+INTERNALERROR>     traceback = filter_excinfo_traceback(self.tbfilter, excinfo)
+INTERNALERROR>                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+INTERNALERROR>   File "$HOME/burnin/venv-fa/lib/python3.11/site-packages/_pytest/_code/code.py", line 1628, in filter_excinfo_traceback
+INTERNALERROR>     return tbfilter(excinfo)
+INTERNALERROR>            ^^^^^^^^^^^^^^^^^
+INTERNALERROR>   File "$HOME/burnin/venv-fa/lib/python3.11/site-packages/_pytest/python.py", line 1717, in _traceback_filter
+INTERNALERROR>     ntraceback = traceback.cut(path=path, firstlineno=firstlineno)
+INTERNALERROR>                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+INTERNALERROR>   File "$HOME/burnin/venv-fa/lib/python3.11/site-packages/_pytest/_code/code.py", line 398, in cut
+INTERNALERROR>     codepath = code.path
+INTERNALERROR>                ^^^^^^^^^
+INTERNALERROR>   File "$HOME/burnin/venv-fa/lib/python3.11/site-packages/_pytest/_code/code.py", line 94, in path
+INTERNALERROR>     if not p.exists():
+INTERNALERROR>            ^^^^^^^^^^
+INTERNALERROR>   File "$HOME/burnin/cache/uv-python/cpython-3.11.18-linux-aarch64-gnu/lib/python3.11/pathlib.py", line 1235, in exists
+INTERNALERROR>     self.stat()
+INTERNALERROR>   File "$HOME/burnin/cache/uv-python/cpython-3.11.18-linux-aarch64-gnu/lib/python3.11/pathlib.py", line 1013, in stat
+INTERNALERROR>     return os.stat(self, follow_symlinks=follow_symlinks)
+INTERNALERROR>            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+INTERNALERROR>   File "$HOME/burnin/venv-fa/lib/python3.11/site-packages/pytest_timeout.py", line 317, in handler
+INTERNALERROR>     timeout_sigalrm(item, settings)
+INTERNALERROR>   File "$HOME/burnin/venv-fa/lib/python3.11/site-packages/pytest_timeout.py", line 502, in timeout_sigalrm
+INTERNALERROR>     pytest.fail(PYTEST_FAILURE_MESSAGE % settings.timeout)
+INTERNALERROR>   File "$HOME/burnin/venv-fa/lib/python3.11/site-packages/_pytest/outcomes.py", line 162, in __call__
+INTERNALERROR>     raise Failed(msg=reason, pytrace=pytrace)
+INTERNALERROR> Failed: Timeout (>20.0s) from pytest-timeout.
+INTERNALERROR> 
+INTERNALERROR> During handling of the above exception, another exception occurred:
+INTERNALERROR> 
+INTERNALERROR> Traceback (most recent call last):
+INTERNALERROR>   File "$HOME/burnin/venv-fa/lib/python3.11/site-packages/_pytest/main.py", line 330, in wrap_session
+INTERNALERROR>     session.exitstatus = doit(config, session) or 0
+INTERNALERROR>                          ^^^^^^^^^^^^^^^^^^^^^
+INTERNALERROR>   File "$HOME/burnin/venv-fa/lib/python3.11/site-packages/_pytest/main.py", line 384, in _main
+INTERNALERROR>     config.hook.pytest_runtestloop(session=session)
+INTERNALERROR>   File "$HOME/burnin/venv-fa/lib/python3.11/site-packages/pluggy/_hooks.py", line 512, in __call__
+INTERNALERROR>     return self._hookexec(self.name, self._hookimpls.copy(), kwargs, firstresult)
+INTERNALERROR>            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+INTERNALERROR>   File "$HOME/burnin/venv-fa/lib/python3.11/site-packages/pluggy/_manager.py", line 120, in _hookexec
+INTERNALERROR>     return self._inner_hookexec(hook_name, methods, kwargs, firstresult)
+INTERNALERROR>            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+INTERNALERROR>   File "$HOME/burnin/venv-fa/lib/python3.11/site-packages/pluggy/_callers.py", line 167, in _multicall
+INTERNALERROR>     raise exception
+INTERNALERROR>   File "$HOME/burnin/venv-fa/lib/python3.11/site-packages/pluggy/_callers.py", line 139, in _multicall
+INTERNALERROR>     teardown.throw(exception)
+INTERNALERROR>   File "$HOME/burnin/venv-fa/lib/python3.11/site-packages/_pytest/logging.py", line 816, in pytest_runtestloop
+INTERNALERROR>     return (yield)  # Run all the tests.
+INTERNALERROR>             ^^^^^
+INTERNALERROR>   File "$HOME/burnin/venv-fa/lib/python3.11/site-packages/pluggy/_callers.py", line 139, in _multicall
+INTERNALERROR>     teardown.throw(exception)
+INTERNALERROR>   File "$HOME/burnin/venv-fa/lib/python3.11/site-packages/_pytest/terminal.py", line 708, in pytest_runtestloop
+INTERNALERROR>     result = yield
+INTERNALERROR>              ^^^^^
+INTERNALERROR>   File "$HOME/burnin/venv-fa/lib/python3.11/site-packages/pluggy/_callers.py", line 121, in _multicall
+INTERNALERROR>     res = hook_impl.function(*args)
+INTERNALERROR>           ^^^^^^^^^^^^^^^^^^^^^^^^^
+INTERNALERROR>   File "$HOME/burnin/venv-fa/lib/python3.11/site-packages/_pytest/main.py", line 408, in pytest_runtestloop
+INTERNALERROR>     item.config.hook.pytest_runtest_protocol(item=item, nextitem=nextitem)
+INTERNALERROR>   File "$HOME/burnin/venv-fa/lib/python3.11/site-packages/pluggy/_hooks.py", line 512, in __call__
+INTERNALERROR>     return self._hookexec(self.name, self._hookimpls.copy(), kwargs, firstresult)
+INTERNALERROR>            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+INTERNALERROR>   File "$HOME/burnin/venv-fa/lib/python3.11/site-packages/pluggy/_manager.py", line 120, in _hookexec
+INTERNALERROR>     return self._inner_hookexec(hook_name, methods, kwargs, firstresult)
+INTERNALERROR>            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+INTERNALERROR>   File "$HOME/burnin/venv-fa/lib/python3.11/site-packages/pluggy/_callers.py", line 167, in _multicall
+INTERNALERROR>     raise exception
+INTERNALERROR>   File "$HOME/burnin/venv-fa/lib/python3.11/site-packages/pluggy/_callers.py", line 139, in _multicall
+INTERNALERROR>     teardown.throw(exception)
+INTERNALERROR>   File "$HOME/burnin/venv-fa/lib/python3.11/site-packages/_pytest/warnings.py", line 90, in pytest_runtest_protocol
+INTERNALERROR>     return (yield)
+INTERNALERROR>             ^^^^^
+INTERNALERROR>   File "$HOME/burnin/venv-fa/lib/python3.11/site-packages/pluggy/_callers.py", line 139, in _multicall
+INTERNALERROR>     teardown.throw(exception)
+INTERNALERROR>   File "$HOME/burnin/venv-fa/lib/python3.11/site-packages/_pytest/assertion/__init__.py", line 205, in pytest_runtest_protocol
+INTERNALERROR>     return (yield)
+INTERNALERROR>             ^^^^^
+INTERNALERROR>   File "$HOME/burnin/venv-fa/lib/python3.11/site-packages/pluggy/_callers.py", line 139, in _multicall
+INTERNALERROR>     teardown.throw(exception)
+INTERNALERROR>   File "$HOME/burnin/venv-fa/lib/python3.11/site-packages/pluggy/_callers.py", line 53, in run_old_style_hookwrapper
+INTERNALERROR>     return result.get_result()
+INTERNALERROR>            ^^^^^^^^^^^^^^^^^^^
+INTERNALERROR>   File "$HOME/burnin/venv-fa/lib/python3.11/site-packages/pluggy/_result.py", line 103, in get_result
+INTERNALERROR>     raise exc.with_traceback(tb)
+INTERNALERROR>   File "$HOME/burnin/venv-fa/lib/python3.11/site-packages/pluggy/_callers.py", line 38, in run_old_style_hookwrapper
+INTERNALERROR>     res = yield
+INTERNALERROR>           ^^^^^
+INTERNALERROR>   File "$HOME/burnin/venv-fa/lib/python3.11/site-packages/pluggy/_callers.py", line 139, in _multicall
+INTERNALERROR>     teardown.throw(exception)
+INTERNALERROR>   File "$HOME/burnin/venv-fa/lib/python3.11/site-packages/pluggy/_callers.py", line 53, in run_old_style_hookwrapper
+INTERNALERROR>     return result.get_result()
+INTERNALERROR>            ^^^^^^^^^^^^^^^^^^^
+INTERNALERROR>   File "$HOME/burnin/venv-fa/lib/python3.11/site-packages/pluggy/_result.py", line 103, in get_result
+INTERNALERROR>     raise exc.with_traceback(tb)
+INTERNALERROR>   File "$HOME/burnin/venv-fa/lib/python3.11/site-packages/pluggy/_callers.py", line 38, in run_old_style_hookwrapper
+INTERNALERROR>     res = yield
+INTERNALERROR>           ^^^^^
+INTERNALERROR>   File "$HOME/burnin/venv-fa/lib/python3.11/site-packages/pluggy/_callers.py", line 139, in _multicall
+INTERNALERROR>     teardown.throw(exception)
+INTERNALERROR>   File "$HOME/burnin/venv-fa/lib/python3.11/site-packages/_pytest/unittest.py", line 612, in pytest_runtest_protocol
+INTERNALERROR>     return (yield)
+INTERNALERROR>             ^^^^^
+INTERNALERROR>   File "$HOME/burnin/venv-fa/lib/python3.11/site-packages/pluggy/_callers.py", line 139, in _multicall
+INTERNALERROR>     teardown.throw(exception)
+INTERNALERROR>   File "$HOME/burnin/venv-fa/lib/python3.11/site-packages/_pytest/faulthandler.py", line 102, in pytest_runtest_protocol
+INTERNALERROR>     return (yield)
+INTERNALERROR>             ^^^^^
+INTERNALERROR>   File "$HOME/burnin/venv-fa/lib/python3.11/site-packages/pluggy/_callers.py", line 121, in _multicall
+INTERNALERROR>     res = hook_impl.function(*args)
+INTERNALERROR>           ^^^^^^^^^^^^^^^^^^^^^^^^^
+INTERNALERROR>   File "$HOME/burnin/venv-fa/lib/python3.11/site-packages/_pytest/runner.py", line 118, in pytest_runtest_protocol
+INTERNALERROR>     runtestprotocol(item, nextitem=nextitem)
+INTERNALERROR>   File "$HOME/burnin/venv-fa/lib/python3.11/site-packages/_pytest/runner.py", line 139, in runtestprotocol
+INTERNALERROR>     reports.append(call_and_report(item, "call", log))
+INTERNALERROR>                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+INTERNALERROR>   File "$HOME/burnin/venv-fa/lib/python3.11/site-packages/_pytest/runner.py", line 254, in call_and_report
+INTERNALERROR>     report: TestReport = ihook.pytest_runtest_makereport(item=item, call=call)
+INTERNALERROR>                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+INTERNALERROR>   File "$HOME/burnin/venv-fa/lib/python3.11/site-packages/pluggy/_hooks.py", line 512, in __call__
+INTERNALERROR>     return self._hookexec(self.name, self._hookimpls.copy(), kwargs, firstresult)
+INTERNALERROR>            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+INTERNALERROR>   File "$HOME/burnin/venv-fa/lib/python3.11/site-packages/pluggy/_manager.py", line 120, in _hookexec
+INTERNALERROR>     return self._inner_hookexec(hook_name, methods, kwargs, firstresult)
+INTERNALERROR>            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+INTERNALERROR>   File "$HOME/burnin/venv-fa/lib/python3.11/site-packages/pluggy/_callers.py", line 167, in _multicall
+INTERNALERROR>     raise exception
+INTERNALERROR>   File "$HOME/burnin/venv-fa/lib/python3.11/site-packages/pluggy/_callers.py", line 139, in _multicall
+INTERNALERROR>     teardown.throw(exception)
+INTERNALERROR>   File "$HOME/burnin/venv-fa/lib/python3.11/site-packages/_pytest/tmpdir.py", line 347, in pytest_runtest_makereport
+INTERNALERROR>     rep = yield
+INTERNALERROR>           ^^^^^
+INTERNALERROR>   File "$HOME/burnin/venv-fa/lib/python3.11/site-packages/pluggy/_callers.py", line 139, in _multicall
+INTERNALERROR>     teardown.throw(exception)
+INTERNALERROR>   File "$HOME/burnin/venv-fa/lib/python3.11/site-packages/pluggy/_callers.py", line 47, in run_old_style_hookwrapper
+INTERNALERROR>     _warn_teardown_exception(hook_name, hook_impl, e)
+INTERNALERROR>   File "$HOME/burnin/venv-fa/lib/python3.11/site-packages/pluggy/_callers.py", line 73, in _warn_teardown_exception
+INTERNALERROR>     warnings.warn(PluggyTeardownRaisedWarning(msg), stacklevel=6)
+INTERNALERROR> pluggy.PluggyTeardownRaisedWarning: A plugin raised an exception during an old-style hookwrapper teardown.
+INTERNALERROR> Plugin: pytest_logfire, Hook: pytest_runtest_makereport
+INTERNALERROR> Failed: Timeout (>20.0s) from pytest-timeout.
+INTERNALERROR> For more information see https://pluggy.readthedocs.io/en/stable/api_reference.html#pluggy.PluggyTeardownRaisedWarning
+
+
+═══════════════════════════════ inline-snapshot ════════════════════════════════
+INFO: CI run was detected because environment variable "CI" was defined. 
+inline-snapshot runs with --inline-snapshot=disable by default in CI. This means
+that tests with snapshots will continue to run, but snapshot(x) will only return
+x and inline-snapshot will not be able to fix snapshots or generate reports. You
+can change this by using --inline-snapshot=report for example.
+
+
+4 failed, 3464 passed, 20 skipped in 410.39s (0:06:50)

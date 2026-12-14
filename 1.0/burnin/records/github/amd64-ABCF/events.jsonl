@@ -1,0 +1,12 @@
+{"t": 1797228254.49122, "step": "A", "what": "rc", "name": "version", "rc": 0}
+{"t": 1797228254.5108075, "step": "A", "what": "rc", "name": "doctor", "rc": 0}
+{"t": 1797228254.5278504, "step": "A", "what": "rc", "name": "status --json", "rc": 0}
+{"t": 1797228254.560389, "step": "A", "what": "rc", "name": "status-json-parses", "rc": 0}
+{"t": 1797228254.6390553, "step": "A", "what": "rc", "name": "run-true", "rc": 0}
+{"t": 1797228254.656564, "step": "A", "what": "oom", "name": "shell", "value": 0}
+{"t": 1797228254.6998508, "step": "A", "what": "oom", "name": "yes", "value": 500}
+{"t": 1797228254.7371416, "step": "A", "what": "oom", "name": "no", "value": 0}
+{"t": 1797228854.7587547, "step": "B", "what": "phase", "name": "idle", "t0": 1797228254.742672, "t1": 1797228854.7449613}
+{"t": 1797229454.7853527, "step": "B", "what": "phase", "name": "cpu-loops", "t0": 1797228854.7633226, "t1": 1797229454.7714925}
+{"t": 1797230054.8405263, "step": "B", "what": "phase", "name": "cargo-rg", "t0": 1797229454.790267, "t1": 1797230054.8224115}
+{"t": 1797230665.4053533, "step": "F", "what": "scope", "max_mib": 8192, "oom_kill": 0}

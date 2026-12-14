@@ -1,0 +1,14 @@
+set C-learn-tsc-vscode K: failed 0 of 1 rc [0] timed out 0 memory stops 0 mean s 76.3 makespan s 76.3 survivors 0
+set C-learn-lint-vscode K: failed 0 of 1 rc [0] timed out 0 memory stops 0 mean s 22.2 makespan s 22.2 survivors 0
+set C-learn-vitest-vue K: failed 0 of 1 rc [0] timed out 0 memory stops 0 mean s 18.5 makespan s 18.5 survivors 0
+set C-learn-pytest-sa K: failed 0 of 1 rc [0] timed out 0 memory stops 0 mean s 40.4 makespan s 40.4 survivors 0
+set C-learn-mypy-fa K: failed 0 of 1 rc [0] timed out 0 memory stops 0 mean s 4.0 makespan s 4.0 survivors 0
+set C-learn-pytest-fa K: failed 0 of 1 rc [0] timed out 0 memory stops 0 mean s 102.2 makespan s 102.2 survivors 0
+set C-learn-go-prom K: failed 0 of 1 rc [0] timed out 0 memory stops 0 mean s 113.3 makespan s 113.3 survivors 0
+set C-learn-cargo-rg K: failed 0 of 1 rc [0] timed out 0 memory stops 0 mean s 27.7 makespan s 27.7 survivors 0
+set D-noswap-pair-1 F: failed 9 of 9 rc [137, 137, 137, 137, 137, 137, 137, 137, 137] timed out 0 memory stops 0 mean s 36.3 makespan s 48.5 survivors 0 GUARD: MemAvailable 1606 MiB under 2048 MiB for 5 s
+set D-noswap-pair-1 K: failed 0 of 9 rc [0, 0, 0, 0, 0, 0, 0, 0, 0] timed out 0 memory stops 0 mean s 159.1 makespan s 293.7 survivors 0
+set D-noswap-pair-2 K: failed 0 of 9 rc [0, 0, 0, 0, 0, 0, 0, 0, 0] timed out 0 memory stops 0 mean s 147.4 makespan s 277.7 survivors 0
+set D-noswap-pair-2 F: failed 7 of 9 rc [0, 137, 137, 137, 0, 137, 137, 137, 137] timed out 0 memory stops 0 mean s 61.3 makespan s 77.5 survivors 0 GUARD: MemAvailable 1355 MiB under 2048 MiB for 5 s
+set D-noswap-pair-3 F: failed 8 of 9 rc [0, 137, 137, 137, 137, 137, 137, 137, 137] timed out 0 memory stops 0 mean s 58.2 makespan s 78.5 survivors 0 GUARD: MemAvailable 1294 MiB under 2048 MiB for 5 s
+set D-noswap-pair-3 K: failed 0 of 9 rc [0, 0, 0, 0, 0, 0, 0, 0, 0] timed out 0 memory stops 0 mean s 143.1 makespan s 288.2 survivors 0

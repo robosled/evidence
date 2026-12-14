@@ -1,6 +1,6 @@
 name: burnin
 
-# The Linux burn-in (burnin/README.md) on GitHub-hosted runners, x86_64 and arm64. Each architecture runs the kit
+# The Linux burn-in (1.0/burnin/kit/README.md) on GitHub-hosted runners, x86_64 and arm64. Each architecture runs the kit
 # in five jobs, each on a fresh machine: A, B, C, F; C then D, swapless and with a 4 GiB swapfile; E, the same two
 # ways. C runs before D and F so that both start from learned labels, as one long run would. Each swap mode has its
 # own job because a runner whose memory runs out with no swap is shut down, and its job's record with it.
@@ -11,7 +11,7 @@ on:
   workflow_dispatch:
     inputs:
       tag:
-        description: "Release tag of robosled/robosled (empty: use the URLs below, or burnin/binary.env)"
+        description: "Release tag of robosled/robosled (empty: use the URLs below, or 1.0/burnin/kit/binary.env)"
         required: false
       url_amd64:
         description: "URL of the x86_64 binary, archive or zip"
@@ -53,7 +53,7 @@ jobs:
       - uses: actions/checkout@v4
 
       - name: Test the verdict rules
-        run: python3 -I burnin/test_verdict.py
+        run: python3 -I 1.0/burnin/kit/test_verdict.py
 
       - name: Fetch the binary and check its sha256
         env:
@@ -65,7 +65,7 @@ jobs:
           ARCH: ${{ matrix.arch }}
         run: |
           set -euo pipefail
-          . burnin/binary.env
+          . 1.0/burnin/kit/binary.env
           A=$(echo "$ARCH" | tr a-z A-Z); eval "URL=\${URL_$A:-}; SHA=\${SHA256_$A:-}"
           if [ "$GITHUB_EVENT_NAME" = workflow_dispatch ]; then
             TAG=$IN_TAG; URL=$IN_URL; SHA=$IN_SHA; QUICK=$([ "$IN_QUICK" = true ] && echo 1 || true)
@@ -123,7 +123,7 @@ jobs:
       - name: Set up the projects and tools
         env:
           GITHUB_TOKEN: ${{ github.token }}  # vscode's ripgrep download calls api.github.com, rate-limited per runner IP
-        run: ./burnin/setup-ubuntu.sh --install-tools
+        run: ./1.0/burnin/kit/setup-ubuntu.sh --install-tools
 
       - name: A ${{ matrix.swap }} GiB swapfile
         if: matrix.swap != 0
@@ -141,7 +141,7 @@ jobs:
           echo 0 > /proc/self/oom_score_adj  # the kit runs as it would from a login shell, not with the runner's -1000
           # The job's processes live in the runner agent's service, which systemd stops (and the job with it) when the
           # kernel kills any process in it for memory. A login session's scope has OOMPolicy=continue: so has the kit's.
-          sudo systemd-run --scope --quiet -p OOMPolicy=continue -- sudo -u "$(id -un)" -H ./burnin/burnin.sh --bin "$BIN" --sha256 "$BIN_SHA" --name "$NAME" --steps "${{ matrix.steps }}" --skip-swap --f-guard 2048,5 \
+          sudo systemd-run --scope --quiet -p OOMPolicy=continue -- sudo -u "$(id -un)" -H ./1.0/burnin/kit/burnin.sh --bin "$BIN" --sha256 "$BIN_SHA" --name "$NAME" --steps "${{ matrix.steps }}" --skip-swap --f-guard 2048,5 \
             --out "$HOME/burnin/out/${{ matrix.arch }}-${{ matrix.part }}" ${QUICK:+--quick}
 
       - name: Verdict

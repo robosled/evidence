@@ -1,0 +1,41 @@
+[2026-12-14T06:05:01Z] bin $HOME/work/_temp/bin/x/robosled sha256 8ed260c6f872ff514ecd02c74ac156c925d88c760e25503c6ae01725db49ce61: robosled 1.0.0 (protocol formats: 8)
+Linux runnervmdxvd2 7.0.0-1020-azure #21~24.04.2-Ubuntu SMP PREEMPT Tue Nov 10 01:36:36 UTC 2026 x86_64 x86_64 x86_64 GNU/Linux
+BOOT_IMAGE=/vmlinuz-7.0.0-1020-azure root=PARTUUID=96b537bb-1db9-4e30-9537-d39d2906171b ro console=tty1 console=ttyS0 earlyprintk=ttyS0 nvme_core.io_timeout=240 rootflags=nobarrier,data=writeback,journal_async_commit,commit=30 panic=-1
+pagesize 4096
+nproc 4
+               total        used        free      shared  buff/cache   available
+Mem:           15982        1200        1098          46       14077       14782
+Swap:           4095           0        4095
+NAME             TYPE SIZE USED PRIO
+/swapfile-burnin file   4G   0B   -1
+lru_gen 0x0007
+zswap N
+oomd inactive
+cgroup 0::/system.slice/run-r44e79ea6cad94fdeb915434f335607b2.scope, umask 0002
+sudo 'sudo', unshare 'no', steps E, quick 'no', F guard 2048 MiB for 5 s
+cpu
+io
+memory
+8de5c90bcb81327ee51cbf23e18da35e97b8e34883f85e387025cbcd5ed08b2e  $HOME/work/evidence/evidence/burnin/burnin.sh
+46a60500d47034a5ee51f346681792622466d619a854df89475807338dfb5b3d  $HOME/work/evidence/evidence/burnin/checks.sh
+75f2c014b34edaf19f506e1b5083e0fe0d0a5e36dcbbefa4aea251518461cc73  $HOME/work/evidence/evidence/burnin/setup-ubuntu.sh
+66aeb801483ae0978fe3c035eae4f67b744c3bf954118b41848830be2dd5160e  $HOME/work/evidence/evidence/burnin/hog.py
+d37042b3c36635d96baf75b7791ea70743d8a73234a0bf0ea6e00ecec3dae775  $HOME/work/evidence/evidence/burnin/killtree.py
+30309f55ba60c2d696e6055e875d9450d881376401504f4eba1db1eac5b3d987  $HOME/work/evidence/evidence/burnin/sampler.py
+18ecaf5cb39ab87ccc0d0f3703b9bc5d470a21775385c0c7aeb0fec379349b67  $HOME/work/evidence/evidence/burnin/setrun.py
+4e528f6e0735e69389965a876f95d83ffa16c9321c107bbac6fde347189c2754  $HOME/work/evidence/evidence/burnin/test_verdict.py
+48750156c40c6f7bd054d7e9b6520986505bf44a706a25469c3893ec85722a26  $HOME/work/evidence/evidence/burnin/verdict.py
+state directory: $HOME/burnin/out/amd64-E-swap/state (ROBOSLED_STATE_DIR)
+filesystem: host-local
+permissions: every entry of the layout is the user's, a regular file or directory, not group- or world-writable
+format: FORMAT not written yet (the first client writes 8)
+configuration: $HOME/burnin/out/amd64-E-swap/state/config.toml (present)
+mem: reserved 0 MiB, free 14.4 GiB
+local record: on, for runs started from now on
+degraded: no
+reading of paging counters, swap and clocks: readable
+reading of free memory: readable
+reading of process times: readable
+reading of page wait: not reported by this system (optional)
+newest machine sample: none yet (no job has run)
+no problems found

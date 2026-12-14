@@ -1,0 +1,7 @@
+robosled: waiting for mem 6.6 GiB: position 6 (0s); needs 6.6 GiB, 0 MiB free; holders: check:tsc-vscode pid 1430771 mem 6.6 GiB (24s), check:tsc-vscode pid 1430856 mem 6.6 GiB (20s), check:go-prom pid 1430869 mem 1.1 GiB (17s); if your tool has a time limit, run this in the background or raise the limit
+robosled: waiting for mem 6.6 GiB: position 6 (30s); needs 6.6 GiB, 0 MiB free; holders: check:tsc-vscode pid 1430771 mem 6.6 GiB (54s), check:tsc-vscode pid 1430856 mem 6.6 GiB (51s), check:go-prom pid 1430869 mem 1.1 GiB (47s)
+robosled: waiting for mem 6.6 GiB: position 5 (1m00s); needs 6.6 GiB, 423 MiB free; holders: check:tsc-vscode pid 1430771 mem 6.6 GiB (1m24s), check:tsc-vscode pid 1430856 mem 6.6 GiB (1m21s), check:mypy-fa pid 1431035 mem 326 MiB (4s)
+robosled: waiting for mem 6.6 GiB: position 5 (1m30s); needs 6.6 GiB, 831 MiB free; holders: check:tsc-vscode pid 1430771 mem 6.6 GiB (1m54s), check:tsc-vscode pid 1430856 mem 6.6 GiB (1m51s)
+robosled: waiting for mem 6.6 GiB: position 3 (2m00s); needs 6.6 GiB, 25 MiB free; holders: check:tsc-vscode pid 1430856 mem 6.6 GiB (2m21s), check:tsc-vscode pid 1430970 mem 6.6 GiB (7s), check:vitest-vue pid 1431028 mem 920 MiB (6s)
+robosled: waiting for mem 6.6 GiB: position 1 (2m30s); needs 6.6 GiB, 6 GiB free; holders: check:tsc-vscode pid 1430970 mem 6.6 GiB (37s), check:vitest-vue pid 1431028 mem 920 MiB (37s), check:pytest-fa pid 1431031 mem 248 MiB (21s), check:pytest-sa pid 1431070 mem 733 MiB (20s)
+robosled: check:tsc-vscode peaked at 7 GiB; its next run reserves 6.6 GiB

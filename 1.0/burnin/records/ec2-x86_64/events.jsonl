@@ -1,0 +1,25 @@
+{"t": 1797228199.8175054, "step": "A", "what": "rc", "name": "version", "rc": 0}
+{"t": 1797228199.8384395, "step": "A", "what": "rc", "name": "doctor", "rc": 0}
+{"t": 1797228199.8580127, "step": "A", "what": "rc", "name": "status --json", "rc": 0}
+{"t": 1797228199.8949993, "step": "A", "what": "rc", "name": "status-json-parses", "rc": 0}
+{"t": 1797228199.9190812, "step": "A", "what": "rc", "name": "run-true", "rc": 0}
+{"t": 1797228199.9393005, "step": "A", "what": "oom", "name": "shell", "value": 0}
+{"t": 1797228199.9623697, "step": "A", "what": "oom", "name": "yes", "value": 500}
+{"t": 1797228199.985415, "step": "A", "what": "oom", "name": "no", "value": 0}
+{"t": 1797228655.7778952, "step": "D", "what": "mode", "mode": "noswap", "mix": "tsc-vscode tsc-vscode tsc-vscode tsc-vscode vitest-vue go-prom pytest-sa pytest-fa mypy-fa"}
+{"t": 1797230962.7888246, "step": "D", "what": "rc", "name": "doctor-after-D-noswap", "rc": 0}
+{"t": 1797230993.0523918, "step": "E", "what": "taught", "mode": "noswap", "n": 1, "taught": true}
+{"t": 1797231093.5557067, "step": "E", "what": "trial", "mode": "noswap", "n": 1, "hog_mib": 6010, "t0": 1797231023.0746038, "t1": 1797231093.5349312, "rc": [0, 137, 0], "sshd_lost": [], "since_boot": 9959.22, "oom_kills": 1, "ssh_s": 0.09, "guard": null}
+{"t": 1797231183.8172138, "step": "E", "what": "taught", "mode": "noswap", "n": 2, "taught": true}
+{"t": 1797231283.9614391, "step": "E", "what": "trial", "mode": "noswap", "n": 2, "hog_mib": 6052, "t0": 1797231213.842579, "t1": 1797231283.9394372, "rc": [137, 0, 0], "sshd_lost": [], "since_boot": 10149.99, "oom_kills": 1, "ssh_s": 0.09, "guard": null}
+{"t": 1797231374.2255206, "step": "E", "what": "taught", "mode": "noswap", "n": 3, "taught": true}
+{"t": 1797231474.4378905, "step": "E", "what": "trial", "mode": "noswap", "n": 3, "hog_mib": 6050, "t0": 1797231404.2513933, "t1": 1797231474.4158127, "rc": [137, 0, 0], "sshd_lost": [], "since_boot": 10340.4, "oom_kills": 1, "ssh_s": 0.09, "guard": null}
+{"t": 1797231534.5552423, "step": "D", "what": "mode", "mode": "swap", "mix": "tsc-vscode tsc-vscode tsc-vscode tsc-vscode tsc-vscode vitest-vue go-prom pytest-sa pytest-fa mypy-fa"}
+{"t": 1797234869.4832463, "step": "D", "what": "rc", "name": "doctor-after-D-swap", "rc": 0}
+{"t": 1797234899.7538557, "step": "E", "what": "taught", "mode": "swap", "n": 1, "taught": true}
+{"t": 1797235023.1664064, "step": "E", "what": "trial", "mode": "swap", "n": 1, "hog_mib": 7603, "t0": 1797234929.7885067, "t1": 1797235023.1328566, "rc": [0, 0, 0], "sshd_lost": [], "since_boot": 13865.94, "oom_kills": 0, "ssh_s": 1.27, "guard": null}
+{"t": 1797235113.4304707, "step": "E", "what": "taught", "mode": "swap", "n": 2, "taught": true}
+{"t": 1797235232.9188244, "step": "E", "what": "trial", "mode": "swap", "n": 2, "hog_mib": 7676, "t0": 1797235143.4561665, "t1": 1797235232.8903723, "rc": [0, 0, 0], "sshd_lost": [], "since_boot": 14079.6, "oom_kills": 0, "ssh_s": 1.62, "guard": null}
+{"t": 1797235323.1794755, "step": "E", "what": "taught", "mode": "swap", "n": 3, "taught": true}
+{"t": 1797235446.9044464, "step": "E", "what": "trial", "mode": "swap", "n": 3, "hog_mib": 7670, "t0": 1797235353.202847, "t1": 1797235446.863865, "rc": [0, 0, 0], "sshd_lost": [], "since_boot": 14289.35, "oom_kills": 0, "ssh_s": 1.84, "guard": null}
+{"t": 1797235836.5058155, "step": "F", "what": "scope", "max_mib": 8192, "oom_kill": 0}

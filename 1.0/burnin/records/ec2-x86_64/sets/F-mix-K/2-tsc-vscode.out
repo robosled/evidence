@@ -1,0 +1,6 @@
+robosled: waiting for mem 6.6 GiB: position 1 (0s); needs 6.6 GiB, 1.2 GiB free; holders: check:tsc-vscode pid 1472768 mem 6.6 GiB (2s); if your tool has a time limit, run this in the background or raise the limit
+robosled: waiting for mem 6.6 GiB: position 1 (30s); needs 6.6 GiB, 0 MiB free; holders: check:tsc-vscode pid 1472768 mem 6.6 GiB (33s), check:vitest-vue pid 1472875 mem 920 MiB (27s)
+robosled: waiting for mem 6.6 GiB: position 1 (1m00s); needs 6.6 GiB, 131 MiB free; holders: check:tsc-vscode pid 1472768 mem 6.6 GiB (1m03s), check:pytest-sa pid 1473000 mem 733 MiB (25s)
+robosled: waiting for mem 6.6 GiB: position 1 (1m30s); needs 6.6 GiB, 249 MiB free; holders: check:tsc-vscode pid 1472768 mem 6.6 GiB (1m33s), check:pytest-sa pid 1473000 mem 733 MiB (55s)
+robosled: waiting for mem 6.6 GiB: position 1 (2m00s); needs 6.6 GiB, 716 MiB free; holders: check:tsc-vscode pid 1472768 mem 6.6 GiB (2m03s)
+robosled: check:tsc-vscode peaked at 7 GiB; its next run reserves 6.6 GiB

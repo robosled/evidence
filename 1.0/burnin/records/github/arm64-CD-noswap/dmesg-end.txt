@@ -1,0 +1,548 @@
+[    0.000000] Booting Linux on physical CPU 0x0000000000 [0x410fd490]
+[    0.000000] Linux version 7.0.0-1020-azure (buildd@bos03-arm64-004) (aarch64-linux-gnu-gcc-13 (Ubuntu 13.3.0-6ubuntu2~24.04.1) 13.3.0, GNU ld (GNU Binutils for Ubuntu) 2.42) #21~24.04.2-Ubuntu SMP PREEMPT Tue Nov 10 01:19:17 UTC 2026 (Ubuntu 7.0.0-1020.21~24.04.2-azure 7.0.14)
+[    0.000000] KASLR enabled
+[    0.000000] earlycon: pl11 at MMIO 0x00000000effec000 (options '')
+[    0.000000] printk: legacy bootconsole [pl11] enabled
+[    0.000000] efi: EFI v2.7 by EDK II
+[    0.000000] efi: ACPI 2.0=0x3f979018 SMBIOS=0x3f8a0000 SMBIOS 3.0=0x3f880000 MEMATTR=0x3e435018 MOKvar=0x3f850000 RNG=0x3f979698 MEMRESERVE=0x3db81e18 
+[    0.000000] random: crng init done
+[    0.000000] secureboot: Secure boot disabled
+[    0.000000] ACPI: Early table checksum verification disabled
+[    0.000000] ACPI: RSDP 0x000000003F979018 000024 (v02 VRTUAL)
+[    0.000000] ACPI: XSDT 0x000000003F979F18 00006C (v01 VRTUAL MICROSFT 00000001 MSFT 00000001)
+[    0.000000] ACPI: FACP 0x000000003F979C18 000114 (v06 VRTUAL MICROSFT 00000001 MSFT 00000001)
+[    0.000000] ACPI: DSDT 0x000000003F95A018 01E046 (v02 MSFTVM DSDT01   00000001 INTL 20230628)
+[    0.000000] ACPI: DBG2 0x000000003F979B18 000072 (v00 VRTUAL MICROSFT 00000001 MSFT 00000001)
+[    0.000000] ACPI: GTDT 0x000000003F979D98 000060 (v02 VRTUAL MICROSFT 00000001 MSFT 00000001)
+[    0.000000] ACPI: OEM0 0x000000003F979098 000064 (v01 VRTUAL MICROSFT 00000001 MSFT 00000001)
+[    0.000000] ACPI: SPCR 0x000000003F979A98 000050 (v02 VRTUAL MICROSFT 00000001 MSFT 00000001)
+[    0.000000] ACPI: APIC 0x000000003F979818 00019C (v04 VRTUAL MICROSFT 00000001 MSFT 00000001)
+[    0.000000] ACPI: SRAT 0x000000003F979198 000258 (v03 VRTUAL MICROSFT 00000001 MSFT 00000001)
+[    0.000000] ACPI: PPTT 0x000000003F979418 0001FC (v01 VRTUAL MICROSFT 00000000 MSFT 00000000)
+[    0.000000] ACPI: BGRT 0x000000003F979E98 000038 (v01 VRTUAL MICROSFT 00000001 MSFT 00000001)
+[    0.000000] ACPI: SPCR: console: pl011,mmio32,0xeffec000,115200
+[    0.000000] ACPI: SRAT: Node 0 PXM 0 [mem 0x00000000-0x3fffffff] hotplug
+[    0.000000] ACPI: SRAT: Node 0 PXM 0 [mem 0x100000000-0x4bfffffff] hotplug
+[    0.000000] ACPI: SRAT: Node 0 PXM 0 [mem 0x4c0000000-0xfbfffffff] hotplug
+[    0.000000] ACPI: SRAT: Node 0 PXM 0 [mem 0x1000000000-0xffffffffff] hotplug
+[    0.000000] ACPI: SRAT: Node 0 PXM 0 [mem 0x10000000000-0x1ffffffffff] hotplug
+[    0.000000] ACPI: SRAT: Node 0 PXM 0 [mem 0x20000000000-0x3ffffffffff] hotplug
+[    0.000000] ACPI: SRAT: Node 0 PXM 0 [mem 0x40000000000-0x7ffffffffff] hotplug
+[    0.000000] ACPI: SRAT: Node 0 PXM 0 [mem 0x80000000000-0xfffffffffff] hotplug
+[    0.000000] ACPI: SRAT: Node 0 PXM 0 [mem 0x100000000000-0x1fffffffffff] hotplug
+[    0.000000] ACPI: SRAT: Node 0 PXM 0 [mem 0x200000000000-0x3fffffffffff] hotplug
+[    0.000000] ACPI: SRAT: Node 0 PXM 0 [mem 0x400000000000-0x7fffffffffff] hotplug
+[    0.000000] ACPI: SRAT: Node 0 PXM 0 [mem 0x800000000000-0xffffffffffff] hotplug
+[    0.000000] NUMA: Node 0 [mem 0x00000000-0x3fffffff] + [mem 0x100000000-0x4bfffffff] -> [mem 0x00000000-0x4bfffffff]
+[    0.000000] NODE_DATA(0) allocated [mem 0x4be002440-0x4be007fff]
+[    0.000000] cma: Reserved 32 MiB at 0x000000003ba00000
+[    0.000000] psci: probing for conduit method from ACPI.
+[    0.000000] psci: PSCIv1.3 detected in firmware.
+[    0.000000] psci: Using standard PSCI v0.2 function IDs
+[    0.000000] psci: MIGRATE_INFO_TYPE not supported.
+[    0.000000] psci: SMC Calling Convention v1.4
+[    0.000000] ACPI: NUMA: SRAT: PXM 0 -> MPIDR 0x0 -> Node 0
+[    0.000000] ACPI: NUMA: SRAT: PXM 0 -> MPIDR 0x1 -> Node 0
+[    0.000000] ACPI: NUMA: SRAT: PXM 0 -> MPIDR 0x2 -> Node 0
+[    0.000000] ACPI: NUMA: SRAT: PXM 0 -> MPIDR 0x3 -> Node 0
+[    0.000000] Zone ranges:
+[    0.000000]   DMA      [mem 0x0000000000000000-0x00000000ffffffff]
+[    0.000000]   DMA32    empty
+[    0.000000]   Normal   [mem 0x0000000100000000-0x00000004bfffffff]
+[    0.000000]   Device   empty
+[    0.000000] Movable zone start for each node
+[    0.000000] Early memory node ranges
+[    0.000000]   node   0: [mem 0x0000000000000000-0x00000000007fffff]
+[    0.000000]   node   0: [mem 0x0000000000824000-0x000000003f38ffff]
+[    0.000000]   node   0: [mem 0x000000003f390000-0x000000003f943fff]
+[    0.000000]   node   0: [mem 0x000000003f944000-0x000000003f9effff]
+[    0.000000]   node   0: [mem 0x000000003f9f0000-0x000000003fdeffff]
+[    0.000000]   node   0: [mem 0x000000003fdf0000-0x000000003fffffff]
+[    0.000000]   node   0: [mem 0x0000000100000000-0x00000004bfffffff]
+[    0.000000] Initmem setup node 0 [mem 0x0000000000000000-0x00000004bfffffff]
+[    0.000000] On node 0, zone DMA: 36 pages in unavailable ranges
+[    0.000000] percpu: Embedded 57 pages/cpu s110424 r8192 d114856 u233472
+[    0.000000] pcpu-alloc: s110424 r8192 d114856 u233472 alloc=57*4096
+[    0.000000] pcpu-alloc: [0] 0 [0] 1 [0] 2 [0] 3 
+[    0.000000] Detected PIPT I-cache on CPU0
+[    0.000000] CPU features: detected: Address authentication (architected QARMA5 algorithm)
+[    0.000000] CPU features: detected: GICv3 CPU interface
+[    0.000000] CPU features: detected: Spectre-v4
+[    0.000000] CPU features: detected: Spectre-BHB
+[    0.000000] CPU features: kernel page table isolation forced ON by KASLR
+[    0.000000] CPU features: detected: Kernel page table isolation (KPTI)
+[    0.000000] CPU features: detected: ARM erratum 2067961 or 2054223
+[    0.000000] CPU features: detected: Broken broadcast TLBI completion
+[    0.000000] CPU features: detected: SSBS not fully self-synchronizing
+[    0.000000] alternatives: applying boot alternatives
+[    0.000000] Kernel command line: BOOT_IMAGE=/vmlinuz-7.0.0-1020-azure root=PARTUUID=3e4bf428-daaf-478f-b39d-8676ca8fafb4 ro console=tty1 console=ttyAMA0 earlycon=pl011,0xeffec000 initcall_blacklist=arm_pmu_acpi_init nvme_core.io_timeout=240 rootflags=nobarrier,data=writeback,journal_async_commit,commit=30 panic=-1
+[    0.000000] blacklisting initcall arm_pmu_acpi_init
+[    0.000000] printk: log buffer data + meta data: 262144 + 1114112 = 1376256 bytes
+[    0.000000] Dentry cache hash table entries: 2097152 (order: 12, 16777216 bytes, linear)
+[    0.000000] Inode-cache hash table entries: 1048576 (order: 11, 8388608 bytes, linear)
+[    0.000000] software IO TLB: area num 4.
+[    0.000000] software IO TLB: mapped [mem 0x0000000037a00000-0x000000003ba00000] (64MB)
+[    0.000000] Fallback order for Node 0: 0 
+[    0.000000] Built 1 zonelists, mobility grouping on.  Total pages: 4194268
+[    0.000000] Policy zone: Normal
+[    0.000000] mem auto-init: stack:all(zero), heap alloc:on, heap free:off
+[    0.000000] SLUB: HWalign=64, Order=0-3, MinObjects=0, CPUs=4, Nodes=1
+[    0.000000] ftrace: allocating 72110 entries in 284 pages
+[    0.000000] ftrace: allocated 284 pages with 4 groups
+[    0.000000] rcu: Hierarchical RCU implementation.
+[    0.000000] rcu: 	RCU restricting CPUs from NR_CPUS=512 to nr_cpu_ids=4.
+[    0.000000] 	Trampoline variant of Tasks RCU enabled.
+[    0.000000] 	Rude variant of Tasks RCU enabled.
+[    0.000000] 	Tracing variant of Tasks RCU enabled.
+[    0.000000] rcu: RCU calculated value of scheduler-enlistment delay is 100 jiffies.
+[    0.000000] rcu: Adjusting geometry for rcu_fanout_leaf=16, nr_cpu_ids=4
+[    0.000000] RCU Tasks: Setting shift to 2 and lim to 1 rcu_task_cb_adjust=1 rcu_task_cpu_ids=4.
+[    0.000000] RCU Tasks Rude: Setting shift to 2 and lim to 1 rcu_task_cb_adjust=1 rcu_task_cpu_ids=4.
+[    0.000000] NR_IRQS: 64, nr_irqs: 64, preallocated irqs: 0
+[    0.000000] GICv3: 960 SPIs implemented
+[    0.000000] GICv3: 0 Extended SPIs implemented
+[    0.000000] Root IRQ handler: gic_handle_irq
+[    0.000000] GICv3: GICv3 features: 16 PPIs, RSS
+[    0.000000] GICv3: GICD_CTLR.DS=0, SCR_EL3.FIQ=0
+[    0.000000] GICv3: CPU0: found redistributor 0 region 0:0x00000000effee000
+[    0.000000] ITS: No ITS available, not enabling LPIs
+[    0.000000] rcu: srcu_init: Setting srcu_struct sizes based on contention.
+[    0.000000] clocksource: jiffies: mask: 0xffffffff max_cycles: 0xffffffff, max_idle_ns: 1911260446275000 ns
+[    0.000000] arch_timer: cp15 timer running at 1000.00MHz (virt).
+[    0.000000] clocksource: arch_sys_counter: mask: 0x1fffffffffffffff max_cycles: 0x1cd42e4dffb, max_idle_ns: 881590591483 ns
+[    0.000000] sched_clock: 61 bits at 1000MHz, resolution 1ns, wraps every 4398046511103ns
+[    0.007468] Console: colour dummy device 80x25
+[    0.011582] printk: legacy console [tty1] enabled
+[    0.015732] ACPI: Core revision 20251212
+[    0.019540] Calibrating delay loop (skipped), value calculated using timer frequency.. 2000.00 BogoMIPS (lpj=1000000)
+[    0.028302] pid_max: default: 32768 minimum: 301
+[    0.032139] landlock: Up and running.
+[    0.035554] Yama: becoming mindful.
+[    0.038852] AppArmor: AppArmor initialized
+[    0.042149] AppArmor: AppArmor secmark mediation reserved: ready to be enabled
+[    0.048618] LSM support for eBPF active
+[    0.052188] Mount-cache hash table entries: 32768 (order: 6, 262144 bytes, linear)
+[    0.058380] Mountpoint-cache hash table entries: 32768 (order: 6, 262144 bytes, linear)
+[    0.064932] VFS: Finished mounting rootfs on nullfs
+[    0.069592] Hyper-V: privilege flags low 0x2e7f, high 0x3b8030, hints 0xa0000e, misc 0x31e1
+[    0.076876] Hyper-V: Hypervisor Build 10.0.26102.3758-3-0
+[    0.081671] Hyper-V: enabling crash_kexec_post_notifiers
+[    0.086771] rcu: Hierarchical SRCU implementation.
+[    0.090751] rcu: 	Max phase no-delay instances is 400.
+[    0.095179] Timer migration: 1 hierarchy levels; 8 children per group; 1 crossnode level
+[    0.102600] Remapping and enabling EFI services.
+[    0.106272] smp: Bringing up secondary CPUs ...
+[    0.109862] Detected PIPT I-cache on CPU1
+[    0.109994] GICv3: CPU1: found redistributor 1 region 1:0x00000000f000e000
+[    0.110027] CPU1: Booted secondary processor 0x0000000001 [0x410fd490]
+[    0.110296] Detected PIPT I-cache on CPU2
+[    0.110451] GICv3: CPU2: found redistributor 2 region 2:0x00000000f002e000
+[    0.110479] CPU2: Booted secondary processor 0x0000000002 [0x410fd490]
+[    0.110715] Detected PIPT I-cache on CPU3
+[    0.110890] GICv3: CPU3: found redistributor 3 region 3:0x00000000f004e000
+[    0.110916] CPU3: Booted secondary processor 0x0000000003 [0x410fd490]
+[    0.110973] smp: Brought up 1 node, 4 CPUs
+[    0.158778] SMP: Total of 4 processors activated.
+[    0.162900] CPU: All CPU(s) started at EL1
+[    0.166219] CPU features: detected: 32-bit EL0 Support
+[    0.170228] CPU features: detected: Instruction cache invalidation not required for I/D coherence
+[    0.178165] CPU features: detected: Data cache clean to the PoU not required for I/D coherence
+[    0.185833] CPU features: detected: Common not Private translations
+[    0.191790] CPU features: detected: CRC32 instructions
+[    0.195843] CPU features: detected: Data cache clean to Point of Deep Persistence
+[    0.201789] CPU features: detected: Data cache clean to Point of Persistence
+[    0.207897] CPU features: detected: Generic authentication (architected QARMA5 algorithm)
+[    0.214574] CPU features: detected: RCpc load-acquire (LDAPR)
+[    0.219016] CPU features: detected: LSE atomic instructions
+[    0.223832] CPU features: detected: Privileged Access Never
+[    0.228769] CPU features: detected: PMUv3
+[    0.232307] CPU features: detected: Speculation barrier (SB)
+[    0.237574] CPU features: detected: TLB range maintenance instructions
+[    0.243206] CPU features: detected: Speculative Store Bypassing Safe (SSBS)
+[    0.248984] CPU features: detected: Scalable Vector Extension
+[    0.254368] alternatives: applying system-wide alternatives
+[    0.260823] CPU features: detected: Hardware dirty bit management on CPU0-3
+[    0.266778] SVE: maximum available vector length 16 bytes per vector
+[    0.272564] SVE: default vector length 16 bytes per vector
+[    0.277367] Memory: 14835952K/16777072K available (27712K kernel code, 6374K rwdata, 20388K rodata, 15424K init, 1317K bss, 1899968K reserved, 32768K cma-reserved)
+[    0.290191] devtmpfs: initialized
+[    0.294385] setend instruction emulation is not supported on this system
+[    0.300845] posixtimers hash table entries: 2048 (order: 3, 32768 bytes, linear)
+[    0.306660] futex hash table entries: 1024 (65536 bytes on 1 NUMA nodes, total 64 KiB, linear).
+[    0.313925] 2G module region forced by RANDOMIZE_MODULE_REGION_FULL
+[    0.319039] 0 pages in range for non-PLT usage
+[    0.319040] 506416 pages in range for PLT usage
+[    0.322767] SMBIOS 3.1.0 present.
+[    0.329030] DMI: Microsoft Corporation Virtual Machine/Virtual Machine, BIOS Hyper-V UEFI Release v4.1 04/22/2026
+[    0.337127] DMI: Memory slots populated: 2/2
+[    0.341785] NET: Registered PF_NETLINK/PF_ROUTE protocol family
+[    0.347333] DMA: preallocated 2048 KiB GFP_KERNEL pool for atomic allocations
+[    0.352887] DMA: preallocated 2048 KiB GFP_KERNEL|GFP_DMA pool for atomic allocations
+[    0.358441] audit: initializing netlink subsys (disabled)
+[    0.365068] audit: type=2000 audit(0.073:1): state=initialized audit_enabled=0 res=1
+[    0.365289] thermal_sys: Registered thermal governor 'fair_share'
+[    0.371801] thermal_sys: Registered thermal governor 'bang_bang'
+[    0.377456] thermal_sys: Registered thermal governor 'step_wise'
+[    0.382802] thermal_sys: Registered thermal governor 'user_space'
+[    0.388152] thermal_sys: Registered thermal governor 'power_allocator'
+[    0.393252] cpuidle: using governor ladder
+[    0.401035] cpuidle: using governor menu
+[    0.404386] hw-breakpoint: found 6 breakpoint and 4 watchpoint registers.
+[    0.410122] ASID allocator initialised with 32768 entries
+[    0.414509] acpiphp: ACPI Hot Plug PCI Controller Driver version: 0.5
+[    0.419672] Serial: AMBA PL011 UART driver
+[    0.423255] HugeTLB: registered 1.00 GiB page size, pre-allocated 0 pages
+[    0.429153] HugeTLB: 0 KiB vmemmap can be freed for a 1.00 GiB page
+[    0.433865] HugeTLB: registered 32.0 MiB page size, pre-allocated 0 pages
+[    0.438912] HugeTLB: 0 KiB vmemmap can be freed for a 32.0 MiB page
+[    0.444446] HugeTLB: registered 2.00 MiB page size, pre-allocated 0 pages
+[    0.449989] HugeTLB: 0 KiB vmemmap can be freed for a 2.00 MiB page
+[    0.455689] HugeTLB: registered 64.0 KiB page size, pre-allocated 0 pages
+[    0.461129] HugeTLB: 0 KiB vmemmap can be freed for a 64.0 KiB page
+[    0.467107] fbcon: Taking over console
+[    0.470505] ACPI: Added _OSI(Module Device)
+[    0.470506] ACPI: Added _OSI(Processor Device)
+[    0.470506] ACPI: Added _OSI(Processor Aggregator Device)
+[    0.475398] ACPI: 1 ACPI AML tables successfully acquired and loaded
+[    0.489921] ACPI: \_SB_: platform _OSC: OS support mask [006e6efe]
+[    0.495601] ACPI: Interpreter enabled
+[    0.498721] ACPI: Using GIC for interrupt routing
+[    0.503782] ARMH0011:00: ttyAMA0 at MMIO 0xeffec000 (irq = 12, base_baud = 0) is a SBSA
+[    0.510590] printk: console [ttyAMA0] enabled
+[    0.517602] printk: legacy bootconsole [pl11] disabled
+[    0.525621] ARMH0011:01: ttyAMA1 at MMIO 0xeffeb000 (irq = 13, base_baud = 0) is a SBSA
+[    0.525858] ACPI: CPU0 has been hot-added
+[    0.525885] ACPI: CPU1 has been hot-added
+[    0.525905] ACPI: CPU2 has been hot-added
+[    0.525926] ACPI: CPU3 has been hot-added
+[    0.526127] iommu: Default domain type: Translated
+[    0.526131] iommu: DMA domain TLB invalidation policy: strict mode
+[    0.526489] SCSI subsystem initialized
+[    0.526549] libata version 3.00 loaded.
+[    0.526577] ACPI: bus type USB registered
+[    0.526592] usbcore: registered new interface driver usbfs
+[    0.526606] usbcore: registered new interface driver hub
+[    0.526611] usbcore: registered new device driver usb
+[    0.526644] pps_core: LinuxPPS API ver. 1 registered
+[    0.526646] pps_core: Software ver. 5.3.6 - Copyright 2005-2007 Rodolfo Giometti <giometti@linux.it>
+[    0.526650] PTP clock support registered
+[    0.526773] EDAC MC: Ver: 3.0.0
+[    0.526875] scmi_core: SCMI protocol bus registered
+[    0.527035] efivars: Registered efivars operations
+[    0.527155] hv_vmbus: hv_mmio=[mem 0x40000000-0xfed3ffff],[mem 0xfc0000000-0xfffffffff] fb=[mem 0x40000000-0x47ffffff]
+[    0.534217] hv_vmbus: Vmbus version:6.0
+[    0.540109] initcall arm_pmu_acpi_init blacklisted
+[    0.540355] NetLabel: Initializing
+[    0.540360] NetLabel:  domain hash size = 128
+[    0.540362] NetLabel:  protocols = UNLABELED CIPSOv4 CALIPSO
+[    0.540376] NetLabel:  unlabeled traffic allowed by default
+[    0.540470] mctp: management component transport protocol core
+[    0.540473] NET: Registered PF_MCTP protocol family
+[    0.540534] vgaarb: loaded
+[    0.545291] clocksource: Switched to clocksource arch_sys_counter
+[    0.545522] VFS: Disk quotas dquot_6.6.0
+[    0.545532] VFS: Dquot-cache hash table entries: 512 (order 0, 4096 bytes)
+[    0.553707] AppArmor: AppArmor Filesystem Enabled
+[    0.553757] pnp: PnP ACPI init
+[    0.553834] pnp: PnP ACPI: found 0 devices
+[    0.555791] NET: Registered PF_INET protocol family
+[    0.555867] IP idents hash table entries: 262144 (order: 9, 2097152 bytes, linear)
+[    0.569053] tcp_listen_portaddr_hash hash table entries: 8192 (order: 5, 131072 bytes, linear)
+[    0.569100] Table-perturb hash table entries: 65536 (order: 6, 262144 bytes, linear)
+[    0.569131] TCP established hash table entries: 131072 (order: 8, 1048576 bytes, linear)
+[    0.569414] TCP bind hash table entries: 65536 (order: 9, 2097152 bytes, linear)
+[    0.569868] TCP: Hash tables configured (established 131072 bind 65536)
+[    0.569939] MPTCP token hash table entries: 16384 (order: 7, 393216 bytes, linear)
+[    0.569979] UDP hash table entries: 8192 (order: 7, 524288 bytes, linear)
+[    0.570137] UDP-Lite hash table entries: 8192 (order: 7, 524288 bytes, linear)
+[    0.570344] NET: Registered PF_UNIX/PF_LOCAL protocol family
+[    0.570362] NET: Registered PF_XDP protocol family
+[    0.570373] PCI: CLS 0 bytes, default 64
+[    0.571297] kvm [1]: HYP mode not available
+[    0.571716] Initialise system trusted keyrings
+[    0.571736] Key type blacklist registered
+[    0.571859] workingset: timestamp_bits=40 max_order=22 bucket_order=0
+[    0.572097] squashfs: version 4.0 (2009/01/31) Phillip Lougher
+[    0.572198] fuse: init (API version 7.45)
+[    0.580215] integrity: Platform Keyring initialized
+[    0.580225] integrity: Machine keyring initialized
+[    0.589831] Key type asymmetric registered
+[    0.589835] Asymmetric key parser 'x509' registered
+[    0.589859] Block layer SCSI generic (bsg) driver version 0.4 loaded (major 241)
+[    0.589918] io scheduler mq-deadline registered
+[    0.593170] ledtrig-cpu: registered to indicate activity on CPUs
+[    0.593270] hv_vmbus: registering driver hv_pci
+[    0.597888] Serial: 8250/16550 driver, 32 ports, IRQ sharing enabled
+[    0.599722] msm_serial: driver initialized
+[    0.599748] SuperH (H)SCI(F) driver initialized
+[    0.604329] loop: module loaded
+[    0.604636] hv_vmbus: registering driver hv_storvsc
+[    0.604686] Key type psk registered
+[    0.605036] ACPI: bus type drm_connector registered
+[    0.605159] tun: Universal TUN/TAP device driver, 1.6
+[    0.605261] PPP generic driver version 2.4.2
+[    0.605306] hv_vmbus: registering driver hv_netvsc
+[    0.607538] scsi host0: storvsc_host_t
+[    0.607573] scsi host1: storvsc_host_t
+[    0.607905] scsi 0:0:0:0: Direct-Access     Msft     Virtual Disk     1.0  PQ: 0 ANSI: 5
+[    0.610031] sd 0:0:0:0: Attached scsi generic sg0 type 0
+[    0.610102] sd 0:0:0:0: [sda] 314572800 512-byte logical blocks: (161 GB/150 GiB)
+[    0.610109] sd 0:0:0:0: [sda] 4096-byte physical blocks
+[    0.610158] sd 0:0:0:0: [sda] Write Protect is off
+[    0.610161] sd 0:0:0:0: [sda] Mode Sense: 0f 00 10 00
+[    0.610226] sd 0:0:0:0: [sda] Write cache: disabled, read cache: enabled, supports DPO and FUA
+[    0.660211] mousedev: PS/2 mouse device common for all mice
+[    0.660602] rtc-efi rtc-efi.0: registered as rtc0
+[    0.660679] rtc-efi rtc-efi.0: setting system clock to 2026-12-14T05:56:31 UTC (1797227791)
+[    0.660725] i2c_dev: i2c /dev entries driver
+[    0.660848] device-mapper: core: CONFIG_IMA_DISABLE_HTABLE is disabled. Duplicate IMA measurements will not be recorded in the IMA log.
+[    0.660874] device-mapper: uevent: version 1.0.3
+[    0.660942] device-mapper: ioctl: 4.50.0-ioctl (2025-04-28) initialised: dm-devel@lists.linux.dev
+[    0.661370] simple-framebuffer simple-framebuffer.0: [drm] Registered 1 planes with drm panic
+[    0.663704] [drm] Initialized simpledrm 1.0.0 for simple-framebuffer.0 on minor 0
+[    0.665633] Console: switching to colour frame buffer device 128x48
+[    0.666034] simple-framebuffer simple-framebuffer.0: [drm] fb0: simpledrmdrmfb frame buffer device
+[    0.666178] SMCCC: SOC_ID: ARCH_SOC_ID not implemented, skipping ....
+[    0.666280] hv_utils: Registering HyperV Utility Driver
+[    0.666285] hv_vmbus: registering driver hv_utils
+[    0.666328] hv_vmbus: registering driver hv_balloon
+[    0.668233] hw perfevents: enabled with armv8_pmuv3_0 PMU driver, 7 (0,8000003f) counters available
+[    0.668327] watchdog: NMI not fully supported
+[    0.668333] watchdog: Hard watchdog permanently disabled
+[    0.668434] drop_monitor: Initializing network drop monitor service
+[    0.671442] hv_utils: Heartbeat IC version 3.0
+[    0.671461] hv_utils: Shutdown IC version 3.2
+[    0.671469] hv_utils: TimeSync IC version 4.0
+[    0.671561] hv_balloon: Using Dynamic Memory protocol version 2.0
+[    0.671573] hv_balloon: Memory hot add disabled on ARM64
+[    0.675080] GPT:Primary header thinks Alt. header is not at the end of the disk.
+[    0.675091] GPT:157286399 != 314572799
+[    0.675096] GPT:Alternate GPT header not at the end of the disk.
+[    0.675101] GPT:157286399 != 314572799
+[    0.675105] GPT: Use GNU Parted to correct GPT errors.
+[    0.675113]  sda: sda1 sda15 sda16
+[    0.675301] sd 0:0:0:0: [sda] Attached SCSI disk
+[    0.701120] hv_netvsc 7c1e5208-e1c9-7c1e-5208-e1c97c1e5208 eth0: VF slot 1 added
+[    0.701887] NET: Registered PF_INET6 protocol family
+[    0.702602] Segment Routing with IPv6
+[    0.702784] In-situ OAM (IOAM) with IPv6
+[    0.702975] NET: Registered PF_PACKET protocol family
+[    0.703343] Key type dns_resolver registered
+[    0.704306] hv_pci 2b0b3469-a439-4478-841f-4eab85ae9070: PCI VMBus probing: Using version 0x10004
+[    0.706658] hv_pci 2b0b3469-a439-4478-841f-4eab85ae9070: PCI host bridge to bus a439:00
+[    0.706825] pci_bus a439:00: root bus resource [mem 0xfc0000000-0xfc00fffff window]
+[    0.706981] PCI: OF: of_root node is NULL, cannot create PCI host bridge node
+[    0.707138] pci_bus a439:00: No busn resource found for root bus, will use [bus 00-ff]
+[    0.709088] pci a439:00:02.0: [15b3:101a] type 00 class 0x020000 PCIe Endpoint
+[    0.710703] registered taskstats version 1
+[    0.712294] pci a439:00:02.0: BAR 0 [mem 0xfc0000000-0xfc00fffff 64bit pref]
+[    0.713000] pci a439:00:02.0: enabling Extended Tags
+[    0.721017] Loading compiled-in X.509 certificates
+[    0.721690] Loaded X.509 cert 'Build time autogenerated kernel key: 3e416d15b852ec19f112ee9f21fb364f527eebec'
+[    0.722208] Loaded X.509 cert 'Canonical Ltd. Live Patch Signing 2025 Kmod: d541cef61dc7e793b7eb7e899970a2eef0b5dc8c'
+[    0.722671] Loaded X.509 cert 'Canonical Ltd. Live Patch Signing: 14df34d1a87cf37625abec039ef2bf521249b969'
+[    0.723115] Loaded X.509 cert 'Canonical Ltd. Kernel Module Signing 2025 Kmod: 4627603d2357a2a3f81006370894c221175893e9'
+[    0.723317] pci a439:00:02.0: 0.000 Gb/s available PCIe bandwidth, limited by Unknown x0 link at a439:00:02.0 (capable of 252.048 Gb/s with 16.0 GT/s PCIe x16 link)
+[    0.723575] Loaded X.509 cert 'Canonical Ltd. Kernel Module Signing: 88f752e560a1e0737e31163a466ad7b70a850c19'
+[    0.723934] blacklist: Loading compiled-in revocation X.509 certificates
+[    0.724129] Loaded X.509 cert 'Canonical Ltd. Secure Boot Signing: 61482aa2830d0ab2ad5af10b7250da9033ddcef0'
+[    0.724336] Loaded X.509 cert 'Canonical Ltd. Secure Boot Signing (2017): 242ade75ac4a15e50d50c84b0d45ff3eae707a03'
+[    0.724519] Loaded X.509 cert 'Canonical Ltd. Secure Boot Signing (ESM 2018): 365188c1d374d6b07c3c8f240f8ef722433d6a8b'
+[    0.724700] Loaded X.509 cert 'Canonical Ltd. Secure Boot Signing (2019): c0746fd6c5da3ae827864651ad66ae47fe24b3e8'
+[    0.724877] Loaded X.509 cert 'Canonical Ltd. Secure Boot Signing (2021 v1): a8d54bbb3825cfb94fa13c9f8a594a195c107b8d'
+[    0.724927] pci_bus a439:00: busn_res: [bus 00-ff] end is updated to 00
+[    0.725053] Loaded X.509 cert 'Canonical Ltd. Secure Boot Signing (2021 v2): 4cf046892d6fd3c9a5b03f98d845f90851dc6a8c'
+[    0.725263] pci a439:00:02.0: BAR 0 [mem 0xfc0000000-0xfc00fffff 64bit pref]: assigned
+[    0.725502] Loaded X.509 cert 'Canonical Ltd. Secure Boot Signing (2021 v3): 100437bb6de6e469b581e61cd66bce3ef4ed53af'
+[    0.725941] Loaded X.509 cert 'Canonical Ltd. Secure Boot Signing (Ubuntu Core 2019): c1d57b8f6b743f23ee41f4f7ee292f06eecadfb9'
+[    0.733481] Demotion targets for Node 0: null
+[    0.733983] Key type .fscrypt registered
+[    0.734167] Key type fscrypt-provisioning registered
+[    0.734583] Key type big_key registered
+[    0.735359] Key type encrypted registered
+[    0.735540] AppArmor: AppArmor sha256 policy hashing enabled
+[    0.736340] integrity: secureboot mode disabled
+[    0.736512] ima: No TPM chip found, activating TPM-bypass!
+[    0.736690] Loading compiled-in module X.509 certificates
+[    0.737157] Loaded X.509 cert 'Build time autogenerated kernel key: 3e416d15b852ec19f112ee9f21fb364f527eebec'
+[    0.737503] ima: Allocated hash algorithm: sha256
+[    0.737691] ima: No architecture policies found
+[    0.737890] evm: Initialising EVM extended attributes:
+[    0.738059] evm: security.selinux
+[    0.738226] evm: security.SMACK64
+[    0.738549] evm: security.SMACK64EXEC
+[    0.738715] evm: security.SMACK64TRANSMUTE
+[    0.738878] evm: security.SMACK64MMAP
+[    0.739041] evm: security.apparmor
+[    0.739201] evm: security.ima
+[    0.739516] evm: security.capability
+[    0.739670] evm: HMAC attrs: 0x1
+[    0.740310] integrity: Loading X.509 certificate: UEFI:db
+[    0.740496] integrity: Loaded X.509 cert 'Microsoft Windows Production PCA 2011: a92902398e16c49778cd90f99e4f9ae17c55af53'
+[    0.740654] integrity: Loading X.509 certificate: UEFI:db
+[    0.740829] integrity: Loaded X.509 cert 'Microsoft Corporation: Windows UEFI CA 2023: aefc5fbbbe055d8f8daa585473499417ab5a5272'
+[    0.742014] clk: Disabling unused clocks
+[    0.742238] PM: genpd: Disabling unused power domains
+[    0.758871] md: Waiting for all devices to be available before autodetect
+[    0.759071] md: If you don't use raid, use raid=noautodetect
+[    0.759244] md: Autodetecting RAID arrays.
+[    0.759576] md: autorun ...
+[    0.759734] md: ... autorun DONE.
+[    0.760462] EXT4-fs: Mount option(s) incompatible with ext3
+[    0.760997] EXT4-fs: Mount option(s) incompatible with ext2
+[    0.762226] EXT4-fs (sda1): barriers disabled
+[    0.763024] EXT4-fs (sda1): mounted filesystem 93d1bcef-0d53-475f-83c8-4e47ff3aa299 ro with writeback data mode. Quota mode: none.
+[    0.763512] VFS: Mounted root (ext4 filesystem) readonly on device 8:1.
+[    0.763912] devtmpfs: mounted
+[    0.766345] VFS: Pivoted into new rootfs
+[    0.771013] Freeing unused kernel memory: 15424K
+[    0.801926] Checked W+X mappings: passed, no W+X pages found
+[    0.802144] Run /sbin/init as init process
+[    0.803573]   with arguments:
+[    0.803577]     /sbin/init
+[    0.803578]   with environment:
+[    0.803579]     HOME=/
+[    0.803580]     TERM=linux
+[    0.865448] systemd[1]: Inserted module 'autofs4'
+[    1.067090] systemd[1]: systemd 255.4-1ubuntu8.19 running in system mode (+PAM +AUDIT +SELINUX +APPARMOR +IMA +SMACK +SECCOMP +GCRYPT -GNUTLS +OPENSSL +ACL +BLKID +CURL +ELFUTILS +FIDO2 +IDN2 -IDN +IPTC +KMOD +LIBCRYPTSETUP +LIBFDISK +PCRE2 -PWQUALITY +P11KIT +QRENCODE +TPM2 +BZIP2 +LZ4 +XZ +ZLIB +ZSTD -BPF_FRAMEWORK -XKBCOMMON +UTMP +SYSVINIT default-hierarchy=unified)
+[    1.068734] systemd[1]: Detected virtualization microsoft.
+[    1.068896] systemd[1]: Detected architecture arm64.
+[    1.108616] systemd[1]: Hostname set to <runnervmhf5zu>.
+[    1.293171] systemd[1]: Queued start job for default target graphical.target.
+[    1.309040] systemd[1]: Unnecessary job was removed for sys-devices-virtual-misc-vmbus\x21hv_vss.device - /sys/devices/virtual/misc/vmbus!hv_vss.
+[    1.309642] systemd[1]: Unnecessary job was removed for sys-devices-virtual-misc-vmbus\x21hv_fcopy.device - /sys/devices/virtual/misc/vmbus!hv_fcopy.
+[    1.310608] systemd[1]: Created slice azure.slice - Slice for Azure VM Agent and Extensions.
+[    1.337605] systemd[1]: Created slice system-modprobe.slice - Slice /system/modprobe.
+[    1.348400] systemd[1]: Created slice system-serial\x2dgetty.slice - Slice /system/serial-getty.
+[    1.360442] systemd[1]: Created slice system-systemd\x2dfsck.slice - Slice /system/systemd-fsck.
+[    1.372100] systemd[1]: Created slice user.slice - User and Session Slice.
+[    1.385090] systemd[1]: Started systemd-ask-password-wall.path - Forward Password Requests to Wall Directory Watch.
+[    1.398712] systemd[1]: Set up automount proc-sys-fs-binfmt_misc.automount - Arbitrary Executable File Formats File System Automount Point.
+[    1.413165] systemd[1]: Expecting device dev-disk-by\x2dlabel-BOOT.device - /dev/disk/by-label/BOOT...
+[    1.425120] systemd[1]: Expecting device dev-disk-by\x2duuid-14E6\x2d20CF.device - /dev/disk/by-uuid/14E6-20CF...
+[    1.437430] systemd[1]: Expecting device dev-ttyAMA0.device - /dev/ttyAMA0...
+[    1.446069] systemd[1]: Expecting device sys-devices-virtual-misc-vmbus\x21hv_kvp.device - /sys/devices/virtual/misc/vmbus!hv_kvp...
+[    1.458839] systemd[1]: Reached target integritysetup.target - Local Integrity Protected Volumes.
+[    1.469682] systemd[1]: Reached target slices.target - Slice Units.
+[    1.477723] systemd[1]: Reached target snapd.mounts-pre.target - Mounting snaps.
+[    1.487117] systemd[1]: Reached target snapd.mounts.target - Mounted snaps.
+[    1.495656] systemd[1]: Reached target swap.target - Swaps.
+[    1.502324] systemd[1]: Reached target time-set.target - System Time Set.
+[    1.510685] systemd[1]: Reached target veritysetup.target - Local Verity Protected Volumes.
+[    1.521378] systemd[1]: Listening on dm-event.socket - Device-mapper event daemon FIFOs.
+[    1.532448] systemd[1]: Listening on lvm2-lvmpolld.socket - LVM2 poll daemon socket.
+[    1.542557] systemd[1]: Listening on multipathd.socket - multipathd control socket.
+[    1.552574] systemd[1]: Listening on syslog.socket - Syslog Socket.
+[    1.563753] systemd[1]: Listening on systemd-coredump.socket - Process Core Dump Socket.
+[    1.573539] systemd[1]: Listening on systemd-fsckd.socket - fsck to fsckd communication Socket.
+[    1.584664] systemd[1]: Listening on systemd-initctl.socket - initctl Compatibility Named Pipe.
+[    1.595503] systemd[1]: Listening on systemd-journald-dev-log.socket - Journal Socket (/dev/log).
+[    1.606046] systemd[1]: Listening on systemd-journald.socket - Journal Socket.
+[    1.615624] systemd[1]: Listening on systemd-networkd.socket - Network Service Netlink Socket.
+[    1.626321] systemd[1]: systemd-pcrextend.socket - TPM2 PCR Extension (Varlink) was skipped because of an unmet condition check (ConditionSecurity=measured-uki).
+[    1.627092] systemd[1]: Listening on systemd-udevd-control.socket - udev Control Socket.
+[    1.645042] systemd[1]: Listening on systemd-udevd-kernel.socket - udev Kernel Socket.
+[    1.664424] systemd[1]: Mounting dev-hugepages.mount - Huge Pages File System...
+[    1.677059] systemd[1]: Mounting dev-mqueue.mount - POSIX Message Queue File System...
+[    1.687557] systemd[1]: Mounting sys-kernel-debug.mount - Kernel Debug File System...
+[    1.698127] systemd[1]: Mounting sys-kernel-tracing.mount - Kernel Trace File System...
+[    1.708976] systemd[1]: Starting systemd-journald.service - Journal Service...
+[    1.718418] systemd[1]: Starting keyboard-setup.service - Set the console keyboard layout...
+[    1.727015] systemd-journald[158]: Collecting audit messages is disabled.
+[    1.732867] systemd[1]: Starting kmod-static-nodes.service - Create List of Static Device Nodes...
+[    1.744601] systemd[1]: Starting lvm2-monitor.service - Monitoring of LVM2 mirrors, snapshots etc. using dmeventd or progress polling...
+[    1.758034] systemd[1]: Starting modprobe@configfs.service - Load Kernel Module configfs...
+[    1.768770] systemd[1]: Starting modprobe@dm_mod.service - Load Kernel Module dm_mod...
+[    1.779070] systemd[1]: Starting modprobe@drm.service - Load Kernel Module drm...
+[    1.789280] systemd[1]: Starting modprobe@efi_pstore.service - Load Kernel Module efi_pstore...
+[    1.799836] pstore: Using crash dump compression: deflate
+[    1.800763] systemd[1]: Starting modprobe@fuse.service - Load Kernel Module fuse...
+[    1.811072] pstore: Registered efi_pstore as persistent store backend
+[    1.816978] systemd[1]: Starting modprobe@loop.service - Load Kernel Module loop...
+[    1.826658] systemd[1]: Starting modprobe@nvme_fabrics.service - Load Kernel Module nvme_fabrics...
+[    1.837880] systemd[1]: netplan-ovs-cleanup.service - OpenVSwitch configuration for cleanup was skipped because of an unmet condition check (ConditionFileIsExecutable=/usr/bin/ovs-vsctl).
+[    1.839767] systemd[1]: Starting systemd-fsck-root.service - File System Check on Root Device...
+[    1.861072] systemd[1]: Starting systemd-modules-load.service - Load Kernel Modules...
+[    1.872712] systemd[1]: systemd-pcrmachine.service - TPM2 PCR Machine ID Measurement was skipped because of an unmet condition check (ConditionSecurity=measured-uki).
+[    1.873269] systemd[1]: systemd-tpm2-setup-early.service - TPM2 SRK Setup (Early) was skipped because of an unmet condition check (ConditionSecurity=measured-uki).
+[    1.875037] systemd[1]: Starting systemd-udev-trigger.service - Coldplug All udev Devices...
+[    1.904816] systemd[1]: Started systemd-journald.service - Journal Service.
+[    2.086928] EXT4-fs (sda1): re-mounted 93d1bcef-0d53-475f-83c8-4e47ff3aa299 r/w.
+[    2.122919] systemd-journald[158]: Received client request to flush runtime journal.
+[    2.130081] systemd-journald[158]: /var/log/journal/d67d21ebf23d40998e8ad8384721fafa/system.journal: Journal file uses a different sequence number ID, rotating.
+[    2.130089] systemd-journald[158]: Rotating system journal.
+[    2.449914] hv_vmbus: registering driver hyperv_drm
+[    2.450517] hyperv_drm 5620e0c7-8062-4dce-aeb7-520c7ef76171: [drm] Synthvid Version major 3, minor 5
+[    2.456837] hv_vmbus: registering driver hyperv_keyboard
+[    2.461489] input: AT Translated Set 2 keyboard as /devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/d34b2567-b9b6-42b9-8778-0a4ec0b955bf/serio0/input/input0
+[    2.462439] hid: raw HID events driver (C) Jiri Kosina
+[    2.474635] Console: switching to colour dummy device 80x25
+[    2.479215] EXT4-fs (sda16): mounted filesystem ab63711c-7744-41a2-9010-3e358e69bd86 r/w with ordered data mode. Quota mode: none.
+[    2.491790] hyperv_drm 5620e0c7-8062-4dce-aeb7-520c7ef76171: [drm] Registered 1 planes with drm panic
+[    2.495326] [drm] Initialized hyperv_drm 1.0.0 for 5620e0c7-8062-4dce-aeb7-520c7ef76171 on minor 1
+[    2.524272] Console: switching to colour frame buffer device 128x48
+[    2.541412] hyperv_drm 5620e0c7-8062-4dce-aeb7-520c7ef76171: [drm] fb0: hyperv_drmdrmfb frame buffer device
+[    2.548630] hv_vmbus: registering driver hid_hyperv
+[    2.549213] input: Microsoft Vmbus HID-compliant Mouse as /devices/0006:045E:0621.0001/input/input1
+[    2.549309] hid-hyperv 0006:045E:0621.0001: input: VIRTUAL HID v0.01 Mouse [Microsoft Vmbus HID-compliant Mouse] on 
+[    2.598080] mlx5_core a439:00:02.0: enabling device (0000 -> 0002)
+[    2.600560] mlx5_core a439:00:02.0: firmware version: 16.30.5026
+[    2.721034] mlx5_core a439:00:02.0: Flow counters bulk query buffer size increased, bulk_query_len(8)
+[    2.773877] hv_netvsc 7c1e5208-e1c9-7c1e-5208-e1c97c1e5208 eth0: VF registering: eth1
+[    2.773903] mlx5_core a439:00:02.0 eth1: joined to eth0
+[    2.777121] mlx5_core a439:00:02.0: MLX5E: StrdRq(1) RqSz(8) StrdSz(256) RxCqeCmprss(0 basic)
+[    2.782539] mlx5_core a439:00:02.0 enP42041s1: renamed from eth1
+[    2.792376] MACsec IEEE 802.1AE
+[    2.903940] audit: type=1400 audit(1797227793.592:2): apparmor="STATUS" operation="profile_load" profile="unconfined" name="QtWebEngineProcess" pid=458 comm="apparmor_parser"
+[    2.904779] audit: type=1400 audit(1797227793.592:3): apparmor="STATUS" operation="profile_load" profile="unconfined" name="1password" pid=455 comm="apparmor_parser"
+[    2.904786] audit: type=1400 audit(1797227793.593:4): apparmor="STATUS" operation="profile_load" profile="unconfined" name=4D6F6E676F444220436F6D70617373 pid=457 comm="apparmor_parser"
+[    2.904788] audit: type=1400 audit(1797227793.593:5): apparmor="STATUS" operation="profile_load" profile="unconfined" name="Discord" pid=456 comm="apparmor_parser"
+[    2.907136] audit: type=1400 audit(1797227793.595:6): apparmor="STATUS" operation="profile_load" profile="unconfined" name="cam" pid=466 comm="apparmor_parser"
+[    2.907142] audit: type=1400 audit(1797227793.595:7): apparmor="STATUS" operation="profile_load" profile="unconfined" name="brave" pid=463 comm="apparmor_parser"
+[    2.907143] audit: type=1400 audit(1797227793.595:8): apparmor="STATUS" operation="profile_load" profile="unconfined" name="buildah" pid=464 comm="apparmor_parser"
+[    2.907436] audit: type=1400 audit(1797227793.596:9): apparmor="STATUS" operation="profile_load" profile="unconfined" name="balena-etcher" pid=461 comm="apparmor_parser"
+[    2.912138] audit: type=1400 audit(1797227793.600:10): apparmor="STATUS" operation="profile_load" profile="unconfined" name="ch-run" pid=468 comm="apparmor_parser"
+[    2.915437] hv_utils: KVP IC version 4.0
+[    3.406386] /dev/sr0: Can't lookup blockdev
+[    3.473882] mlx5_core a439:00:02.0 enP42041s1: Link up
+[    3.505600] hv_netvsc 7c1e5208-e1c9-7c1e-5208-e1c97c1e5208 eth0: Data path switched to VF: enP42041s1
+[    3.506316] mlx5_core a439:00:02.0 mlx5_0: Port: 1 Link ACTIVE
+[    3.518565] 8021q: 802.1Q VLAN Support v1.8
+[    3.535064] cfg80211: Loading compiled-in X.509 certificates for regulatory database
+[    3.535332] Loaded X.509 cert 'sforshee: 00b28ddf47aef9cea7'
+[    3.535432] Loaded X.509 cert 'wens: 61c038651aabdcf94bd0ac7ff06c7248db18c600'
+[    3.536146] faux_driver regulatory: Direct firmware load for regulatory.db failed with error -2
+[    3.536154] cfg80211: failed to load regulatory.db
+[    4.690112] hv_netvsc 7c1e5208-e1c9-7c1e-5208-e1c97c1e5208 eth0: Data path switched from VF: enP42041s1
+[    4.708153] mlx5_core a439:00:02.0 mlx5_0: Port: 1 Link DOWN
+[    5.237607] mlx5_core a439:00:02.0 enP42041s1: Link up
+[    5.254778] hv_netvsc 7c1e5208-e1c9-7c1e-5208-e1c97c1e5208 eth0: Data path switched to VF: enP42041s1
+[    5.255736] mlx5_core a439:00:02.0 mlx5_0: Port: 1 Link ACTIVE
+[    8.092331] EXT4-fs (sda1): resizing filesystem from 19398395 to 39059195 blocks
+[    9.043071] EXT4-fs (sda1): resized filesystem to 39059195
+[    9.089967] ephemeral0: Can't lookup blockdev
+[    9.129689] systemd-fstab-generator[891]: Checking was requested for "ephemeral0", but it is not a device.
+[    9.129701] systemd-fstab-generator[891]: x-systemd.device-timeout ignored for ephemeral0
+[   11.607651] kauditd_printk_skb: 112 callbacks suppressed
+[   11.607656] audit: type=1400 audit(1797227802.296:123): apparmor="STATUS" operation="profile_replace" info="same as current profile, skipping" profile="unconfined" name="rsyslogd" pid=966 comm="apparmor_parser"
+[   11.715087] ephemeral0: Can't lookup blockdev
+[   11.840379] evm: overlay not supported
+[   11.866486] loop0: detected capacity change from 0 to 8
+[   11.994851] audit: type=1400 audit(1797227802.683:124): apparmor="STATUS" operation="profile_replace" info="same as current profile, skipping" profile="unconfined" name="/usr/lib/snapd/snap-confine" pid=1159 comm="apparmor_parser"
+[   12.176490] NET: Registered PF_QIPCRTR protocol family
+[   12.386889] systemd-journald[158]: /var/log/journal/d67d21ebf23d40998e8ad8384721fafa/user-1001.journal: Journal file uses a different sequence number ID, rotating.
+[   12.389366] audit: type=1400 audit(1797227803.078:125): apparmor="STATUS" operation="profile_load" profile="unconfined" name="docker-default" pid=1395 comm="apparmor_parser"
+[   12.643977] Adding 3145724k swap on /swapfile.  Priority:-1 extents:3 across:3416060k 
+[   12.934965] Initializing XFRM netlink socket
+[   13.061223] bridge: filtering via arp/ip/ip6tables is no longer available by default. Update your scripts to load br_netfilter if you need this.
+[   13.307220] systemd-fstab-generator[1725]: Checking was requested for "ephemeral0", but it is not a device.
+[   13.307243] systemd-fstab-generator[1725]: x-systemd.device-timeout ignored for ephemeral0
+[   13.768024] systemd-fstab-generator[1878]: Checking was requested for "ephemeral0", but it is not a device.
+[   13.768035] systemd-fstab-generator[1878]: x-systemd.device-timeout ignored for ephemeral0
+[   13.953022] systemd-fstab-generator[1943]: Checking was requested for "ephemeral0", but it is not a device.
+[   13.953034] systemd-fstab-generator[1943]: x-systemd.device-timeout ignored for ephemeral0
+[   48.831365] hv_balloon: Max. dynamic memory size: 16384 MB
+[  474.765047] systemd-fstab-generator[7443]: Checking was requested for "ephemeral0", but it is not a device.
+[  474.765060] systemd-fstab-generator[7443]: x-systemd.device-timeout ignored for ephemeral0
+[ 2448.469882] systemd-fstab-generator[69539]: Checking was requested for "ephemeral0", but it is not a device.
+[ 2448.469895] systemd-fstab-generator[69539]: x-systemd.device-timeout ignored for ephemeral0

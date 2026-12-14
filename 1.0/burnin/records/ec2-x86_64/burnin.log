@@ -1,0 +1,35 @@
+[2026-12-14T06:03:19Z] step A
+[2026-12-14T06:03:19Z] step C
+[2026-12-14T06:05:03Z] set C-learn-tsc-vscode K: failed 0 of 1 rc [0] timed out 0 memory stops 0 mean s 101.2 makespan s 101.2 survivors 0
+[2026-12-14T06:05:32Z] set C-learn-lint-vscode K: failed 0 of 1 rc [0] timed out 0 memory stops 0 mean s 26.4 makespan s 26.4 survivors 0
+[2026-12-14T06:05:59Z] set C-learn-vitest-vue K: failed 0 of 1 rc [0] timed out 0 memory stops 0 mean s 24.1 makespan s 24.1 survivors 0
+[2026-12-14T06:06:50Z] set C-learn-pytest-sa K: failed 0 of 1 rc [0] timed out 0 memory stops 0 mean s 48.1 makespan s 48.1 survivors 0
+[2026-12-14T06:06:59Z] set C-learn-mypy-fa K: failed 0 of 1 rc [0] timed out 0 memory stops 0 mean s 6.2 makespan s 6.2 survivors 0
+[2026-12-14T06:09:04Z] set C-learn-pytest-fa K: failed 0 of 1 rc [0] timed out 0 memory stops 0 mean s 122.3 makespan s 122.4 survivors 0
+[2026-12-14T06:10:18Z] set C-learn-go-prom K: failed 0 of 1 rc [0] timed out 0 memory stops 0 mean s 71.1 makespan s 71.1 survivors 0
+[2026-12-14T06:10:55Z] set C-learn-cargo-rg K: failed 0 of 1 rc [0] timed out 0 memory stops 0 mean s 34.8 makespan s 34.8 survivors 0
+[2026-12-14T06:10:55Z] step D-noswap
+[2026-12-14T06:17:12Z] set D-noswap-pair-1 F: failed 4 of 9 rc [137, 137, 0, 0, 0, 0, 1, 1, 0] timed out 0 memory stops 0 mean s 182.7 makespan s 314.1 survivors 0
+[2026-12-14T06:24:06Z] set D-noswap-pair-1 K: failed 0 of 9 rc [0, 0, 0, 0, 0, 0, 0, 0, 0] timed out 0 memory stops 0 mean s 191.6 makespan s 351.1 survivors 0
+[2026-12-14T06:30:45Z] set D-noswap-pair-2 K: failed 0 of 9 rc [0, 0, 0, 0, 0, 0, 0, 0, 0] timed out 0 memory stops 0 mean s 183.0 makespan s 336.3 survivors 0
+[2026-12-14T06:36:41Z] set D-noswap-pair-2 F: failed 2 of 9 rc [0, 0, 137, 0, 0, 137, 0, 0, 0] timed out 0 memory stops 0 mean s 170.2 makespan s 292.8 survivors 0
+[2026-12-14T06:42:30Z] set D-noswap-pair-3 F: failed 3 of 9 rc [0, 0, 0, 137, 137, 3, 0, 0, 0] timed out 0 memory stops 0 mean s 170.8 makespan s 286.0 survivors 0
+[2026-12-14T06:49:22Z] set D-noswap-pair-3 K: failed 0 of 9 rc [0, 0, 0, 0, 0, 0, 0, 0, 0] timed out 0 memory stops 0 mean s 181.4 makespan s 349.8 survivors 0
+[2026-12-14T06:49:22Z] step E-noswap
+[2026-12-14T06:51:33Z] E noswap trial 1: hog 6010 MiB, exits 0,137,0, attempts $HOME/burnin/out/robosled-1.0.0/E-noswap-1/hog-1.log:1 $HOME/burnin/out/robosled-1.0.0/E-noswap-1/hog-2.log:1 $HOME/burnin/out/robosled-1.0.0/E-noswap-1/hog-3.log:1 
+[2026-12-14T06:54:43Z] E noswap trial 2: hog 6052 MiB, exits 137,0,0, attempts $HOME/burnin/out/robosled-1.0.0/E-noswap-2/hog-1.log:1 $HOME/burnin/out/robosled-1.0.0/E-noswap-2/hog-2.log:1 $HOME/burnin/out/robosled-1.0.0/E-noswap-2/hog-3.log:1 
+[2026-12-14T06:57:54Z] E noswap trial 3: hog 6050 MiB, exits 137,0,0, attempts $HOME/burnin/out/robosled-1.0.0/E-noswap-3/hog-1.log:1 $HOME/burnin/out/robosled-1.0.0/E-noswap-3/hog-2.log:1 $HOME/burnin/out/robosled-1.0.0/E-noswap-3/hog-3.log:1 
+[2026-12-14T06:58:54Z] swap on: /swapfile-burnin file   4G   0B   -1
+[2026-12-14T06:58:54Z] step D-swap
+[2026-12-14T07:11:52Z] set D-swap-pair-1 F: failed 7 of 10 rc [0, 137, 137, 0, 137, 0, 137, 137, 1, 137] timed out 5 memory stops 0 mean s 515.4 makespan s 714.7 survivors 0 GUARD: MemAvailable 51 MiB under 128 MiB for 60 s
+[2026-12-14T07:19:57Z] set D-swap-pair-1 K: failed 0 of 10 rc [0, 0, 0, 0, 0, 0, 0, 0, 0, 0] timed out 0 memory stops 0 mean s 206.7 makespan s 422.9 survivors 0
+[2026-12-14T07:28:01Z] set D-swap-pair-2 K: failed 0 of 10 rc [0, 0, 0, 0, 0, 0, 0, 0, 0, 0] timed out 0 memory stops 0 mean s 222.3 makespan s 421.2 survivors 0
+[2026-12-14T07:39:08Z] set D-swap-pair-2 F: failed 4 of 10 rc [137, 137, 0, 0, 0, 0, 0, 0, 137, 137] timed out 1 memory stops 0 mean s 358.9 makespan s 603.7 survivors 0
+[2026-12-14T07:46:23Z] set D-swap-pair-3 F: failed 6 of 10 rc [0, 0, 0, 137, 137, 0, 137, 137, 137, 137] timed out 0 memory stops 0 mean s 279.2 makespan s 372.7 survivors 0 GUARD: MemAvailable 19 MiB under 128 MiB for 60 s
+[2026-12-14T07:54:29Z] set D-swap-pair-3 K: failed 0 of 10 rc [0, 0, 0, 0, 0, 0, 0, 0, 0, 0] timed out 0 memory stops 0 mean s 200.6 makespan s 422.9 survivors 0
+[2026-12-14T07:54:29Z] step E-swap
+[2026-12-14T07:57:03Z] E swap trial 1: hog 7603 MiB, exits 0,0,0, attempts $HOME/burnin/out/robosled-1.0.0/E-swap-1/hog-1.log:1 $HOME/burnin/out/robosled-1.0.0/E-swap-1/hog-2.log:1 $HOME/burnin/out/robosled-1.0.0/E-swap-1/hog-3.log:2 
+[2026-12-14T08:00:32Z] E swap trial 2: hog 7676 MiB, exits 0,0,0, attempts $HOME/burnin/out/robosled-1.0.0/E-swap-2/hog-1.log:1 $HOME/burnin/out/robosled-1.0.0/E-swap-2/hog-2.log:1 $HOME/burnin/out/robosled-1.0.0/E-swap-2/hog-3.log:2 
+[2026-12-14T08:04:06Z] E swap trial 3: hog 7670 MiB, exits 0,0,0, attempts $HOME/burnin/out/robosled-1.0.0/E-swap-3/hog-1.log:1 $HOME/burnin/out/robosled-1.0.0/E-swap-3/hog-2.log:1 $HOME/burnin/out/robosled-1.0.0/E-swap-3/hog-3.log:2 
+[2026-12-14T08:05:14Z] step F
+[2026-12-14T08:10:32Z] set F-mix K: failed 0 of 6 rc [0, 0, 0, 0, 0, 0] timed out 0 memory stops 0 mean s 141.6 makespan s 305.5 survivors 0
