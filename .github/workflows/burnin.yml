@@ -149,8 +149,11 @@ jobs:
         env:
           PART: ${{ matrix.part }}
         run: |
-          [ "$PART" = E-noswap ] && echo "E without swap on a hosted runner: the kit runs in its own scope with OOMPolicy=continue, as logind gives a login session scope; the runner's own service stops on the first kernel OOM kill (systemd's default OOMPolicy=stop). A row of its own, beside machines run from a login session." >> "$GITHUB_STEP_SUMMARY"
-          cat "$HOME/burnin/out/${{ matrix.arch }}-${{ matrix.part }}/verdict.md" >> "$GITHUB_STEP_SUMMARY" || true
+          v="$HOME/burnin/out/${{ matrix.arch }}-${{ matrix.part }}/verdict.md"
+          if [ "$PART" = E-noswap ] && [ -e "$v" ]; then  # the row label travels in the published verdict.md
+            { echo "Row label (E watchdog, noswap): hosted runner, kit in its own scope with OOMPolicy=continue (as a logind session scope); systemd's default for the runner's service is OOMPolicy=stop, which ends the job at the first kernel OOM kill."; echo; cat "$v"; } > "$v.new" && mv "$v.new" "$v"
+          fi
+          cat "$v" >> "$GITHUB_STEP_SUMMARY" || true
 
       - uses: actions/upload-artifact@v4
         if: always()

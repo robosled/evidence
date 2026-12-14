@@ -66,6 +66,11 @@ SUDO=""; sudo -n true 2>/dev/null && SUDO=sudo
 SV=$(echo "$NAME" | tr a-z A-Z)_STATE_DIR
 if [ -z "$INNS" ]; then
   others=$(pgrep -a -x 'coreslot|robosled') && die "another client runs, the machine is not owned: $others"
+  # systemd stops a unit with OOMPolicy=stop, the kit inside it, at the first kernel OOM kill: tmux's panes and a
+  # service are such units, a logind session is not
+  cg=$(sed -n 's|^0::||p' /proc/self/cgroup); sc=systemctl; [[ $cg == */user@* ]] && sc="systemctl --user"
+  [ "$($sc show -p OOMPolicy --value "${cg##*/}" 2>/dev/null)" = stop ] && die "${cg##*/} has OOMPolicy=stop: \
+start the kit as sudo systemd-run --scope -p OOMPolicy=continue -- sudo -u $(id -un) -H $0 ${ARGS[*]}"
   [ -e "$R/env.sh" ] || ! [[ $STEPS =~ [B-F] ]] || die "no $R/env.sh: run setup-ubuntu.sh first"
   if [ -z "$SKIP_SWAP" ] && [[ $STEPS =~ [DE] ]]; then
     [ -e /swapfile-burnin ] && sudo -n swapoff /swapfile-burnin 2>/dev/null; sudo -n rm -f /swapfile-burnin  # a stopped run's
@@ -195,7 +200,7 @@ step_E() {  # step_E MODE: TRIALS trials of three hogs, oldest first, 1 s apart,
 }
 step_F() {
   [ -n "$SUDO" ] && [ -d /run/systemd/system ] || { ev F skipped why="needs sudo and systemd (a root cgroupfs change on WSL2)"; return; }
-  $SUDO systemd-run --scope --quiet -p MemoryMax=8G -- $SUDO -n -u "$(id -un)" env HOME="$HOME" PATH="$PATH" \
+  $SUDO systemd-run --scope --quiet -p MemoryMax=8G -p OOMPolicy=continue -- $SUDO -n -u "$(id -un)" env HOME="$HOME" PATH="$PATH" \
     "$SV=$OUT/state" bash "$0" --f-inner "$OUT" "$BIN" "$NAME"
 }
 run_step() {  # run_step NAME FUNCTION ARGS...: once per OUT
