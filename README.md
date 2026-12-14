@@ -8,6 +8,7 @@ verdicts.
 | Directory | What it holds |
 |---|---|
 | [`1.0/burnin/`](1.0/burnin/) | The Linux burn-in of the 1.0.0 candidate: ten jobs on GitHub-hosted runners (`ubuntu-24.04` and `ubuntu-24.04-arm`; the machine of each job is in its README) and two EC2 instances (m7i.xlarge, m8g.xlarge), with the kit that ran it |
+| [`1.0/wsl-19/`](1.0/wsl-19/) | 19 agents running real checks on WSL2 Linux (12 CPUs, 32 GiB, 8 GiB swap), with and without the 1.0.0 candidate: ten pre-registered pairs |
 | [`1.0/air-16/`](1.0/air-16/) | 16 agents running real checks on a MacBook Air (M4, 16 GiB), with and without the 1.0.0 candidate: ten pre-registered pairs |
 | [`1.0/demo/`](1.0/demo/) | The watchdog demo on the same MacBook Air: three 6 GiB programs under one label, three times |
 | [`1.0/cost/`](1.0/cost/) | The watchdog's own CPU cost on the same MacBook Air, for 1, 4 and 8 concurrent runs |

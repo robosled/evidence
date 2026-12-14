@@ -1,0 +1,2 @@
+robosled: waiting for mem 6.7 GiB: position 1 (0s); needs 6.7 GiB, 2.2 GiB free; holders: check:lint-vscode pid 445520 mem 4.7 GiB (21s), check:tsc-vscode pid 445971 mem 6.7 GiB (18s), check:cargo-rg pid 446028 mem 507 MiB (15s), check:mypy-fa pid 446132 mem 331 MiB (12s), check:tsc-vscode pid 446295 mem 6.7 GiB (9s), check:tsc-vscode pid 446412 mem 6.7 GiB (6s), check:vitest-vue pid 446472 mem 1.4 GiB (3s); if your tool has a time limit, run this in the background or raise the limit
+robosled: check:tsc-vscode peaked at 7 GiB; its next run reserves 6.7 GiB

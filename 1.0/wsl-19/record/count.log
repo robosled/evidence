@@ -1,0 +1,13 @@
+== preflight 2026-12-14T07:12:22Z
+ 10:12:22 up 1 day, 13:46,  2 users,  load average: 0.30, 4.04, 12.51
+               total        used        free      shared  buff/cache   available
+Mem:           32098         722       31505           1         177       31375
+Swap:           8192          96        8095
+NAME     TYPE      SIZE  USED PRIO
+/dev/sdc partition   8G 96.9M   -2
+/dev/sdd       1007G   67G  889G   7% /
+others: ''; runner: ''
+== run start 2026-12-14T07:12:22Z
+== run exit 0 2026-12-14T10:44:08Z
+criteria exit 0
+== kit start 2026-12-14T10:44:09Z
