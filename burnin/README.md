@@ -7,8 +7,11 @@ and three trials per step, enough to catch a machine on which the tool misbehave
 it helps.
 
 The workflow `.github/workflows/burnin.yml` runs it on GitHub-hosted runners (`ubuntu-24.04` and
-`ubuntu-24.04-arm`), in three jobs per architecture, each on a fresh machine: steps A, B, C, F; C then D; E. Every
-job uploads its record as an artifact. The binary is a release archive, its checksum checked against the release's
+`ubuntu-24.04-arm`), in five jobs per architecture, each on a fresh machine: steps A, B, C, F; C then D, swapless and
+with a 4 GiB swapfile the workflow makes; E, the same two ways (`--skip-swap`, so each job runs on the swap its machine
+was given). Every job uploads its record as an artifact. The job log also carries the kernel's messages, the system
+journal and `MemAvailable` every 5 s as they happen, because a runner whose memory runs out with no swap is shut
+down, and the record of its job with it. The binary is a release archive, its checksum checked against the release's
 `checksums.txt`, or a URL with the sha256 of the file it serves (`binary.env`, or the workflow's inputs).
 
 ## Run it by hand

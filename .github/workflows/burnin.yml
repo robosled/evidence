@@ -1,8 +1,9 @@
 name: burnin
 
 # The Linux burn-in (burnin/README.md) on GitHub-hosted runners, x86_64 and arm64. Each architecture runs the kit
-# in three jobs on three fresh machines: A, B, C, F; C then D; E. C runs before D and F so that both start from
-# learned labels, as one long run would.
+# in five jobs, each on a fresh machine: A, B, C, F; C then D, swapless and with a 4 GiB swapfile; E, the same two
+# ways. C runs before D and F so that both start from learned labels, as one long run would. Each swap mode has its
+# own job because a runner whose memory runs out with no swap is shut down, and its job's record with it.
 
 on:
   push:
@@ -41,11 +42,13 @@ jobs:
       fail-fast: false
       matrix:
         arch: [amd64, arm64]
-        part: [ABCF, CD, E]
+        part: [ABCF, CD-noswap, CD-swap, E-noswap, E-swap]
         include:
-          - {part: ABCF, steps: "A,B,C,F", minutes: 240}
-          - {part: CD, steps: "C,D", minutes: 350}
-          - {part: E, steps: "E", minutes: 150}
+          - {part: ABCF, steps: "A,B,C,F", swap: 0, minutes: 240}
+          - {part: CD-noswap, steps: "C,D", swap: 0, minutes: 300}
+          - {part: CD-swap, steps: "C,D", swap: 4, minutes: 300}
+          - {part: E-noswap, steps: "E", swap: 0, minutes: 120}
+          - {part: E-swap, steps: "E", swap: 4, minutes: 120}
     steps:
       - uses: actions/checkout@v4
 
@@ -98,6 +101,9 @@ jobs:
           free -m; swapon --show; df -h / /mnt 2>/dev/null || df -h /; nproc; uname -a
           # the swapless passes need a machine with no swap; the kit adds its own 4 GiB swapfile for the others
           for s in $(swapon --show=NAME --noheadings); do sudo swapoff "$s"; [ -f "$s" ] && sudo rm -f "$s"; done
+          # the kit's apt packages all come from Ubuntu's archive; the image's other sources (a 403 from one of them
+          # fails apt-get update) are not needed
+          sudo find /etc/apt/sources.list.d -type f ! -name ubuntu.sources -print -delete
           # the burn-in's tree goes on the filesystem with the most room
           if [ -d /mnt ] && [ "$(df --output=avail /mnt | tail -1)" -gt "$(df --output=avail "$HOME" | tail -1)" ]; then
             sudo mkdir -p /mnt/burnin && sudo chown "$(id -u):$(id -g)" /mnt/burnin && ln -sfn /mnt/burnin "$HOME/burnin"
@@ -113,13 +119,21 @@ jobs:
       - name: Set up the projects and tools
         run: ./burnin/setup-ubuntu.sh --install-tools
 
+      - name: A ${{ matrix.swap }} GiB swapfile
+        if: matrix.swap != 0
+        run: |
+          sudo fallocate -l ${{ matrix.swap }}G /swapfile-burnin && sudo chmod 600 /swapfile-burnin
+          sudo mkswap -q /swapfile-burnin && sudo swapon /swapfile-burnin && swapon --show
+
       - name: Burn-in, steps ${{ matrix.steps }}
         run: |
           # the system journal (kernel OOM lines, stopped services) streams into the job log as it happens, so a
           # machine that dies mid-step still leaves its last minutes here
           sudo journalctl -f -n 0 -o short-iso | sed -u 's/^/journal: /' &
+          sudo dmesg -W -T | sed -u 's/^/kmsg: /' &
+          while :; do echo "mem: $(date -u +%T) $(awk '/^(MemAvailable|SwapFree):/{printf "%s %d MiB ", $1, $2/1024}' /proc/meminfo)$(head -1 /proc/pressure/memory)"; sleep 5; done &
           echo 0 > /proc/self/oom_score_adj  # the kit runs as it would from a login shell, not with the runner's -1000
-          ./burnin/burnin.sh --bin "$BIN" --sha256 "$BIN_SHA" --name "$NAME" --steps "${{ matrix.steps }}" \
+          ./burnin/burnin.sh --bin "$BIN" --sha256 "$BIN_SHA" --name "$NAME" --steps "${{ matrix.steps }}" --skip-swap \
             --out "$HOME/burnin/out/${{ matrix.arch }}-${{ matrix.part }}" ${QUICK:+--quick}
 
       - name: Verdict
