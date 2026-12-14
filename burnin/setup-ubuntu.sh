@@ -64,7 +64,7 @@ S=$R/src
 [ -e "$S/vue-core/node_modules/.bin/vitest" ] || (cd "$S/vue-core" && corepack pnpm install --frozen-lockfile)
 [ -x "$R/venv-sa/bin/pytest" ] || { uv venv -q "$R/venv-sa"; DISABLE_SQLALCHEMY_CEXT=1 uv pip install -q \
   --python "$R/venv-sa/bin/python" -e "$S/sqlalchemy" pytest pytest-xdist greenlet; }
-[ -x "$R/venv-fa/bin/mypy" ] || (cd "$S/fastapi" && UV_PROJECT_ENVIRONMENT=$R/venv-fa uv sync -q --frozen --group tests)
+[ -x "$R/venv-fa/bin/mypy" ] || (cd "$S/fastapi" && UV_PROJECT_ENVIRONMENT=$R/venv-fa uv sync -q --frozen --no-dev --group tests --extra all)  # as fastapi's CI
 (cd "$S/prometheus" && go mod download)
 (cd "$S/ripgrep" && cargo fetch -q --locked)
 miss=0
