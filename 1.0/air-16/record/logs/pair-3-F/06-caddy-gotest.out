@@ -1,0 +1,49 @@
+ok  	github.com/caddyserver/caddy/v2	4.518s
+ok  	github.com/caddyserver/caddy/v2/caddyconfig	1.689s
+ok  	github.com/caddyserver/caddy/v2/caddyconfig/caddyfile	3.354s
+ok  	github.com/caddyserver/caddy/v2/caddyconfig/httpcaddyfile	6.109s
+?   	github.com/caddyserver/caddy/v2/caddyconfig/warning	[no test files]
+ok  	github.com/caddyserver/caddy/v2/cmd	2.301s
+?   	github.com/caddyserver/caddy/v2/cmd/caddy	[no test files]
+ok  	github.com/caddyserver/caddy/v2/internal	1.240s
+ok  	github.com/caddyserver/caddy/v2/internal/filesystems	1.279s
+ok  	github.com/caddyserver/caddy/v2/internal/headercheck	22.216s
+ok  	github.com/caddyserver/caddy/v2/internal/metrics	1.437s
+ok  	github.com/caddyserver/caddy/v2/internal/systemd	1.238s
+?   	github.com/caddyserver/caddy/v2/internal/testmocks	[no test files]
+ok  	github.com/caddyserver/caddy/v2/modules/caddyevents	0.866s
+?   	github.com/caddyserver/caddy/v2/modules/caddyevents/eventsconfig	[no test files]
+?   	github.com/caddyserver/caddy/v2/modules/caddyfs	[no test files]
+ok  	github.com/caddyserver/caddy/v2/modules/caddyhttp	12.488s
+ok  	github.com/caddyserver/caddy/v2/modules/caddyhttp/caddyauth	32.937s
+ok  	github.com/caddyserver/caddy/v2/modules/caddyhttp/encode	2.953s
+?   	github.com/caddyserver/caddy/v2/modules/caddyhttp/encode/brotli	[no test files]
+?   	github.com/caddyserver/caddy/v2/modules/caddyhttp/encode/gzip	[no test files]
+?   	github.com/caddyserver/caddy/v2/modules/caddyhttp/encode/zstd	[no test files]
+ok  	github.com/caddyserver/caddy/v2/modules/caddyhttp/fileserver	2.425s
+ok  	github.com/caddyserver/caddy/v2/modules/caddyhttp/headers	1.126s
+?   	github.com/caddyserver/caddy/v2/modules/caddyhttp/intercept	[no test files]
+?   	github.com/caddyserver/caddy/v2/modules/caddyhttp/logging	[no test files]
+ok  	github.com/caddyserver/caddy/v2/modules/caddyhttp/map	1.240s
+?   	github.com/caddyserver/caddy/v2/modules/caddyhttp/proxyprotocol	[no test files]
+ok  	github.com/caddyserver/caddy/v2/modules/caddyhttp/push	1.210s
+ok  	github.com/caddyserver/caddy/v2/modules/caddyhttp/requestbody	1.071s
+ok  	github.com/caddyserver/caddy/v2/modules/caddyhttp/reverseproxy	5.457s
+ok  	github.com/caddyserver/caddy/v2/modules/caddyhttp/reverseproxy/fastcgi	2.280s
+?   	github.com/caddyserver/caddy/v2/modules/caddyhttp/reverseproxy/forwardauth	[no test files]
+ok  	github.com/caddyserver/caddy/v2/modules/caddyhttp/rewrite	0.869s
+?   	github.com/caddyserver/caddy/v2/modules/caddyhttp/standard	[no test files]
+ok  	github.com/caddyserver/caddy/v2/modules/caddyhttp/templates	0.963s
+ok  	github.com/caddyserver/caddy/v2/modules/caddyhttp/timeouts	4.703s
+ok  	github.com/caddyserver/caddy/v2/modules/caddyhttp/tracing	0.868s
+ok  	github.com/caddyserver/caddy/v2/modules/caddypki	0.803s
+ok  	github.com/caddyserver/caddy/v2/modules/caddypki/acmeserver	5.868s
+ok  	github.com/caddyserver/caddy/v2/modules/caddytls	3.078s
+?   	github.com/caddyserver/caddy/v2/modules/caddytls/distributedstek	[no test files]
+?   	github.com/caddyserver/caddy/v2/modules/caddytls/standardstek	[no test files]
+?   	github.com/caddyserver/caddy/v2/modules/filestorage	[no test files]
+ok  	github.com/caddyserver/caddy/v2/modules/internal/network	0.355s
+ok  	github.com/caddyserver/caddy/v2/modules/logging	0.655s
+ok  	github.com/caddyserver/caddy/v2/modules/metrics	0.608s
+?   	github.com/caddyserver/caddy/v2/modules/standard	[no test files]
+?   	github.com/caddyserver/caddy/v2/notify	[no test files]

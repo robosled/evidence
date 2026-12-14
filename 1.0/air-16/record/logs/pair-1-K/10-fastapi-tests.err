@@ -1,0 +1,2 @@
+robosled: waiting for mem 1.7 GiB: position 6 (0s); needs 1.7 GiB, 379 MiB free; holders: check:sqlalchemy-orm pid 71788 mem 1.7 GiB (17s), check:vscode-typecheck pid 71846 mem 8.6 GiB (13s); if your tool has a time limit, run this in the background or raise the limit
+robosled: check:fastapi-tests peaked at 2.4 GiB; its next run reserves 2.4 GiB

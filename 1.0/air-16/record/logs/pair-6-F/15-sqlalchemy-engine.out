@@ -1,0 +1,51 @@
+=========================== sqlalchemy installation ============================
+SQLAlchemy 2.1.5 (user site loaded)
+Path: <stand>/sqlalchemy-engine/lib/sqlalchemy/__init__.py
+compiled extension enabled, e.g. <stand>/sqlalchemy-engine/lib/sqlalchemy/engine/_util_cy.cpython-313-darwin.so 
+============================= test session starts ==============================
+platform darwin -- Python 3.13.0, pytest-9.1.1, pluggy-1.7.0
+rootdir: <stand>/sqlalchemy-engine
+configfile: pyproject.toml
+plugins: xdist-3.8.0
+created: 10/10 workers
+10 workers [947 items]
+
+.........s.ss..........................s................................ [  7%]
+...................................................ss..................s [ 15%]
+s....................................................s.................. [ 22%]
+........................................................................ [ 30%]
+.........................................s.............................. [ 38%]
+.........................s..............ss.............................. [ 45%]
+................................s....................................... [ 53%]
+........................................................................ [ 60%]
+......s..............s.......ss.s....................................s.. [ 68%]
+....................................s....s.............................. [ 76%]
+............................s....s.............s...s.............sss...s [ 83%]
+sss..sss..s...............s.....s.s..............s.ss.s.s.ss..s...sss.s. [ 91%]
+.....s.sss..s..ss...ss.s.........s...s.s...s..s.ss..s.s.s.ssss.sssss.... [ 98%]
+...........                                                              [100%]
+=============================== warnings summary ===============================
+test/engine/test_pool.py::QueuePoolTest::test_max_overflow
+  <stand>/sqlalchemy-engine/.venv/lib/python3.13/site-packages/_pytest/unraisableexception.py:67: PytestUnraisableExceptionWarning: Exception ignored in: <finalize object at 0x108443540; dead>
+  
+  Traceback (most recent call last):
+    File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/weakref.py", line 590, in __call__
+      return info.func(*info.args, **(info.kwargs or {}))
+             ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    File "<stand>/sqlalchemy-engine/lib/sqlalchemy/pool/base.py", line 1071, in _finalize_fairy
+      util.warn(message)
+      ~~~~~~~~~^^^^^^^^^
+    File "<stand>/sqlalchemy-engine/lib/sqlalchemy/util/langhelpers.py", line 2020, in warn
+      _warnings_warn(msg, exc.SAWarning)
+      ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^
+    File "<stand>/sqlalchemy-engine/lib/sqlalchemy/util/langhelpers.py", line 2099, in _warnings_warn
+      warnings.warn(message, category, stacklevel=stacklevel + 1)
+      ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  sqlalchemy.exc.SAWarning: The garbage collector is trying to clean up non-checked-in connection <Mock id='4432330240'>, which will be terminated.  Please ensure that SQLAlchemy pooled connections are returned to the pool explicitly, either by calling ``close()`` or by using appropriate context managers to manage their lifecycle.
+  
+  Enable tracemalloc to get traceback where the object was allocated.
+  See https://docs.pytest.org/en/stable/how-to/capture-warnings.html#resource-warnings for more info.
+    warnings.warn(pytest.PytestUnraisableExceptionWarning(msg))
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+================= 866 passed, 81 skipped, 1 warning in 55.64s ==================

@@ -1,0 +1,3 @@
+robosled: waiting for mem 731 MiB: position 8 (0s); holders: check:caddy-ctr-build pid 76971 mem 14 MiB (18s), check:sqlalchemy2-orm pid 76982 mem 1.6 GiB (16s), check:sqlalchemy-orm pid 77039 mem 1.9 GiB (12s); if your tool has a time limit, run this in the background or raise the limit
+robosled: waiting for mem 731 MiB: position 8 (30s); holders: check:sqlalchemy2-orm pid 76982 mem 1.6 GiB (46s), check:sqlalchemy-orm pid 77039 mem 1.9 GiB (42s)
+robosled: check:sqlalchemy-engine peaked at 731 MiB; its next run reserves 731 MiB

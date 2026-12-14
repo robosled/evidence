@@ -1,0 +1,1 @@
+[2026-12-14T09:14:09Z] machine: Mac16,12 27.2.1; 10:14  up 5 days, 14:44, 3 users, load averages: 24.97 64.42 52.59; swap total = 2048.00M  used = 980.56M  free = 1067.44M  (encrypted); Now drawing from 'AC Power'

@@ -1,0 +1,87 @@
+(node:52182) [DEP0169] DeprecationWarning: `url.parse()` behavior is not standardized and prone to errors that have security implications. Use the WHATWG URL API instead. CVEs are not issued for `url.parse()` vulnerabilities.
+(Use `node --trace-deprecation ...` to show where the warning was created)
+DEPRECATION WARNING [import]: Sass @import rules are deprecated and will be removed in Dart Sass 3.0.0.
+
+More info and automated migrator: https://sass-lang.com/d/import
+
+  ╷
+2 │         @import "./import.scss";
+  │                 ^^^^^^^^^^^^^^^
+  ╵
+    packages/compiler-sfc/__tests__/fixture/test.scss 2:17  root stylesheet
+
+(node:52182) [DEP0169] DeprecationWarning: `url.parse()` behavior is not standardized and prone to errors that have security implications. Use the WHATWG URL API instead. CVEs are not issued for `url.parse()` vulnerabilities.
+(Use `node --trace-deprecation ...` to show where the warning was created)
+(node:52182) [DEP0169] DeprecationWarning: `url.parse()` behavior is not standardized and prone to errors that have security implications. Use the WHATWG URL API instead. CVEs are not issued for `url.parse()` vulnerabilities.
+(Use `node --trace-deprecation ...` to show where the warning was created)
+[90mstderr[2m | packages/server-renderer/__tests__/ssrRenderAttrs.spec.ts[2m > [22m[2mssr: renderAttrs[2m > [22m[2mignore attr names containing carriage returns
+[22m[39munsafe attribute name: xautofocusonfocus
+
+
+[31m⎯⎯⎯⎯⎯⎯⎯[39m[1m[41m Failed Tests 6 [49m[22m[31m⎯⎯⎯⎯⎯⎯⎯[39m
+
+[41m[1m FAIL [22m[49m [30m[42m unit [49m[39m packages/compiler-sfc/__tests__/compileStyle.spec.ts[2m > [22mSFC style preprocessors[2m > [22mscss @import
+[31m[1mError[22m: Test timed out in 5000ms.
+If this is a long-running test, pass a timeout value as the last argument or configure it globally with "testTimeout".[39m
+[36m [2m❯[22m packages/compiler-sfc/__tests__/compileStyle.spec.ts:[2m470:3[22m[39m
+    [90m468|[39m
+    [90m469|[39m [34mdescribe[39m([32m'SFC style preprocessors'[39m[33m,[39m () [33m=>[39m {
+    [90m470|[39m   [34mtest[39m([32m'scss @import'[39m[33m,[39m () [33m=>[39m {
+    [90m   |[39m   [31m^[39m
+    [90m471|[39m     [35mconst[39m res [33m=[39m [34mcompileStyle[39m({
+    [90m472|[39m       source[33m:[39m [32m`
+
+[31m[2m⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[1/6]⎯[22m[39m
+
+[41m[1m FAIL [22m[49m [30m[42m unit [49m[39m packages/reactivity/__tests__/computed.spec.ts[2m > [22mreactivity/computed[2m > [22mshould not lead to exponential perf cost with deeply chained computed
+[31m[1mAssertionError[22m: expected 275.78891699999804 to be less than 30[39m
+[36m [2m❯[22m packages/reactivity/__tests__/computed.spec.ts:[2m1111:35[22m[39m
+    [90m1109|[39m     start[33m.[39mprop3[33m.[39mvalue [33m=[39m [34m2[39m
+    [90m1110|[39m     start[33m.[39mprop4[33m.[39mvalue [33m=[39m [34m1[39m
+    [90m1111|[39m     expect(performance.now() - t).toBeLessThan(process.env.CI ? 100 : …
+    [90m   |[39m                                   [31m^[39m
+    [90m1112|[39m
+    [90m1113|[39m     [35mconst[39m end [33m=[39m layer
+
+[31m[2m⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[2/6]⎯[22m[39m
+
+[41m[1m FAIL [22m[49m [30m[42m unit [49m[39m packages/runtime-core/__tests__/scheduler.spec.ts[2m > [22mscheduler[2m > [22mqueuePostFlushCb[2m > [22mshould not overflow the call stack with a very large cb array
+[31m[1mError[22m: Test timed out in 5000ms.
+If this is a long-running test, pass a timeout value as the last argument or configure it globally with "testTimeout".[39m
+[36m [2m❯[22m packages/runtime-core/__tests__/scheduler.spec.ts:[2m307:5[22m[39m
+    [90m305|[39m     })
+    [90m306|[39m
+    [90m307|[39m     it('should not overflow the call stack with a very large cb array'…
+    [90m   |[39m     [31m^[39m
+    [90m308|[39m       // a suspense boundary can buffer an unbounded number of post ef…
+    [90m309|[39m       // while pending (e.g. a large tree re-rendering under it) and f…
+
+[31m[2m⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[3/6]⎯[22m[39m
+
+[41m[1m FAIL [22m[49m [30m[42m unit [49m[39m packages/runtime-core/__tests__/scheduler.spec.ts[2m > [22mscheduler[2m > [22mqueuePostFlushCb[2m > [22mshould not overflow the call stack when merging a very large cb array into an active flush
+[31m[1mError[22m: Test timed out in 5000ms.
+If this is a long-running test, pass a timeout value as the last argument or configure it globally with "testTimeout".[39m
+[36m [2m❯[22m packages/runtime-core/__tests__/scheduler.spec.ts:[2m325:5[22m[39m
+    [90m323|[39m     })
+    [90m324|[39m
+    [90m325|[39m     it('should not overflow the call stack when merging a very large c…
+    [90m   |[39m     [31m^[39m
+    [90m326|[39m       // same as above, but the large array is queued while a post flu…
+    [90m327|[39m       // already in progress, exercising the merge into activePostFlus…
+
+[31m[2m⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[4/6]⎯[22m[39m
+
+[41m[1m FAIL [22m[49m [30m[42m unit [49m[39m packages/shared/__tests__/general.spec.ts[2m > [22mcached string functions[2m > [22mevict entries after many distinct inputs (0)
+[41m[1m FAIL [22m[49m [30m[42m unit [49m[39m packages/shared/__tests__/general.spec.ts[2m > [22mcached string functions[2m > [22mevict entries after many distinct inputs (1)
+[31m[1mError[22m: Test timed out in 5000ms.
+If this is a long-running test, pass a timeout value as the last argument or configure it globally with "testTimeout".[39m
+[36m [2m❯[22m packages/shared/__tests__/general.spec.ts:[2m33:14[22m[39m
+    [90m 31|[39m       (i[33m:[39m number) [33m=>[39m [[32m`key[39m[36m${[39mi[36m}[39m[32mA`[39m[33m,[39m [32m`key[39m[36m${[39mi[36m}[39m[32m-a`[39m][33m,[39m
+    [90m 32|[39m     ][33m,[39m
+    [90m 33|[39m   ] [35mas[39m [35mconst[39m)(
+    [90m   |[39m              [31m^[39m
+    [90m 34|[39m     [32m'evict entries after many distinct inputs (%#)'[39m[33m,[39m
+    [90m 35|[39m     (fn[33m,[39m probe[33m,[39m expected[33m,[39m entry) [33m=>[39m {
+
+[31m[2m⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[5/6]⎯[22m[39m
+

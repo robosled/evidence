@@ -1,0 +1,2 @@
+robosled: waiting for mem 2.4 GiB: position 1 (0s); needs 2.4 GiB, 0 MiB free; holders: check:vscode2-typecheck pid 64297 mem 8.6 GiB (1s); if your tool has a time limit, run this in the background or raise the limit
+robosled: check:fastapi-tests peaked at 2.4 GiB; its next run reserves 2.4 GiB

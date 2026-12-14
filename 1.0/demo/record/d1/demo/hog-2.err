@@ -1,0 +1,4 @@
+robosled: memory stop 1 of 3: `/Library/Frameworks/Python.framework/Versions/3.13/bin/python3 -I <repo>/evidence/air-v04/hogenv.py` was stopped (memory red, at 6 GiB, 58% of its time went to memory stalls against its normal 0.1%). This is not a failure of its code: it was declared restartable (--restart=yes), so robosled runs it again by itself; do not run it again
+robosled: waiting for mem 6 GiB: position 1 (0s); needs 6 GiB, 1.2 GiB free; holders: demo-hog pid 79988 mem 270 MiB (39s), demo-hog pid 79992 mem 270 MiB (38s); if your tool has a time limit, run this in the background or raise the limit
+robosled: waiting for mem 6 GiB: position 1 (30s); a stopped command restarts when memory has been calm for a while; holders: demo-hog pid 79988 mem 270 MiB (1m09s)
+robosled: demo-hog peaked at 6 GiB; its next run reserves 6 GiB

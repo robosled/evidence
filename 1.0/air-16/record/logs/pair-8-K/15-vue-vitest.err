@@ -1,0 +1,39 @@
+robosled: waiting for mem 1.6 GiB: position 11 (0s); holders: check:caddy-ctr-build pid 46497 mem 14 MiB (26s), check:sqlalchemy-orm pid 46503 mem 2 GiB (24s); if your tool has a time limit, run this in the background or raise the limit
+robosled: waiting for mem 1.6 GiB: position 2 (30s); needs 1.6 GiB, 122 MiB free; holders: check:sqlalchemy2-orm pid 46568 mem 2.1 GiB (8s), check:sqlalchemy-engine pid 46575 mem 732 MiB (7s), check:fastapi-tests pid 46603 mem 2.4 GiB (6s), check:fastapi2-tests pid 46609 mem 2.4 GiB (6s), check:caddy-gotest pid 46614 mem 1.4 GiB (5s), check:fastapi-mypy pid 46635 mem 355 MiB (4s), check:caddy-ctr-build pid 46641 mem 14 MiB (2s), check:caddy-ctr-build pid 46647 mem 14 MiB (1s)
+robosled: waiting for mem 1.6 GiB: position 2 (1m00s); needs 1.6 GiB, 0 MiB free; holders: check:sqlalchemy2-orm pid 46568 mem 2.1 GiB (38s), check:fastapi-tests pid 46603 mem 2.4 GiB (37s), check:fastapi2-tests pid 46609 mem 2.4 GiB (36s), check:caddy-gotest pid 46614 mem 1.4 GiB (35s), check:fastapi-mypy pid 46635 mem 355 MiB (34s), check:caddy-ctr-build pid 46641 mem 14 MiB (32s), check:caddy-ctr-build pid 46647 mem 14 MiB (31s)
+robosled: waiting for mem 1.6 GiB: position 1 (1m30s); needs 1.6 GiB, 712 MiB free; holders: check:sqlalchemy2-orm pid 46568 mem 2.1 GiB (1m09s), check:fastapi-tests pid 46603 mem 2.4 GiB (1m07s), check:fastapi2-tests pid 46609 mem 2.4 GiB (1m07s), check:caddy-gotest pid 46614 mem 1.4 GiB (1m06s), check:fastapi-mypy pid 46635 mem 355 MiB (1m05s), check:sqlalchemy-sql pid 46666 mem 1.4 GiB (4s)
+(node:50152) [DEP0169] DeprecationWarning: `url.parse()` behavior is not standardized and prone to errors that have security implications. Use the WHATWG URL API instead. CVEs are not issued for `url.parse()` vulnerabilities.
+(Use `node --trace-deprecation ...` to show where the warning was created)
+DEPRECATION WARNING [import]: Sass @import rules are deprecated and will be removed in Dart Sass 3.0.0.
+
+More info and automated migrator: https://sass-lang.com/d/import
+
+  ╷
+2 │         @import "./import.scss";
+  │                 ^^^^^^^^^^^^^^^
+  ╵
+    packages/compiler-sfc/__tests__/fixture/test.scss 2:17  root stylesheet
+
+(node:50152) [DEP0169] DeprecationWarning: `url.parse()` behavior is not standardized and prone to errors that have security implications. Use the WHATWG URL API instead. CVEs are not issued for `url.parse()` vulnerabilities.
+(Use `node --trace-deprecation ...` to show where the warning was created)
+(node:50152) [DEP0169] DeprecationWarning: `url.parse()` behavior is not standardized and prone to errors that have security implications. Use the WHATWG URL API instead. CVEs are not issued for `url.parse()` vulnerabilities.
+(Use `node --trace-deprecation ...` to show where the warning was created)
+[90mstderr[2m | packages/server-renderer/__tests__/ssrRenderAttrs.spec.ts[2m > [22m[2mssr: renderAttrs[2m > [22m[2mignore attr names containing carriage returns
+[22m[39munsafe attribute name: xautofocusonfocus
+
+
+[31m⎯⎯⎯⎯⎯⎯⎯[39m[1m[41m Failed Tests 1 [49m[22m[31m⎯⎯⎯⎯⎯⎯⎯[39m
+
+[41m[1m FAIL [22m[49m [30m[42m unit [49m[39m packages/reactivity/__tests__/computed.spec.ts[2m > [22mreactivity/computed[2m > [22mshould not lead to exponential perf cost with deeply chained computed
+[31m[1mAssertionError[22m: expected 62.38824999999997 to be less than 30[39m
+[36m [2m❯[22m packages/reactivity/__tests__/computed.spec.ts:[2m1111:35[22m[39m
+    [90m1109|[39m     start[33m.[39mprop3[33m.[39mvalue [33m=[39m [34m2[39m
+    [90m1110|[39m     start[33m.[39mprop4[33m.[39mvalue [33m=[39m [34m1[39m
+    [90m1111|[39m     expect(performance.now() - t).toBeLessThan(process.env.CI ? 100 : …
+    [90m   |[39m                                   [31m^[39m
+    [90m1112|[39m
+    [90m1113|[39m     [35mconst[39m end [33m=[39m layer
+
+[31m[2m⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[1/1]⎯[22m[39m
+
+robosled: check:vue-vitest peaked at 1.4 GiB; its next run reserves 1.5 GiB

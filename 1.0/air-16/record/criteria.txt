@@ -1,0 +1,35 @@
+DESCRIBED
+  pair-1 (pair-1): first F; failures K 0 F 4 (counting CPU-timing asserts: K 2 F 4) (F: nonzero 4, killed 0, timeouts 0; K: nonzero 0, killed 0, timeouts 0); mean K 83.26 F 378.91 s, K/F 0.2197; makespan K 182.98 F 563.69 s, K/F 0.3246; warn s K 0 F 525.7; critical s K 0 F 245.3; swap+ MiB K 0 F 4426; K queue peak 11; K robosled stops 0; F failed: vue2-vitest, vue-vitest, fastapi-tests, fastapi2-tests; K failed: none
+  pair-2 (pair-2): first K; failures K 0 F 3 (counting CPU-timing asserts: K 1 F 3) (F: nonzero 3, killed 0, timeouts 0; K: nonzero 0, killed 0, timeouts 0); mean K 99.15 F 324.95 s, K/F 0.3051; makespan K 184.19 F 501.51 s, K/F 0.3673; warn s K 0 F 461.4; critical s K 0 F 187.1; swap+ MiB K 0 F 3385; K queue peak 12; K robosled stops 0; F failed: fastapi-tests, fastapi2-tests, vue2-vitest; K failed: none
+  pair-3 (pair-3): first F; failures K 0 F 2 (counting CPU-timing asserts: K 2 F 3) (F: nonzero 2, killed 0, timeouts 0; K: nonzero 0, killed 0, timeouts 0); mean K 82.48 F 280.41 s, K/F 0.2941; makespan K 183.48 F 438.73 s, K/F 0.4182; warn s K 0 F 403.3; critical s K 0 F 119.5; swap+ MiB K 0 F 4191; K queue peak 9; K robosled stops 0; F failed: vue2-vitest, fastapi-tests; K failed: none
+  pair-4 (pair-4): first K; failures K 0 F 2 (counting CPU-timing asserts: K 2 F 4) (F: nonzero 2, killed 0, timeouts 0; K: nonzero 0, killed 0, timeouts 0); mean K 78.33 F 274.63 s, K/F 0.2852; makespan K 184.02 F 417.64 s, K/F 0.4406; warn s K 0 F 375.6; critical s K 0 F 51.7; swap+ MiB K 0 F 3644; K queue peak 7; K robosled stops 0; F failed: fastapi-tests, fastapi2-tests; K failed: none
+  pair-5 (pair-5): first F; failures K 0 F 3 (counting CPU-timing asserts: K 1 F 4) (F: nonzero 3, killed 0, timeouts 0; K: nonzero 0, killed 0, timeouts 0); mean K 92.19 F 271.9 s, K/F 0.3391; makespan K 182.16 F 385.91 s, K/F 0.4720; warn s K 0 F 332.6; critical s K 0 F 27.4; swap+ MiB K 0 F 4352; K queue peak 11; K robosled stops 0; F failed: fastapi-tests, vue2-vitest, fastapi2-tests; K failed: none
+  pair-6 (pair-6): first K; failures K 0 F 3 (counting CPU-timing asserts: K 1 F 4) (F: nonzero 3, killed 0, timeouts 0; K: nonzero 0, killed 0, timeouts 0); mean K 99.03 F 228.2 s, K/F 0.4340; makespan K 185.91 F 346.91 s, K/F 0.5359; warn s K 0 F 271.5; critical s K 0 F 7.8; swap+ MiB K 0 F 3765; K queue peak 7; K robosled stops 0; F failed: fastapi2-tests, vue-vitest, fastapi-tests; K failed: none
+  pair-7 (pair-7): first F; failures K 0 F 3 (counting CPU-timing asserts: K 1 F 3) (F: nonzero 3, killed 0, timeouts 0; K: nonzero 0, killed 0, timeouts 0); mean K 89.75 F 258.63 s, K/F 0.3470; makespan K 186.5 F 398.22 s, K/F 0.4683; warn s K 0 F 331.6; critical s K 0 F 16.4; swap+ MiB K 0 F 3427; K queue peak 10; K robosled stops 0; F failed: fastapi2-tests, fastapi-tests, vue-vitest; K failed: none
+  pair-8 (pair-8): first K; failures K 0 F 3 (counting CPU-timing asserts: K 1 F 4) (F: nonzero 3, killed 0, timeouts 0; K: nonzero 0, killed 0, timeouts 0); mean K 93.13 F 217.72 s, K/F 0.4278; makespan K 181.48 F 347.0 s, K/F 0.5230; warn s K 0 F 256.4; critical s K 0 F 0; swap+ MiB K 0 F 2410; K queue peak 12; K robosled stops 0; F failed: fastapi-tests, fastapi2-tests, vue-vitest; K failed: none
+  pair-9 (pair-9): first F; failures K 0 F 3 (counting CPU-timing asserts: K 1 F 4) (F: nonzero 3, killed 0, timeouts 0; K: nonzero 0, killed 0, timeouts 0); mean K 81.06 F 307.33 s, K/F 0.2638; makespan K 186.28 F 480.74 s, K/F 0.3875; warn s K 0 F 432.0; critical s K 0 F 202.6; swap+ MiB K 0 F 4686; K queue peak 5; K robosled stops 0; F failed: fastapi-tests, fastapi2-tests, vue2-vitest; K failed: none
+  pair-10 (pair-10): first K; failures K 0 F 4 (counting CPU-timing asserts: K 2 F 4) (F: nonzero 4, killed 0, timeouts 0; K: nonzero 0, killed 0, timeouts 0); mean K 94.55 F 242.85 s, K/F 0.3893; makespan K 186.94 F 368.94 s, K/F 0.5067; warn s K 0 F 294.8; critical s K 0 F 0; swap+ MiB K 0 F 2239; K queue peak 11; K robosled stops 0; F failed: vue-vitest, fastapi2-tests, vue2-vitest, fastapi-tests; K failed: none
+  K/F mean verdict: median 0.3221, range 0.2197 to 0.4340
+  K/F makespan: median 0.4545, range 0.3246 to 0.5359
+  K queue peak: median 10.5, range 5 to 12
+  failed checks by check, counted pairs: F {'vue2-vitest': 6, 'vue-vitest': 5, 'fastapi-tests': 10, 'fastapi2-tests': 9}; K {}
+  failures by kind, counted sets (a signal is a negative code or 128 + N, the same rule in both arms): F {'nonzero': 30, 'killed': 0, 'timeouts': 0, 'guarded': 0, 'failures': 30, 'failures_any': 37}; K {'nonzero': 0, 'killed': 0, 'timeouts': 0, 'guarded': 0, 'failures': 0, 'failures_any': 14}
+  failures_any (CPU-timing asserts counted too), total over counted sets: K 14, F 37
+  CPU-timing asserts (vue's six wall-clock tests, outside C1): failures K 41 in 14 vitest runs, F 85 in 18 vitest runs
+ATTEMPTS: 10, void 0, incomplete 0
+  pair-1: 2026-12-14T06:12:38Z to 2026-12-14T06:31:13Z, exits [0, 0]
+  pair-2: 2026-12-14T06:31:24Z to 2026-12-14T06:50:24Z, exits [0, 0]
+  pair-3: 2026-12-14T06:50:35Z to 2026-12-14T07:09:47Z, exits [0, 0]
+  pair-4: 2026-12-14T07:09:58Z to 2026-12-14T07:27:29Z, exits [0, 0]
+  pair-5: 2026-12-14T07:27:40Z to 2026-12-14T07:46:02Z, exits [0, 0]
+  pair-6: 2026-12-14T07:46:13Z to 2026-12-14T08:02:09Z, exits [0, 0]
+  pair-7: 2026-12-14T08:02:20Z to 2026-12-14T08:20:30Z, exits [0, 0]
+  pair-8: 2026-12-14T08:20:40Z to 2026-12-14T08:37:18Z, exits [0, 0]
+  pair-9: 2026-12-14T08:37:28Z to 2026-12-14T08:56:30Z, exits [0, 0]
+  pair-10: 2026-12-14T08:56:41Z to 2026-12-14T09:13:05Z, exits [0, 0]
+VERDICTS (README.md), each at 9 of 10 pairs, alpha 0.05 / 4 = 0.0125; a claim is decided early only when it can no longer hold (more than one pair lost) or, for C4, at the first K kill or K guard
+  C1 K had fewer failed checks than F: 10 of 10 pairs (needs 9); p = 0.0010; holds
+  C2 K's mean verdict <= 1.04 x F's: 10 of 10 pairs (needs 9); p = 0.0010; holds
+  C3 K grew less swap than F: 10 of 10 pairs (needs 9); p = 0.0010; holds
+  C4 no K check killed: holds
+  M F's set overloaded (swap +1024 MiB and 60 warn s): 10 of 10 pairs (needs 9); holds

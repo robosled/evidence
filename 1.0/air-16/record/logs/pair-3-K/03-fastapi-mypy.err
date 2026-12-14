@@ -1,0 +1,2 @@
+robosled: waiting for mem 355 MiB: position 1 (0s); needs 355 MiB, 0 MiB free; holders: check:fastapi2-tests pid 95600 mem 2.4 GiB (3s), check:vscode2-typecheck pid 95636 mem 8.6 GiB (1s); if your tool has a time limit, run this in the background or raise the limit
+robosled: check:fastapi-mypy peaked at 338 MiB; its next run reserves 355 MiB

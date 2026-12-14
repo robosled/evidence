@@ -1,0 +1,3 @@
+robosled: waiting for mem 355 MiB: position 7 (0s); holders: check:vue2-vitest pid 46475 mem 1.6 GiB (20s), check:caddy-ctr-build pid 46497 mem 14 MiB (18s), check:sqlalchemy-orm pid 46503 mem 2 GiB (16s); if your tool has a time limit, run this in the background or raise the limit
+robosled: waiting for mem 355 MiB: position 5 (30s); holders: check:sqlalchemy2-orm pid 46568 mem 2.1 GiB (0s)
+robosled: check:fastapi-mypy peaked at 330 MiB; its next run reserves 354 MiB

@@ -1,0 +1,5 @@
+D: the watchdog demo (three 6 GiB hogs under a label taught 256 MiB)
+  demo 1: PASS; guard None; stops 2; warn s 21; swap+ MiB 3263; end 275.1 s; hogs 1: exit 0 stops 0 restarts 0 gave_up False start 0.0 s; 2: exit 0 stops 1 restarts 1 gave_up False start 1.0 s; 3: exit 0 stops 1 restarts 1 gave_up False start 2.0 s
+  demo 2: PASS; guard None; stops 2; warn s 27; swap+ MiB 2778; end 257.1 s; hogs 1: exit 0 stops 0 restarts 0 gave_up False start 0.0 s; 2: exit 0 stops 1 restarts 1 gave_up False start 1.0 s; 3: exit 0 stops 1 restarts 1 gave_up False start 2.0 s
+  demo 3: PASS; guard None; stops 2; warn s 21; swap+ MiB 2963; end 257.1 s; hogs 1: exit 0 stops 0 restarts 0 gave_up False start 0.0 s; 2: exit 0 stops 1 restarts 1 gave_up False start 1.0 s; 3: exit 0 stops 1 restarts 1 gave_up False start 2.0 s
+  D: 3 of 3 demos pass (needs 3); holds

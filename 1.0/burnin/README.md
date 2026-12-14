@@ -108,8 +108,8 @@ On 2026-12-14 at 05:15 UTC, before the counted runs, the rule was changed:
 - **Amended:** "hog 1 runs once, at least one of hogs 2 and 3 is stopped and rerun, every stopped hog is younger
   than every unstopped one, all exit 0, 3 of 3".
 
-The original wording misstated the rule registered before any of these runs, which asks for at least one stop and
-for hog 1 never to be stopped. It also misstated Robosled's documented behaviour, which is to stop the youngest
+The original wording misstated the rule registered before any of these runs, the [watchdog demo](../demo/)'s claim
+D, which asks for at least one stop and for hog 1 never to be stopped. It also misstated Robosled's documented behaviour, which is to stop the youngest
 command first and only as many as needed. The change came after data: rehearsals of the kit on the
 previous release, which are not published here, had shown single stops. Every swap `verdict.md` therefore reports both verdicts, per trial and per
 step. The table above gives both.

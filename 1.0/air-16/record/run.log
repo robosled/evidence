@@ -1,0 +1,96 @@
+[2026-12-14T06:00:25Z] K <bin>/robosled: robosled 1.0.0 (protocol formats: 8), sha256 67bc1314d13ec440a6b042f3e08d35401513c4a72b84b497b53fab9eae8f6cbe (aarch64-apple-darwin, from the candidate record)
+[2026-12-14T06:00:25Z] scripts: run.sh b6841efbc9955987 set.py 1ca317b9aa92766c checks.sh 66050f02b374e694 criteria.py 6bd91500faafd469
+[2026-12-14T06:00:25Z] smoke ''; deadline 2026-12-14T13:00:25Z; limit 600 s; stagger 2 s
+stand vscode d956e8a6ac5d904486557eea07e1d6bd62a4d36f dirty=0
+stand vscode-2 d956e8a6ac5d904486557eea07e1d6bd62a4d36f dirty=0
+stand fastapi 44cc7420b798b70b406516f5f0abf039f99edbe3 dirty=0
+stand fastapi-2 44cc7420b798b70b406516f5f0abf039f99edbe3 dirty=0
+stand sqlalchemy 4fbf72c07f5bebcabb02e35ee8b742a217ac649d dirty=0
+stand sqlalchemy-2 4fbf72c07f5bebcabb02e35ee8b742a217ac649d dirty=0
+stand sqlalchemy-sql 4fbf72c07f5bebcabb02e35ee8b742a217ac649d dirty=0
+stand sqlalchemy-engine 4fbf72c07f5bebcabb02e35ee8b742a217ac649d dirty=0
+stand caddy 23ef0d17ecbf79da414e48e2918886d4d1356d34 dirty=0
+stand vue-core f26ce724ea942298d1cabef73b128e51ed494f7c dirty=0
+stand vue-core-2 f26ce724ea942298d1cabef73b128e51ed494f7c dirty=0
+[2026-12-14T06:00:25Z] Docker: 29.10.1 MemTotal 16745750528 NCPU 10; images sha256:3651425a8452
+[2026-12-14T06:00:25Z] machine: Mac16,12 27.2.1;  7:00  up 5 days, 11:31, 3 users, load averages: 1.88 1.65 1.62; swap total = 2048.00M  used = 680.94M  free = 1367.06M  (encrypted); disk free 28 GiB; Now drawing from 'AC Power'
+[2026-12-14T06:00:25Z] part A: learn under K from an empty state, 3 alone runs of each check
+learn vscode-typecheck run 1: exit 0, 7 s
+learn vscode2-typecheck run 1: exit 0, 8 s
+learn caddy-gotest run 1: exit 0, 36 s
+learn fastapi-tests run 1: exit 0, 12 s
+learn fastapi2-tests run 1: exit 0, 13 s
+learn vue-vitest run 1: exit 0, 7 s
+learn vue2-vitest run 1: exit 0, 7 s
+learn sqlalchemy-orm run 1: exit 0, 21 s
+learn sqlalchemy2-orm run 1: exit 0, 21 s
+learn sqlalchemy-sql run 1: exit 0, 7 s
+learn sqlalchemy-engine run 1: exit 0, 14 s
+learn caddy-ctr-build run 1: exit 0, 16 s
+learn fastapi-mypy run 1: exit 0, 3 s
+learn fastapi-ruff run 1: exit 0, 0 s
+learn vscode-typecheck run 2: exit 0, 9 s
+learn vscode2-typecheck run 2: exit 0, 8 s
+learn caddy-gotest run 2: exit 0, 37 s
+learn fastapi-tests run 2: exit 0, 13 s
+learn fastapi2-tests run 2: exit 0, 13 s
+learn vue-vitest run 2: exit 0, 7 s
+learn vue2-vitest run 2: exit 0, 8 s
+learn sqlalchemy-orm run 2: exit 0, 21 s
+learn sqlalchemy2-orm run 2: exit 0, 22 s
+learn sqlalchemy-sql run 2: exit 0, 8 s
+learn sqlalchemy-engine run 2: exit 0, 13 s
+learn caddy-ctr-build run 2: exit 0, 16 s
+learn fastapi-mypy run 2: exit 0, 4 s
+learn fastapi-ruff run 2: exit 0, 0 s
+learn vscode-typecheck run 3: exit 0, 9 s
+learn vscode2-typecheck run 3: exit 0, 8 s
+learn caddy-gotest run 3: exit 0, 37 s
+learn fastapi-tests run 3: exit 0, 13 s
+learn fastapi2-tests run 3: exit 0, 13 s
+learn vue-vitest run 3: exit 0, 8 s
+learn vue2-vitest run 3: exit 0, 8 s
+learn sqlalchemy-orm run 3: exit 0, 21 s
+learn sqlalchemy2-orm run 3: exit 0, 22 s
+learn sqlalchemy-sql run 3: exit 0, 8 s
+learn sqlalchemy-engine run 3: exit 0, 13 s
+learn caddy-ctr-build run 3: exit 0, 17 s
+learn fastapi-mypy run 3: exit 0, 3 s
+learn fastapi-ruff run 3: exit 0, 0 s
+[2026-12-14T06:09:27Z] pool jobs during the learn: 
+[2026-12-14T06:12:27Z] baseline load1 1.64 after 180 s idle
+[2026-12-14T06:12:27Z] part B: 10 pairs, K against F, 16 agents a set
+pair-1 F: failures 4 (any 4; CPU-timing asserts failed 9 in 2 agents; timeouts 0, killed 0, nonzero 4, guarded 0), makespan 563.69 s, mean 378.91 s, warn 525.7 s, critical 245.3 s, swap+ 4426 MiB, queue peak None, guard None, leftover 0, survivors 0
+pair-1 K: failures 0 (any 2; CPU-timing asserts failed 7 in 2 agents; timeouts 0, killed 0, nonzero 0, guarded 0), makespan 182.98 s, mean 83.26 s, warn 0 s, critical 0 s, swap+ 0 MiB, queue peak 11, guard None, leftover 0, survivors 0
+[2026-12-14T06:31:13Z] pair-1 exits 0 0
+pair-2 K: failures 0 (any 1; CPU-timing asserts failed 5 in 1 agents; timeouts 0, killed 0, nonzero 0, guarded 0), makespan 184.19 s, mean 99.15 s, warn 0 s, critical 0 s, swap+ 0 MiB, queue peak 12, guard None, leftover 0, survivors 0
+pair-2 F: failures 3 (any 3; CPU-timing asserts failed 5 in 1 agents; timeouts 0, killed 0, nonzero 3, guarded 0), makespan 501.51 s, mean 324.95 s, warn 461.4 s, critical 187.1 s, swap+ 3385 MiB, queue peak None, guard None, leftover 0, survivors 0
+[2026-12-14T06:50:24Z] pair-2 exits 0 0
+pair-3 F: failures 2 (any 3; CPU-timing asserts failed 10 in 2 agents; timeouts 0, killed 0, nonzero 2, guarded 0), makespan 438.73 s, mean 280.41 s, warn 403.3 s, critical 119.5 s, swap+ 4191 MiB, queue peak None, guard None, leftover 0, survivors 0
+pair-3 K: failures 0 (any 2; CPU-timing asserts failed 3 in 2 agents; timeouts 0, killed 0, nonzero 0, guarded 0), makespan 183.48 s, mean 82.48 s, warn 0 s, critical 0 s, swap+ 0 MiB, queue peak 9, guard None, leftover 0, survivors 0
+[2026-12-14T07:09:47Z] pair-3 exits 0 0
+pair-4 K: failures 0 (any 2; CPU-timing asserts failed 4 in 2 agents; timeouts 0, killed 0, nonzero 0, guarded 0), makespan 184.02 s, mean 78.33 s, warn 0 s, critical 0 s, swap+ 0 MiB, queue peak 7, guard None, leftover 0, survivors 0
+pair-4 F: failures 2 (any 4; CPU-timing asserts failed 9 in 2 agents; timeouts 0, killed 0, nonzero 2, guarded 0), makespan 417.64 s, mean 274.63 s, warn 375.6 s, critical 51.7 s, swap+ 3644 MiB, queue peak None, guard None, leftover 0, survivors 0
+[2026-12-14T07:27:29Z] pair-4 exits 0 0
+pair-5 F: failures 3 (any 4; CPU-timing asserts failed 10 in 2 agents; timeouts 0, killed 0, nonzero 3, guarded 0), makespan 385.91 s, mean 271.9 s, warn 332.6 s, critical 27.4 s, swap+ 4352 MiB, queue peak None, guard None, leftover 0, survivors 0
+pair-5 K: failures 0 (any 1; CPU-timing asserts failed 3 in 1 agents; timeouts 0, killed 0, nonzero 0, guarded 0), makespan 182.16 s, mean 92.19 s, warn 0 s, critical 0 s, swap+ 0 MiB, queue peak 11, guard None, leftover 0, survivors 0
+[2026-12-14T07:46:02Z] pair-5 exits 0 0
+pair-6 K: failures 0 (any 1; CPU-timing asserts failed 5 in 1 agents; timeouts 0, killed 0, nonzero 0, guarded 0), makespan 185.91 s, mean 99.03 s, warn 0 s, critical 0 s, swap+ 0 MiB, queue peak 7, guard None, leftover 0, survivors 0
+pair-6 F: failures 3 (any 4; CPU-timing asserts failed 10 in 2 agents; timeouts 0, killed 0, nonzero 3, guarded 0), makespan 346.91 s, mean 228.2 s, warn 271.5 s, critical 7.8 s, swap+ 3765 MiB, queue peak None, guard None, leftover 0, survivors 0
+[2026-12-14T08:02:09Z] pair-6 exits 0 0
+pair-7 F: failures 3 (any 3; CPU-timing asserts failed 5 in 1 agents; timeouts 0, killed 0, nonzero 3, guarded 0), makespan 398.22 s, mean 258.63 s, warn 331.6 s, critical 16.4 s, swap+ 3427 MiB, queue peak None, guard None, leftover 0, survivors 0
+pair-7 K: failures 0 (any 1; CPU-timing asserts failed 4 in 1 agents; timeouts 0, killed 0, nonzero 0, guarded 0), makespan 186.5 s, mean 89.75 s, warn 0 s, critical 0 s, swap+ 0 MiB, queue peak 10, guard None, leftover 0, survivors 0
+[2026-12-14T08:20:30Z] pair-7 exits 0 0
+pair-8 K: failures 0 (any 1; CPU-timing asserts failed 1 in 1 agents; timeouts 0, killed 0, nonzero 0, guarded 0), makespan 181.48 s, mean 93.13 s, warn 0 s, critical 0 s, swap+ 0 MiB, queue peak 12, guard None, leftover 0, survivors 0
+pair-8 F: failures 3 (any 4; CPU-timing asserts failed 6 in 2 agents; timeouts 0, killed 0, nonzero 3, guarded 0), makespan 347.0 s, mean 217.72 s, warn 256.4 s, critical 0 s, swap+ 2410 MiB, queue peak None, guard None, leftover 0, survivors 0
+[2026-12-14T08:37:18Z] pair-8 exits 0 0
+pair-9 F: failures 3 (any 4; CPU-timing asserts failed 10 in 2 agents; timeouts 0, killed 0, nonzero 3, guarded 0), makespan 480.74 s, mean 307.33 s, warn 432.0 s, critical 202.6 s, swap+ 4686 MiB, queue peak None, guard None, leftover 0, survivors 0
+pair-9 K: failures 0 (any 1; CPU-timing asserts failed 4 in 1 agents; timeouts 0, killed 0, nonzero 0, guarded 0), makespan 186.28 s, mean 81.06 s, warn 0 s, critical 0 s, swap+ 0 MiB, queue peak 5, guard None, leftover 0, survivors 0
+[2026-12-14T08:56:30Z] pair-9 exits 0 0
+pair-10 K: failures 0 (any 2; CPU-timing asserts failed 5 in 2 agents; timeouts 0, killed 0, nonzero 0, guarded 0), makespan 186.94 s, mean 94.55 s, warn 0 s, critical 0 s, swap+ 0 MiB, queue peak 11, guard None, leftover 0, survivors 0
+pair-10 F: failures 4 (any 4; CPU-timing asserts failed 11 in 2 agents; timeouts 0, killed 0, nonzero 4, guarded 0), makespan 368.94 s, mean 242.85 s, warn 294.8 s, critical 0 s, swap+ 2239 MiB, queue peak None, guard None, leftover 0, survivors 0
+[2026-12-14T09:13:05Z] pair-10 exits 0 0
+[2026-12-14T09:13:05Z] part B done
+[2026-12-14T09:13:05Z] criteria exit 0
+[2026-12-14T09:13:05Z] done
+[2026-12-14T09:13:05Z] cleanup done: probe containers left 0; Docker settings identical to the saved copy; swap total = 2048.00M  used = 996.56M  free = 1051.44M  (encrypted); disk free 28 GiB; driver exit 0

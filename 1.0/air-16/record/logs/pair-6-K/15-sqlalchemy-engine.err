@@ -1,0 +1,23 @@
+robosled: waiting for mem 732 MiB: position 7 (0s); needs 732 MiB, 2 MiB free; holders: check:fastapi2-tests pid 24204 mem 2.4 GiB (28s), check:sqlalchemy-sql pid 24241 mem 1.4 GiB (26s), check:sqlalchemy2-orm pid 24285 mem 2.1 GiB (24s), check:caddy-gotest pid 24331 mem 1.4 GiB (22s), check:vue-vitest pid 24534 mem 1.6 GiB (20s), check:caddy-ctr-build pid 24632 mem 14 MiB (18s), check:caddy-ctr-build pid 25365 mem 14 MiB (10s); if your tool has a time limit, run this in the background or raise the limit
+The garbage collector is trying to clean up non-checked-in connection <Mock id='4473988704'>, which will be terminated.  Please ensure that SQLAlchemy pooled connections are returned to the pool explicitly, either by calling ``close()`` or by using appropriate context managers to manage their lifecycle.
+<stand>/sqlalchemy-engine/.venv/lib/python3.13/site-packages/_pytest/unraisableexception.py:67: PytestUnraisableExceptionWarning: Exception ignored in: <finalize object at 0x10aa6c3e0; dead>
+
+Traceback (most recent call last):
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/weakref.py", line 590, in __call__
+    return info.func(*info.args, **(info.kwargs or {}))
+           ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<stand>/sqlalchemy-engine/lib/sqlalchemy/pool/base.py", line 1071, in _finalize_fairy
+    util.warn(message)
+    ~~~~~~~~~^^^^^^^^^
+  File "<stand>/sqlalchemy-engine/lib/sqlalchemy/util/langhelpers.py", line 2020, in warn
+    _warnings_warn(msg, exc.SAWarning)
+    ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^
+  File "<stand>/sqlalchemy-engine/lib/sqlalchemy/util/langhelpers.py", line 2099, in _warnings_warn
+    warnings.warn(message, category, stacklevel=stacklevel + 1)
+    ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+sqlalchemy.exc.SAWarning: The garbage collector is trying to clean up non-checked-in connection <Mock id='4473988704'>, which will be terminated.  Please ensure that SQLAlchemy pooled connections are returned to the pool explicitly, either by calling ``close()`` or by using appropriate context managers to manage their lifecycle.
+
+Enable tracemalloc to get traceback where the object was allocated.
+See https://docs.pytest.org/en/stable/how-to/capture-warnings.html#resource-warnings for more info.
+  warnings.warn(pytest.PytestUnraisableExceptionWarning(msg))
+robosled: check:sqlalchemy-engine peaked at 727 MiB; its next run reserves 732 MiB

@@ -1,0 +1,2 @@
+robosled: waiting for mem 14 MiB: position 3 (0s); needs 14 MiB, 0 MiB free; holders: check:vscode2-typecheck pid 64297 mem 8.6 GiB (7s), check:fastapi-tests pid 64306 mem 2.4 GiB (5s); if your tool has a time limit, run this in the background or raise the limit
+robosled: check:caddy-ctr-build peaked at 31 MiB; its next run reserves 14 MiB

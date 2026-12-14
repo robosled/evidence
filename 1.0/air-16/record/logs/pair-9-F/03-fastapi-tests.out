@@ -1,0 +1,315 @@
+bringing up nodes...
+bringing up nodes...
+
+........................................................................ [  1%]
+......................................................s..s..s........... [  3%]
+........................................................................ [  5%]
+........................................................................ [  6%]
+........................................s.ss...s........................ [  8%]
+........................................................................ [ 10%]
+........................................................................ [ 11%]
+........................................................................ [ 13%]
+........................................................................ [ 15%]
+........................................................................ [ 16%]
+........................................................................ [ 18%]
+........................................................................ [ 20%]
+........................................................................ [ 22%]
+........................................................................ [ 23%]
+........................................................................ [ 25%]
+........................................................................ [ 27%]
+........................................................................ [ 28%]
+........................................................................ [ 30%]
+..................sss................................................... [ 32%]
+........................................................................ [ 33%]
+........................................................................ [ 35%]
+........................................................................ [ 37%]
+........................................................................ [ 39%]
+........................................................................ [ 40%]
+........................................................................ [ 42%]
+........................................................................ [ 44%]
+........................................................................ [ 45%]
+........................................................................ [ 47%]
+........................................................................ [ 49%]
+........................................................................ [ 50%]
+........................................................................ [ 52%]
+........................................................................ [ 54%]
+........................................................................ [ 55%]
+........................................................................ [ 57%]
+........................................................................ [ 59%]
+........................................................................ [ 61%]
+.......s................................................................ [ 62%]
+........................................................................ [ 64%]
+...................................FFF.INTERNALERROR> def worker_internal_error(
+INTERNALERROR>         self, node: WorkerController, formatted_error: str
+INTERNALERROR>     ) -> None:
+INTERNALERROR>         """
+INTERNALERROR>         pytest_internalerror() was called on the worker.
+INTERNALERROR>     
+INTERNALERROR>         pytest_internalerror() arguments are an excinfo and an excrepr, which can't
+INTERNALERROR>         be serialized, so we go with a poor man's solution of raising an exception
+INTERNALERROR>         here ourselves using the formatted message.
+INTERNALERROR>         """
+INTERNALERROR>         self._active_nodes.remove(node)
+INTERNALERROR>         try:
+INTERNALERROR> >           assert False, formatted_error
+INTERNALERROR> E           AssertionError: Traceback (most recent call last):
+INTERNALERROR> E               File "<stand>/fastapi/.venv/lib/python3.13/site-packages/pluggy/_callers.py", line 43, in run_old_style_hookwrapper
+INTERNALERROR> E                 teardown.send(result)
+INTERNALERROR> E                 ~~~~~~~~~~~~~^^^^^^^^
+INTERNALERROR> E               File "<stand>/fastapi/.venv/lib/python3.13/site-packages/logfire/_internal/integrations/pytest.py", line 438, in pytest_runtest_makereport
+INTERNALERROR> E                 report: pytest.TestReport = outcome.get_result()
+INTERNALERROR> E                                             ~~~~~~~~~~~~~~~~~~^^
+INTERNALERROR> E               File "<stand>/fastapi/.venv/lib/python3.13/site-packages/pluggy/_result.py", line 103, in get_result
+INTERNALERROR> E                 raise exc.with_traceback(tb)
+INTERNALERROR> E               File "<stand>/fastapi/.venv/lib/python3.13/site-packages/pluggy/_callers.py", line 38, in run_old_style_hookwrapper
+INTERNALERROR> E                 res = yield
+INTERNALERROR> E                       ^^^^^
+INTERNALERROR> E               File "<stand>/fastapi/.venv/lib/python3.13/site-packages/pluggy/_callers.py", line 139, in _multicall
+INTERNALERROR> E                 teardown.throw(exception)
+INTERNALERROR> E                 ~~~~~~~~~~~~~~^^^^^^^^^^^
+INTERNALERROR> E               File "<stand>/fastapi/.venv/lib/python3.13/site-packages/_pytest/skipping.py", line 280, in pytest_runtest_makereport
+INTERNALERROR> E                 rep = yield
+INTERNALERROR> E                       ^^^^^
+INTERNALERROR> E               File "<stand>/fastapi/.venv/lib/python3.13/site-packages/pluggy/_callers.py", line 121, in _multicall
+INTERNALERROR> E                 res = hook_impl.function(*args)
+INTERNALERROR> E               File "<stand>/fastapi/.venv/lib/python3.13/site-packages/_pytest/runner.py", line 385, in pytest_runtest_makereport
+INTERNALERROR> E                 return TestReport.from_item_and_call(item, call)
+INTERNALERROR> E                        ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^
+INTERNALERROR> E               File "<stand>/fastapi/.venv/lib/python3.13/site-packages/_pytest/reports.py", line 438, in from_item_and_call
+INTERNALERROR> E                 longrepr = _format_failed_longrepr(item, call, excinfo)
+INTERNALERROR> E               File "<stand>/fastapi/.venv/lib/python3.13/site-packages/_pytest/reports.py", line 263, in _format_failed_longrepr
+INTERNALERROR> E                 longrepr = item.repr_failure(excinfo)
+INTERNALERROR> E               File "<stand>/fastapi/.venv/lib/python3.13/site-packages/_pytest/python.py", line 1749, in repr_failure
+INTERNALERROR> E                 return self._repr_failure_py(excinfo, style=style)
+INTERNALERROR> E                        ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^
+INTERNALERROR> E               File "<stand>/fastapi/.venv/lib/python3.13/site-packages/_pytest/nodes.py", line 448, in _repr_failure_py
+INTERNALERROR> E                 return excinfo.getrepr(
+INTERNALERROR> E                        ~~~~~~~~~~~~~~~^
+INTERNALERROR> E                     funcargs=True,
+INTERNALERROR> E                     ^^^^^^^^^^^^^^
+INTERNALERROR> E                 ...<5 lines>...
+INTERNALERROR> E                     truncate_args=truncate_args,
+INTERNALERROR> E                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+INTERNALERROR> E                 )
+INTERNALERROR> E                 ^
+INTERNALERROR> E               File "<stand>/fastapi/.venv/lib/python3.13/site-packages/_pytest/_code/code.py", line 774, in getrepr
+INTERNALERROR> E                 return fmt.repr_excinfo(self)
+INTERNALERROR> E                        ~~~~~~~~~~~~~~~~^^^^^^
+INTERNALERROR> E               File "<stand>/fastapi/.venv/lib/python3.13/site-packages/_pytest/_code/code.py", line 1224, in repr_excinfo
+INTERNALERROR> E                 reprtraceback = self.repr_traceback(excinfo_)
+INTERNALERROR> E               File "<stand>/fastapi/.venv/lib/python3.13/site-packages/_pytest/_code/code.py", line 1150, in repr_traceback
+INTERNALERROR> E                 self.repr_traceback_entry(entry, excinfo if last == entry else None)
+INTERNALERROR> E                 ~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+INTERNALERROR> E               File "<stand>/fastapi/.venv/lib/python3.13/site-packages/_pytest/_code/code.py", line 1080, in repr_traceback_entry
+INTERNALERROR> E                 source = self._getentrysource(entry)
+INTERNALERROR> E               File "<stand>/fastapi/.venv/lib/python3.13/site-packages/_pytest/_code/code.py", line 916, in _getentrysource
+INTERNALERROR> E                 source = entry.getsource(self.astcache)
+INTERNALERROR> E               File "<stand>/fastapi/.venv/lib/python3.13/site-packages/_pytest/_code/code.py", line 302, in getsource
+INTERNALERROR> E                 astnode, _, end = getstatementrange_ast(
+INTERNALERROR> E                                   ~~~~~~~~~~~~~~~~~~~~~^
+INTERNALERROR> E                     self.lineno, source, astnode=astnode
+INTERNALERROR> E                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+INTERNALERROR> E                 )
+INTERNALERROR> E                 ^
+INTERNALERROR> E               File "<stand>/fastapi/.venv/lib/python3.13/site-packages/_pytest/_code/source.py", line 195, in getstatementrange_ast
+INTERNALERROR> E                 start, end = get_statement_startend2(lineno, astnode)
+INTERNALERROR> E                              ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+INTERNALERROR> E               File "<stand>/fastapi/.venv/lib/python3.13/site-packages/_pytest/_code/source.py", line 157, in get_statement_startend2
+INTERNALERROR> E                 for x in ast.walk(node):
+INTERNALERROR> E                          ~~~~~~~~^^^^^^
+INTERNALERROR> E               File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/ast.py", line 400, in walk
+INTERNALERROR> E                 todo.extend(iter_child_nodes(node))
+INTERNALERROR> E                 ~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^
+INTERNALERROR> E               File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/ast.py", line 290, in iter_child_nodes
+INTERNALERROR> E                 def iter_child_nodes(node):
+INTERNALERROR> E                 
+INTERNALERROR> E               File "<stand>/fastapi/.venv/lib/python3.13/site-packages/pytest_timeout.py", line 317, in handler
+INTERNALERROR> E                 timeout_sigalrm(item, settings)
+INTERNALERROR> E                 ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^
+INTERNALERROR> E               File "<stand>/fastapi/.venv/lib/python3.13/site-packages/pytest_timeout.py", line 502, in timeout_sigalrm
+INTERNALERROR> E                 pytest.fail(PYTEST_FAILURE_MESSAGE % settings.timeout)
+INTERNALERROR> E                 ~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+INTERNALERROR> E               File "<stand>/fastapi/.venv/lib/python3.13/site-packages/_pytest/outcomes.py", line 162, in __call__
+INTERNALERROR> E                 raise Failed(msg=reason, pytrace=pytrace)
+INTERNALERROR> E             Failed: Timeout (>20.0s) from pytest-timeout.
+INTERNALERROR> E             
+INTERNALERROR> E             During handling of the above exception, another exception occurred:
+INTERNALERROR> E             
+INTERNALERROR> E             Traceback (most recent call last):
+INTERNALERROR> E               File "<stand>/fastapi/.venv/lib/python3.13/site-packages/_pytest/main.py", line 330, in wrap_session
+INTERNALERROR> E                 session.exitstatus = doit(config, session) or 0
+INTERNALERROR> E                                      ~~~~^^^^^^^^^^^^^^^^^
+INTERNALERROR> E               File "<stand>/fastapi/.venv/lib/python3.13/site-packages/_pytest/main.py", line 384, in _main
+INTERNALERROR> E                 config.hook.pytest_runtestloop(session=session)
+INTERNALERROR> E                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+INTERNALERROR> E               File "<stand>/fastapi/.venv/lib/python3.13/site-packages/pluggy/_hooks.py", line 512, in __call__
+INTERNALERROR> E                 return self._hookexec(self.name, self._hookimpls.copy(), kwargs, firstresult)
+INTERNALERROR> E                        ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+INTERNALERROR> E               File "<stand>/fastapi/.venv/lib/python3.13/site-packages/pluggy/_manager.py", line 120, in _hookexec
+INTERNALERROR> E                 return self._inner_hookexec(hook_name, methods, kwargs, firstresult)
+INTERNALERROR> E                        ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+INTERNALERROR> E               File "<stand>/fastapi/.venv/lib/python3.13/site-packages/pluggy/_callers.py", line 167, in _multicall
+INTERNALERROR> E                 raise exception
+INTERNALERROR> E               File "<stand>/fastapi/.venv/lib/python3.13/site-packages/pluggy/_callers.py", line 139, in _multicall
+INTERNALERROR> E                 teardown.throw(exception)
+INTERNALERROR> E                 ~~~~~~~~~~~~~~^^^^^^^^^^^
+INTERNALERROR> E               File "<stand>/fastapi/.venv/lib/python3.13/site-packages/_pytest/logging.py", line 816, in pytest_runtestloop
+INTERNALERROR> E                 return (yield)  # Run all the tests.
+INTERNALERROR> E                         ^^^^^
+INTERNALERROR> E               File "<stand>/fastapi/.venv/lib/python3.13/site-packages/pluggy/_callers.py", line 139, in _multicall
+INTERNALERROR> E                 teardown.throw(exception)
+INTERNALERROR> E                 ~~~~~~~~~~~~~~^^^^^^^^^^^
+INTERNALERROR> E               File "<stand>/fastapi/.venv/lib/python3.13/site-packages/_pytest/terminal.py", line 708, in pytest_runtestloop
+INTERNALERROR> E                 result = yield
+INTERNALERROR> E                          ^^^^^
+INTERNALERROR> E               File "<stand>/fastapi/.venv/lib/python3.13/site-packages/pluggy/_callers.py", line 121, in _multicall
+INTERNALERROR> E                 res = hook_impl.function(*args)
+INTERNALERROR> E               File "<stand>/fastapi/.venv/lib/python3.13/site-packages/xdist/remote.py", line 206, in pytest_runtestloop
+INTERNALERROR> E                 self.run_one_test()
+INTERNALERROR> E                 ~~~~~~~~~~~~~~~~~^^
+INTERNALERROR> E               File "<stand>/fastapi/.venv/lib/python3.13/site-packages/xdist/remote.py", line 227, in run_one_test
+INTERNALERROR> E                 self.config.hook.pytest_runtest_protocol(item=item, nextitem=nextitem)
+INTERNALERROR> E                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+INTERNALERROR> E               File "<stand>/fastapi/.venv/lib/python3.13/site-packages/pluggy/_hooks.py", line 512, in __call__
+INTERNALERROR> E                 return self._hookexec(self.name, self._hookimpls.copy(), kwargs, firstresult)
+INTERNALERROR> E                        ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+INTERNALERROR> E               File "<stand>/fastapi/.venv/lib/python3.13/site-packages/pluggy/_manager.py", line 120, in _hookexec
+INTERNALERROR> E                 return self._inner_hookexec(hook_name, methods, kwargs, firstresult)
+INTERNALERROR> E                        ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+INTERNALERROR> E               File "<stand>/fastapi/.venv/lib/python3.13/site-packages/pluggy/_callers.py", line 167, in _multicall
+INTERNALERROR> E                 raise exception
+INTERNALERROR> E               File "<stand>/fastapi/.venv/lib/python3.13/site-packages/pluggy/_callers.py", line 139, in _multicall
+INTERNALERROR> E                 teardown.throw(exception)
+INTERNALERROR> E                 ~~~~~~~~~~~~~~^^^^^^^^^^^
+INTERNALERROR> E               File "<stand>/fastapi/.venv/lib/python3.13/site-packages/_pytest/warnings.py", line 90, in pytest_runtest_protocol
+INTERNALERROR> E                 return (yield)
+INTERNALERROR> E                         ^^^^^
+INTERNALERROR> E               File "<stand>/fastapi/.venv/lib/python3.13/site-packages/pluggy/_callers.py", line 139, in _multicall
+INTERNALERROR> E                 teardown.throw(exception)
+INTERNALERROR> E                 ~~~~~~~~~~~~~~^^^^^^^^^^^
+INTERNALERROR> E               File "<stand>/fastapi/.venv/lib/python3.13/site-packages/_pytest/assertion/__init__.py", line 205, in pytest_runtest_protocol
+INTERNALERROR> E                 return (yield)
+INTERNALERROR> E                         ^^^^^
+INTERNALERROR> E               File "<stand>/fastapi/.venv/lib/python3.13/site-packages/pluggy/_callers.py", line 139, in _multicall
+INTERNALERROR> E                 teardown.throw(exception)
+INTERNALERROR> E                 ~~~~~~~~~~~~~~^^^^^^^^^^^
+INTERNALERROR> E               File "<stand>/fastapi/.venv/lib/python3.13/site-packages/pluggy/_callers.py", line 53, in run_old_style_hookwrapper
+INTERNALERROR> E                 return result.get_result()
+INTERNALERROR> E                        ~~~~~~~~~~~~~~~~~^^
+INTERNALERROR> E               File "<stand>/fastapi/.venv/lib/python3.13/site-packages/pluggy/_result.py", line 103, in get_result
+INTERNALERROR> E                 raise exc.with_traceback(tb)
+INTERNALERROR> E               File "<stand>/fastapi/.venv/lib/python3.13/site-packages/pluggy/_callers.py", line 38, in run_old_style_hookwrapper
+INTERNALERROR> E                 res = yield
+INTERNALERROR> E                       ^^^^^
+INTERNALERROR> E               File "<stand>/fastapi/.venv/lib/python3.13/site-packages/pluggy/_callers.py", line 139, in _multicall
+INTERNALERROR> E                 teardown.throw(exception)
+INTERNALERROR> E                 ~~~~~~~~~~~~~~^^^^^^^^^^^
+INTERNALERROR> E               File "<stand>/fastapi/.venv/lib/python3.13/site-packages/pluggy/_callers.py", line 53, in run_old_style_hookwrapper
+INTERNALERROR> E                 return result.get_result()
+INTERNALERROR> E                        ~~~~~~~~~~~~~~~~~^^
+INTERNALERROR> E               File "<stand>/fastapi/.venv/lib/python3.13/site-packages/pluggy/_result.py", line 103, in get_result
+INTERNALERROR> E                 raise exc.with_traceback(tb)
+INTERNALERROR> E               File "<stand>/fastapi/.venv/lib/python3.13/site-packages/pluggy/_callers.py", line 38, in run_old_style_hookwrapper
+INTERNALERROR> E                 res = yield
+INTERNALERROR> E                       ^^^^^
+INTERNALERROR> E               File "<stand>/fastapi/.venv/lib/python3.13/site-packages/pluggy/_callers.py", line 139, in _multicall
+INTERNALERROR> E                 teardown.throw(exception)
+INTERNALERROR> E                 ~~~~~~~~~~~~~~^^^^^^^^^^^
+INTERNALERROR> E               File "<stand>/fastapi/.venv/lib/python3.13/site-packages/_pytest/unittest.py", line 612, in pytest_runtest_protocol
+INTERNALERROR> E                 return (yield)
+INTERNALERROR> E                         ^^^^^
+INTERNALERROR> E               File "<stand>/fastapi/.venv/lib/python3.13/site-packages/pluggy/_callers.py", line 139, in _multicall
+INTERNALERROR> E                 teardown.throw(exception)
+INTERNALERROR> E                 ~~~~~~~~~~~~~~^^^^^^^^^^^
+INTERNALERROR> E               File "<stand>/fastapi/.venv/lib/python3.13/site-packages/_pytest/faulthandler.py", line 102, in pytest_runtest_protocol
+INTERNALERROR> E                 return (yield)
+INTERNALERROR> E                         ^^^^^
+INTERNALERROR> E               File "<stand>/fastapi/.venv/lib/python3.13/site-packages/pluggy/_callers.py", line 121, in _multicall
+INTERNALERROR> E                 res = hook_impl.function(*args)
+INTERNALERROR> E               File "<stand>/fastapi/.venv/lib/python3.13/site-packages/_pytest/runner.py", line 118, in pytest_runtest_protocol
+INTERNALERROR> E                 runtestprotocol(item, nextitem=nextitem)
+INTERNALERROR> E                 ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+INTERNALERROR> E               File "<stand>/fastapi/.venv/lib/python3.13/site-packages/_pytest/runner.py", line 139, in runtestprotocol
+INTERNALERROR> E                 reports.append(call_and_report(item, "call", log))
+INTERNALERROR> E                                ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^
+INTERNALERROR> E               File "<stand>/fastapi/.venv/lib/python3.13/site-packages/_pytest/runner.py", line 254, in call_and_report
+INTERNALERROR> E                 report: TestReport = ihook.pytest_runtest_makereport(item=item, call=call)
+INTERNALERROR> E                                      ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^
+INTERNALERROR> E               File "<stand>/fastapi/.venv/lib/python3.13/site-packages/pluggy/_hooks.py", line 512, in __call__
+INTERNALERROR> E                 return self._hookexec(self.name, self._hookimpls.copy(), kwargs, firstresult)
+INTERNALERROR> E                        ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+INTERNALERROR> E               File "<stand>/fastapi/.venv/lib/python3.13/site-packages/pluggy/_manager.py", line 120, in _hookexec
+INTERNALERROR> E                 return self._inner_hookexec(hook_name, methods, kwargs, firstresult)
+INTERNALERROR> E                        ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+INTERNALERROR> E               File "<stand>/fastapi/.venv/lib/python3.13/site-packages/pluggy/_callers.py", line 167, in _multicall
+INTERNALERROR> E                 raise exception
+INTERNALERROR> E               File "<stand>/fastapi/.venv/lib/python3.13/site-packages/pluggy/_callers.py", line 139, in _multicall
+INTERNALERROR> E                 teardown.throw(exception)
+INTERNALERROR> E                 ~~~~~~~~~~~~~~^^^^^^^^^^^
+INTERNALERROR> E               File "<stand>/fastapi/.venv/lib/python3.13/site-packages/_pytest/tmpdir.py", line 347, in pytest_runtest_makereport
+INTERNALERROR> E                 rep = yield
+INTERNALERROR> E                       ^^^^^
+INTERNALERROR> E               File "<stand>/fastapi/.venv/lib/python3.13/site-packages/pluggy/_callers.py", line 139, in _multicall
+INTERNALERROR> E                 teardown.throw(exception)
+INTERNALERROR> E                 ~~~~~~~~~~~~~~^^^^^^^^^^^
+INTERNALERROR> E               File "<stand>/fastapi/.venv/lib/python3.13/site-packages/pluggy/_callers.py", line 47, in run_old_style_hookwrapper
+INTERNALERROR> E                 _warn_teardown_exception(hook_name, hook_impl, e)
+INTERNALERROR> E                 ~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+INTERNALERROR> E               File "<stand>/fastapi/.venv/lib/python3.13/site-packages/pluggy/_callers.py", line 73, in _warn_teardown_exception
+INTERNALERROR> E                 warnings.warn(PluggyTeardownRaisedWarning(msg), stacklevel=6)
+INTERNALERROR> E                 ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+INTERNALERROR> E             pluggy.PluggyTeardownRaisedWarning: A plugin raised an exception during an old-style hookwrapper teardown.
+INTERNALERROR> E             Plugin: pytest_logfire, Hook: pytest_runtest_makereport
+INTERNALERROR> E             Failed: Timeout (>20.0s) from pytest-timeout.
+INTERNALERROR> E             For more information see https://pluggy.readthedocs.io/en/stable/api_reference.html#pluggy.PluggyTeardownRaisedWarning
+INTERNALERROR> E           assert False
+INTERNALERROR> 
+INTERNALERROR> .venv/lib/python3.13/site-packages/xdist/dsession.py:232: AssertionError
+INTERNALERROR> Traceback (most recent call last):
+INTERNALERROR>   File "<stand>/fastapi/.venv/lib/python3.13/site-packages/_pytest/main.py", line 330, in wrap_session
+INTERNALERROR>     session.exitstatus = doit(config, session) or 0
+INTERNALERROR>                          ~~~~^^^^^^^^^^^^^^^^^
+INTERNALERROR>   File "<stand>/fastapi/.venv/lib/python3.13/site-packages/_pytest/main.py", line 384, in _main
+INTERNALERROR>     config.hook.pytest_runtestloop(session=session)
+INTERNALERROR>     ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+INTERNALERROR>   File "<stand>/fastapi/.venv/lib/python3.13/site-packages/pluggy/_hooks.py", line 512, in __call__
+INTERNALERROR>     return self._hookexec(self.name, self._hookimpls.copy(), kwargs, firstresult)
+INTERNALERROR>            ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+INTERNALERROR>   File "<stand>/fastapi/.venv/lib/python3.13/site-packages/pluggy/_manager.py", line 120, in _hookexec
+INTERNALERROR>     return self._inner_hookexec(hook_name, methods, kwargs, firstresult)
+INTERNALERROR>            ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+INTERNALERROR>   File "<stand>/fastapi/.venv/lib/python3.13/site-packages/pluggy/_callers.py", line 167, in _multicall
+INTERNALERROR>     raise exception
+INTERNALERROR>   File "<stand>/fastapi/.venv/lib/python3.13/site-packages/pluggy/_callers.py", line 139, in _multicall
+INTERNALERROR>     teardown.throw(exception)
+INTERNALERROR>     ~~~~~~~~~~~~~~^^^^^^^^^^^
+INTERNALERROR>   File "<stand>/fastapi/.venv/lib/python3.13/site-packages/_pytest/logging.py", line 816, in pytest_runtestloop
+INTERNALERROR>     return (yield)  # Run all the tests.
+INTERNALERROR>             ^^^^^
+INTERNALERROR>   File "<stand>/fastapi/.venv/lib/python3.13/site-packages/pluggy/_callers.py", line 139, in _multicall
+INTERNALERROR>     teardown.throw(exception)
+INTERNALERROR>     ~~~~~~~~~~~~~~^^^^^^^^^^^
+INTERNALERROR>   File "<stand>/fastapi/.venv/lib/python3.13/site-packages/_pytest/terminal.py", line 708, in pytest_runtestloop
+INTERNALERROR>     result = yield
+INTERNALERROR>              ^^^^^
+INTERNALERROR>   File "<stand>/fastapi/.venv/lib/python3.13/site-packages/pluggy/_callers.py", line 121, in _multicall
+INTERNALERROR>     res = hook_impl.function(*args)
+INTERNALERROR>   File "<stand>/fastapi/.venv/lib/python3.13/site-packages/xdist/dsession.py", line 138, in pytest_runtestloop
+INTERNALERROR>     self.loop_once()
+INTERNALERROR>     ~~~~~~~~~~~~~~^^
+INTERNALERROR>   File "<stand>/fastapi/.venv/lib/python3.13/site-packages/xdist/dsession.py", line 163, in loop_once
+INTERNALERROR>     call(**kwargs)
+INTERNALERROR>     ~~~~^^^^^^^^^^
+INTERNALERROR>   File "<stand>/fastapi/.venv/lib/python3.13/site-packages/xdist/dsession.py", line 217, in worker_workerfinished
+INTERNALERROR>     assert not crashitem, (crashitem, node)
+INTERNALERROR> AssertionError: ('tests/test_telemetry/test_native_integrations.py::test_sentry_standard_log_processor[False]', <WorkerController gw6>)
+INTERNALERROR> assert not 'tests/test_telemetry/test_native_integrations.py::test_sentry_standard_log_processor[False]'
+
+
+═══════════════════════════════ inline-snapshot ════════════════════════════════
+INFO: inline-snapshot was disabled because you used xdist. This means that tests
+with snapshots will continue to run, but snapshot(x) will only return x and 
+inline-snapshot will not be able to fix snapshots or generate reports.
+
+
+3 failed, 2761 passed, 20 skipped in 57.05s

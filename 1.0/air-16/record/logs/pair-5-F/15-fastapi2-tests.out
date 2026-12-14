@@ -1,0 +1,950 @@
+bringing up nodes...
+bringing up nodes...
+
+........................................................................ [  1%]
+............................................s.s................s........ [  3%]
+........................................................................ [  5%]
+........................................................................ [  6%]
+......................................s...........s.s.....s............. [  8%]
+........................................................................ [ 10%]
+........................................................................ [ 11%]
+........................................................................ [ 13%]
+........................................................................ [ 15%]
+........................................................................ [ 16%]
+........................................................................ [ 18%]
+........................................................................ [ 20%]
+........................................................................ [ 22%]
+........................................................................ [ 23%]
+.......F................................................................ [ 25%]
+........................................................................ [ 27%]
+........................................................................ [ 28%]
+........................................................................ [ 30%]
+...................s.....s......s....................................... [ 32%]
+........................................................................ [ 33%]
+........................................................................ [ 35%]
+........................................................................ [ 37%]
+........................................................................ [ 39%]
+........................................................................ [ 40%]
+........................................................................ [ 42%]
+........................................................................ [ 44%]
+........................................................................ [ 45%]
+........................................................................ [ 47%]
+........................................................................ [ 49%]
+........................................................................ [ 50%]
+........................................................................ [ 52%]
+........................................................................ [ 54%]
+........................................................................ [ 55%]
+........................................................................ [ 57%]
+........................................................................ [ 59%]
+........................................................................ [ 61%]
+...............s........................................................ [ 62%]
+....................................................................FF.. [ 64%]
+F.FFFFF.................FFFF..F......................................... [ 66%]
+........................................................................ [ 67%]
+........................................................................ [ 69%]
+........................................................................ [ 71%]
+........................................................................ [ 72%]
+.........................................................F.............. [ 74%]
+........................................................................ [ 76%]
+................................x....................................... [ 78%]
+........................................................................ [ 79%]
+........................................................................ [ 81%]
+........................................................................ [ 83%]
+........................................................................ [ 84%]
+........................................................................ [ 86%]
+.....x........x......................................................... [ 88%]
+.....x...................x.............................................. [ 89%]
+........................................................................ [ 91%]
+........................................................................ [ 93%]
+........................................................................ [ 94%]
+........................................................................ [ 96%]
+........................................................................ [ 98%]
+......................................................................   [100%]
+
+═══════════════════════════════ inline-snapshot ════════════════════════════════
+INFO: inline-snapshot was disabled because you used xdist. This means that tests
+with snapshots will continue to run, but snapshot(x) will only return x and 
+inline-snapshot will not be able to fix snapshots or generate reports.
+
+
+=================================== FAILURES ===================================
+_______________________________ test_fastapi_cli _______________________________
+[gw7] darwin -- Python 3.13.0 <stand>/fastapi-2/.venv/bin/python
+
+    def test_fastapi_cli():
+>       result = subprocess.run(
+            [
+                sys.executable,
+                "-m",
+                "coverage",
+                "run",
+                "-m",
+                "fastapi",
+                "dev",
+                "non_existent_file.py",
+            ],
+            capture_output=True,
+            encoding="utf-8",
+            env={**os.environ, "PYTHONIOENCODING": "utf-8"},
+        )
+
+tests/test_fastapi_cli.py:11: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/subprocess.py:556: in run
+    stdout, stderr = process.communicate(input, timeout=timeout)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/subprocess.py:1219: in communicate
+    stdout, stderr = self._communicate(input, endtime, timeout)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/subprocess.py:2122: in _communicate
+    ready = selector.select(timeout)
+            ^^^^^^^^^^^^^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+self = <selectors.PollSelector object at 0x110c68980>, timeout = None
+
+    def select(self, timeout=None):
+        # This is shared between poll() and epoll().
+        # epoll() has a different signature and handling of timeout parameter.
+        if timeout is None:
+            timeout = None
+        elif timeout <= 0:
+            timeout = 0
+        else:
+            # poll() has a resolution of 1 millisecond, round away from
+            # zero to wait *at least* timeout seconds.
+            timeout = math.ceil(timeout * 1e3)
+        ready = []
+        try:
+>           fd_event_list = self._selector.poll(timeout)
+                            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E           Failed: Timeout (>20.0s) from pytest-timeout.
+
+/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/selectors.py:398: Failed
+----------------------------- Captured stdout call -----------------------------
+~~~~~~~~~~~~~~~~~~~~~~~ Stack of <unknown> (6117437440) ~~~~~~~~~~~~~~~~~~~~~~~~
+  File "<stand>/fastapi-2/.venv/lib/python3.13/site-packages/execnet/gateway_base.py", line 411, in _perform_spawn
+    reply.run()
+  File "<stand>/fastapi-2/.venv/lib/python3.13/site-packages/execnet/gateway_base.py", line 341, in run
+    self._result = func(*args, **kwargs)
+  File "<stand>/fastapi-2/.venv/lib/python3.13/site-packages/execnet/gateway_base.py", line 1160, in _thread_receiver
+    msg = Message.from_io(io)
+  File "<stand>/fastapi-2/.venv/lib/python3.13/site-packages/execnet/gateway_base.py", line 567, in from_io
+    header = io.read(9)  # type 1, channel 4, payload 4
+  File "<stand>/fastapi-2/.venv/lib/python3.13/site-packages/execnet/gateway_base.py", line 534, in read
+    data = self._read(numbytes - len(buf))
+______________ test_background_task_integrations[native_logfire] _______________
+[gw3] darwin -- Python 3.13.0 <stand>/fastapi-2/.venv/bin/python
+
+kwargs = {'integration': 'native_logfire'}
+
+    @wraps(function)
+    def wrapper(**kwargs):
+        env = {
+            name: value
+            for name, value in os.environ.items()
+            if not name.startswith(("FASTAPI_OTEL_", "OTEL_", "LOGFIRE_", "SENTRY_"))
+        }
+        env["PYDANTIC_DISABLE_PLUGINS"] = "__all__"
+>       result = subprocess.run(
+            [
+                sys.executable,
+                "-m",
+                "tests.test_telemetry._subprocess",
+                function.__module__,
+                function.__name__,
+                json.dumps(kwargs),
+            ],
+            env=env,
+            capture_output=True,
+            text=True,
+            timeout=15,
+        )
+
+tests/test_telemetry/_subprocess.py:21: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/subprocess.py:556: in run
+    stdout, stderr = process.communicate(input, timeout=timeout)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/subprocess.py:1219: in communicate
+    stdout, stderr = self._communicate(input, endtime, timeout)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/subprocess.py:2123: in _communicate
+    self._check_timeout(endtime, orig_timeout, stdout, stderr)
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+self = <Popen: returncode: -9 args: ['<stand>/fastapi-2/.venv/...>
+endtime = 262167.722776666, orig_timeout = 15, stdout_seq = [], stderr_seq = []
+skip_check_and_raise = False
+
+    def _check_timeout(self, endtime, orig_timeout, stdout_seq, stderr_seq,
+                       skip_check_and_raise=False):
+        """Convenience for checking if a timeout has expired."""
+        if endtime is None:
+            return
+        if skip_check_and_raise or _time() > endtime:
+>           raise TimeoutExpired(
+                    self.args, orig_timeout,
+                    output=b''.join(stdout_seq) if stdout_seq else None,
+                    stderr=b''.join(stderr_seq) if stderr_seq else None)
+E           subprocess.TimeoutExpired: Command '['<stand>/fastapi-2/.venv/bin/python', '-m', 'tests.test_telemetry._subprocess', 'tests.test_telemetry.test_background', 'test_background_task_integrations', '{"integration": "native_logfire"}']' timed out after 15 seconds
+
+/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/subprocess.py:1263: TimeoutExpired
+__________________ test_background_task_integrations[contrib] __________________
+[gw5] darwin -- Python 3.13.0 <stand>/fastapi-2/.venv/bin/python
+
+kwargs = {'integration': 'contrib'}
+
+    @wraps(function)
+    def wrapper(**kwargs):
+        env = {
+            name: value
+            for name, value in os.environ.items()
+            if not name.startswith(("FASTAPI_OTEL_", "OTEL_", "LOGFIRE_", "SENTRY_"))
+        }
+        env["PYDANTIC_DISABLE_PLUGINS"] = "__all__"
+>       result = subprocess.run(
+            [
+                sys.executable,
+                "-m",
+                "tests.test_telemetry._subprocess",
+                function.__module__,
+                function.__name__,
+                json.dumps(kwargs),
+            ],
+            env=env,
+            capture_output=True,
+            text=True,
+            timeout=15,
+        )
+
+tests/test_telemetry/_subprocess.py:21: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/subprocess.py:556: in run
+    stdout, stderr = process.communicate(input, timeout=timeout)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/subprocess.py:1219: in communicate
+    stdout, stderr = self._communicate(input, endtime, timeout)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/subprocess.py:2123: in _communicate
+    self._check_timeout(endtime, orig_timeout, stdout, stderr)
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+self = <Popen: returncode: -9 args: ['<stand>/fastapi-2/.venv/...>
+endtime = 262167.476926708, orig_timeout = 15, stdout_seq = [], stderr_seq = []
+skip_check_and_raise = False
+
+    def _check_timeout(self, endtime, orig_timeout, stdout_seq, stderr_seq,
+                       skip_check_and_raise=False):
+        """Convenience for checking if a timeout has expired."""
+        if endtime is None:
+            return
+        if skip_check_and_raise or _time() > endtime:
+>           raise TimeoutExpired(
+                    self.args, orig_timeout,
+                    output=b''.join(stdout_seq) if stdout_seq else None,
+                    stderr=b''.join(stderr_seq) if stderr_seq else None)
+E           subprocess.TimeoutExpired: Command '['<stand>/fastapi-2/.venv/bin/python', '-m', 'tests.test_telemetry._subprocess', 'tests.test_telemetry.test_background', 'test_background_task_integrations', '{"integration": "contrib"}']' timed out after 15 seconds
+
+/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/subprocess.py:1263: TimeoutExpired
+__________________ test_background_task_integrations[logfire] __________________
+[gw9] darwin -- Python 3.13.0 <stand>/fastapi-2/.venv/bin/python
+
+kwargs = {'integration': 'logfire'}
+
+    @wraps(function)
+    def wrapper(**kwargs):
+        env = {
+            name: value
+            for name, value in os.environ.items()
+            if not name.startswith(("FASTAPI_OTEL_", "OTEL_", "LOGFIRE_", "SENTRY_"))
+        }
+        env["PYDANTIC_DISABLE_PLUGINS"] = "__all__"
+>       result = subprocess.run(
+            [
+                sys.executable,
+                "-m",
+                "tests.test_telemetry._subprocess",
+                function.__module__,
+                function.__name__,
+                json.dumps(kwargs),
+            ],
+            env=env,
+            capture_output=True,
+            text=True,
+            timeout=15,
+        )
+
+tests/test_telemetry/_subprocess.py:21: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/subprocess.py:556: in run
+    stdout, stderr = process.communicate(input, timeout=timeout)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/subprocess.py:1219: in communicate
+    stdout, stderr = self._communicate(input, endtime, timeout)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/subprocess.py:2123: in _communicate
+    self._check_timeout(endtime, orig_timeout, stdout, stderr)
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+self = <Popen: returncode: -9 args: ['<stand>/fastapi-2/.venv/...>
+endtime = 262167.50488225, orig_timeout = 15, stdout_seq = [], stderr_seq = []
+skip_check_and_raise = False
+
+    def _check_timeout(self, endtime, orig_timeout, stdout_seq, stderr_seq,
+                       skip_check_and_raise=False):
+        """Convenience for checking if a timeout has expired."""
+        if endtime is None:
+            return
+        if skip_check_and_raise or _time() > endtime:
+>           raise TimeoutExpired(
+                    self.args, orig_timeout,
+                    output=b''.join(stdout_seq) if stdout_seq else None,
+                    stderr=b''.join(stderr_seq) if stderr_seq else None)
+E           subprocess.TimeoutExpired: Command '['<stand>/fastapi-2/.venv/bin/python', '-m', 'tests.test_telemetry._subprocess', 'tests.test_telemetry.test_background', 'test_background_task_integrations', '{"integration": "logfire"}']' timed out after 15 seconds
+
+/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/subprocess.py:1263: TimeoutExpired
+______ test_environment_export_with_existing_integrations[fastapi-first] _______
+[gw2] darwin -- Python 3.13.0 <stand>/fastapi-2/.venv/bin/python
+
+kwargs = {'mode': 'fastapi-first'}
+
+    @wraps(function)
+    def wrapper(**kwargs):
+        env = {
+            name: value
+            for name, value in os.environ.items()
+            if not name.startswith(("FASTAPI_OTEL_", "OTEL_", "LOGFIRE_", "SENTRY_"))
+        }
+        env["PYDANTIC_DISABLE_PLUGINS"] = "__all__"
+>       result = subprocess.run(
+            [
+                sys.executable,
+                "-m",
+                "tests.test_telemetry._subprocess",
+                function.__module__,
+                function.__name__,
+                json.dumps(kwargs),
+            ],
+            env=env,
+            capture_output=True,
+            text=True,
+            timeout=15,
+        )
+
+tests/test_telemetry/_subprocess.py:21: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/subprocess.py:556: in run
+    stdout, stderr = process.communicate(input, timeout=timeout)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/subprocess.py:1219: in communicate
+    stdout, stderr = self._communicate(input, endtime, timeout)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/subprocess.py:2123: in _communicate
+    self._check_timeout(endtime, orig_timeout, stdout, stderr)
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+self = <Popen: returncode: -9 args: ['<stand>/fastapi-2/.venv/...>
+endtime = 262170.606209125, orig_timeout = 15, stdout_seq = [], stderr_seq = []
+skip_check_and_raise = False
+
+    def _check_timeout(self, endtime, orig_timeout, stdout_seq, stderr_seq,
+                       skip_check_and_raise=False):
+        """Convenience for checking if a timeout has expired."""
+        if endtime is None:
+            return
+        if skip_check_and_raise or _time() > endtime:
+>           raise TimeoutExpired(
+                    self.args, orig_timeout,
+                    output=b''.join(stdout_seq) if stdout_seq else None,
+                    stderr=b''.join(stderr_seq) if stderr_seq else None)
+E           subprocess.TimeoutExpired: Command '['<stand>/fastapi-2/.venv/bin/python', '-m', 'tests.test_telemetry._subprocess', 'tests.test_telemetry.test_environment_integrations', 'test_environment_export_with_existing_integrations', '{"mode": "fastapi-first"}']' timed out after 15 seconds
+
+/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/subprocess.py:1263: TimeoutExpired
+__________ test_environment_export_with_existing_integrations[global] __________
+[gw0] darwin -- Python 3.13.0 <stand>/fastapi-2/.venv/bin/python
+
+kwargs = {'mode': 'global'}
+
+    @wraps(function)
+    def wrapper(**kwargs):
+        env = {
+            name: value
+            for name, value in os.environ.items()
+            if not name.startswith(("FASTAPI_OTEL_", "OTEL_", "LOGFIRE_", "SENTRY_"))
+        }
+        env["PYDANTIC_DISABLE_PLUGINS"] = "__all__"
+>       result = subprocess.run(
+            [
+                sys.executable,
+                "-m",
+                "tests.test_telemetry._subprocess",
+                function.__module__,
+                function.__name__,
+                json.dumps(kwargs),
+            ],
+            env=env,
+            capture_output=True,
+            text=True,
+            timeout=15,
+        )
+
+tests/test_telemetry/_subprocess.py:21: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/subprocess.py:556: in run
+    stdout, stderr = process.communicate(input, timeout=timeout)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/subprocess.py:1219: in communicate
+    stdout, stderr = self._communicate(input, endtime, timeout)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/subprocess.py:2123: in _communicate
+    self._check_timeout(endtime, orig_timeout, stdout, stderr)
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+self = <Popen: returncode: -9 args: ['<stand>/fastapi-2/.venv/...>
+endtime = 262169.835986916, orig_timeout = 15, stdout_seq = [], stderr_seq = []
+skip_check_and_raise = False
+
+    def _check_timeout(self, endtime, orig_timeout, stdout_seq, stderr_seq,
+                       skip_check_and_raise=False):
+        """Convenience for checking if a timeout has expired."""
+        if endtime is None:
+            return
+        if skip_check_and_raise or _time() > endtime:
+>           raise TimeoutExpired(
+                    self.args, orig_timeout,
+                    output=b''.join(stdout_seq) if stdout_seq else None,
+                    stderr=b''.join(stderr_seq) if stderr_seq else None)
+E           subprocess.TimeoutExpired: Command '['<stand>/fastapi-2/.venv/bin/python', '-m', 'tests.test_telemetry._subprocess', 'tests.test_telemetry.test_environment_integrations', 'test_environment_export_with_existing_integrations', '{"mode": "global"}']' timed out after 15 seconds
+
+/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/subprocess.py:1263: TimeoutExpired
+_________ test_environment_export_with_existing_integrations[explicit] _________
+[gw6] darwin -- Python 3.13.0 <stand>/fastapi-2/.venv/bin/python
+
+kwargs = {'mode': 'explicit'}
+
+    @wraps(function)
+    def wrapper(**kwargs):
+        env = {
+            name: value
+            for name, value in os.environ.items()
+            if not name.startswith(("FASTAPI_OTEL_", "OTEL_", "LOGFIRE_", "SENTRY_"))
+        }
+        env["PYDANTIC_DISABLE_PLUGINS"] = "__all__"
+>       result = subprocess.run(
+            [
+                sys.executable,
+                "-m",
+                "tests.test_telemetry._subprocess",
+                function.__module__,
+                function.__name__,
+                json.dumps(kwargs),
+            ],
+            env=env,
+            capture_output=True,
+            text=True,
+            timeout=15,
+        )
+
+tests/test_telemetry/_subprocess.py:21: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/subprocess.py:556: in run
+    stdout, stderr = process.communicate(input, timeout=timeout)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/subprocess.py:1219: in communicate
+    stdout, stderr = self._communicate(input, endtime, timeout)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/subprocess.py:2123: in _communicate
+    self._check_timeout(endtime, orig_timeout, stdout, stderr)
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+self = <Popen: returncode: -9 args: ['<stand>/fastapi-2/.venv/...>
+endtime = 262170.590438791, orig_timeout = 15, stdout_seq = [], stderr_seq = []
+skip_check_and_raise = False
+
+    def _check_timeout(self, endtime, orig_timeout, stdout_seq, stderr_seq,
+                       skip_check_and_raise=False):
+        """Convenience for checking if a timeout has expired."""
+        if endtime is None:
+            return
+        if skip_check_and_raise or _time() > endtime:
+>           raise TimeoutExpired(
+                    self.args, orig_timeout,
+                    output=b''.join(stdout_seq) if stdout_seq else None,
+                    stderr=b''.join(stderr_seq) if stderr_seq else None)
+E           subprocess.TimeoutExpired: Command '['<stand>/fastapi-2/.venv/bin/python', '-m', 'tests.test_telemetry._subprocess', 'tests.test_telemetry.test_environment_integrations', 'test_environment_export_with_existing_integrations', '{"mode": "explicit"}']' timed out after 15 seconds
+
+/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/subprocess.py:1263: TimeoutExpired
+______ test_environment_export_with_existing_integrations[sentry-classic] ______
+[gw7] darwin -- Python 3.13.0 <stand>/fastapi-2/.venv/bin/python
+
+kwargs = {'mode': 'sentry-classic'}
+
+    @wraps(function)
+    def wrapper(**kwargs):
+        env = {
+            name: value
+            for name, value in os.environ.items()
+            if not name.startswith(("FASTAPI_OTEL_", "OTEL_", "LOGFIRE_", "SENTRY_"))
+        }
+        env["PYDANTIC_DISABLE_PLUGINS"] = "__all__"
+>       result = subprocess.run(
+            [
+                sys.executable,
+                "-m",
+                "tests.test_telemetry._subprocess",
+                function.__module__,
+                function.__name__,
+                json.dumps(kwargs),
+            ],
+            env=env,
+            capture_output=True,
+            text=True,
+            timeout=15,
+        )
+
+tests/test_telemetry/_subprocess.py:21: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/subprocess.py:556: in run
+    stdout, stderr = process.communicate(input, timeout=timeout)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/subprocess.py:1219: in communicate
+    stdout, stderr = self._communicate(input, endtime, timeout)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/subprocess.py:2123: in _communicate
+    self._check_timeout(endtime, orig_timeout, stdout, stderr)
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+self = <Popen: returncode: -9 args: ['<stand>/fastapi-2/.venv/...>
+endtime = 262173.599776958, orig_timeout = 15, stdout_seq = [], stderr_seq = []
+skip_check_and_raise = False
+
+    def _check_timeout(self, endtime, orig_timeout, stdout_seq, stderr_seq,
+                       skip_check_and_raise=False):
+        """Convenience for checking if a timeout has expired."""
+        if endtime is None:
+            return
+        if skip_check_and_raise or _time() > endtime:
+>           raise TimeoutExpired(
+                    self.args, orig_timeout,
+                    output=b''.join(stdout_seq) if stdout_seq else None,
+                    stderr=b''.join(stderr_seq) if stderr_seq else None)
+E           subprocess.TimeoutExpired: Command '['<stand>/fastapi-2/.venv/bin/python', '-m', 'tests.test_telemetry._subprocess', 'tests.test_telemetry.test_environment_integrations', 'test_environment_export_with_existing_integrations', '{"mode": "sentry-classic"}']' timed out after 15 seconds
+
+/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/subprocess.py:1263: TimeoutExpired
+_________ test_environment_export_with_existing_integrations[logfire] __________
+[gw8] darwin -- Python 3.13.0 <stand>/fastapi-2/.venv/bin/python
+
+kwargs = {'mode': 'logfire'}
+
+    @wraps(function)
+    def wrapper(**kwargs):
+        env = {
+            name: value
+            for name, value in os.environ.items()
+            if not name.startswith(("FASTAPI_OTEL_", "OTEL_", "LOGFIRE_", "SENTRY_"))
+        }
+        env["PYDANTIC_DISABLE_PLUGINS"] = "__all__"
+>       result = subprocess.run(
+            [
+                sys.executable,
+                "-m",
+                "tests.test_telemetry._subprocess",
+                function.__module__,
+                function.__name__,
+                json.dumps(kwargs),
+            ],
+            env=env,
+            capture_output=True,
+            text=True,
+            timeout=15,
+        )
+
+tests/test_telemetry/_subprocess.py:21: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/subprocess.py:556: in run
+    stdout, stderr = process.communicate(input, timeout=timeout)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/subprocess.py:1219: in communicate
+    stdout, stderr = self._communicate(input, endtime, timeout)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/subprocess.py:2123: in _communicate
+    self._check_timeout(endtime, orig_timeout, stdout, stderr)
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+self = <Popen: returncode: -9 args: ['<stand>/fastapi-2/.venv/...>
+endtime = 262170.906205166, orig_timeout = 15, stdout_seq = [], stderr_seq = []
+skip_check_and_raise = False
+
+    def _check_timeout(self, endtime, orig_timeout, stdout_seq, stderr_seq,
+                       skip_check_and_raise=False):
+        """Convenience for checking if a timeout has expired."""
+        if endtime is None:
+            return
+        if skip_check_and_raise or _time() > endtime:
+>           raise TimeoutExpired(
+                    self.args, orig_timeout,
+                    output=b''.join(stdout_seq) if stdout_seq else None,
+                    stderr=b''.join(stderr_seq) if stderr_seq else None)
+E           subprocess.TimeoutExpired: Command '['<stand>/fastapi-2/.venv/bin/python', '-m', 'tests.test_telemetry._subprocess', 'tests.test_telemetry.test_environment_integrations', 'test_environment_export_with_existing_integrations', '{"mode": "logfire"}']' timed out after 15 seconds
+
+/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/subprocess.py:1263: TimeoutExpired
+_________________________ test_current_logfire[after] __________________________
+[gw9] darwin -- Python 3.13.0 <stand>/fastapi-2/.venv/bin/python
+
+kwargs = {'order': 'after'}
+
+    @wraps(function)
+    def wrapper(**kwargs):
+        env = {
+            name: value
+            for name, value in os.environ.items()
+            if not name.startswith(("FASTAPI_OTEL_", "OTEL_", "LOGFIRE_", "SENTRY_"))
+        }
+        env["PYDANTIC_DISABLE_PLUGINS"] = "__all__"
+>       result = subprocess.run(
+            [
+                sys.executable,
+                "-m",
+                "tests.test_telemetry._subprocess",
+                function.__module__,
+                function.__name__,
+                json.dumps(kwargs),
+            ],
+            env=env,
+            capture_output=True,
+            text=True,
+            timeout=15,
+        )
+
+tests/test_telemetry/_subprocess.py:21: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/subprocess.py:556: in run
+    stdout, stderr = process.communicate(input, timeout=timeout)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/subprocess.py:1219: in communicate
+    stdout, stderr = self._communicate(input, endtime, timeout)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/subprocess.py:2123: in _communicate
+    self._check_timeout(endtime, orig_timeout, stdout, stderr)
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+self = <Popen: returncode: -9 args: ['<stand>/fastapi-2/.venv/...>
+endtime = 262187.942771958, orig_timeout = 15, stdout_seq = [], stderr_seq = []
+skip_check_and_raise = False
+
+    def _check_timeout(self, endtime, orig_timeout, stdout_seq, stderr_seq,
+                       skip_check_and_raise=False):
+        """Convenience for checking if a timeout has expired."""
+        if endtime is None:
+            return
+        if skip_check_and_raise or _time() > endtime:
+>           raise TimeoutExpired(
+                    self.args, orig_timeout,
+                    output=b''.join(stdout_seq) if stdout_seq else None,
+                    stderr=b''.join(stderr_seq) if stderr_seq else None)
+E           subprocess.TimeoutExpired: Command '['<stand>/fastapi-2/.venv/bin/python', '-m', 'tests.test_telemetry._subprocess', 'tests.test_telemetry.test_integrations', 'test_current_logfire', '{"order": "after"}']' timed out after 15 seconds
+
+/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/subprocess.py:1263: TimeoutExpired
+_______ test_environment_export_with_existing_integrations[sentry-first] _______
+[gw0] darwin -- Python 3.13.0 <stand>/fastapi-2/.venv/bin/python
+
+kwargs = {'mode': 'sentry-first'}
+
+    @wraps(function)
+    def wrapper(**kwargs):
+        env = {
+            name: value
+            for name, value in os.environ.items()
+            if not name.startswith(("FASTAPI_OTEL_", "OTEL_", "LOGFIRE_", "SENTRY_"))
+        }
+        env["PYDANTIC_DISABLE_PLUGINS"] = "__all__"
+>       result = subprocess.run(
+            [
+                sys.executable,
+                "-m",
+                "tests.test_telemetry._subprocess",
+                function.__module__,
+                function.__name__,
+                json.dumps(kwargs),
+            ],
+            env=env,
+            capture_output=True,
+            text=True,
+            timeout=15,
+        )
+
+tests/test_telemetry/_subprocess.py:21: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/subprocess.py:556: in run
+    stdout, stderr = process.communicate(input, timeout=timeout)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/subprocess.py:1219: in communicate
+    stdout, stderr = self._communicate(input, endtime, timeout)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/subprocess.py:2123: in _communicate
+    self._check_timeout(endtime, orig_timeout, stdout, stderr)
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+self = <Popen: returncode: -9 args: ['<stand>/fastapi-2/.venv/...>
+endtime = 262190.098841083, orig_timeout = 15, stdout_seq = [], stderr_seq = []
+skip_check_and_raise = False
+
+    def _check_timeout(self, endtime, orig_timeout, stdout_seq, stderr_seq,
+                       skip_check_and_raise=False):
+        """Convenience for checking if a timeout has expired."""
+        if endtime is None:
+            return
+        if skip_check_and_raise or _time() > endtime:
+>           raise TimeoutExpired(
+                    self.args, orig_timeout,
+                    output=b''.join(stdout_seq) if stdout_seq else None,
+                    stderr=b''.join(stderr_seq) if stderr_seq else None)
+E           subprocess.TimeoutExpired: Command '['<stand>/fastapi-2/.venv/bin/python', '-m', 'tests.test_telemetry._subprocess', 'tests.test_telemetry.test_environment_integrations', 'test_environment_export_with_existing_integrations', '{"mode": "sentry-first"}']' timed out after 15 seconds
+
+/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/subprocess.py:1263: TimeoutExpired
+_____ test_environment_export_with_existing_integrations[logfire-opt-out] ______
+[gw6] darwin -- Python 3.13.0 <stand>/fastapi-2/.venv/bin/python
+
+kwargs = {'mode': 'logfire-opt-out'}
+
+    @wraps(function)
+    def wrapper(**kwargs):
+        env = {
+            name: value
+            for name, value in os.environ.items()
+            if not name.startswith(("FASTAPI_OTEL_", "OTEL_", "LOGFIRE_", "SENTRY_"))
+        }
+        env["PYDANTIC_DISABLE_PLUGINS"] = "__all__"
+>       result = subprocess.run(
+            [
+                sys.executable,
+                "-m",
+                "tests.test_telemetry._subprocess",
+                function.__module__,
+                function.__name__,
+                json.dumps(kwargs),
+            ],
+            env=env,
+            capture_output=True,
+            text=True,
+            timeout=15,
+        )
+
+tests/test_telemetry/_subprocess.py:21: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/subprocess.py:556: in run
+    stdout, stderr = process.communicate(input, timeout=timeout)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/subprocess.py:1219: in communicate
+    stdout, stderr = self._communicate(input, endtime, timeout)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/subprocess.py:2123: in _communicate
+    self._check_timeout(endtime, orig_timeout, stdout, stderr)
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+self = <Popen: returncode: -9 args: ['<stand>/fastapi-2/.venv/...>
+endtime = 262190.12567475, orig_timeout = 15, stdout_seq = [], stderr_seq = []
+skip_check_and_raise = False
+
+    def _check_timeout(self, endtime, orig_timeout, stdout_seq, stderr_seq,
+                       skip_check_and_raise=False):
+        """Convenience for checking if a timeout has expired."""
+        if endtime is None:
+            return
+        if skip_check_and_raise or _time() > endtime:
+>           raise TimeoutExpired(
+                    self.args, orig_timeout,
+                    output=b''.join(stdout_seq) if stdout_seq else None,
+                    stderr=b''.join(stderr_seq) if stderr_seq else None)
+E           subprocess.TimeoutExpired: Command '['<stand>/fastapi-2/.venv/bin/python', '-m', 'tests.test_telemetry._subprocess', 'tests.test_telemetry.test_environment_integrations', 'test_environment_export_with_existing_integrations', '{"mode": "logfire-opt-out"}']' timed out after 15 seconds
+
+/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/subprocess.py:1263: TimeoutExpired
+___________________________ test_current_sentry[1.0] ___________________________
+[gw2] darwin -- Python 3.13.0 <stand>/fastapi-2/.venv/bin/python
+
+kwargs = {'sampling': 1.0}
+
+    @wraps(function)
+    def wrapper(**kwargs):
+        env = {
+            name: value
+            for name, value in os.environ.items()
+            if not name.startswith(("FASTAPI_OTEL_", "OTEL_", "LOGFIRE_", "SENTRY_"))
+        }
+        env["PYDANTIC_DISABLE_PLUGINS"] = "__all__"
+>       result = subprocess.run(
+            [
+                sys.executable,
+                "-m",
+                "tests.test_telemetry._subprocess",
+                function.__module__,
+                function.__name__,
+                json.dumps(kwargs),
+            ],
+            env=env,
+            capture_output=True,
+            text=True,
+            timeout=15,
+        )
+
+tests/test_telemetry/_subprocess.py:21: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/subprocess.py:556: in run
+    stdout, stderr = process.communicate(input, timeout=timeout)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/subprocess.py:1219: in communicate
+    stdout, stderr = self._communicate(input, endtime, timeout)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/subprocess.py:2123: in _communicate
+    self._check_timeout(endtime, orig_timeout, stdout, stderr)
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+self = <Popen: returncode: -9 args: ['<stand>/fastapi-2/.venv/...>
+endtime = 262191.509573333, orig_timeout = 15, stdout_seq = [], stderr_seq = []
+skip_check_and_raise = False
+
+    def _check_timeout(self, endtime, orig_timeout, stdout_seq, stderr_seq,
+                       skip_check_and_raise=False):
+        """Convenience for checking if a timeout has expired."""
+        if endtime is None:
+            return
+        if skip_check_and_raise or _time() > endtime:
+>           raise TimeoutExpired(
+                    self.args, orig_timeout,
+                    output=b''.join(stdout_seq) if stdout_seq else None,
+                    stderr=b''.join(stderr_seq) if stderr_seq else None)
+E           subprocess.TimeoutExpired: Command '['<stand>/fastapi-2/.venv/bin/python', '-m', 'tests.test_telemetry._subprocess', 'tests.test_telemetry.test_integrations', 'test_current_sentry', '{"sampling": 1.0}']' timed out after 15 seconds
+
+/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/subprocess.py:1263: TimeoutExpired
+__________ test_logfire_global_provider_without_fastapi_instrumentor ___________
+[gw7] darwin -- Python 3.13.0 <stand>/fastapi-2/.venv/bin/python
+
+kwargs = {}
+
+    @wraps(function)
+    def wrapper(**kwargs):
+        env = {
+            name: value
+            for name, value in os.environ.items()
+            if not name.startswith(("FASTAPI_OTEL_", "OTEL_", "LOGFIRE_", "SENTRY_"))
+        }
+        env["PYDANTIC_DISABLE_PLUGINS"] = "__all__"
+>       result = subprocess.run(
+            [
+                sys.executable,
+                "-m",
+                "tests.test_telemetry._subprocess",
+                function.__module__,
+                function.__name__,
+                json.dumps(kwargs),
+            ],
+            env=env,
+            capture_output=True,
+            text=True,
+            timeout=15,
+        )
+
+tests/test_telemetry/_subprocess.py:21: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/subprocess.py:556: in run
+    stdout, stderr = process.communicate(input, timeout=timeout)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/subprocess.py:1219: in communicate
+    stdout, stderr = self._communicate(input, endtime, timeout)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/subprocess.py:2123: in _communicate
+    self._check_timeout(endtime, orig_timeout, stdout, stderr)
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+self = <Popen: returncode: -9 args: ['<stand>/fastapi-2/.venv/...>
+endtime = 262191.684343208, orig_timeout = 15, stdout_seq = [], stderr_seq = []
+skip_check_and_raise = False
+
+    def _check_timeout(self, endtime, orig_timeout, stdout_seq, stderr_seq,
+                       skip_check_and_raise=False):
+        """Convenience for checking if a timeout has expired."""
+        if endtime is None:
+            return
+        if skip_check_and_raise or _time() > endtime:
+>           raise TimeoutExpired(
+                    self.args, orig_timeout,
+                    output=b''.join(stdout_seq) if stdout_seq else None,
+                    stderr=b''.join(stderr_seq) if stderr_seq else None)
+E           subprocess.TimeoutExpired: Command '['<stand>/fastapi-2/.venv/bin/python', '-m', 'tests.test_telemetry._subprocess', 'tests.test_telemetry.test_integrations', 'test_logfire_global_provider_without_fastapi_instrumentor', '{}']' timed out after 15 seconds
+
+/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/subprocess.py:1263: TimeoutExpired
+___________________ test_sentry_standard_log_processor[True] ___________________
+[gw2] darwin -- Python 3.13.0 <stand>/fastapi-2/.venv/bin/python
+
+kwargs = {'sampled': True}
+
+    @wraps(function)
+    def wrapper(**kwargs):
+        env = {
+            name: value
+            for name, value in os.environ.items()
+            if not name.startswith(("FASTAPI_OTEL_", "OTEL_", "LOGFIRE_", "SENTRY_"))
+        }
+        env["PYDANTIC_DISABLE_PLUGINS"] = "__all__"
+>       result = subprocess.run(
+            [
+                sys.executable,
+                "-m",
+                "tests.test_telemetry._subprocess",
+                function.__module__,
+                function.__name__,
+                json.dumps(kwargs),
+            ],
+            env=env,
+            capture_output=True,
+            text=True,
+            timeout=15,
+        )
+
+tests/test_telemetry/_subprocess.py:21: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/subprocess.py:556: in run
+    stdout, stderr = process.communicate(input, timeout=timeout)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/subprocess.py:1219: in communicate
+    stdout, stderr = self._communicate(input, endtime, timeout)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/subprocess.py:2123: in _communicate
+    self._check_timeout(endtime, orig_timeout, stdout, stderr)
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+self = <Popen: returncode: -9 args: ['<stand>/fastapi-2/.venv/...>
+endtime = 262221.636212708, orig_timeout = 15, stdout_seq = [], stderr_seq = []
+skip_check_and_raise = False
+
+    def _check_timeout(self, endtime, orig_timeout, stdout_seq, stderr_seq,
+                       skip_check_and_raise=False):
+        """Convenience for checking if a timeout has expired."""
+        if endtime is None:
+            return
+        if skip_check_and_raise or _time() > endtime:
+>           raise TimeoutExpired(
+                    self.args, orig_timeout,
+                    output=b''.join(stdout_seq) if stdout_seq else None,
+                    stderr=b''.join(stderr_seq) if stderr_seq else None)
+E           subprocess.TimeoutExpired: Command '['<stand>/fastapi-2/.venv/bin/python', '-m', 'tests.test_telemetry._subprocess', 'tests.test_telemetry.test_native_integrations', 'test_sentry_standard_log_processor', '{"sampled": true}']' timed out after 15 seconds
+
+/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/subprocess.py:1263: TimeoutExpired
+=========================== short test summary info ============================
+FAILED tests/test_fastapi_cli.py::test_fastapi_cli - Failed: Timeout (>20.0s)...
+FAILED tests/test_telemetry/test_background.py::test_background_task_integrations[native_logfire]
+FAILED tests/test_telemetry/test_background.py::test_background_task_integrations[contrib]
+FAILED tests/test_telemetry/test_background.py::test_background_task_integrations[logfire]
+FAILED tests/test_telemetry/test_environment_integrations.py::test_environment_export_with_existing_integrations[fastapi-first]
+FAILED tests/test_telemetry/test_environment_integrations.py::test_environment_export_with_existing_integrations[global]
+FAILED tests/test_telemetry/test_environment_integrations.py::test_environment_export_with_existing_integrations[explicit]
+FAILED tests/test_telemetry/test_environment_integrations.py::test_environment_export_with_existing_integrations[sentry-classic]
+FAILED tests/test_telemetry/test_environment_integrations.py::test_environment_export_with_existing_integrations[logfire]
+FAILED tests/test_telemetry/test_integrations.py::test_current_logfire[after]
+FAILED tests/test_telemetry/test_environment_integrations.py::test_environment_export_with_existing_integrations[sentry-first]
+FAILED tests/test_telemetry/test_environment_integrations.py::test_environment_export_with_existing_integrations[logfire-opt-out]
+FAILED tests/test_telemetry/test_integrations.py::test_current_sentry[1.0] - ...
+FAILED tests/test_telemetry/test_integrations.py::test_logfire_global_provider_without_fastapi_instrumentor
+FAILED tests/test_telemetry/test_native_integrations.py::test_sentry_standard_log_processor[True]
+15 failed, 4215 passed, 20 skipped, 5 xfailed in 298.01s (0:04:58)

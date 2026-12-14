@@ -1,0 +1,2 @@
+robosled: waiting for mem 2 GiB: position 3 (0s); holders: check:fastapi-tests pid 64306 mem 2.4 GiB (11s), check:fastapi-mypy pid 64348 mem 354 MiB (1s), check:fastapi2-tests pid 64363 mem 2.4 GiB (1s), check:caddy-ctr-build pid 64383 mem 14 MiB (0s); if your tool has a time limit, run this in the background or raise the limit
+robosled: check:sqlalchemy-orm peaked at 2.1 GiB; its next run reserves 2 GiB
