@@ -29,6 +29,12 @@ rule follows this one.
     demo 1 (`record/d1/demo/demo.json`, `taught`).
   - Then three hogs start 1 s apart, each `robosled run --restart=yes --label demo-hog`. Each grows to 6 GiB and
     holds it for 90 s.
+- **Robosled's settings.** The harness writes each demo's `config.toml` (`run.py`'s `make_state`) with two keys:
+  - `[telemetry] enabled = true`, which has Robosled record each run's wait and a sample of the machine;
+  - `[watch] sample_log = true`, a key of an earlier release that 1.0 ignores.
+
+  Nothing else is configured: the watchdog's mode and every other setting are 1.0's defaults. The files are in
+  `record/d*/demo/state/` and `record/d*/state/`.
 - **Docker Desktop stays up.** The harness stops Docker Desktop before a demo. `demo.py` replaces that one function
   with a check that the VM is up, so the demo runs on the same machine state as the 16-agent run.
 - **The rename.** The harness predates Robosled's name, so `demo.py` also swaps three strings for Robosled's: its

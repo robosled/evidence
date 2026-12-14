@@ -55,6 +55,9 @@ boot and then with the kit's swapfile.
     - `verdict.py`'s amendment note named the rule differently. The records carry the reworded note too (see
       Records).
 
+**Settings.** Every client state the kit creates holds a `config.toml` with `[telemetry] enabled = true` and
+nothing else (`kit/burnin.sh:86` and `:176`). Every other setting is 1.0's default.
+
 **The preflight.** Before any step the kit runs `robosled run --mem 64M -- true` and refuses to go on if the client
 reports that it cannot budget. The call passes no `--restart`, which robosled 1.0.0 requires unless stdin is a
 terminal. On the EC2 hosts the kit ran in a terminal, under ssh, and the preflight ran (`state/log/runs.jsonl`'s
