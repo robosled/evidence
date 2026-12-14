@@ -37,15 +37,17 @@ exact commands are in `harness/checks.sh`.
 |---|---|
 | `tsc-vscode` × 7 | TypeScript type check of microsoft/vscode's sources less its tests, heap up to 16 GiB |
 | `lint-vscode` × 3 | vscode's oxlint run |
-| `vitest-vue` × 3 | vuejs/core's vitest unit project, with a 60 s per-test timeout and without its wall-clock tests |
+| `vitest-vue` × 3 | vuejs/core's vitest unit project, with a 60 s per-test timeout and 137 of its 3783 tests left out by name |
 | `go-prom` × 2 | `go test -count=1 -p 4 ./tsdb/...` of prometheus |
-| `pytest-sa` | sqlalchemy's `test/sql`, `test/base` and `test/engine` with xdist `-n 4` |
-| `pytest-fa` | fastapi's tests, with fastapi's own 20 s per-test timeout |
+| `pytest-sa` | sqlalchemy's `test/sql`, `test/base` and `test/engine` with xdist `-n 4`, without `test/orm` |
+| `pytest-fa` | fastapi's tests less `tests/test_fastapi_cli.py`, with fastapi's own 20 s per-test timeout |
 | `mypy-fa` | mypy over fastapi, no cache |
 | `cargo-rg` | `cargo test --release -j 4` of ripgrep in a fresh target directory |
 
 The repositories are at the commits in `record/run.log`. The checks' alone peaks sum to about 76 GiB (78,023 MiB), and
-the seven type checks alone to about 49 GiB (50,204 MiB), as the calibration runs measured them. No check reads a cache that an earlier run wrote, except Go's build cache,
+the seven type checks alone to about 49 GiB (50,204 MiB), as the pre-registered calibration table gives them
+(`record/setup/calibration.md`). This run's own learn measured the same mix at about 74.5 GiB (76,257 MiB, the
+`mem` values in `record/learn-stats.txt` times each check's count), still more than RAM plus swap. No check reads a cache that an earlier run wrote, except Go's build cache,
 which is warm and shared by both arms.
 
 **The procedure.** `harness/run.sh`, with `set.py` running each set and `sampler.py` reading the machine once a
@@ -92,19 +94,20 @@ From `record/criteria.txt`:
 
 | Pair | First | Failed F / K | OOM kills F / K | Guard | Makespan F / K (s) | K/F | Mean time to verdict F / K (s) | Swap growth F / K (MiB) | PSI `some` F / K (s) | K queue peak |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 1 | F | 6 / 2 | 2 / 0 | | 516.1 / 507.3 | 0.9827 | 264.3 / 229.9 | 8097 / 0 | 32.0 / 0.1 | 9 |
-| 2 | K | 4 / 0 | 2 / 0 | | 607.0 / 497.5 | 0.8196 | 287.6 / 234.0 | 8088 / 0 | 129.3 / 0.1 | 9 |
-| 3 | F | 10 / 0 | 1 / 0 | | 643.1 / 495.3 | 0.7701 | 308.6 / 222.4 | 8107 / 0 | 195.0 / 0.1 | 10 |
-| 4 | K | 8 / 0 | 0 / 0 | F | 517.1 / 477.6 | 0.9235 | 276.8 / 223.5 | 8111 / 0 | 173.1 / 0.0 | 11 |
-| 5 | F | 3 / 0 | 2 / 0 | | 517.0 / 502.0 | 0.9709 | 259.2 / 214.7 | 8112 / 0 | 41.4 / 0.1 | 8 |
-| 6 | K | 3 / 0 | 2 / 0 | | 531.0 / 502.9 | 0.9470 | 263.6 / 222.4 | 8104 / 0 | 52.1 / 0.1 | 8 |
-| 7 | F | 5 / 0 | 2 / 0 | | 609.8 / 500.6 | 0.8208 | 308.6 / 236.2 | 8103 / 0 | 125.0 / 0.2 | 11 |
-| 8 | K | 3 / 0 | 2 / 0 | | 544.2 / 509.0 | 0.9351 | 268.7 / 223.1 | 8110 / 0 | 69.2 / 0.1 | 9 |
-| 9 | F | 4 / 0 | 2 / 0 | | 571.5 / 489.5 | 0.8565 | 279.8 / 205.6 | 8105 / 0 | 91.8 / 0.1 | 9 |
-| 10 | K | 9 / 0 | 0 / 0 | F | 524.1 / 496.5 | 0.9473 | 279.6 / 214.0 | 8109 / 0 | 179.5 / 0.1 | 11 |
+| 1 | F | 6 / 2 | 2 / 0 | | 516.1 / 507.3 | 0.9827 | 264.3 / 229.9 | 8097 / 0 | 32.0 / 0.014 | 9 |
+| 2 | K | 4 / 0 | 2 / 0 | | 607.0 / 497.5 | 0.8196 | 287.6 / 234.0 | 8088 / 0 | 129.3 / 0.029 | 9 |
+| 3 | F | 10 / 0 | 1 / 0 | | 643.1 / 495.3 | 0.7701 | 308.6 / 222.4 | 8107 / 0 | 195.0 / 0.005 | 10 |
+| 4 | K | 8 / 0 | 0 / 0 | F | 517.1 / 477.6 | 0.9235 | 276.8 / 223.5 | 8111 / 0 | 173.1 / 0.000 | 11 |
+| 5 | F | 3 / 0 | 2 / 0 | | 517.0 / 502.0 | 0.9709 | 259.2 / 214.7 | 8112 / 0 | 41.4 / 0.003 | 8 |
+| 6 | K | 3 / 0 | 2 / 0 | | 531.0 / 502.9 | 0.9470 | 263.6 / 222.4 | 8104 / 0 | 52.1 / 0.001 | 8 |
+| 7 | F | 5 / 0 | 2 / 0 | | 609.8 / 500.6 | 0.8208 | 308.6 / 236.2 | 8103 / 0 | 125.0 / 0.106 | 11 |
+| 8 | K | 3 / 0 | 2 / 0 | | 544.2 / 509.0 | 0.9351 | 268.7 / 223.1 | 8110 / 0 | 69.2 / 0.001 | 9 |
+| 9 | F | 4 / 0 | 2 / 0 | | 571.5 / 489.5 | 0.8565 | 279.8 / 205.6 | 8105 / 0 | 91.8 / 0.004 | 9 |
+| 10 | K | 9 / 0 | 0 / 0 | F | 524.1 / 496.5 | 0.9473 | 279.6 / 214.0 | 8109 / 0 | 179.5 / 0.001 | 11 |
 
-- **Rounding.** Times, ratios and PSI seconds are rounded against Robosled: K's up, F's down, K/F up. They are
-  computed with `criteria.py`'s own `figures()`. `criteria.txt` prints the times to the nearest second.
+- **Rounding.** Times, ratios and PSI seconds are computed with `criteria.py`'s own `figures()` and rounded against
+  Robosled: K's up, F's down, K/F up. K's PSI `some` is given to the millisecond; its largest is 0.1055 s, in pair
+  7. `criteria.txt` prints the times to the nearest second.
 - **K/F makespan:** median 0.9293, range 0.7701 to 0.9827. **Medians:** makespan F 537.6 s, K 499.1 s; mean time
   to verdict F 278.2 s, K 222.8 s.
 - **K** had no memory stop and no out-of-memory kill, and its swap did not grow in any set.
@@ -112,15 +115,17 @@ From `record/criteria.txt`:
 **Failures by cause:**
 - **K, 2, both in pair 1, neither a memory event:**
   - `pytest-sa` exited 1 on sqlalchemy's
-    `test_concurrency.py::GreenletImportTests::test_concurrency_fn`. The same test also failed in F's sets of pairs
-    1, 3, 9 and 10.
+    `test_concurrency.py::GreenletImportTests::test_concurrency_fn[greenlet_setup_in_ext-_exclusions_01]`. The same
+    case also failed in F's sets of pairs 1 and 10; F's sets of pairs 3 and 9 failed another case of that test,
+    `[greenlet_setup_on_call-_exclusions_02]`.
   - `vitest-vue` exited 1 on `apiAsyncComponent.spec.ts`, "timeout with error + loading components", a timing
     assertion. vitest also failed in F's sets of pairs 1 and 3.
 - **F, 55:**
   - 31 killed, exit 137: 15 by the kernel's out-of-memory killer, all `tsc-vscode`, and 16 by the emergency guard,
     8 in each of pairs 4 and 10 (see below);
   - 9 timeouts at the 600 s limit, all `tsc-vscode`;
-  - 15 non-zero exits, all test failures: `pytest-fa` 8, `pytest-sa` 4, `vitest-vue` 3.
+  - 15 non-zero exits: `pytest-fa` 8, `pytest-sa` 4, `vitest-vue` 3. All exited 1 but one: in pair 2,
+    `pytest-fa` exited 3 with a pytest INTERNALERROR, raised by fastapi's 20 s per-test timeout.
 
 ## Events during the run
 
@@ -129,9 +134,11 @@ From `record/criteria.txt`:
   ended those sets, and their 8 unfinished checks each count as failed in F, as the claims say. It never fired in a
   K set. It does not stop the run, and it did not.
 - **ssh did not answer for a few minutes around 08:40 UTC**, during pair 4's F set (08:34:09 to 08:42:46). The
-  sampler's `load1` reached 72 in that set. The run does not protect sshd here. The record has no gap: the sampler
-  wrote every second through it, and the run went on to the end. The outage itself was seen from the operator's
-  ssh session; the record does not show it.
+  run does not protect sshd here. The outage was seen from the operator's ssh session; the record does not show it.
+  It shows the sampler slowing in the same minutes: the set has 411 readings over its 517 s, and 35 intervals
+  between readings were longer than 1.5 s, the longest 5.9 s, all from 08:39:45 to 08:42:43. The sampler's `load1`
+  peaked at 68.42 in that set, at 08:36:27; the F sets of pairs 1, 5, 7 and 9 went higher, to between 72.08 and
+  77.15. The run went on to the end.
 - **A rehearsal** on an earlier release ran before this run, with throwaway copies of the scripts. It is not
   published here and none of its records are in this one.
 
@@ -141,13 +148,26 @@ From `record/criteria.txt`:
   early and an agent would have to run them again, which F's times do not count. P3 asks only that K costs at most
   a quarter more time than F.
 - **Memory and CPU are not separated.** K runs fewer checks at a time, which also lowers CPU contention. The run has
-  no arm that only caps the number of concurrent jobs. F's test failures, and K's two, are timing failures under
-  load: fastapi's per-test timeout and vue's timer tests.
-- **The design followed earlier data.** After smoke runs on this machine the type check was narrowed, vitest's
-  per-test timeout was raised and its wall-clock tests left out, and the mix was raised until F lost checks to the
-  out-of-memory killer. The claims and thresholds were set before the last smoke's numbers.
+  no arm that only caps the number of concurrent jobs. F's test failures, and K's two, are failures that load
+  can cause: fastapi's per-test timeout, vue's timer tests, and sqlalchemy's `test_concurrency_fn`, which found the
+  child process it had started not yet exited (`None != 0`).
+- **The design followed earlier data,** from calibration and smoke runs on this machine:
+  - Before any smoke, so that each check passes alone at its pinned commit: sqlalchemy's `test/orm` crashed xdist
+    workers, so `pytest-sa` runs `test/sql`, `test/base` and `test/engine`; sqlalchemy's mypy failed on greenlet's
+    types, so the mypy check runs over fastapi, as fastapi's CI does; fastapi's `tests/test_fastapi_cli.py` starts
+    the CLI and never returned, which hung a calibration run for two hours, so `pytest-fa` leaves it out.
+  - The vscode type check was narrowed after the first smoke, where K's last type check finished 28 s short of the
+    limit. It now leaves out every `vs/**/test/**` file, which took its alone run to 101 s and 7.2 GiB, so that
+    more type checks fit the mix and the limit.
+  - After the second and third smokes, where vitest failed in both arms under CPU load, its per-test timeout went
+    from 5 s to 60 s, and a name filter leaves out 137 of its 3783 tests: the whole `Suspense` suite and a computed
+    perf test. Only that perf test and two `Suspense` cases had ever failed; the filter is broader than them.
+  - The mix was raised until F lost checks to the out-of-memory killer. The claims and thresholds were set before the last smoke's numbers.
 - **The sampler pages too.** In F's sets it can stall, so F's lowest `MemAvailable` and K's peak queue may miss a
-  moment. Swap, PSI and out-of-memory figures are counter differences and are unaffected.
+  moment, and so may swap growth: it is the peak of the swap-used reading, sampled once a second, over the set.
+  PSI and out-of-memory figures are counter differences and are unaffected. Swap in use did not grow in any K set; the
+  kernel's `pswpout` counter shows 2 pages swapped out during pair 2's K set, 7 during pair 3's, and none in the
+  other eight.
 - **P3 is capped by the limit.** K's makespan cannot exceed about 657 s, so P3 can fail only where F's makespan is
   under about 526 s. That was the case in pairs 1, 4, 5 and 10.
 - **One host, a VM on a person's PC.** The Linux runs on other machines are in [`../burnin/`](../burnin/).
@@ -171,8 +191,8 @@ From `record/criteria.txt`:
   - `attempts.jsonl`, `rests.jsonl`: attempts and rests.
   - `samples.jsonl`: the sampler's readings.
   - `state/`: K's state at the end; `end-stats.txt` and `learn-stats.txt`: `robosled stats`.
-  - `setup/`: `env.sh`, the vscode tsconfig, and `cal-*.out`, the alone runs of 2026-12-03 that chose the checks,
-    two of them for checks later dropped.
+  - `setup/`: `env.sh`, the vscode tsconfig, `calibration.md`, the pre-registered table of each check alone, and
+    `cal-*.out`, the alone runs of 2026-12-03 that chose the checks, two of them for checks later dropped.
   - `run.log` and `count.log`: the driver's log and the operator's.
   - `criteria.txt`: the verdicts.
 
