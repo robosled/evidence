@@ -60,14 +60,21 @@ to run again.
   harness checkout's path, which named a private directory, is now `$HOME/Dev/robosled`. `run.sh` reads K's sha256
   from a candidate record, a file not published here; its value is in the top README.
 - `harness/air-v04/`: `run.py` and `hogenv.py`, the evidence harness at commit `5e0d42d`. That commit is on a branch
-  of the Robosled repository that was never pushed, and `run.sh` refuses a checkout at any other commit. Four lines differ from it,
-  none of them on the demo's path:
-  - two agent environment variables are dropped from `AGENT_MARKERS`, which only fills the record's `agent_env`
-    (empty in all three demos);
-  - the path and label of a private gate in `run_flakes` are renamed;
-  - a comment's private run number is dropped.
+  of the Robosled repository that was never pushed, and `run.sh` refuses a checkout at any other commit.
+  **The published `run.py` is not the file that ran: it differs from it in four lines.** Each is listed here with
+  its published text; where the original text is withheld, it is described instead.
+  - Line 947, in `make_state`, which the demo calls: a trailing comment named a private run number and is now
+    `# waiting reasons`. The code on the line is the same.
+  - Line 1007, `AGENT_MARKERS = ("CODEX_SANDBOX", "CODEX_THREAD_ID",`: the original listed two more environment
+    variables first, the ones a coding agent sets in the commands it runs. The demo reads `AGENT_MARKERS` to fill
+    `agent_env` in each demo's `meta.jsonl`: the markers set in its environment. All three records have
+    `"agent_env": []`, so none of the original markers was set, and the published file writes the same value.
+  - Line 1907, `GATE = "~/.local/bin/gate"`: the original named a private tool's path.
+  - Line 1915, the label `check:gotest`: the original named that tool's label.
 
+  Lines 1907 and 1915 are in `run_flakes`, which only the harness's `flakes` command runs; the demo does not.
   `hogenv.py` is unchanged.
+
 - `record/`: the demos' output, under these placeholders:
   - `<repo>` is the harness checkout;
   - `<stand>` is the directory of the checks' repositories;
