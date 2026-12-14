@@ -10,8 +10,8 @@ The workflow `.github/workflows/burnin.yml` runs it on GitHub-hosted runners (`u
 `ubuntu-24.04-arm`), in five jobs per architecture, each on a fresh machine: steps A, B, C, F; C then D, swapless and
 with a 4 GiB swapfile the workflow makes; E, the same two ways (`--skip-swap`, so each job runs on the swap its machine
 was given). Every job uploads its record as an artifact. The job log also carries the kernel's messages, the system
-journal and `MemAvailable` every 5 s as they happen, because a runner whose memory runs out with no swap is shut
-down, and the record of its job with it. The binary is a release archive, its checksum checked against the release's
+journal and `MemAvailable` every 5 s as they happen, so a job whose runner is shut down still shows its last
+minutes. The binary is a release archive, its checksum checked against the release's
 `checksums.txt`, or a URL with the sha256 of the file it serves (`binary.env`, or the workflow's inputs).
 
 ## Run it by hand
@@ -21,7 +21,7 @@ steps):
 
 ```
 ./setup-ubuntu.sh --install-tools     # once: six public projects and their toolchains, all under ~/burnin
-./burnin.sh --bin PATH --sha256 HEX --name robosled [--steps A-F] [--skip-swap] [--out DIR] [--quick] [--guard MIB,S]
+./burnin.sh --bin PATH --sha256 HEX --name robosled [--steps A-F] [--skip-swap] [--out DIR] [--quick] [--f-guard MIB,S]
 ```
 
 It ends in `~/burnin/out/<name>.tar.gz` (the whole record) and `<name>/verdict.md`. It refuses a binary with
@@ -47,8 +47,12 @@ the kit makes with sudo and removes at the end. With `--skip-swap` they run once
 
 - The kit refuses to start while any `robosled` or `coreslot` process runs.
 - An emergency guard in every D and F set ends the set when `MemAvailable` stays under 128 MiB for 60 s; E has the
-  same rule plus a 900 s cap per trial. The workflow passes `--guard 1024,15` (1 GiB for 15 s): a GitHub-hosted runner
-  whose memory thrashes for about a minute is shut down by the platform, and its job's record with it. Both kill only processes marked by the kit's environment (`killtree.py`).
+  same rule plus a 900 s cap per trial.
+- A GitHub-hosted runner is shut down within a second of the kernel's first OOM kill, and its job's record with it.
+  So the workflow ends D's F sets (no client) when `MemAvailable` stays under 2048 MiB for 5 s (`--f-guard 2048,5`),
+  before the kernel acts; the guard firing counts as the overload F must show. E without swap, whose pass rule is the
+  kernel's choice of victim, cannot leave a record on a hosted runner: its job log shows the kernel's lines up to the
+  shutdown. Both kill only processes marked by the kit's environment (`killtree.py`).
 - With sudo: `oom_score_adj` -900 on every running sshd and an `OOMScoreAdjust=-900` drop-in on `ssh.service`,
   removed at the end with the swapfile. On the runners the workflow also sets the runner's own processes to -1000,
   so a swapless step cannot end the job; the kit itself runs at 0, as from a login shell.
