@@ -48,16 +48,15 @@ same as `C`'s.
   - The other 15 are documents (the README, `CHANGELOG.md`, `SECURITY.md`, files under `docs/`, `calibration/`
     and `evidence/`, the agent skill and an integration's README), two images removed and one added,
     and a new workflow, `.github/workflows/smoke.yml`, which the release workflow does not run.
-- **The released binaries are byte for byte the ones measured.** The `robosled` binary in the darwin arm64 and
-  linux amd64 archives has the sha256 of `C`'s in the table above. The linux arm64 binary was not compared. The
-  archives' own sha256 values differ from `C`'s; only the binaries inside are identical. The release's
-  `checksums.txt` gives the archives:
+- **The released binaries are byte for byte the ones measured.** The `robosled` binary in each of the three
+  archives has the sha256 of `C`'s in the table above. The archives' own sha256 values differ from `C`'s; only the
+  binaries inside are identical. The release's `checksums.txt` gives the archives:
 
   | Target | Archive sha256 | Binary sha256 |
   |---|---|---|
   | darwin arm64 | `6f4bbc795da1a8a2e070516da83e0cde2ad79f463fa8180e64d9f4903e59a638` | `67bc1314d13ec440a6b042f3e08d35401513c4a72b84b497b53fab9eae8f6cbe`, as `C`'s |
   | linux amd64 | `e455b47f98bc41e0a8b3d79a0767f42fad29a5d8c2bf4895aa02735f3c57f9c1` | `8ed260c6f872ff514ecd02c74ac156c925d88c760e25503c6ae01725db49ce61`, as `C`'s |
-  | linux arm64 | `ecac02c051497a7a78bda64e0ded39a6c0e0349d9c25dae2dbe4037fbd127ab0` | not compared |
+  | linux arm64 | `ecac02c051497a7a78bda64e0ded39a6c0e0349d9c25dae2dbe4037fbd127ab0` | `12a0dfb83f2f7b7a7746b7a0434bc68fd689abd791fd0c88e8a3a1aa90d32aeb`, as `C`'s |
 
 ## air-v04
 
