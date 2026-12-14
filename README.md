@@ -16,7 +16,7 @@ verdicts.
 
 ## The 1.0.0 candidate and release
 
-The 1.0 runs tested a release candidate, `C`. The release, `R`, is to be tagged from a commit whose build inputs are the
+The 1.0 runs tested a release candidate, `C`. The release, `R`, was tagged from a commit whose build inputs are the
 same as `C`'s.
 
 - **Candidate `C`:** `db1b9580883e820a50bc05c462899d8b599ea4c5` on `robosled/robosled`, built on 2026-12-14 by the
@@ -36,8 +36,18 @@ same as `C`'s.
   | linux amd64 | `75766b6adc0740a7ac0d7a531b908ab0ed2a36b55d0fb060d85f42dabfab1a7f` | `8ed260c6f872ff514ecd02c74ac156c925d88c760e25503c6ae01725db49ce61` |
   | linux arm64 | `d529bdc7bf66f703ca3bafe76479f7e700750e70f78b476baeb9ceb7fa5d1a8f` | `12a0dfb83f2f7b7a7746b7a0434bc68fd689abd791fd0c88e8a3a1aa90d32aeb` |
 
-- **Release `R`:** filled after the tag.
-- **The build-input diff from `C` to `R`, and the released binaries' sha256 compared with `C`'s:** filled after the tag.
+- **Release `R`:** [v1.0.0](https://github.com/robosled/robosled/tree/v1.0.0), the annotated tag
+  `5561f78fa4e0ee402f5ea7e3e9c0ddd5e9442078` on `cd757143edb84a4943e19ef13b1565ef74d5110d`, the merge of the
+  release branch into `main`, committed on 2026-12-14.
+- **The build inputs from `C` to `R` did not change.** `git diff --stat db1b9580 cd757143` lists 16 files.
+  - One is under `crates/`: `crates/robosled/tests/agents_snippet.rs`, a new integration test, which `cargo build
+    --release` does not compile into the binary.
+  - `Cargo.toml`, `Cargo.lock`, `rust-toolchain.toml` and `.github/workflows/release.yml` are unchanged.
+  - The other 15 are documents (the README, `CHANGELOG.md`, `SECURITY.md`, files under `docs/`, `calibration/`
+    and `evidence/`, the agent skill and an integration's README), two images removed and one added,
+    and a new workflow, `.github/workflows/smoke.yml`, which the release workflow does not run.
+- **The released binaries' sha256 compared with `C`'s:** to be added when the release run has published its
+  `checksums.txt`.
 
 ## air-v04
 

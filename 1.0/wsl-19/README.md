@@ -7,7 +7,8 @@ set runs every check through the 1.0.0 candidate (`K`, `x86_64-unknown-linux-mus
 runs the same commands without it (`F`). The checks together ask for more memory than RAM plus swap.
 
 **Result: every claim holds, in 10 of 10 pairs.** K failed 2 checks in all, both in pair 1 and neither of them a
-memory event; F failed 55. The kernel's out-of-memory killer acted 15 times in F's sets and never in K's.
+memory event; F failed 55. The kernel's out-of-memory killer acted 15 times in F's sets and never in K's. Swap
+never grew in K's sets, against 7.8 GiB or more in every F set, and K finished every set sooner.
 
 ## The claims
 
@@ -144,9 +145,10 @@ From `record/criteria.txt`:
 
 ## What this does not show
 
-- **K's times are no speed claim.** K's makespans and mean times are lower than F's, but F's killed checks ended
-  early and an agent would have to run them again, which F's times do not count. P3 asks only that K costs at most
-  a quarter more time than F.
+- **K's times are lower in every pair, and F's understate its cost.** K's makespan and mean time to verdict were
+  lower than F's in 10 of 10 pairs. F's times count its 31 killed checks as ended when they were killed and its 9
+  timeouts at the limit, so an agent would have had to run those again: the gap is larger than the times show. The
+  registered claim, P3, asked only that K cost at most a quarter more time than F.
 - **Memory and CPU are not separated.** K runs fewer checks at a time, which also lowers CPU contention. The run has
   no arm that only caps the number of concurrent jobs. F's test failures, and K's two, are failures that load
   can cause: fastapi's per-test timeout, vue's timer tests, and sqlalchemy's `test_concurrency_fn`, which found the

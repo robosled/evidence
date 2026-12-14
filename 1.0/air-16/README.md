@@ -7,6 +7,8 @@ runs the same commands without it (`F`). The question is whether Robosled leaves
 agents together ask for more memory than the machine has.
 
 **Result: every claim holds, in 10 of 10 pairs.** K's sets had no failed check; F's had 2 to 4 each, 30 in all.
+K also finished every set sooner and, at the median, more than twice as fast: its makespan was a median 0.46 of
+F's (0.33 to 0.54), under half in 7 of the 10 pairs. K never grew swap.
 
 ## The claims
 
