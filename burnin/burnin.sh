@@ -77,8 +77,11 @@ if [ -z "$INNS" ]; then
   [ -n "$UNSHARE" ] && exec unshare --user --map-root-user --pid --fork --mount-proc "$0" "${ARGS[@]}" --out "$OUT" --in-ns
 fi
 exec > >(tee -a "$OUT/burnin.log") 2>&1
-[ -d "$OUT/state" ] || { mkdir -m 700 "$OUT/state"; printf '[telemetry]\nenabled = true\n' > "$OUT/state/config.toml"; }
+# the client refuses a group-writable config and runs unbudgeted; a login session on Ubuntu has umask 0002
+[ -d "$OUT/state" ] || { mkdir -m 700 "$OUT/state"; printf '[telemetry]\nenabled = true\n' > "$OUT/state/config.toml"; chmod 600 "$OUT/state/config.toml"; }
 export "$SV=$OUT/state"
+"$BIN" run --mem 64M --label burnin:preflight -- true 2> "$OUT/preflight.err"  # every K run would be unbudgeted
+grep -q unbudgeted "$OUT/preflight.err" && die "the client cannot use its state: $(head -1 "$OUT/preflight.err")"
 BS=600; PAIRS=3; TRIALS=3; [ -n "$QUICK" ] && { BS=60; PAIRS=1; TRIALS=1; }
 CHECKS="tsc-vscode lint-vscode vitest-vue pytest-sa mypy-fa pytest-fa go-prom cargo-rg"
 kmsg() { $SUDO dmesg 2>/dev/null || journalctl -k -q --no-pager 2>/dev/null; }
@@ -100,7 +103,7 @@ trap cleanup EXIT; trap 'exit 130' INT; trap 'exit 143' TERM; trap 'exit 129' HU
 { say "bin $BIN sha256 $SHA: $("$BIN" version)"; uname -a; cat /proc/cmdline; echo "pagesize $(getconf PAGESIZE)"
   echo "nproc $(nproc)"; free -m; swapon --show; echo "lru_gen $(cat /sys/kernel/mm/lru_gen/enabled 2>&1)"
   echo "zswap $(cat /sys/module/zswap/parameters/enabled 2>&1)"; echo "oomd $(systemctl is-active systemd-oomd 2>&1)"
-  echo "cgroup $(cat /proc/self/cgroup)"; echo "sudo '${SUDO:-none}', unshare '${INNS:-no}', steps $STEPS, quick '${QUICK:-no}', F guard $GMIB MiB for $GS s"
+  echo "cgroup $(cat /proc/self/cgroup), umask $(umask)"; echo "sudo '${SUDO:-none}', unshare '${INNS:-no}', steps $STEPS, quick '${QUICK:-no}', F guard $GMIB MiB for $GS s"
   ls /proc/pressure 2>&1; cat /etc/wsl.conf 2>/dev/null; sha256sum "$HERE"/*.sh "$HERE"/*.py; "$BIN" doctor 2>&1
 } >> "$OUT/meta.txt"
 if [ -n "$SUDO" ]; then  # sshd out of the kernel's way: -900 on the running ones, and on a restarted one
@@ -165,7 +168,7 @@ e_guard() {  # end the trial when MemAvailable stays under 128 MiB for 60 s, or 
 step_E() {  # step_E MODE: TRIALS trials of three hogs, oldest first, 1 s apart, each in a fresh state
   local mode=$1 n d st k taught mib lost p pp gp t0 rc i hp
   for n in $(seq "$TRIALS"); do
-    d=$OUT/E-$mode-$n; rm -rf "$d"; mkdir -p "$d"; st=$d/state; mkdir -m 700 "$st"; printf '[telemetry]\nenabled = true\n' > "$st/config.toml"
+    d=$OUT/E-$mode-$n; rm -rf "$d"; mkdir -p "$d"; st=$d/state; mkdir -m 700 "$st"; printf '[telemetry]\nenabled = true\n' > "$st/config.toml"; chmod 600 "$st/config.toml"
     taught=false
     for k in 1 2 3; do  # teach burnin:hog a 256 MiB normal, as the macOS watchdog demo does
       env "$SV=$st" "$BIN" run --restart=yes --label burnin:hog -- python3 -I "$HERE/hog.py" "$d/teach-$k.log" 256 30 >> "$d/teach.out" 2>&1

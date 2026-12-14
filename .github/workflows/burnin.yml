@@ -98,6 +98,7 @@ jobs:
       - name: Prepare the machine
         run: |
           set -euo pipefail
+          echo "umask $(umask), in a user session $(sudo -u "$(id -un)" -H bash -c umask)"
           free -m; swapon --show; df -h / /mnt 2>/dev/null || df -h /; nproc; uname -a
           # the swapless passes need a machine with no swap; the kit adds its own 4 GiB swapfile for the others
           for s in $(swapon --show=NAME --noheadings); do sudo swapoff "$s"; [ -f "$s" ] && sudo rm -f "$s"; done
