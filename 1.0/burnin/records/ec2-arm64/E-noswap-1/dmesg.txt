@@ -1271,7 +1271,7 @@
 [    1.834910] vmclock AMZNC10C:00: vmclock0: registered miscdev
 [    1.901832] ena 0000:27:00.0: ENA device version: 0.10
 [    1.901840] ena 0000:27:00.0: ENA controller version: 0.0.1 implementation version 1
-[    1.915970] ena 0000:27:00.0: Elastic Network Adapter (ENA) found at mem 88700000, mac addr 02:ff:c3:d3:14:0d
+[    1.915970] ena 0000:27:00.0: Elastic Network Adapter (ENA) found at mem 88700000, mac addr <mac>
 [    1.920741] ena 0000:27:00.0 ens34: renamed from eth0
 [    2.407376] EXT4-fs (nvme0n1p16): Supports (experimental) DIO atomic writes awu_min: 4096, awu_max: 4096
 [    2.409104] EXT4-fs (nvme0n1p16): mounted filesystem 20d21daa-ef51-4d42-8505-1cd2c7db0c66 r/w with ordered data mode. Quota mode: none.

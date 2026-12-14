@@ -1188,7 +1188,7 @@
 [    2.549161] ena 0000:27:00.0: ENA controller version: 0.0.1 implementation version 1
 [    2.563291] RAPL PMU: API unit is 2^-32 Joules, 1 fixed counters, 10737418240 ms ovfl timer
 [    2.563296] RAPL PMU: hw unit of domain psys 2^-0 Joules
-[    2.595205] ena 0000:27:00.0: Elastic Network Adapter (ENA) found at mem c8700000, mac addr 0a:ff:d8:12:c5:55
+[    2.595205] ena 0000:27:00.0: Elastic Network Adapter (ENA) found at mem c8700000, mac addr <mac>
 [    2.614157] intel_powerclamp: No package C-state available
 [    2.619257] ppdev: user-space parallel port driver
 [    2.620403] ena 0000:27:00.0 enp39s0: renamed from eth0

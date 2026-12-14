@@ -11,14 +11,21 @@ amended afterwards. The amendment is disclosed below, with the verdicts under bo
 
 ## Machines and binaries
 
-| Machine | CPU, memory | Kernel | Binary sha256 |
-|---|---|---|---|
-| GitHub-hosted runner `ubuntu-24.04` | x86_64, 4 vCPU, 15.3 GiB | 7.0.0-1018-aws | `8ed260c6f872ff514ecd02c74ac156c925d88c760e25503c6ae01725db49ce61` |
-| GitHub-hosted runner `ubuntu-24.04-arm` | arm64, 4 vCPU, 15.6 GiB | 7.0.0-1020-azure | `12a0dfb83f2f7b7a7746b7a0434bc68fd689abd791fd0c88e8a3a1aa90d32aeb` |
-| EC2 m7i.xlarge, Ubuntu 24.04 | x86_64, 4 vCPU, 15.3 GiB | 7.0.0-1021-aws | `8ed260c6f872ff514ecd02c74ac156c925d88c760e25503c6ae01725db49ce61` |
-| EC2 m8g.xlarge, Ubuntu 24.04 | arm64, 4 vCPU, 15.3 GiB | 7.0.0-1021-aws | `12a0dfb83f2f7b7a7746b7a0434bc68fd689abd791fd0c88e8a3a1aa90d32aeb` |
+Each record's machine, as its `meta.txt` (`uname`, `free -m`) and its kernel log's DMI line give it. Every
+machine has 4 vCPU and runs Ubuntu 24.04.
 
-Every machine printed `robosled 1.0.0 (protocol formats: 8)`. The kit refuses a binary whose sha256 differs from the
+| Records | Machine | Kernel | Memory |
+|---|---|---|---|
+| `github/amd64-ABCF`, `amd64-CD-noswap`, `amd64-CD-swap`, `amd64-E-noswap` | GitHub-hosted `ubuntu-24.04`: Amazon EC2 m8id.xlarge, x86_64 | 7.0.0-1018-aws | 15701 MiB |
+| `github/amd64-E-swap` | GitHub-hosted `ubuntu-24.04`: Microsoft Hyper-V virtual machine, x86_64 | 7.0.0-1020-azure | 15982 MiB |
+| `github/arm64-*` (all five jobs) | GitHub-hosted `ubuntu-24.04-arm`: Microsoft Hyper-V virtual machine, arm64 | 7.0.0-1020-azure | 15941 MiB |
+| `ec2-x86_64` | EC2 m7i.xlarge, x86_64 | 7.0.0-1021-aws | 15701 MiB |
+| `ec2-arm64` | EC2 m8g.xlarge, arm64 | 7.0.0-1021-aws | 15665 MiB |
+
+The same runner label gave GitHub's x86_64 jobs two kinds of machine: four ran on EC2 hardware, and the E-with-swap
+job on a Hyper-V virtual machine. The x86_64 records ran the binary with sha256
+`8ed260c6f872ff514ecd02c74ac156c925d88c760e25503c6ae01725db49ce61`; the arm64 records, the one with
+`12a0dfb83f2f7b7a7746b7a0434bc68fd689abd791fd0c88e8a3a1aa90d32aeb`. Every machine printed `robosled 1.0.0 (protocol formats: 8)`. The kit refuses a binary whose sha256 differs from the
 one it is given; each record's `meta.txt` holds the hash it checked.
 
 **GitHub.** Run [49223584787](https://github.com/robosled/evidence/actions/runs/49223584787) of
@@ -31,18 +38,25 @@ one it is given; each record's `meta.txt` holds the hash it checked.
 
 **EC2.** One run per instance, started from an ssh login, steps A, C, D, E and F (B was skipped), without swap at
 boot and then with the kit's swapfile.
-- The hosts ran the kit before this repository's renames. The hashes in their `meta.txt` are of those files, under
-  their earlier names.
-- After the renames that code equals `kit/` at commit `69f43dc`, except in two places:
-  - `setup-ubuntu.sh` still ran vscode's install scripts;
-  - `verdict.py`'s amendment note named the rule differently.
+- The hosts ran the kit's files before this repository's scrub, so the hashes in their `meta.txt` match no file
+  here. The scrub renamed identifiers that carried a private run number (an environment-variable prefix, a mark
+  prefix, and the file names of the set runner and of one tsconfig) and rewrote comments that named private runs or
+  machines.
+- Apart from that, the files the hosts ran are `kit/` as of this README's commit, with one more difference:
+  `verdict.py`'s amendment note named the rule differently. The records carry the reworded note too (see Records).
+
+**The preflight.** Before any step the kit runs `robosled run --mem 64M -- true` and refuses to go on if the client
+reports that it cannot budget. The call passes no `--restart`, which robosled 1.0.0 requires unless stdin is a
+terminal. On the EC2 hosts the kit ran in a terminal, under ssh, and the preflight ran (`state/log/runs.jsonl`'s
+first line). On the GitHub runners it had none: the call ended with robosled's usage error (`preflight.err`), so the
+preflight checked nothing there. Every later client call in the kit passes `--restart`, and the K sets were
+admitted and queued on every machine.
 
 **The kit's own scope.** On every machine the kit ran in its own systemd scope with `OOMPolicy=continue`. systemd's
 default, `OOMPolicy=stop`, stops a whole unit when the kernel kills any process in it for memory. That would end
 the run at the first kill the test provokes:
 - On a GitHub runner, the job lives in the runner agent's service.
-- On EC2, tmux can place its panes in a user scope with that default. An earlier EC2 attempt, on the previous release, ended
-  this way at its first kernel OOM kill.
+- On EC2, tmux can place its panes in a user scope with that default.
 
 The kit now refuses to start in a unit with `OOMPolicy=stop`. The scope does not change which process the kernel
 kills; it only decides whether systemd stops everything else in the unit afterwards.
@@ -61,7 +75,8 @@ kills; it only decides whether systemd stops everything else in the unit afterwa
 | E watchdog, swap (original wording) | PASS | FAIL | FAIL | FAIL |
 | F cgroup | PASS | PASS | PASS | PASS |
 
-The facts behind each cell are in the records' `verdict.md` files. In brief:
+In the GitHub x86_64 column, the E-with-swap rows come from the Hyper-V machine and the other rows from EC2 m8id.xlarge
+machines (see the machine table). The facts behind each cell are in the records' `verdict.md` files. In brief:
 
 - **D.** In all 24 pairs the set run with Robosled (K) failed no check, timed out no check and had no kernel OOM
   kill. The set run without it (F) overloaded every pair:
@@ -78,8 +93,9 @@ The facts behind each cell are in the records' `verdict.md` files. In brief:
   - So these trials show the kernel picking the hog that Robosled marked, among processes whose scores the kit set.
     They do not show what happens to an sshd left at its default score.
 - **E with swap.** In every trial all three hogs exited 0. The watchdog's stops differed by machine:
-  - GitHub x86_64: hogs 2 and 3 were each stopped once and rerun, in every trial (`[1, 2, 2]` attempts).
-  - The other three machines: only hog 3, the youngest, was stopped and rerun (`[1, 1, 2]`). That one stop left
+  - GitHub's x86_64 job, on its Hyper-V machine: hogs 2 and 3 were each stopped once and rerun, in every trial
+    (`[1, 2, 2]` attempts).
+  - The other three: only hog 3, the youngest, was stopped and rerun (`[1, 1, 2]`). That one stop left
     enough memory for hogs 1 and 2 to finish.
 - **F.** Inside a scope with `MemoryMax=8G`, Robosled's `headroom_mib` stayed within 244 to 8184 MiB, never above
   `memory.max` (8192). `memory.current` peaked at 7130 to 7947 MiB. No check failed, and a queue of up to 4
@@ -94,8 +110,8 @@ On 2026-12-14 at 05:15 UTC, before the counted runs, the rule was changed:
 
 The original wording misstated the rule registered before any of these runs, which asks for at least one stop and
 for hog 1 never to be stopped. It also misstated Robosled's documented behaviour, which is to stop the youngest
-command first and only as many as needed. Rehearsals on the previous release, 0.19.0, had shown
-single stops before the change, so the change came after data. Every swap `verdict.md` therefore reports both verdicts, per trial and per
+command first and only as many as needed. The change came after data: rehearsals of the kit on the
+previous release, which are not published here, had shown single stops. Every swap `verdict.md` therefore reports both verdicts, per trial and per
 step. The table above gives both.
 
 ### B, a baseline of the host
@@ -130,6 +146,7 @@ replacement and how many times it was made:
 | the EC2 hosts' names | `ec2-m7i-xlarge`, `ec2-m8g-xlarge` | 2 |
 | the set runner's earlier file name, in `meta.txt` | `setrun` | 2 |
 | the earlier wording of the amendment note | "the pre-registered rule" | 2 |
+| network interfaces' MAC addresses, in the kernel log | `<mac>` | 21 |
 
 The GitHub records' `verdict.md` is the file the runner uploaded, byte for byte. It is followed by a footer that
 gives that file's sha256 and its job. The E-without-swap files also carry a one-line label above it, added after

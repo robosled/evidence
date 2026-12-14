@@ -1159,7 +1159,7 @@
 [    0.637045]     TERM=linux
 [    0.769001] ena 0000:27:00.0: ENA device version: 0.10
 [    0.769108] ena 0000:27:00.0: ENA controller version: 0.0.1 implementation version 1
-[    0.774422] ena 0000:27:00.0: Elastic Network Adapter (ENA) found at mem c8700000, mac addr 02:ff:dc:25:1e:3d
+[    0.774422] ena 0000:27:00.0: Elastic Network Adapter (ENA) found at mem c8700000, mac addr <mac>
 [    0.776558] ena 0000:27:00.0 enp39s0: renamed from eth0
 [    1.060730] input: AT Translated Set 2 keyboard as /devices/platform/i8042/serio0/input/input2
 [    1.092381] raid6: avx512x4 gen() 43343 MB/s

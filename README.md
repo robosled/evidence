@@ -7,17 +7,24 @@ verdicts.
 
 | Directory | What it holds |
 |---|---|
-| [`1.0/burnin/`](1.0/burnin/) | The Linux burn-in of the 1.0.0 candidate: two GitHub-hosted runners (x86_64, arm64) and two EC2 instances (m7i.xlarge, m8g.xlarge), with the kit that ran it |
+| [`1.0/burnin/`](1.0/burnin/) | The Linux burn-in of the 1.0.0 candidate: ten jobs on GitHub-hosted runners (`ubuntu-24.04` and `ubuntu-24.04-arm`; the machine of each job is in its README) and two EC2 instances (m7i.xlarge, m8g.xlarge), with the kit that ran it |
 | [`air-v04/`](air-v04/) | The records of coreslot 0.4's three acceptance runs, 2026-11-02 and 2026-11-03 (see below) |
 
 ## The 1.0.0 candidate and release
 
-The 1.0 runs tested a release candidate, `C`. The release, `R`, is tagged from a commit whose build inputs are the
+The 1.0 runs tested a release candidate, `C`. The release, `R`, is to be tagged from a commit whose build inputs are the
 same as `C`'s.
 
-- **Candidate `C`:** `db1b9580883e820a50bc05c462899d8b599ea4c5` on `robosled/robosled`. It was built by the release
-  workflow on 2026-12-14, without publishing. The archives' checksums and build attestations were verified before
-  any run.
+- **Candidate `C`:** `db1b9580883e820a50bc05c462899d8b599ea4c5` on `robosled/robosled`, built on 2026-12-14 by the
+  release workflow without publishing:
+  [run 49221327530](https://github.com/robosled/robosled/actions/runs/49221327530).
+  - Its `attest` job made a build-provenance attestation for the three archives. That job checked the archives
+    against the run's `checksums.txt` first, and the `publish` job verified the attestations before skipping the
+    release itself.
+  - The archive sha256 values below are the attestation's subjects: `gh attestation verify <archive> --repo
+    robosled/robosled` checks an archive against them.
+  - The binary sha256 values are of the `robosled` binary inside each archive. The run's artifacts hold the
+    archives until 2027-03-14. The two Linux values are also in every burn-in record's `meta.txt`.
 
   | Target | Archive sha256 | Binary sha256 |
   |---|---|---|
