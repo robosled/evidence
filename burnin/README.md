@@ -48,11 +48,11 @@ the kit makes with sudo and removes at the end. With `--skip-swap` they run once
 - The kit refuses to start while any `robosled` or `coreslot` process runs.
 - An emergency guard in every D and F set ends the set when `MemAvailable` stays under 128 MiB for 60 s; E has the
   same rule plus a 900 s cap per trial.
-- A GitHub-hosted runner is shut down within a second of the kernel's first OOM kill, and its job's record with it.
-  So the workflow ends D's F sets (no client) when `MemAvailable` stays under 2048 MiB for 5 s (`--f-guard 2048,5`),
-  before the kernel acts; the guard firing counts as the overload F must show. E without swap, whose pass rule is the
-  kernel's choice of victim, cannot leave a record on a hosted runner: its job log shows the kernel's lines up to the
-  shutdown. Both kill only processes marked by the kit's environment (`killtree.py`).
+- On a GitHub-hosted runner the job's processes live in the runner agent's systemd service, which systemd stops, and
+  the job with it, when the kernel kills any process in it for memory. The workflow runs the kit in its own scope with
+  `OOMPolicy=continue`, as logind gives a login session. The platform also shuts down a runner whose memory thrashes
+  for about a minute, so the workflow ends D's F sets (no client) when `MemAvailable` stays under 2048 MiB for 5 s
+  (`--f-guard 2048,5`); the guard firing counts as the overload F must show. Both kill only processes marked by the kit's environment (`killtree.py`).
 - With sudo: `oom_score_adj` -900 on every running sshd and an `OOMScoreAdjust=-900` drop-in on `ssh.service`,
   removed at the end with the swapfile. On the runners the workflow also sets the runner's own processes to -1000,
   so a swapless step cannot end the job; the kit itself runs at 0, as from a login shell.

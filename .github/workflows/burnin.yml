@@ -137,7 +137,9 @@ jobs:
           sudo dmesg -W -T | sed -u 's/^/kmsg: /' &
           while :; do echo "mem: $(date -u +%T) $(awk '/^(MemAvailable|SwapFree):/{printf "%s %d MiB ", $1, $2/1024}' /proc/meminfo)$(head -1 /proc/pressure/memory)"; sleep 5; done &
           echo 0 > /proc/self/oom_score_adj  # the kit runs as it would from a login shell, not with the runner's -1000
-          ./burnin/burnin.sh --bin "$BIN" --sha256 "$BIN_SHA" --name "$NAME" --steps "${{ matrix.steps }}" --skip-swap --f-guard 2048,5 \
+          # The job's processes live in the runner agent's service, which systemd stops (and the job with it) when the
+          # kernel kills any process in it for memory. A login session's scope has OOMPolicy=continue: so has the kit's.
+          sudo systemd-run --scope --quiet -p OOMPolicy=continue -- sudo -u "$(id -un)" -H ./burnin/burnin.sh --bin "$BIN" --sha256 "$BIN_SHA" --name "$NAME" --steps "${{ matrix.steps }}" --skip-swap --f-guard 2048,5 \
             --out "$HOME/burnin/out/${{ matrix.arch }}-${{ matrix.part }}" ${QUICK:+--quick}
 
       - name: Verdict
