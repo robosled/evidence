@@ -60,7 +60,7 @@ printf '{\n\t"extends": "./tsconfig.json",\n\t"exclude": [\n\t\t"vs/workbench/co
   > "$R/src/vscode/src/tsconfig.burnin.json"  # src/tsconfig.json less vs/**/test/**
 
 S=$R/src
-[ -e "$S/vscode/node_modules/typescript/bin/tsc6" ] || (cd "$S/vscode" && npm ci)
+[ -e "$S/vscode/node_modules/typescript/bin/tsc6" ] || (cd "$S/vscode" && corepack pnpm install --frozen-lockfile)  # pnpm-lock.yaml
 [ -e "$S/vue-core/node_modules/.bin/vitest" ] || (cd "$S/vue-core" && corepack pnpm install --frozen-lockfile)
 [ -x "$R/venv-sa/bin/pytest" ] || { uv venv -q "$R/venv-sa"; DISABLE_SQLALCHEMY_CEXT=1 uv pip install -q \
   --python "$R/venv-sa/bin/python" -e "$S/sqlalchemy" pytest pytest-xdist greenlet; }
