@@ -40,11 +40,20 @@ one it is given; each record's `meta.txt` holds the hash it checked.
 **EC2.** One run per instance, started from an ssh login, steps A, C, D, E and F (B was skipped), without swap at
 boot and then with the kit's swapfile.
 - The hosts ran the kit's files before this repository's scrub, so the hashes in their `meta.txt` match no file
-  here. The scrub renamed identifiers that carried a private run number (an environment-variable prefix, a mark
-  prefix, and the file names of the set runner and of one tsconfig) and rewrote comments that named private runs or
-  machines.
-- Apart from that, the files the hosts ran are `kit/` as of this README's commit, with one more difference:
-  `verdict.py`'s amendment note named the rule differently. The records carry the reworded note too (see Records).
+  here. These are all the differences between the files the hosts ran and `kit/` as of this README's commit:
+  - **Renamed identifiers** that carried a private run number, with every reference to them: the environment
+    variables `BURNIN`, `BURNIN_AGENT` and `BURNIN_TMP`, the agent mark prefix `set-`, the set runner's file name
+    `setrun.py`, and the tsconfig file name `tsconfig.burnin.json`, which `setup-ubuntu.sh` writes and `checks.sh`
+    reads.
+  - **Comments and docstrings** that named private runs or machines, rewritten. One of them, at `setrun.py:12`, also
+    named an older client release where it now says "the client".
+  - **Three edits outside comments:**
+    - `burnin.sh:202`: the event written when F is skipped ended in "; left to EC2", which was dropped. F ran on both
+      EC2 hosts, so no record holds that event.
+    - `test_verdict.py:101`: the test `test_setrun_counts_stops_of_its_name` was named after the set runner's old
+      file name.
+    - `verdict.py`'s amendment note named the rule differently. The records carry the reworded note too (see
+      Records).
 
 **The preflight.** Before any step the kit runs `robosled run --mem 64M -- true` and refuses to go on if the client
 reports that it cannot budget. The call passes no `--restart`, which robosled 1.0.0 requires unless stdin is a

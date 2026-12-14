@@ -8,4 +8,4 @@ Traceback (most recent call last):
   File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/tempfile.py", line 936, in _cleanup
     _warnings.warn(warn_message, ResourceWarning)
     ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-ResourceWarning: Implicitly cleaning up <TemporaryDirectory '/var/folders/kc/kccpr5692fsgcgy0lwp571m80000gn/T/inline-snapshot-ecd5ehkr'>
+ResourceWarning: Implicitly cleaning up <TemporaryDirectory '<tmp>/inline-snapshot-ecd5ehkr'>

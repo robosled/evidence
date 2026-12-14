@@ -66,8 +66,10 @@ is not a failure unless the run gives up. One exception, the same in both arms:
 
 A MacBook Air, model Mac16,12: M4, 10 cores, 16 GiB, macOS 27.2.1, on AC power. Docker Desktop 29.10.1 ran on Docker
 VMM, up and idle throughout, with its settings the same at the end as at the start (`record/run.log`). No other
-Robosled or coreslot process ran: the driver refuses to start, and stops, when one does. `record/pool.log`, the
-machine's CI pool sampled every 5 s, shows no pool job during the learn or any set.
+Robosled or coreslot process ran: the driver refuses to start, and stops, when one does. `record/pool.log` samples the
+machine's CI pool, meant to be every 5 s, and shows no pool job during the learn or any set. Under load the
+sampler fell behind: the median interval is 5 s, but 75 intervals exceed 10 s, 72 of them during F's sets, and the
+longest is 27 s. A pool job shorter than such a gap could pass unseen.
 
 ## Verdicts
 
@@ -85,20 +87,24 @@ From `record/criteria.txt`:
 
 | Pair | First | Failed F / K | Mean time to verdict F / K (s) | K/F | Makespan F / K (s) | F at warn / critical (s) | F swap growth (MiB) | K queue peak |
 |---|---|---|---|---|---|---|---|---|
-| 1 | F | 4 / 0 | 378.91 / 83.26 | 0.2197 | 563.69 / 182.98 | 525.7 / 245.3 | 4426 | 11 |
-| 2 | K | 3 / 0 | 324.95 / 99.15 | 0.3051 | 501.51 / 184.19 | 461.4 / 187.1 | 3385 | 12 |
-| 3 | F | 2 / 0 | 280.41 / 82.48 | 0.2941 | 438.73 / 183.48 | 403.3 / 119.5 | 4191 | 9 |
-| 4 | K | 2 / 0 | 274.63 / 78.33 | 0.2852 | 417.64 / 184.02 | 375.6 / 51.7 | 3644 | 7 |
-| 5 | F | 3 / 0 | 271.9 / 92.19 | 0.3391 | 385.91 / 182.16 | 332.6 / 27.4 | 4352 | 11 |
-| 6 | K | 3 / 0 | 228.2 / 99.03 | 0.4340 | 346.91 / 185.91 | 271.5 / 7.8 | 3765 | 7 |
-| 7 | F | 3 / 0 | 258.63 / 89.75 | 0.3470 | 398.22 / 186.5 | 331.6 / 16.4 | 3427 | 10 |
-| 8 | K | 3 / 0 | 217.72 / 93.13 | 0.4278 | 347.0 / 181.48 | 256.4 / 0 | 2410 | 12 |
-| 9 | F | 3 / 0 | 307.33 / 81.06 | 0.2638 | 480.74 / 186.28 | 432.0 / 202.6 | 4686 | 5 |
-| 10 | K | 4 / 0 | 242.85 / 94.55 | 0.3893 | 368.94 / 186.94 | 294.8 / 0 | 2239 | 11 |
+| 1 | F | 4 / 0 | 378.91 / 83.26 | 0.2198 | 563.69 / 182.98 | 525.7 / 245.3 | 4426 | 11 |
+| 2 | K | 3 / 0 | 324.95 / 99.16 | 0.3052 | 501.51 / 184.19 | 461.4 / 187.1 | 3385 | 12 |
+| 3 | F | 2 / 0 | 280.41 / 82.49 | 0.2942 | 438.73 / 183.48 | 403.3 / 119.5 | 4191 | 9 |
+| 4 | K | 2 / 0 | 274.62 / 78.33 | 0.2853 | 417.64 / 184.02 | 375.6 / 51.7 | 3644 | 7 |
+| 5 | F | 3 / 0 | 271.89 / 92.20 | 0.3391 | 385.91 / 182.16 | 332.6 / 27.4 | 4352 | 11 |
+| 6 | K | 3 / 0 | 228.19 / 99.04 | 0.4340 | 346.91 / 185.91 | 271.5 / 7.8 | 3765 | 7 |
+| 7 | F | 3 / 0 | 258.62 / 89.75 | 0.3471 | 398.22 / 186.5 | 331.6 / 16.4 | 3427 | 10 |
+| 8 | K | 3 / 0 | 217.71 / 93.14 | 0.4278 | 347.0 / 181.48 | 256.4 / 0 | 2410 | 12 |
+| 9 | F | 3 / 0 | 307.32 / 81.06 | 0.2638 | 480.74 / 186.28 | 432.0 / 202.6 | 4686 | 5 |
+| 10 | K | 4 / 0 | 242.85 / 94.55 | 0.3894 | 368.94 / 186.94 | 294.8 / 0 | 2239 | 11 |
 
 - **K's sets** spent no second at warn or critical and grew no swap, in every pair.
-- **K/F time to verdict:** median 0.3221, range 0.2197 to 0.4340.
-- **K/F makespan:** median 0.4545, range 0.3246 to 0.5359.
+- **K/F time to verdict:** median 0.3222, range 0.2198 to 0.4340.
+- **K/F makespan:** median 0.4545, range 0.3247 to 0.5360.
+- **Rounding.** The mean times and the K/F ratios are rounded against Robosled: K's means and the ratios up, F's
+  means down. Makespans are as recorded. The mean times and their ratio are computed from each agent's `verdict_s` in
+  `record/sets.jsonl`, which holds it to 0.01 s. `criteria.txt` rounds to the nearest digit, from means that
+  `set.py` had already rounded, so some of its ratios are a digit lower.
 - **F's 30 failures** were all non-zero exits: none was killed by a signal, none hit the limit, and the guard never
   fired. By check: fastapi-tests 10, fastapi2-tests 9, vue2-vitest 6, vue-vitest 5.
 - **vue's six wall-clock tests:**
@@ -140,6 +146,7 @@ The pre-registration named Docker Desktop 29.9.3; the run had 29.10.1.
   - `<stand>` is the directory of the checks' repositories;
   - `<bin>` is the directory of the `robosled` binary;
   - `<out>` is the run's output directory.
+  - `<tmp>` is macOS's per-user temporary directory, whose path names the account.
 
   macOS's AppleDouble files (`._*`, which held only the `com.apple.provenance` attribute) are left out.
   - `sets.jsonl`: one line per set.
@@ -147,7 +154,7 @@ The pre-registration named Docker Desktop 29.9.3; the run had 29.10.1.
   - `logs/`: each agent's output.
   - `learn/`, `learn-stats.txt`: part A.
   - `state/`: K's state at the end.
-  - `pool.log`: the pool's jobs, sampled every 5 s.
+  - `pool.log`: the pool's jobs, sampled about every 5 s (see The machine).
   - `criteria.txt`: the verdicts.
 
 To recompute the verdicts, run `criteria.py` on a copy of the record:

@@ -8,9 +8,9 @@ How much CPU Robosled's own process takes while it watches a command, measured o
 
 | Concurrent runs | Per run, share of one core |
 |---|---|
-| 1 | 0.219 % |
-| 4 | 0.105 % to 0.237 % |
-| 8 | 0.097 % to 0.193 % |
+| 1 | 0.2194 % |
+| 4 | 0.1054 % to 0.2370 % |
+| 8 | 0.0966 % to 0.1932 % |
 
 ## How it was measured
 
@@ -35,4 +35,5 @@ python3 -I calibration/cost.py <bin>/robosled --seconds 120 --runs 1 4 8 --out <
 - `cost.log`: the binary's sha256, `uptime` before and after, and each N's range. `<bin>` stands for the binary's
   directory.
 
-The table above is each N's minimum and maximum `core_share` in `cost.jsonl`, as a percentage.
+The table above is each N's minimum and maximum of `cpu_s / wall_s` in `cost.jsonl`, as a percentage rounded up
+at the fourth decimal. `core_share` and `cost.log` hold the same values rounded to the nearest, a digit shorter.
