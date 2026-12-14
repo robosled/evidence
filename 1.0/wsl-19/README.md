@@ -44,8 +44,8 @@ exact commands are in `harness/checks.sh`.
 | `mypy-fa` | mypy over fastapi, no cache |
 | `cargo-rg` | `cargo test --release -j 4` of ripgrep in a fresh target directory |
 
-The repositories are at the commits in `record/run.log`. The checks' alone peaks sum to about 78 GiB, and the seven
-type checks alone to about 49 GiB. No check reads a cache that an earlier run wrote, except Go's build cache,
+The repositories are at the commits in `record/run.log`. The checks' alone peaks sum to about 76 GiB (78,023 MiB), and
+the seven type checks alone to about 49 GiB (50,204 MiB), as the calibration runs measured them. No check reads a cache that an earlier run wrote, except Go's build cache,
 which is warm and shared by both arms.
 
 **The procedure.** `harness/run.sh`, with `set.py` running each set and `sampler.py` reading the machine once a
@@ -117,10 +117,10 @@ From `record/criteria.txt`:
   - `vitest-vue` exited 1 on `apiAsyncComponent.spec.ts`, "timeout with error + loading components", a timing
     assertion. vitest also failed in F's sets of pairs 1 and 3.
 - **F, 55:**
-  - 15 killed by the kernel's out-of-memory killer (exit 137): 15 `tsc-vscode`;
-  - 16 killed by the emergency guard, 8 in each of pairs 4 and 10 (see below);
-  - 9 at the 600 s limit, all `tsc-vscode`;
-  - 15 test failures: `pytest-fa` 8, `pytest-sa` 4, `vitest-vue` 3.
+  - 31 killed, exit 137: 15 by the kernel's out-of-memory killer, all `tsc-vscode`, and 16 by the emergency guard,
+    8 in each of pairs 4 and 10 (see below);
+  - 9 timeouts at the 600 s limit, all `tsc-vscode`;
+  - 15 non-zero exits, all test failures: `pytest-fa` 8, `pytest-sa` 4, `vitest-vue` 3.
 
 ## Events during the run
 
@@ -137,6 +137,9 @@ From `record/criteria.txt`:
 
 ## What this does not show
 
+- **K's times are no speed claim.** K's makespans and mean times are lower than F's, but F's killed checks ended
+  early and an agent would have to run them again, which F's times do not count. P3 asks only that K costs at most
+  a quarter more time than F.
 - **Memory and CPU are not separated.** K runs fewer checks at a time, which also lowers CPU contention. The run has
   no arm that only caps the number of concurrent jobs. F's test failures, and K's two, are timing failures under
   load: fastapi's per-test timeout and vue's timer tests.
