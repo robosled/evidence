@@ -1,0 +1,30 @@
+DESCRIBED (counted attempts; K/F)
+  pair 1 (mix-pair-1): failed 2/6 of 19 (guard 0/0, limit 0/0, killed 0/2, gave up 0/0, other 2/4); makespan s 507/516; mean s 230/264; slowest s 459/513; swap+ MiB 0/8097; PSI some s 0.0/32.1; full s 0.0/28.1; oom 0/2; min avail MiB 3330/0; K peak waiting 9; K memory stops 0; survivors killed 0/0
+    failed K ['pytest-sa:1', 'vitest-vue:1']; F ['pytest-fa:1', 'pytest-sa:1', 'tsc-vscode:137', 'tsc-vscode:137', 'vitest-vue:1', 'vitest-vue:1']
+  pair 2 (mix-pair-2): failed 0/4 of 19 (guard 0/0, limit 0/1, killed 0/2, gave up 0/0, other 0/1); makespan s 497/607; mean s 234/288; slowest s 456/601; swap+ MiB 0/8088; PSI some s 0.0/129.3; full s 0.0/111.1; oom 0/2; min avail MiB 2547/0; K peak waiting 9; K memory stops 0; survivors killed 0/0
+    failed K []; F ['pytest-fa:3', 'tsc-vscode:137', 'tsc-vscode:137', 'tsc-vscode:limit']
+  pair 3 (mix-pair-3): failed 0/10 of 19 (guard 0/0, limit 0/6, killed 0/1, gave up 0/0, other 0/3); makespan s 495/643; mean s 222/309; slowest s 449/613; swap+ MiB 0/8107; PSI some s 0.0/195.0; full s 0.0/164.0; oom 0/1; min avail MiB 2552/0; K peak waiting 10; K memory stops 0; survivors killed 0/0
+    failed K []; F ['pytest-fa:1', 'pytest-sa:1', 'tsc-vscode:137', 'tsc-vscode:limit', 'tsc-vscode:limit', 'tsc-vscode:limit', 'tsc-vscode:limit', 'tsc-vscode:limit', 'tsc-vscode:limit', 'vitest-vue:1']
+  pair 4: GUARD in F's set (MemAvailable 0 MiB under 128 MiB for 181 s); F's unfinished checks fail
+  pair 4 (mix-pair-4): failed 0/8 of 19 (guard 0/8, limit 0/0, killed 0/0, gave up 0/0, other 0/0); makespan s 478/517; mean s 223/277; slowest s 438/514; swap+ MiB 0/8111; PSI some s 0.0/173.2; full s 0.0/148.6; oom 0/0; min avail MiB 2939/0; K peak waiting 11; K memory stops 0; survivors killed 0/0
+    failed K []; F ['pytest-fa:137', 'tsc-vscode:137', 'tsc-vscode:137', 'tsc-vscode:137', 'tsc-vscode:137', 'tsc-vscode:137', 'tsc-vscode:137', 'tsc-vscode:137']
+  pair 5 (mix-pair-5): failed 0/3 of 19 (guard 0/0, limit 0/0, killed 0/2, gave up 0/0, other 0/1); makespan s 502/517; mean s 215/259; slowest s 451/511; swap+ MiB 0/8112; PSI some s 0.0/41.5; full s 0.0/35.2; oom 0/2; min avail MiB 3214/0; K peak waiting 8; K memory stops 0; survivors killed 0/0
+    failed K []; F ['pytest-fa:1', 'tsc-vscode:137', 'tsc-vscode:137']
+  pair 6 (mix-pair-6): failed 0/3 of 19 (guard 0/0, limit 0/0, killed 0/2, gave up 0/0, other 0/1); makespan s 503/531; mean s 222/264; slowest s 450/522; swap+ MiB 0/8104; PSI some s 0.0/52.2; full s 0.0/44.3; oom 0/2; min avail MiB 3328/0; K peak waiting 8; K memory stops 0; survivors killed 0/0
+    failed K []; F ['pytest-fa:1', 'tsc-vscode:137', 'tsc-vscode:137']
+  pair 7 (mix-pair-7): failed 0/5 of 19 (guard 0/0, limit 0/2, killed 0/2, gave up 0/0, other 0/1); makespan s 501/610; mean s 236/309; slowest s 462/601; swap+ MiB 0/8103; PSI some s 0.1/125.0; full s 0.0/100.7; oom 0/2; min avail MiB 2945/0; K peak waiting 11; K memory stops 0; survivors killed 0/0
+    failed K []; F ['pytest-fa:1', 'tsc-vscode:137', 'tsc-vscode:137', 'tsc-vscode:limit', 'tsc-vscode:limit']
+  pair 8 (mix-pair-8): failed 0/3 of 19 (guard 0/0, limit 0/0, killed 0/2, gave up 0/0, other 0/1); makespan s 509/544; mean s 223/269; slowest s 457/519; swap+ MiB 0/8110; PSI some s 0.0/69.2; full s 0.0/59.7; oom 0/2; min avail MiB 3231/0; K peak waiting 9; K memory stops 0; survivors killed 0/0
+    failed K []; F ['pytest-fa:1', 'tsc-vscode:137', 'tsc-vscode:137']
+  pair 9 (mix-pair-9): failed 0/4 of 19 (guard 0/0, limit 0/0, killed 0/2, gave up 0/0, other 0/2); makespan s 489/572; mean s 206/280; slowest s 438/556; swap+ MiB 0/8105; PSI some s 0.0/91.9; full s 0.0/76.3; oom 0/2; min avail MiB 3131/0; K peak waiting 9; K memory stops 0; survivors killed 0/0
+    failed K []; F ['pytest-fa:1', 'pytest-sa:1', 'tsc-vscode:137', 'tsc-vscode:137']
+  pair 10: GUARD in F's set (MemAvailable 0 MiB under 128 MiB for 181 s); F's unfinished checks fail
+  pair 10 (mix-pair-10): failed 0/9 of 19 (guard 0/8, limit 0/0, killed 0/0, gave up 0/0, other 0/1); makespan s 496/524; mean s 214/280; slowest s 448/508; swap+ MiB 0/8109; PSI some s 0.0/179.6; full s 0.0/152.8; oom 0/0; min avail MiB 3302/0; K peak waiting 11; K memory stops 0; survivors killed 0/0
+    failed K []; F ['pytest-fa:137', 'pytest-sa:1', 'tsc-vscode:137', 'tsc-vscode:137', 'tsc-vscode:137', 'tsc-vscode:137', 'tsc-vscode:137', 'tsc-vscode:137', 'tsc-vscode:137']
+  medians K/F: failed 0.0/4.5; makespan s 499/538; mean s 223/278; swap+ MiB 0.0/8106.0; PSI some s 0.0/108.4; totals over complete pairs: failed 2/55, oom kills 0/15, K memory stops 0; K peak waiting max 11
+VERDICTS (README.md)
+M  workload: F's set had an out-of-memory kill or swap growth >= 4096 MiB: 10 of 10 pairs hold (needs 9); holds
+P1 failures: K failed fewer checks than F: 10 of 10 pairs hold (needs 9); one-sided sign test p = 0.0010; holds
+P2 oom: no kernel out-of-memory kill during K's set: 10 of 10 pairs hold (needs 10); holds
+P3 time: K's makespan <= 1.25 x F's: 10 of 10 pairs hold (needs 9); holds
+P4 pressure: K's swap growth <= 1024 MiB and PSI some <= max(5.0, 0.25 x F's): 10 of 10 pairs hold (needs 9); holds

@@ -1,0 +1,60 @@
+[2026-12-14T07:12:26Z] K robosled 1.0.0 (protocol formats: 8), sha256 8ed260c6f872ff514ecd02c74ac156c925d88c760e25503c6ae01725db49ce61
+[2026-12-14T07:12:26Z] sha256 ee409a143038c2b965f044c79476a2eff14435a56552b82261f6137f291b4682 <harness>/run.sh
+[2026-12-14T07:12:26Z] sha256 a2e6313d7e70ea910434aa777d413aa4c8a965810f084fc279295048cf973d7e <harness>/checks.sh
+[2026-12-14T07:12:26Z] sha256 956e0dae0967bcf81276c8ab9411308740ee53f348233075b27681b0fc5eea6f <harness>/set.py
+[2026-12-14T07:12:26Z] sha256 853637cd43ee13732ce5853c07df026b2cdeb93e1215bdafd182aef8e149be9a <harness>/sampler.py
+[2026-12-14T07:12:26Z] sha256 a66225c0fdba774f24c13447b10b27d16d64a8f13e2a042ffdf0187a5fc8d918 <harness>/killtree.py
+[2026-12-14T07:12:26Z] sha256 7cad14f1ef7d5923c43dc54e5630277b9c5acbcb6e257bebc6c7a279be6e6bd5 <harness>/criteria.py
+[2026-12-14T07:12:26Z] sha256 fe16ca73f9c59874b00f4e62440235c53e6ca349fab9e1e43cf6547b74b3529a ~/stand/env.sh
+[2026-12-14T07:12:26Z] sha256 f37a26fdf15ee66f854efaac74bfa65204c3b02e274781e3853ac8949fa4fcc7 ~/stand/src/vscode/src/tsconfig.stand.json
+[2026-12-14T07:12:26Z] smoke ''; deadline 2026-12-14T11:52:22Z; 6.18.58.1-microsoft-standard-WSL2, 12 CPUs; Mem: total 32098 used 737; Swap: total 8192 used 96; load 0.30 4.04 12.51; disk free 889 GiB; runner pids 
+[2026-12-14T07:12:26Z] src vscode cac5153c3f24d181f54a3f8c2e641917bd3a772c
+[2026-12-14T07:12:26Z] src vue-core f26ce724ea942298d1cabef73b128e51ed494f7c
+[2026-12-14T07:12:26Z] src sqlalchemy b0f97f56cc71a1ec96f39c76bdef36f453b81cc6
+[2026-12-14T07:12:26Z] src fastapi 0f7b6fd38a70f53680cc4b78123873c41c6ae04a
+[2026-12-14T07:12:26Z] src prometheus f4f7b0b9ce495c4ff266eb116d95c3be502ca307
+[2026-12-14T07:12:26Z] src ripgrep 3e85c6c148fdce38a99ceeb9d2780dc7b03b4a4f
+[2026-12-14T07:12:26Z] mix (19 agents): tsc-vscode tsc-vscode tsc-vscode tsc-vscode tsc-vscode tsc-vscode tsc-vscode lint-vscode lint-vscode lint-vscode vitest-vue vitest-vue vitest-vue go-prom go-prom pytest-sa pytest-fa mypy-fa cargo-rg; limit 600 s; stagger 3 s
+[2026-12-14T07:12:26Z] part A: the learn, one alone run of each check under K from an empty state
+[2026-12-14T07:14:34Z] set learn-tsc-vscode K: failed 0 of 1 rc [0] timed out 0 memory stops 0 mean s 116.1 makespan s 116.1 survivors 0
+[2026-12-14T07:14:54Z] set learn-lint-vscode K: failed 0 of 1 rc [0] timed out 0 memory stops 0 mean s 16.6 makespan s 16.6 survivors 0
+[2026-12-14T07:15:09Z] set learn-vitest-vue K: failed 0 of 1 rc [0] timed out 0 memory stops 0 mean s 12.9 makespan s 12.9 survivors 0
+[2026-12-14T07:15:58Z] set learn-pytest-sa K: failed 0 of 1 rc [0] timed out 0 memory stops 0 mean s 46.4 makespan s 46.4 survivors 0
+[2026-12-14T07:16:07Z] set learn-mypy-fa K: failed 0 of 1 rc [0] timed out 0 memory stops 0 mean s 6.1 makespan s 6.1 survivors 0
+[2026-12-14T07:18:31Z] set learn-pytest-fa K: failed 0 of 1 rc [0] timed out 0 memory stops 0 mean s 141.4 makespan s 141.4 survivors 0
+[2026-12-14T07:19:45Z] set learn-go-prom K: failed 0 of 1 rc [0] timed out 0 memory stops 0 mean s 71.1 makespan s 71.1 survivors 0
+[2026-12-14T07:20:17Z] set learn-cargo-rg K: failed 0 of 1 rc [0] timed out 0 memory stops 0 mean s 29.0 makespan s 29.0 survivors 0
+[2026-12-14T07:21:17Z] baseline load1 1.19; swap used 95 MiB (start 97)
+[2026-12-14T07:21:17Z] part P: 10 pairs, K against F
+[2026-12-14T07:31:06Z] set mix-pair-1 F: failed 6 of 19 rc [0, 0, 1, 0, 0, 0, 0, 0, 137, 0, 1, 1, 0, 137, 0, 0, 1, 0, 0] timed out 0 memory stops 0 mean s 264.3 makespan s 516.2 survivors 0
+[2026-12-14T07:40:37Z] set mix-pair-1 K: failed 2 of 19 rc [0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0] timed out 0 memory stops 0 mean s 229.8 makespan s 507.2 survivors 0
+[2026-12-14T07:40:37Z] mix-pair-1 done
+[2026-12-14T07:50:07Z] set mix-pair-2 K: failed 0 of 19 rc [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0] timed out 0 memory stops 0 mean s 233.9 makespan s 497.5 survivors 0
+[2026-12-14T08:01:18Z] set mix-pair-2 F: failed 4 of 19 rc [137, 0, 0, 3, 0, 137, 0, 0, 0, 0, 0, 137, 0, 0, 0, 0, 0, 0, 0] timed out 1 memory stops 0 mean s 287.6 makespan s 607.1 survivors 0
+[2026-12-14T08:01:18Z] mix-pair-2 done
+[2026-12-14T08:13:34Z] set mix-pair-3 F: failed 10 of 19 rc [0, 137, 0, 0, 137, 137, 0, 137, 137, 0, 0, 1, 1, 137, 137, 0, 0, 0, 1] timed out 6 memory stops 0 mean s 308.6 makespan s 643.2 survivors 0
+[2026-12-14T08:23:58Z] set mix-pair-3 K: failed 0 of 19 rc [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0] timed out 0 memory stops 0 mean s 222.4 makespan s 495.3 survivors 0
+[2026-12-14T08:23:58Z] mix-pair-3 done
+[2026-12-14T08:33:09Z] set mix-pair-4 K: failed 0 of 19 rc [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0] timed out 0 memory stops 0 mean s 223.4 makespan s 477.6 survivors 0
+[2026-12-14T08:42:50Z] set mix-pair-4 F: failed 8 of 19 rc [0, 137, 137, 0, 137, 0, 0, 137, 0, 137, 0, 0, 0, 137, 0, 0, 0, 137, 137] timed out 0 memory stops 0 mean s 276.9 makespan s 517.2 survivors 0 GUARD: MemAvailable 0 MiB under 128 MiB for 181 s
+[2026-12-14T08:42:50Z] mix-pair-4 done
+[2026-12-14T08:54:01Z] set mix-pair-5 F: failed 3 of 19 rc [0, 0, 0, 0, 0, 0, 0, 0, 0, 137, 0, 0, 0, 0, 0, 0, 137, 1, 0] timed out 0 memory stops 0 mean s 259.3 makespan s 517.0 survivors 0
+[2026-12-14T09:03:36Z] set mix-pair-5 K: failed 0 of 19 rc [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0] timed out 0 memory stops 0 mean s 214.7 makespan s 501.9 survivors 0
+[2026-12-14T09:03:36Z] mix-pair-5 done
+[2026-12-14T09:13:12Z] set mix-pair-6 K: failed 0 of 19 rc [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0] timed out 0 memory stops 0 mean s 222.3 makespan s 502.9 survivors 0
+[2026-12-14T09:23:06Z] set mix-pair-6 F: failed 3 of 19 rc [0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 137, 0, 0, 0, 137, 0, 0] timed out 0 memory stops 0 mean s 263.7 makespan s 531.0 survivors 0
+[2026-12-14T09:23:06Z] mix-pair-6 done
+[2026-12-14T09:34:30Z] set mix-pair-7 F: failed 5 of 19 rc [137, 137, 0, 0, 0, 0, 137, 0, 0, 137, 0, 0, 0, 1, 0, 0, 0, 0, 0] timed out 2 memory stops 0 mean s 308.7 makespan s 609.8 survivors 0
+[2026-12-14T09:44:33Z] set mix-pair-7 K: failed 0 of 19 rc [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0] timed out 0 memory stops 0 mean s 236.2 makespan s 500.5 survivors 0
+[2026-12-14T09:44:33Z] mix-pair-7 done
+[2026-12-14T09:54:15Z] set mix-pair-8 K: failed 0 of 19 rc [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0] timed out 0 memory stops 0 mean s 223.1 makespan s 508.9 survivors 0
+[2026-12-14T10:04:23Z] set mix-pair-8 F: failed 3 of 19 rc [0, 0, 0, 0, 137, 1, 0, 0, 0, 0, 0, 0, 0, 0, 137, 0, 0, 0, 0] timed out 0 memory stops 0 mean s 268.7 makespan s 544.3 survivors 0
+[2026-12-14T10:04:23Z] mix-pair-8 done
+[2026-12-14T10:15:08Z] set mix-pair-9 F: failed 4 of 19 rc [0, 0, 0, 1, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 137, 0, 137, 0, 0] timed out 0 memory stops 0 mean s 279.8 makespan s 571.6 survivors 0
+[2026-12-14T10:24:51Z] set mix-pair-9 K: failed 0 of 19 rc [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0] timed out 0 memory stops 0 mean s 205.6 makespan s 489.5 survivors 0
+[2026-12-14T10:24:51Z] mix-pair-9 done
+[2026-12-14T10:34:21Z] set mix-pair-10 K: failed 0 of 19 rc [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0] timed out 0 memory stops 0 mean s 214.0 makespan s 496.5 survivors 0
+[2026-12-14T10:44:08Z] set mix-pair-10 F: failed 9 of 19 rc [0, 1, 0, 0, 0, 137, 0, 137, 137, 0, 137, 0, 0, 137, 137, 0, 137, 137, 0] timed out 0 memory stops 0 mean s 279.7 makespan s 524.1 survivors 0 GUARD: MemAvailable 0 MiB under 128 MiB for 181 s
+[2026-12-14T10:44:08Z] mix-pair-10 done
+[2026-12-14T10:44:08Z] load 42.44 33.38 26.30; swap used 86 MiB; done
+[2026-12-14T10:44:08Z] cleanup done: runner pids now ''; driver exit 0

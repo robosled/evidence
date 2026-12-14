@@ -1,0 +1,9 @@
+robosled: --restart is required: when memory runs short, robosled may kill this command and run it again from scratch
+  --restart=yes  the command is safe to kill at any moment and to run again from scratch
+                 (tests, builds, linters, type checks)
+  --restart=no   anything that changes the world outside its own output (databases,
+                 migrations, deploys, pushes, sending messages, writing shared files)
+When unsure, --restart=no.
+usage: robosled run --restart=yes|no [--mem SIZE] [--label L] [--timeout D]
+       [--on-timeout run|fail] [--no-wait] [--strict] [--where local|auto]
+       -- COMMAND...

@@ -1,0 +1,11 @@
+robosled: waiting for mem 6.7 GiB: position 6 (0s); needs 6.7 GiB, 6.4 GiB free; holders: check:vitest-vue pid 56573 mem 844 MiB (24s), check:go-prom pid 56617 mem 495 MiB (21s), check:tsc-vscode pid 56726 mem 6.7 GiB (18s); if your tool has a time limit, run this in the background or raise the limit
+robosled: waiting for mem 6.7 GiB: position 4 (30s); needs 6.7 GiB, 0 MiB free; holders: check:go-prom pid 56617 mem 495 MiB (51s), check:tsc-vscode pid 56726 mem 6.7 GiB (48s), check:tsc-vscode pid 56818 mem 6.7 GiB (13s), check:pytest-sa pid 56833 mem 723 MiB (5s)
+robosled: waiting for mem 6.7 GiB: position 4 (1m00s); needs 6.7 GiB, 349 MiB free; holders: check:tsc-vscode pid 56726 mem 6.7 GiB (1m18s), check:tsc-vscode pid 56818 mem 6.7 GiB (43s), check:pytest-sa pid 56833 mem 723 MiB (35s)
+robosled: waiting for mem 6.7 GiB: position 4 (1m30s); needs 6.7 GiB, 1.1 GiB free; holders: check:tsc-vscode pid 56726 mem 6.7 GiB (1m48s), check:tsc-vscode pid 56818 mem 6.7 GiB (1m13s)
+robosled: waiting for mem 6.7 GiB: position 4 (2m00s); needs 6.7 GiB, 1.1 GiB free; holders: check:tsc-vscode pid 56726 mem 6.7 GiB (2m18s), check:tsc-vscode pid 56818 mem 6.7 GiB (1m43s)
+robosled: waiting for mem 6.7 GiB: position 3 (2m30s); needs 6.7 GiB, 986 MiB free; holders: check:tsc-vscode pid 56818 mem 6.7 GiB (2m13s), check:tsc-vscode pid 56842 mem 6.7 GiB (5s)
+robosled: waiting for mem 6.7 GiB: position 1 (3m00s); needs 6.7 GiB, 899 MiB free; holders: check:tsc-vscode pid 56842 mem 6.7 GiB (35s), check:tsc-vscode pid 56888 mem 6.7 GiB (14s), check:pytest-fa pid 56909 mem 248 MiB (14s)
+robosled: waiting for mem 6.7 GiB: position 1 (3m30s); needs 6.7 GiB, 936 MiB free; holders: check:tsc-vscode pid 56842 mem 6.7 GiB (1m05s), check:tsc-vscode pid 56888 mem 6.7 GiB (44s), check:pytest-fa pid 56909 mem 248 MiB (44s)
+robosled: waiting for mem 6.7 GiB: position 1 (4m00s); needs 6.7 GiB, 871 MiB free; holders: check:tsc-vscode pid 56842 mem 6.7 GiB (1m35s), check:tsc-vscode pid 56888 mem 6.7 GiB (1m15s), check:pytest-fa pid 56909 mem 248 MiB (1m14s)
+robosled: waiting for mem 6.7 GiB: position 1 (4m30s); needs 6.7 GiB, 903 MiB free; holders: check:tsc-vscode pid 56842 mem 6.7 GiB (2m05s), check:tsc-vscode pid 56888 mem 6.7 GiB (1m45s), check:pytest-fa pid 56909 mem 248 MiB (1m44s)
+robosled: check:tsc-vscode peaked at 6.9 GiB; its next run reserves 6.7 GiB

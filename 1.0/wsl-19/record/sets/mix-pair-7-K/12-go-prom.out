@@ -1,0 +1,22 @@
+robosled: waiting for mem 1.6 GiB: position 5 (0s); needs 1.6 GiB, 0 MiB free; holders: check:tsc-vscode pid 592986 mem 6.8 GiB (33s), check:tsc-vscode pid 592997 mem 6.8 GiB (30s), check:vitest-vue pid 593008 mem 1.4 GiB (27s), check:pytest-sa pid 593066 mem 748 MiB (24s), check:cargo-rg pid 593107 mem 564 MiB (21s), check:tsc-vscode pid 593279 mem 6.8 GiB (18s), check:tsc-vscode pid 593443 mem 6.8 GiB (14s); if your tool has a time limit, run this in the background or raise the limit
+robosled: waiting for mem 1.6 GiB: position 4 (30s); needs 1.6 GiB, 33 MiB free; holders: check:tsc-vscode pid 592986 mem 6.8 GiB (1m03s), check:tsc-vscode pid 592997 mem 6.8 GiB (1m00s), check:pytest-sa pid 593066 mem 748 MiB (54s), check:cargo-rg pid 593107 mem 564 MiB (51s), check:tsc-vscode pid 593279 mem 6.8 GiB (48s), check:tsc-vscode pid 593443 mem 6.8 GiB (44s), check:vitest-vue pid 593511 mem 1.4 GiB (26s)
+robosled: waiting for mem 1.6 GiB: position 3 (1m00s); needs 1.6 GiB, 199 MiB free; holders: check:tsc-vscode pid 592986 mem 6.8 GiB (1m33s), check:tsc-vscode pid 592997 mem 6.8 GiB (1m30s), check:pytest-sa pid 593066 mem 748 MiB (1m24s), check:tsc-vscode pid 593279 mem 6.8 GiB (1m18s), check:tsc-vscode pid 593443 mem 6.8 GiB (1m14s), check:vitest-vue pid 593559 mem 1.4 GiB (18s), check:mypy-fa pid 594291 mem 331 MiB (4s)
+robosled: waiting for mem 1.6 GiB: position 3 (1m30s); needs 1.6 GiB, 1.2 GiB free; holders: check:tsc-vscode pid 592986 mem 6.8 GiB (2m03s), check:tsc-vscode pid 592997 mem 6.8 GiB (2m00s), check:tsc-vscode pid 593279 mem 6.8 GiB (1m48s), check:tsc-vscode pid 593443 mem 6.8 GiB (1m44s), check:go-prom pid 594379 mem 1.6 GiB (19s)
+robosled: waiting for mem 1.6 GiB: position 3 (2m00s); needs 1.6 GiB, 1.3 GiB free; holders: check:tsc-vscode pid 592986 mem 6.8 GiB (2m33s), check:tsc-vscode pid 592997 mem 6.8 GiB (2m30s), check:tsc-vscode pid 593279 mem 6.8 GiB (2m18s), check:tsc-vscode pid 593443 mem 6.8 GiB (2m15s), check:go-prom pid 594379 mem 1.6 GiB (49s)
+robosled: waiting for mem 1.6 GiB: position 3 (2m30s); holders: check:tsc-vscode pid 592986 mem 6.8 GiB (3m03s), check:tsc-vscode pid 592997 mem 6.8 GiB (3m00s), check:tsc-vscode pid 593279 mem 6.8 GiB (2m48s), check:tsc-vscode pid 593443 mem 6.8 GiB (2m45s)
+robosled: waiting for mem 1.6 GiB: position 3 (3m00s); holders: check:tsc-vscode pid 592986 mem 6.8 GiB (3m33s), check:tsc-vscode pid 592997 mem 6.8 GiB (3m30s), check:tsc-vscode pid 593279 mem 6.8 GiB (3m18s), check:tsc-vscode pid 593443 mem 6.8 GiB (3m15s)
+robosled: waiting for mem 1.6 GiB: position 3 (3m30s); holders: check:tsc-vscode pid 592986 mem 6.8 GiB (4m03s), check:tsc-vscode pid 592997 mem 6.8 GiB (4m00s), check:tsc-vscode pid 593279 mem 6.8 GiB (3m48s), check:tsc-vscode pid 593443 mem 6.8 GiB (3m45s)
+ok  	github.com/prometheus/prometheus/tsdb	104.101s
+ok  	github.com/prometheus/prometheus/tsdb/agent	73.409s
+ok  	github.com/prometheus/prometheus/tsdb/chunkenc	0.739s
+ok  	github.com/prometheus/prometheus/tsdb/chunks	15.338s
+?   	github.com/prometheus/prometheus/tsdb/compression	[no test files]
+?   	github.com/prometheus/prometheus/tsdb/encoding	[no test files]
+ok  	github.com/prometheus/prometheus/tsdb/fileutil	0.133s
+ok  	github.com/prometheus/prometheus/tsdb/goversion	0.032s
+ok  	github.com/prometheus/prometheus/tsdb/index	21.916s
+ok  	github.com/prometheus/prometheus/tsdb/record	0.428s
+ok  	github.com/prometheus/prometheus/tsdb/tombstones	0.047s
+ok  	github.com/prometheus/prometheus/tsdb/tsdbutil	0.180s
+ok  	github.com/prometheus/prometheus/tsdb/wlog	68.783s
+robosled: check:go-prom peaked at 2.1 GiB; its next run reserves 1.6 GiB

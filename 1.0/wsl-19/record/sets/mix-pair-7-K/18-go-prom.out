@@ -1,0 +1,16 @@
+robosled: waiting for mem 1.6 GiB: position 10 (0s); needs 1.6 GiB, 0 MiB free; holders: check:tsc-vscode pid 592986 mem 6.8 GiB (51s), check:tsc-vscode pid 592997 mem 6.8 GiB (48s), check:pytest-sa pid 593066 mem 748 MiB (42s), check:cargo-rg pid 593107 mem 564 MiB (39s), check:tsc-vscode pid 593279 mem 6.8 GiB (36s), check:tsc-vscode pid 593443 mem 6.8 GiB (32s), check:vitest-vue pid 593511 mem 1.4 GiB (14s); if your tool has a time limit, run this in the background or raise the limit
+robosled: waiting for mem 1.6 GiB: position 9 (30s); needs 1.6 GiB, 86 MiB free; holders: check:tsc-vscode pid 592986 mem 6.8 GiB (1m21s), check:tsc-vscode pid 592997 mem 6.8 GiB (1m18s), check:pytest-sa pid 593066 mem 748 MiB (1m12s), check:cargo-rg pid 593107 mem 564 MiB (1m09s), check:tsc-vscode pid 593279 mem 6.8 GiB (1m06s), check:tsc-vscode pid 593443 mem 6.8 GiB (1m02s), check:vitest-vue pid 593559 mem 1.4 GiB (6s)
+ok  	github.com/prometheus/prometheus/tsdb	64.217s
+ok  	github.com/prometheus/prometheus/tsdb/agent	22.656s
+ok  	github.com/prometheus/prometheus/tsdb/chunkenc	0.372s
+ok  	github.com/prometheus/prometheus/tsdb/chunks	5.532s
+?   	github.com/prometheus/prometheus/tsdb/compression	[no test files]
+?   	github.com/prometheus/prometheus/tsdb/encoding	[no test files]
+ok  	github.com/prometheus/prometheus/tsdb/fileutil	0.046s
+ok  	github.com/prometheus/prometheus/tsdb/goversion	0.003s
+ok  	github.com/prometheus/prometheus/tsdb/index	9.451s
+ok  	github.com/prometheus/prometheus/tsdb/record	0.095s
+ok  	github.com/prometheus/prometheus/tsdb/tombstones	0.025s
+ok  	github.com/prometheus/prometheus/tsdb/tsdbutil	0.026s
+ok  	github.com/prometheus/prometheus/tsdb/wlog	66.535s
+robosled: check:go-prom peaked at 2.1 GiB; its next run reserves 1.6 GiB

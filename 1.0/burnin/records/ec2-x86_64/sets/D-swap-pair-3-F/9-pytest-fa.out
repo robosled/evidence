@@ -1,0 +1,149 @@
+........................................................................ [  1%]
+........................................................................ [  2%]
+........................................................................ [  4%]
+.................................................................s.s.s.. [  5%]
+........................................................................ [  6%]
+........................................................................ [  8%]
+........................................................................ [  9%]
+........................................................................ [ 11%]
+........ssss............................................................ [ 12%]
+........................................................................ [ 13%]
+........................................................................ [ 15%]
+........................................................................ [ 16%]
+........................................................................ [ 17%]
+........................................................................ [ 19%]
+........................................................................ [ 20%]
+........................................................................ [ 22%]
+........................................................................ [ 23%]
+........................................................................ [ 24%]
+........................................................................ [ 26%]
+........................................................................ [ 27%]
+........................................................................ [ 28%]
+........................................................................ [ 30%]
+........................................................................ [ 31%]
+........................................................................ [ 33%]
+........................................................................ [ 34%]
+........................................................................ [ 35%]
+........................................................................ [ 37%]
+........................................................................ [ 38%]
+........................................................................ [ 40%]
+..............................................................sss....... [ 41%]
+........................................................................ [ 42%]
+........................................................................ [ 44%]
+........................................................................ [ 45%]
+........................................................................ [ 46%]
+........................................................................ [ 48%]
+........................................................................ [ 49%]
+........................................................................ [ 51%]
+........................................................................ [ 52%]
+........................................................................ [ 53%]
+........................................................................ [ 55%]
+........................................................................ [ 56%]
+........................................................................ [ 57%]
+........................................................................ [ 59%]
+........................................................................ [ 60%]
+........................................................................ [ 62%]
+........................................................................ [ 63%]
+........................................................................ [ 64%]
+......................................................................s. [ 66%]
+........................................................................ [ 67%]
+..............................................................INTERNALERROR> Traceback (most recent call last):
+INTERNALERROR>   File "$HOME/burnin/venv-fa/lib/python3.11/site-packages/pluggy/_callers.py", line 43, in run_old_style_hookwrapper
+INTERNALERROR>     teardown.send(result)
+INTERNALERROR>   File "$HOME/burnin/venv-fa/lib/python3.11/site-packages/logfire/_internal/integrations/pytest.py", line 438, in pytest_runtest_makereport
+INTERNALERROR>     report: pytest.TestReport = outcome.get_result()
+INTERNALERROR>                                 ^^^^^^^^^^^^^^^^^^^^
+INTERNALERROR>   File "$HOME/burnin/venv-fa/lib/python3.11/site-packages/pluggy/_result.py", line 103, in get_result
+INTERNALERROR>     raise exc.with_traceback(tb)
+INTERNALERROR>   File "$HOME/burnin/venv-fa/lib/python3.11/site-packages/pluggy/_callers.py", line 38, in run_old_style_hookwrapper
+INTERNALERROR>     res = yield
+INTERNALERROR>           ^^^^^
+INTERNALERROR>   File "$HOME/burnin/venv-fa/lib/python3.11/site-packages/pluggy/_callers.py", line 139, in _multicall
+INTERNALERROR>     teardown.throw(exception)
+INTERNALERROR>   File "$HOME/burnin/venv-fa/lib/python3.11/site-packages/_pytest/skipping.py", line 280, in pytest_runtest_makereport
+INTERNALERROR>     rep = yield
+INTERNALERROR>           ^^^^^
+INTERNALERROR>   File "$HOME/burnin/venv-fa/lib/python3.11/site-packages/pluggy/_callers.py", line 121, in _multicall
+INTERNALERROR>     res = hook_impl.function(*args)
+INTERNALERROR>           ^^^^^^^^^^^^^^^^^^^^^^^^^
+INTERNALERROR>   File "$HOME/burnin/venv-fa/lib/python3.11/site-packages/_pytest/runner.py", line 385, in pytest_runtest_makereport
+INTERNALERROR>     return TestReport.from_item_and_call(item, call)
+INTERNALERROR>            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+INTERNALERROR>   File "$HOME/burnin/venv-fa/lib/python3.11/site-packages/_pytest/reports.py", line 438, in from_item_and_call
+INTERNALERROR>     longrepr = _format_failed_longrepr(item, call, excinfo)
+INTERNALERROR>                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+INTERNALERROR>   File "$HOME/burnin/venv-fa/lib/python3.11/site-packages/_pytest/reports.py", line 263, in _format_failed_longrepr
+INTERNALERROR>     longrepr = item.repr_failure(excinfo)
+INTERNALERROR>                ^^^^^^^^^^^^^^^^^^^^^^^^^^
+INTERNALERROR>   File "$HOME/burnin/venv-fa/lib/python3.11/site-packages/_pytest/python.py", line 1749, in repr_failure
+INTERNALERROR>     return self._repr_failure_py(excinfo, style=style)
+INTERNALERROR>            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+INTERNALERROR>   File "$HOME/burnin/venv-fa/lib/python3.11/site-packages/_pytest/nodes.py", line 448, in _repr_failure_py
+INTERNALERROR>     return excinfo.getrepr(
+INTERNALERROR>            ^^^^^^^^^^^^^^^^
+INTERNALERROR>   File "$HOME/burnin/venv-fa/lib/python3.11/site-packages/_pytest/_code/code.py", line 774, in getrepr
+INTERNALERROR>     return fmt.repr_excinfo(self)
+INTERNALERROR>            ^^^^^^^^^^^^^^^^^^^^^^
+INTERNALERROR>   File "$HOME/burnin/venv-fa/lib/python3.11/site-packages/_pytest/_code/code.py", line 1224, in repr_excinfo
+INTERNALERROR>     reprtraceback = self.repr_traceback(excinfo_)
+INTERNALERROR>                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+INTERNALERROR>   File "$HOME/burnin/venv-fa/lib/python3.11/site-packages/_pytest/_code/code.py", line 1149, in repr_traceback
+INTERNALERROR>     entries = [
+INTERNALERROR>               ^
+INTERNALERROR>   File "$HOME/burnin/venv-fa/lib/python3.11/site-packages/_pytest/_code/code.py", line 1150, in <listcomp>
+INTERNALERROR>     self.repr_traceback_entry(entry, excinfo if last == entry else None)
+INTERNALERROR>   File "$HOME/burnin/venv-fa/lib/python3.11/site-packages/_pytest/_code/code.py", line 1080, in repr_traceback_entry
+INTERNALERROR>     source = self._getentrysource(entry)
+INTERNALERROR>              ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+INTERNALERROR>   File "$HOME/burnin/venv-fa/lib/python3.11/site-packages/_pytest/_code/code.py", line 916, in _getentrysource
+INTERNALERROR>     source = entry.getsource(self.astcache)
+INTERNALERROR>              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+INTERNALERROR>   File "$HOME/burnin/venv-fa/lib/python3.11/site-packages/_pytest/_code/code.py", line 292, in getsource
+INTERNALERROR>     source = self.frame.code.fullsource
+INTERNALERROR>              ^^^^^^^^^^^^^^^^^^^^^^^^^^
+INTERNALERROR>   File "$HOME/burnin/venv-fa/lib/python3.11/site-packages/_pytest/_code/code.py", line 105, in fullsource
+INTERNALERROR>     full, _ = findsource(self.raw)
+INTERNALERROR>               ^^^^^^^^^^^^^^^^^^^^
+INTERNALERROR>   File "$HOME/burnin/venv-fa/lib/python3.11/site-packages/_pytest/_code/source.py", line 127, in findsource
+INTERNALERROR>     sourcelines, lineno = inspect.findsource(obj)
+INTERNALERROR>                           ^^^^^^^^^^^^^^^^^^^^^^^
+INTERNALERROR>   File "$HOME/burnin/cache/uv-python/cpython-3.11.18-linux-x86_64-gnu/lib/python3.11/inspect.py", line 1071, in findsource
+INTERNALERROR>     module = getmodule(object, file)
+INTERNALERROR>              ^^^^^^^^^^^^^^^^^^^^^^^
+INTERNALERROR>   File "$HOME/burnin/cache/uv-python/cpython-3.11.18-linux-x86_64-gnu/lib/python3.11/inspect.py", line 994, in getmodule
+INTERNALERROR>     f = getabsfile(module)
+INTERNALERROR>         ^^^^^^^^^^^^^^^^^^
+INTERNALERROR>   File "$HOME/burnin/cache/uv-python/cpython-3.11.18-linux-x86_64-gnu/lib/python3.11/inspect.py", line 963, in getabsfile
+INTERNALERROR>     _filename = getsourcefile(object) or getfile(object)
+INTERNALERROR>                 ^^^^^^^^^^^^^^^^^^^^^
+INTERNALERROR>   File "$HOME/burnin/cache/uv-python/cpython-3.11.18-linux-x86_64-gnu/lib/python3.11/inspect.py", line 945, in getsourcefile
+INTERNALERROR>     if os.path.exists(filename):
+INTERNALERROR>        ^^^^^^^^^^^^^^^^^^^^^^^^
+INTERNALERROR>   File "<frozen genericpath>", line 19, in exists
+INTERNALERROR>   File "$HOME/burnin/venv-fa/lib/python3.11/site-packages/pytest_timeout.py", line 317, in handler
+INTERNALERROR>     timeout_sigalrm(item, settings)
+INTERNALERROR>   File "$HOME/burnin/venv-fa/lib/python3.11/site-packages/pytest_timeout.py", line 502, in timeout_sigalrm
+INTERNALERROR>     pytest.fail(PYTEST_FAILURE_MESSAGE % settings.timeout)
+INTERNALERROR>   File "$HOME/burnin/venv-fa/lib/python3.11/site-packages/_pytest/outcomes.py", line 162, in __call__
+INTERNALERROR>     raise Failed(msg=reason, pytrace=pytrace)
+INTERNALERROR> Failed: Timeout (>20.0s) from pytest-timeout.
+INTERNALERROR> 
+INTERNALERROR> During handling of the above exception, another exception occurred:
+INTERNALERROR> 
+INTERNALERROR> Traceback (most recent call last):
+INTERNALERROR>   File "$HOME/burnin/venv-fa/lib/python3.11/site-packages/_pytest/main.py", line 330, in wrap_session
+INTERNALERROR>     session.exitstatus = doit(config, session) or 0
+INTERNALERROR>                          ^^^^^^^^^^^^^^^^^^^^^
+INTERNALERROR>   File "$HOME/burnin/venv-fa/lib/python3.11/site-packages/_pytest/main.py", line 384, in _main
+INTERNALERROR>     config.hook.pytest_runtestloop(session=session)
+INTERNALERROR>   File "$HOME/burnin/venv-fa/lib/python3.11/site-packages/pluggy/_hooks.py", line 512, in __call__
+INTERNALERROR>     return self._hookexec(self.name, self._hookimpls.copy(), kwargs, firstresult)
+INTERNALERROR>            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+INTERNALERROR>   File "$HOME/burnin/venv-fa/lib/python3.11/site-packages/pluggy/_manager.py", line 120, in _hookexec
+INTERNALERROR>     return self._inner_hookexec(hook_name, methods, kwargs, firstresult)
+INTERNALERROR>            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+INTERNALERROR>   File "$HOME/burnin/venv-fa/lib/python3.11/site-packages/pluggy/_callers.py", line 167, in _multicall
+INTERNALERROR>     raise exception
+INTERNALERROR>   File "$HOME/burnin/venv-fa/lib/python3.11/site-packages/pluggy/_callers.py", line 139, in _multicall
+INTERNALERROR>     teardown.throw(exception)
+INTERNALERROR>   File "$HOME/burnin/venv-fa/lib/python3.11/site-packages/_pytest/logging.py", line 816, in pytest_runtestloop

@@ -1,0 +1,2179 @@
+[    0.000000] Booting Linux on physical CPU 0x0000000000 [0x410fd4f1]
+[    0.000000] Linux version 7.0.0-1021-aws (buildd@bos03-arm64-100) (aarch64-linux-gnu-gcc-13 (Ubuntu 13.3.0-6ubuntu2~24.04.1) 13.3.0, GNU ld (GNU Binutils for Ubuntu) 2.42) #22~24.04.1-Ubuntu SMP PREEMPT Wed Dec  2 14:44:05 UTC 2026 (Ubuntu 7.0.0-1021.22~24.04.1-aws 7.0.14)
+[    0.000000] KASLR enabled
+[    0.000000] efi: EFI v2.7 by EDK II
+[    0.000000] efi: SMBIOS=0x7bed0000 SMBIOS 3.0=0x7beb0000 ACPI=0x786e0000 ACPI 2.0=0x786e0014 MEMATTR=0x7a5f1018 MOKvar=0x7be80000 RNG=0x6fad0018 MEMRESERVE=0x78546f18 
+[    0.000000] random: crng init done
+[    0.000000] secureboot: Secure boot disabled
+[    0.000000] ACPI: Early table checksum verification disabled
+[    0.000000] ACPI: RSDP 0x00000000786E0014 000024 (v02 AMAZON)
+[    0.000000] ACPI: XSDT 0x00000000786D00E8 00006C (v01 AMAZON AMZNFACP 00000001      01000013)
+[    0.000000] ACPI: FACP 0x00000000786B0000 000114 (v06 AMAZON AMZNFACP 00000001 AMZN 00000001)
+[    0.000000] ACPI: DSDT 0x0000000078630000 00179F (v02 AMAZON AMZNDSDT 00000001 AMZN 00000001)
+[    0.000000] ACPI: FACS 0x0000000078620000 000040
+[    0.000000] ACPI: APIC 0x00000000786C0000 0001A8 (v04 AMAZON AMZNAPIC 00000001 AMZN 00000001)
+[    0.000000] ACPI: SPCR 0x00000000786A0000 000050 (v02 AMAZON AMZNSPCR 00000001 AMZN 00000001)
+[    0.000000] ACPI: GTDT 0x0000000078690000 000060 (v02 AMAZON AMZNGTDT 00000001 AMZN 00000001)
+[    0.000000] ACPI: MCFG 0x0000000078680000 00005C (v02 AMAZON AMZNMCFG 00000001 AMZN 00000001)
+[    0.000000] ACPI: SLIT 0x0000000078670000 00002D (v01 AMAZON AMZNSLIT 00000001 AMZN 00000001)
+[    0.000000] ACPI: IORT 0x0000000078660000 000078 (v01 AMAZON AMZNIORT 00000001 AMZN 00000001)
+[    0.000000] ACPI: PPTT 0x0000000078650000 00010C (v02 AMAZON AMZNPPTT 00000001 AMZN 00000001)
+[    0.000000] ACPI: SRAT 0x0000000078640000 0000C8 (v03 AMAZON AMZNSRAT 00000001 AMZN 00000001)
+[    0.000000] ACPI: SPCR: console: uart,mmio,0x80000000,115200
+[    0.000000] ACPI: SRAT: Node 0 PXM 0 [mem 0x40000000-0x7fffffff]
+[    0.000000] ACPI: SRAT: Node 0 PXM 0 [mem 0x400000000-0x7bfffffff]
+[    0.000000] NUMA: Node 0 [mem 0x40000000-0x7fffffff] + [mem 0x400000000-0x7adffffff] -> [mem 0x40000000-0x7adffffff]
+[    0.000000] NODE_DATA(0) allocated [mem 0x7ac08e440-0x7ac093fff]
+[    0.000000] psci: probing for conduit method from ACPI.
+[    0.000000] psci: PSCIv1.0 detected in firmware.
+[    0.000000] psci: Using standard PSCI v0.2 function IDs
+[    0.000000] psci: Trusted OS migration not required
+[    0.000000] psci: SMC Calling Convention v1.1
+[    0.000000] smccc: KVM: hypervisor services detected (0x00000000 0x00000000 0x00000000 0x00000001)
+[    0.000000] ACPI: NUMA: SRAT: PXM 0 -> MPIDR 0x0 -> Node 0
+[    0.000000] ACPI: NUMA: SRAT: PXM 0 -> MPIDR 0x1 -> Node 0
+[    0.000000] ACPI: NUMA: SRAT: PXM 0 -> MPIDR 0x2 -> Node 0
+[    0.000000] ACPI: NUMA: SRAT: PXM 0 -> MPIDR 0x3 -> Node 0
+[    0.000000] Zone ranges:
+[    0.000000]   DMA      [mem 0x0000000040000000-0x00000000ffffffff]
+[    0.000000]   DMA32    empty
+[    0.000000]   Normal   [mem 0x0000000100000000-0x00000007adffffff]
+[    0.000000]   Device   empty
+[    0.000000] Movable zone start for each node
+[    0.000000] Early memory node ranges
+[    0.000000]   node   0: [mem 0x0000000040000000-0x000000007861ffff]
+[    0.000000]   node   0: [mem 0x0000000078620000-0x000000007862ffff]
+[    0.000000]   node   0: [mem 0x0000000078630000-0x00000000786effff]
+[    0.000000]   node   0: [mem 0x00000000786f0000-0x000000007872ffff]
+[    0.000000]   node   0: [mem 0x0000000078730000-0x000000007bbfffff]
+[    0.000000]   node   0: [mem 0x000000007bc00000-0x000000007bfdffff]
+[    0.000000]   node   0: [mem 0x000000007bfe0000-0x000000007fffffff]
+[    0.000000]   node   0: [mem 0x0000000400000000-0x00000007adffffff]
+[    0.000000] Initmem setup node 0 [mem 0x0000000040000000-0x00000007adffffff]
+[    0.000000] On node 0, zone Normal: 8192 pages in unavailable ranges
+[    0.000000] percpu: Embedded 57 pages/cpu s109912 r8192 d115368 u233472
+[    0.000000] pcpu-alloc: s109912 r8192 d115368 u233472 alloc=57*4096
+[    0.000000] pcpu-alloc: [0] 0 [0] 1 [0] 2 [0] 3 
+[    0.000000] Detected PIPT I-cache on CPU0
+[    0.000000] CPU features: detected: Address authentication (architected QARMA5 algorithm)
+[    0.000000] CPU features: detected: GICv3 CPU interface
+[    0.000000] CPU features: detected: Spectre-v4
+[    0.000000] CPU features: detected: Spectre-BHB
+[    0.000000] CPU features: detected: Broken broadcast TLBI completion
+[    0.000000] CPU features: detected: SSBS not fully self-synchronizing
+[    0.000000] alternatives: applying boot alternatives
+[    0.000000] Kernel command line: BOOT_IMAGE=/vmlinuz-7.0.0-1021-aws root=PARTUUID=92217a05-a2b0-4649-9971-0d4898b645ed ro console=tty1 console=ttyS0 nvme_core.io_timeout=4294967295 panic=-1
+[    0.000000] printk: log buffer data + meta data: 262144 + 1114112 = 1376256 bytes
+[    0.000000] Dentry cache hash table entries: 2097152 (order: 12, 16777216 bytes, linear)
+[    0.000000] Inode-cache hash table entries: 1048576 (order: 11, 8388608 bytes, linear)
+[    0.000000] software IO TLB: area num 4.
+[    0.000000] software IO TLB: mapped [mem 0x000000007c000000-0x0000000080000000] (64MB)
+[    0.000000] Fallback order for Node 0: 0 
+[    0.000000] Built 1 zonelists, mobility grouping on.  Total pages: 4120576
+[    0.000000] Policy zone: Normal
+[    0.000000] mem auto-init: stack:all(zero), heap alloc:on, heap free:off
+[    0.000000] SLUB: HWalign=64, Order=0-3, MinObjects=0, CPUs=4, Nodes=1
+[    0.000000] ftrace: allocating 70548 entries in 276 pages
+[    0.000000] ftrace: allocated 276 pages with 3 groups
+[    0.000000] rcu: Hierarchical RCU implementation.
+[    0.000000] rcu: 	RCU restricting CPUs from NR_CPUS=512 to nr_cpu_ids=4.
+[    0.000000] 	Trampoline variant of Tasks RCU enabled.
+[    0.000000] 	Rude variant of Tasks RCU enabled.
+[    0.000000] 	Tracing variant of Tasks RCU enabled.
+[    0.000000] rcu: RCU calculated value of scheduler-enlistment delay is 100 jiffies.
+[    0.000000] rcu: Adjusting geometry for rcu_fanout_leaf=16, nr_cpu_ids=4
+[    0.000000] RCU Tasks: Setting shift to 2 and lim to 1 rcu_task_cb_adjust=1 rcu_task_cpu_ids=4.
+[    0.000000] RCU Tasks Rude: Setting shift to 2 and lim to 1 rcu_task_cb_adjust=1 rcu_task_cpu_ids=4.
+[    0.000000] NR_IRQS: 64, nr_irqs: 64, preallocated irqs: 0
+[    0.000000] GICv3: 96 SPIs implemented
+[    0.000000] GICv3: 0 Extended SPIs implemented
+[    0.000000] Root IRQ handler: gic_handle_irq
+[    0.000000] GICv3: GICv3 features: 16 PPIs
+[    0.000000] GICv3: GICD_CTLR.DS=1, SCR_EL3.FIQ=0
+[    0.000000] GICv3: Enabling SGIs without active state
+[    0.000000] GICv3: CPU0: found redistributor 0 region 0:0x0000000010200000
+[    0.000000] ITS [mem 0x10080000-0x1009ffff]
+[    0.000000] ITS@0x0000000010080000: allocated 8192 Devices @400320000 (indirect, esz 8, psz 64K, shr 1)
+[    0.000000] ITS@0x0000000010080000: allocated 8192 Interrupt Collections @400330000 (flat, esz 8, psz 64K, shr 1)
+[    0.000000] GICv3: using LPI property table @0x0000000400340000
+[    0.000000] ITS: Using hypervisor restricted LPI range [256]
+[    0.000000] GICv3: CPU0: using allocated LPI pending table @0x0000000400350000
+[    0.000000] rcu: srcu_init: Setting srcu_struct sizes based on contention.
+[    0.000000] clocksource: jiffies: mask: 0xffffffff max_cycles: 0xffffffff, max_idle_ns: 1911260446275000 ns
+[    0.000000] arch_timer: cp15 timer running at 1000.00MHz (virt).
+[    0.000000] clocksource: arch_sys_counter: mask: 0x1fffffffffffffff max_cycles: 0x1cd42e4dffb, max_idle_ns: 881590591483 ns
+[    0.000000] sched_clock: 61 bits at 1000MHz, resolution 1ns, wraps every 4398046511103ns
+[    0.000100] Console: colour dummy device 80x25
+[    0.000103] printk: legacy console [tty1] enabled
+[    0.000244] ACPI: Core revision 20251212
+[    0.000290] Calibrating delay loop (skipped), value calculated using timer frequency.. 2000.00 BogoMIPS (lpj=1000000)
+[    0.000294] pid_max: default: 32768 minimum: 301
+[    0.000410] landlock: Up and running.
+[    0.000411] Yama: becoming mindful.
+[    0.000544] AppArmor: AppArmor initialized
+[    0.000546] AppArmor: AppArmor secmark mediation reserved: ready to be enabled
+[    0.000841] LSM support for eBPF active
+[    0.000994] Mount-cache hash table entries: 32768 (order: 6, 262144 bytes, linear)
+[    0.001017] Mountpoint-cache hash table entries: 32768 (order: 6, 262144 bytes, linear)
+[    0.001103] VFS: Finished mounting rootfs on nullfs
+[    0.001507] rcu: Hierarchical SRCU implementation.
+[    0.001512] rcu: 	Max phase no-delay instances is 400.
+[    0.001543] Timer migration: 1 hierarchy levels; 8 children per group; 1 crossnode level
+[    0.001754] fsl-mc MSI: ITS@0x10080000 domain created
+[    0.001766] Remapping and enabling EFI services.
+[    0.001842] smp: Bringing up secondary CPUs ...
+[    0.001996] Detected PIPT I-cache on CPU1
+[    0.002026] GICv3: CPU1: found redistributor 1 region 0:0x0000000010220000
+[    0.002090] GICv3: CPU1: using allocated LPI pending table @0x0000000400360000
+[    0.002140] CPU1: Booted secondary processor 0x0000000001 [0x410fd4f1]
+[    0.002322] Detected PIPT I-cache on CPU2
+[    0.002347] GICv3: CPU2: found redistributor 2 region 0:0x0000000010240000
+[    0.002410] GICv3: CPU2: using allocated LPI pending table @0x0000000400370000
+[    0.002455] CPU2: Booted secondary processor 0x0000000002 [0x410fd4f1]
+[    0.002623] Detected PIPT I-cache on CPU3
+[    0.002652] GICv3: CPU3: found redistributor 3 region 0:0x0000000010260000
+[    0.002715] GICv3: CPU3: using allocated LPI pending table @0x0000000400380000
+[    0.002760] CPU3: Booted secondary processor 0x0000000003 [0x410fd4f1]
+[    0.002815] smp: Brought up 1 node, 4 CPUs
+[    0.002831] SMP: Total of 4 processors activated.
+[    0.002833] CPU: All CPU(s) started at EL1
+[    0.002838] CPU features: detected: Branch Target Identification
+[    0.002840] CPU features: detected: ARMv8.4 Translation Table Level
+[    0.002842] CPU features: detected: Instruction cache invalidation not required for I/D coherence
+[    0.002844] CPU features: detected: Data cache clean to the PoU not required for I/D coherence
+[    0.002846] CPU features: detected: Common not Private translations
+[    0.002848] CPU features: detected: CRC32 instructions
+[    0.002849] CPU features: detected: Data cache clean to Point of Deep Persistence
+[    0.002851] CPU features: detected: Data cache clean to Point of Persistence
+[    0.002853] CPU features: detected: Data independent timing control (DIT)
+[    0.002855] CPU features: detected: E0PD
+[    0.002856] CPU features: detected: Enhanced Privileged Access Never
+[    0.002858] CPU features: detected: Enhanced Virtualization Traps
+[    0.002860] CPU features: detected: Generic authentication (architected QARMA5 algorithm)
+[    0.002863] CPU features: detected: RCpc load-acquire (LDAPR)
+[    0.002864] CPU features: detected: LSE atomic instructions
+[    0.002866] CPU features: detected: Privileged Access Never
+[    0.002868] CPU features: detected: PMUv3
+[    0.002869] CPU features: detected: RAS Extension Support
+[    0.002871] CPU features: detected: RASv1p1 Extension Support
+[    0.002872] CPU features: detected: Random Number Generator
+[    0.002874] CPU features: detected: Speculation barrier (SB)
+[    0.002875] CPU features: detected: Stage-2 Force Write-Back
+[    0.002877] CPU features: detected: TLB range maintenance instructions
+[    0.002878] CPU features: detected: XNX
+[    0.002880] CPU features: detected: Speculative Store Bypassing Safe (SSBS)
+[    0.002882] CPU features: detected: Scalable Vector Extension
+[    0.002925] alternatives: applying system-wide alternatives
+[    0.004835] CPU features: detected: Hardware dirty bit management on CPU0-3
+[    0.004841] SVE: maximum available vector length 16 bytes per vector
+[    0.004843] SVE: default vector length 16 bytes per vector
+[    0.004953] Memory: 14667568K/16482304K available (26240K kernel code, 6186K rwdata, 19304K rodata, 14976K init, 1309K bss, 1805124K reserved, 0K cma-reserved)
+[    0.005132] devtmpfs: initialized
+[    0.006301] posixtimers hash table entries: 2048 (order: 3, 32768 bytes, linear)
+[    0.006308] futex hash table entries: 1024 (65536 bytes on 1 NUMA nodes, total 64 KiB, linear).
+[    0.006354] 2G module region forced by RANDOMIZE_MODULE_REGION_FULL
+[    0.006356] 0 pages in range for non-PLT usage
+[    0.006356] 507232 pages in range for PLT usage
+[    0.006575] SMBIOS 3.0.0 present.
+[    0.006579] DMI: Amazon EC2 m8g.xlarge/, BIOS 1.0 11/1/2018
+[    0.006583] DMI: Memory slots populated: 0/0
+[    0.007618] NET: Registered PF_NETLINK/PF_ROUTE protocol family
+[    0.007788] DMA: preallocated 2048 KiB GFP_KERNEL pool for atomic allocations
+[    0.007861] DMA: preallocated 2048 KiB GFP_KERNEL|GFP_DMA pool for atomic allocations
+[    0.007873] audit: initializing netlink subsys (disabled)
+[    0.007916] audit: type=2000 audit(0.006:1): state=initialized audit_enabled=0 res=1
+[    0.008052] thermal_sys: Registered thermal governor 'fair_share'
+[    0.008054] thermal_sys: Registered thermal governor 'bang_bang'
+[    0.008056] thermal_sys: Registered thermal governor 'step_wise'
+[    0.008058] thermal_sys: Registered thermal governor 'user_space'
+[    0.008059] thermal_sys: Registered thermal governor 'power_allocator'
+[    0.008071] cpuidle: using governor ladder
+[    0.008076] cpuidle: using governor menu
+[    0.008114] hw-breakpoint: found 6 breakpoint and 4 watchpoint registers.
+[    0.008142] ASID allocator initialised with 65536 entries
+[    0.008227] acpiphp: ACPI Hot Plug PCI Controller Driver version: 0.5
+[    0.008285] Serial: AMBA PL011 UART driver
+[    0.008581] HugeTLB: registered 1.00 GiB page size, pre-allocated 0 pages
+[    0.008584] HugeTLB: 0 KiB vmemmap can be freed for a 1.00 GiB page
+[    0.008586] HugeTLB: registered 32.0 MiB page size, pre-allocated 0 pages
+[    0.008588] HugeTLB: 0 KiB vmemmap can be freed for a 32.0 MiB page
+[    0.008590] HugeTLB: registered 2.00 MiB page size, pre-allocated 0 pages
+[    0.008591] HugeTLB: 0 KiB vmemmap can be freed for a 2.00 MiB page
+[    0.008593] HugeTLB: registered 64.0 KiB page size, pre-allocated 0 pages
+[    0.008594] HugeTLB: 0 KiB vmemmap can be freed for a 64.0 KiB page
+[    0.009228] fbcon: Taking over console
+[    0.009251] ACPI: Added _OSI(Module Device)
+[    0.009253] ACPI: Added _OSI(Processor Device)
+[    0.009255] ACPI: Added _OSI(Processor Aggregator Device)
+[    0.009634] ACPI: 1 ACPI AML tables successfully acquired and loaded
+[    0.009751] ACPI: \_SB_: platform _OSC: OS support mask [006e6efe]
+[    0.009836] ACPI: Interpreter enabled
+[    0.009838] ACPI: Using GIC for interrupt routing
+[    0.009900] ACPI: MCFG table detected, 3 entries
+[    0.010999] ACPI: CPU0 has been hot-added
+[    0.011017] ACPI: CPU1 has been hot-added
+[    0.011032] ACPI: CPU2 has been hot-added
+[    0.011045] ACPI: CPU3 has been hot-added
+[    0.011124] ACPI: PCI Root Bridge [PCI0] (domain 0000 [bus 00])
+[    0.011130] acpi PNP0A08:00: _OSC: OS supports [ExtendedConfig ASPM ClockPM Segments MSI EDR HPX-Type3]
+[    0.011166] acpi PNP0A08:00: _OSC: platform does not support [SHPCHotplug AER LTR DPC]
+[    0.011200] acpi PNP0A08:00: _OSC: OS now controls [PCIeHotplug PME PCIeCapability]
+[    0.011275] acpi PNP0A08:00: ECAM area [mem 0x20000000-0x200fffff] reserved by PNP0C02:00
+[    0.011288] acpi PNP0A08:00: ECAM at [mem 0x20000000-0x200fffff] for [bus 00]
+[    0.011298] ACPI: Remapped I/O 0x000000001fff0000 to [io  0x0000-0xffff window]
+[    0.011534] acpiphp: Slot [1] registered
+[    0.011547] acpiphp: Slot [2] registered
+[    0.011557] acpiphp: Slot [3] registered
+[    0.011567] acpiphp: Slot [4] registered
+[    0.011577] acpiphp: Slot [5] registered
+[    0.011586] acpiphp: Slot [6] registered
+[    0.011596] acpiphp: Slot [7] registered
+[    0.011605] acpiphp: Slot [8] registered
+[    0.011615] acpiphp: Slot [9] registered
+[    0.011624] acpiphp: Slot [10] registered
+[    0.011634] acpiphp: Slot [11] registered
+[    0.011644] acpiphp: Slot [12] registered
+[    0.011653] acpiphp: Slot [13] registered
+[    0.011663] acpiphp: Slot [14] registered
+[    0.011672] acpiphp: Slot [15] registered
+[    0.011682] acpiphp: Slot [16] registered
+[    0.011693] acpiphp: Slot [17] registered
+[    0.011702] acpiphp: Slot [18] registered
+[    0.011712] acpiphp: Slot [19] registered
+[    0.011722] acpiphp: Slot [20] registered
+[    0.011731] acpiphp: Slot [21] registered
+[    0.011741] acpiphp: Slot [22] registered
+[    0.011751] acpiphp: Slot [23] registered
+[    0.011760] acpiphp: Slot [24] registered
+[    0.011770] acpiphp: Slot [25] registered
+[    0.011780] acpiphp: Slot [26] registered
+[    0.011789] acpiphp: Slot [27] registered
+[    0.011799] acpiphp: Slot [28] registered
+[    0.011808] acpiphp: Slot [29] registered
+[    0.011818] acpiphp: Slot [30] registered
+[    0.011827] acpiphp: Slot [31] registered
+[    0.011845] PCI host bridge to bus 0000:00
+[    0.011858] pci_bus 0000:00: root bus resource [mem 0x80000000-0x81ffffff window]
+[    0.011861] pci_bus 0000:00: root bus resource [io  0x0000-0xffff window]
+[    0.011863] pci_bus 0000:00: root bus resource [mem 0x400000000000-0x400001ffffff window]
+[    0.011865] pci_bus 0000:00: root bus resource [bus 00]
+[    0.011867] PCI: OF: of_root node is NULL, cannot create PCI host bridge node
+[    0.011914] pci 0000:00:00.0: [1d0f:0200] type 00 class 0x060000 conventional PCI endpoint
+[    0.012337] pci 0000:00:01.0: [1d0f:8250] type 00 class 0x070003 conventional PCI endpoint
+[    0.012552] pci 0000:00:01.0: BAR 0 [mem 0x80000000-0x80000fff]
+[    0.012817] pci 0000:00:04.0: [1d0f:8061] type 00 class 0x010802 PCIe Endpoint
+[    0.013411] pci 0000:00:04.0: BAR 0 [mem 0x80004000-0x80007fff]
+[    0.013460] pci 0000:00:04.0: enabling Extended Tags
+[    0.013714] pci 0000:00:04.0: PME# supported from D0 D1 D2 D3hot D3cold
+[    0.014060] pci_bus 0000:00: resource 4 [mem 0x80000000-0x81ffffff window]
+[    0.014063] pci_bus 0000:00: resource 5 [io  0x0000-0xffff window]
+[    0.014065] pci_bus 0000:00: resource 6 [mem 0x400000000000-0x400001ffffff window]
+[    0.014395] ACPI: PCI: Interrupt link GSI0 configured for IRQ 35
+[    0.014401] ACPI: PCI: Interrupt link GSI1 configured for IRQ 36
+[    0.014406] ACPI: PCI: Interrupt link GSI2 configured for IRQ 37
+[    0.014411] ACPI: PCI: Interrupt link GSI3 configured for IRQ 38
+[    0.014461] ACPI: PCI Root Bridge [PC01] (domain 0000 [bus 01-23])
+[    0.014466] acpi PNP0A08:01: _OSC: OS supports [ExtendedConfig ASPM ClockPM Segments MSI EDR HPX-Type3]
+[    0.014496] acpi PNP0A08:01: _OSC: platform does not support [SHPCHotplug AER LTR DPC]
+[    0.014529] acpi PNP0A08:01: _OSC: OS now controls [PCIeHotplug PME PCIeCapability]
+[    0.014574] acpi PNP0A08:01: ECAM area [mem 0x20100000-0x223fffff] reserved by PNP0C02:00
+[    0.014598] acpi PNP0A08:01: ECAM at [mem 0x20100000-0x223fffff] for [bus 01-23]
+[    0.014636] PCI host bridge to bus 0000:01
+[    0.014644] pci_bus 0000:01: root bus resource [mem 0x84000000-0x882fffff window]
+[    0.014647] pci_bus 0000:01: root bus resource [mem 0x400002000000-0x400021ffffff window]
+[    0.014649] pci_bus 0000:01: root bus resource [bus 01-23]
+[    0.014651] PCI: OF: of_root node is NULL, cannot create PCI host bridge node
+[    0.014734] pci 0000:01:00.0: [1d0f:0200] type 01 class 0x060400 PCIe Root Port
+[    0.014855] pci 0000:01:00.0: BAR 0 [mem 0x84000000-0x840003ff]
+[    0.014869] pci 0000:01:00.0: PCI bridge to [bus 02-23]
+[    0.014900] pci 0000:01:00.0:   bridge window [mem 0x84100000-0x882fffff]
+[    0.014938] pci 0000:01:00.0:   bridge window [mem 0x400002000000-0x400021ffffff 64bit pref]
+[    0.015588] pci 0000:02:00.0: [1d0f:0200] type 01 class 0x060400 PCIe Switch Upstream Port
+[    0.015701] pci 0000:02:00.0: BAR 0 [mem 0x84100000-0x841003ff]
+[    0.015715] pci 0000:02:00.0: PCI bridge to [bus 03-23]
+[    0.015741] pci 0000:02:00.0:   bridge window [mem 0x84200000-0x882fffff]
+[    0.015780] pci 0000:02:00.0:   bridge window [mem 0x400002000000-0x400021ffffff 64bit pref]
+[    0.016332] pci 0000:03:00.0: [1d0f:0200] type 01 class 0x060400 PCIe Switch Downstream Port
+[    0.016440] pci 0000:03:00.0: BAR 0 [mem 0x84200000-0x842003ff]
+[    0.016454] pci 0000:03:00.0: PCI bridge to [bus 04]
+[    0.016480] pci 0000:03:00.0:   bridge window [mem 0x84300000-0x844fffff]
+[    0.016519] pci 0000:03:00.0:   bridge window [mem 0x400002000000-0x400002ffffff 64bit pref]
+[    0.016984] pci 0000:03:00.1: [1d0f:0200] type 01 class 0x060400 PCIe Switch Downstream Port
+[    0.017094] pci 0000:03:00.1: BAR 0 [mem 0x84200400-0x842007ff]
+[    0.017108] pci 0000:03:00.1: PCI bridge to [bus 05]
+[    0.017135] pci 0000:03:00.1:   bridge window [mem 0x84500000-0x846fffff]
+[    0.017173] pci 0000:03:00.1:   bridge window [mem 0x400003000000-0x400003ffffff 64bit pref]
+[    0.017617] pci 0000:03:00.2: [1d0f:0200] type 01 class 0x060400 PCIe Switch Downstream Port
+[    0.017725] pci 0000:03:00.2: BAR 0 [mem 0x84200800-0x84200bff]
+[    0.017739] pci 0000:03:00.2: PCI bridge to [bus 06]
+[    0.017765] pci 0000:03:00.2:   bridge window [mem 0x84700000-0x848fffff]
+[    0.017803] pci 0000:03:00.2:   bridge window [mem 0x400004000000-0x400004ffffff 64bit pref]
+[    0.018239] pci 0000:03:00.3: [1d0f:0200] type 01 class 0x060400 PCIe Switch Downstream Port
+[    0.018367] pci 0000:03:00.3: BAR 0 [mem 0x84200c00-0x84200fff]
+[    0.018382] pci 0000:03:00.3: PCI bridge to [bus 07]
+[    0.018407] pci 0000:03:00.3:   bridge window [mem 0x84900000-0x84afffff]
+[    0.018446] pci 0000:03:00.3:   bridge window [mem 0x400005000000-0x400005ffffff 64bit pref]
+[    0.018879] pci 0000:03:00.4: [1d0f:0200] type 01 class 0x060400 PCIe Switch Downstream Port
+[    0.018989] pci 0000:03:00.4: BAR 0 [mem 0x84201000-0x842013ff]
+[    0.019003] pci 0000:03:00.4: PCI bridge to [bus 08]
+[    0.019029] pci 0000:03:00.4:   bridge window [mem 0x84b00000-0x84cfffff]
+[    0.019067] pci 0000:03:00.4:   bridge window [mem 0x400006000000-0x400006ffffff 64bit pref]
+[    0.019500] pci 0000:03:00.5: [1d0f:0200] type 01 class 0x060400 PCIe Switch Downstream Port
+[    0.019607] pci 0000:03:00.5: BAR 0 [mem 0x84201400-0x842017ff]
+[    0.019622] pci 0000:03:00.5: PCI bridge to [bus 09]
+[    0.019648] pci 0000:03:00.5:   bridge window [mem 0x84d00000-0x84efffff]
+[    0.019686] pci 0000:03:00.5:   bridge window [mem 0x400007000000-0x400007ffffff 64bit pref]
+[    0.020125] pci 0000:03:00.6: [1d0f:0200] type 01 class 0x060400 PCIe Switch Downstream Port
+[    0.020232] pci 0000:03:00.6: BAR 0 [mem 0x84201800-0x84201bff]
+[    0.020246] pci 0000:03:00.6: PCI bridge to [bus 0a]
+[    0.020272] pci 0000:03:00.6:   bridge window [mem 0x84f00000-0x850fffff]
+[    0.020311] pci 0000:03:00.6:   bridge window [mem 0x400008000000-0x400008ffffff 64bit pref]
+[    0.020746] pci 0000:03:00.7: [1d0f:0200] type 01 class 0x060400 PCIe Switch Downstream Port
+[    0.020853] pci 0000:03:00.7: BAR 0 [mem 0x84201c00-0x84201fff]
+[    0.020868] pci 0000:03:00.7: PCI bridge to [bus 0b]
+[    0.020894] pci 0000:03:00.7:   bridge window [mem 0x85100000-0x852fffff]
+[    0.020933] pci 0000:03:00.7:   bridge window [mem 0x400009000000-0x400009ffffff 64bit pref]
+[    0.021402] pci 0000:03:01.0: [1d0f:0200] type 01 class 0x060400 PCIe Switch Downstream Port
+[    0.021509] pci 0000:03:01.0: BAR 0 [mem 0x84202000-0x842023ff]
+[    0.021524] pci 0000:03:01.0: PCI bridge to [bus 0c]
+[    0.021550] pci 0000:03:01.0:   bridge window [mem 0x85300000-0x854fffff]
+[    0.021588] pci 0000:03:01.0:   bridge window [mem 0x40000a000000-0x40000affffff 64bit pref]
+[    0.022023] pci 0000:03:01.1: [1d0f:0200] type 01 class 0x060400 PCIe Switch Downstream Port
+[    0.022128] pci 0000:03:01.1: BAR 0 [mem 0x84202400-0x842027ff]
+[    0.022142] pci 0000:03:01.1: PCI bridge to [bus 0d]
+[    0.022168] pci 0000:03:01.1:   bridge window [mem 0x85500000-0x856fffff]
+[    0.022206] pci 0000:03:01.1:   bridge window [mem 0x40000b000000-0x40000bffffff 64bit pref]
+[    0.022639] pci 0000:03:01.2: [1d0f:0200] type 01 class 0x060400 PCIe Switch Downstream Port
+[    0.022743] pci 0000:03:01.2: BAR 0 [mem 0x84202800-0x84202bff]
+[    0.022757] pci 0000:03:01.2: PCI bridge to [bus 0e]
+[    0.022784] pci 0000:03:01.2:   bridge window [mem 0x85700000-0x858fffff]
+[    0.022822] pci 0000:03:01.2:   bridge window [mem 0x40000c000000-0x40000cffffff 64bit pref]
+[    0.023256] pci 0000:03:01.3: [1d0f:0200] type 01 class 0x060400 PCIe Switch Downstream Port
+[    0.023361] pci 0000:03:01.3: BAR 0 [mem 0x84202c00-0x84202fff]
+[    0.023375] pci 0000:03:01.3: PCI bridge to [bus 0f]
+[    0.023401] pci 0000:03:01.3:   bridge window [mem 0x85900000-0x85afffff]
+[    0.023439] pci 0000:03:01.3:   bridge window [mem 0x40000d000000-0x40000dffffff 64bit pref]
+[    0.023873] pci 0000:03:01.4: [1d0f:0200] type 01 class 0x060400 PCIe Switch Downstream Port
+[    0.023982] pci 0000:03:01.4: BAR 0 [mem 0x84203000-0x842033ff]
+[    0.023996] pci 0000:03:01.4: PCI bridge to [bus 10]
+[    0.024023] pci 0000:03:01.4:   bridge window [mem 0x85b00000-0x85cfffff]
+[    0.024062] pci 0000:03:01.4:   bridge window [mem 0x40000e000000-0x40000effffff 64bit pref]
+[    0.024497] pci 0000:03:01.5: [1d0f:0200] type 01 class 0x060400 PCIe Switch Downstream Port
+[    0.024602] pci 0000:03:01.5: BAR 0 [mem 0x84203400-0x842037ff]
+[    0.024616] pci 0000:03:01.5: PCI bridge to [bus 11]
+[    0.024642] pci 0000:03:01.5:   bridge window [mem 0x85d00000-0x85efffff]
+[    0.024681] pci 0000:03:01.5:   bridge window [mem 0x40000f000000-0x40000fffffff 64bit pref]
+[    0.025119] pci 0000:03:01.6: [1d0f:0200] type 01 class 0x060400 PCIe Switch Downstream Port
+[    0.025223] pci 0000:03:01.6: BAR 0 [mem 0x84203800-0x84203bff]
+[    0.025237] pci 0000:03:01.6: PCI bridge to [bus 12]
+[    0.025263] pci 0000:03:01.6:   bridge window [mem 0x85f00000-0x860fffff]
+[    0.025302] pci 0000:03:01.6:   bridge window [mem 0x400010000000-0x400010ffffff 64bit pref]
+[    0.025737] pci 0000:03:01.7: [1d0f:0200] type 01 class 0x060400 PCIe Switch Downstream Port
+[    0.025842] pci 0000:03:01.7: BAR 0 [mem 0x84203c00-0x84203fff]
+[    0.025858] pci 0000:03:01.7: PCI bridge to [bus 13]
+[    0.025887] pci 0000:03:01.7:   bridge window [mem 0x86100000-0x862fffff]
+[    0.025929] pci 0000:03:01.7:   bridge window [mem 0x400011000000-0x400011ffffff 64bit pref]
+[    0.026432] pci 0000:03:02.0: [1d0f:0200] type 01 class 0x060400 PCIe Switch Downstream Port
+[    0.026538] pci 0000:03:02.0: BAR 0 [mem 0x84204000-0x842043ff]
+[    0.026552] pci 0000:03:02.0: PCI bridge to [bus 14]
+[    0.026578] pci 0000:03:02.0:   bridge window [mem 0x86300000-0x864fffff]
+[    0.026616] pci 0000:03:02.0:   bridge window [mem 0x400012000000-0x400012ffffff 64bit pref]
+[    0.027050] pci 0000:03:02.1: [1d0f:0200] type 01 class 0x060400 PCIe Switch Downstream Port
+[    0.027155] pci 0000:03:02.1: BAR 0 [mem 0x84204400-0x842047ff]
+[    0.027169] pci 0000:03:02.1: PCI bridge to [bus 15]
+[    0.027195] pci 0000:03:02.1:   bridge window [mem 0x86500000-0x866fffff]
+[    0.027233] pci 0000:03:02.1:   bridge window [mem 0x400013000000-0x400013ffffff 64bit pref]
+[    0.027665] pci 0000:03:02.2: [1d0f:0200] type 01 class 0x060400 PCIe Switch Downstream Port
+[    0.027770] pci 0000:03:02.2: BAR 0 [mem 0x84204800-0x84204bff]
+[    0.027784] pci 0000:03:02.2: PCI bridge to [bus 16]
+[    0.027810] pci 0000:03:02.2:   bridge window [mem 0x86700000-0x868fffff]
+[    0.027848] pci 0000:03:02.2:   bridge window [mem 0x400014000000-0x400014ffffff 64bit pref]
+[    0.028282] pci 0000:03:02.3: [1d0f:0200] type 01 class 0x060400 PCIe Switch Downstream Port
+[    0.028387] pci 0000:03:02.3: BAR 0 [mem 0x84204c00-0x84204fff]
+[    0.028401] pci 0000:03:02.3: PCI bridge to [bus 17]
+[    0.028427] pci 0000:03:02.3:   bridge window [mem 0x86900000-0x86afffff]
+[    0.028465] pci 0000:03:02.3:   bridge window [mem 0x400015000000-0x400015ffffff 64bit pref]
+[    0.028898] pci 0000:03:02.4: [1d0f:0200] type 01 class 0x060400 PCIe Switch Downstream Port
+[    0.029011] pci 0000:03:02.4: BAR 0 [mem 0x84205000-0x842053ff]
+[    0.029025] pci 0000:03:02.4: PCI bridge to [bus 18]
+[    0.029051] pci 0000:03:02.4:   bridge window [mem 0x86b00000-0x86cfffff]
+[    0.029090] pci 0000:03:02.4:   bridge window [mem 0x400016000000-0x400016ffffff 64bit pref]
+[    0.029524] pci 0000:03:02.5: [1d0f:0200] type 01 class 0x060400 PCIe Switch Downstream Port
+[    0.029629] pci 0000:03:02.5: BAR 0 [mem 0x84205400-0x842057ff]
+[    0.029643] pci 0000:03:02.5: PCI bridge to [bus 19]
+[    0.029669] pci 0000:03:02.5:   bridge window [mem 0x86d00000-0x86efffff]
+[    0.029707] pci 0000:03:02.5:   bridge window [mem 0x400017000000-0x400017ffffff 64bit pref]
+[    0.030144] pci 0000:03:02.6: [1d0f:0200] type 01 class 0x060400 PCIe Switch Downstream Port
+[    0.030248] pci 0000:03:02.6: BAR 0 [mem 0x84205800-0x84205bff]
+[    0.030262] pci 0000:03:02.6: PCI bridge to [bus 1a]
+[    0.030288] pci 0000:03:02.6:   bridge window [mem 0x86f00000-0x870fffff]
+[    0.030326] pci 0000:03:02.6:   bridge window [mem 0x400018000000-0x400018ffffff 64bit pref]
+[    0.030757] pci 0000:03:02.7: [1d0f:0200] type 01 class 0x060400 PCIe Switch Downstream Port
+[    0.030862] pci 0000:03:02.7: BAR 0 [mem 0x84205c00-0x84205fff]
+[    0.030876] pci 0000:03:02.7: PCI bridge to [bus 1b]
+[    0.030902] pci 0000:03:02.7:   bridge window [mem 0x87100000-0x872fffff]
+[    0.030941] pci 0000:03:02.7:   bridge window [mem 0x400019000000-0x400019ffffff 64bit pref]
+[    0.031473] pci 0000:03:03.0: [1d0f:0200] type 01 class 0x060400 PCIe Switch Downstream Port
+[    0.031578] pci 0000:03:03.0: BAR 0 [mem 0x84206000-0x842063ff]
+[    0.031592] pci 0000:03:03.0: PCI bridge to [bus 1c]
+[    0.031618] pci 0000:03:03.0:   bridge window [mem 0x87300000-0x874fffff]
+[    0.031657] pci 0000:03:03.0:   bridge window [mem 0x40001a000000-0x40001affffff 64bit pref]
+[    0.032092] pci 0000:03:03.1: [1d0f:0200] type 01 class 0x060400 PCIe Switch Downstream Port
+[    0.032196] pci 0000:03:03.1: BAR 0 [mem 0x84206400-0x842067ff]
+[    0.032211] pci 0000:03:03.1: PCI bridge to [bus 1d]
+[    0.032237] pci 0000:03:03.1:   bridge window [mem 0x87500000-0x876fffff]
+[    0.032275] pci 0000:03:03.1:   bridge window [mem 0x40001b000000-0x40001bffffff 64bit pref]
+[    0.032708] pci 0000:03:03.2: [1d0f:0200] type 01 class 0x060400 PCIe Switch Downstream Port
+[    0.032812] pci 0000:03:03.2: BAR 0 [mem 0x84206800-0x84206bff]
+[    0.032826] pci 0000:03:03.2: PCI bridge to [bus 1e]
+[    0.032852] pci 0000:03:03.2:   bridge window [mem 0x87700000-0x878fffff]
+[    0.032890] pci 0000:03:03.2:   bridge window [mem 0x40001c000000-0x40001cffffff 64bit pref]
+[    0.033348] pci 0000:03:03.3: [1d0f:0200] type 01 class 0x060400 PCIe Switch Downstream Port
+[    0.033454] pci 0000:03:03.3: BAR 0 [mem 0x84206c00-0x84206fff]
+[    0.033468] pci 0000:03:03.3: PCI bridge to [bus 1f]
+[    0.033494] pci 0000:03:03.3:   bridge window [mem 0x87900000-0x87afffff]
+[    0.033532] pci 0000:03:03.3:   bridge window [mem 0x40001d000000-0x40001dffffff 64bit pref]
+[    0.033965] pci 0000:03:03.4: [1d0f:0200] type 01 class 0x060400 PCIe Switch Downstream Port
+[    0.034071] pci 0000:03:03.4: BAR 0 [mem 0x84207000-0x842073ff]
+[    0.034085] pci 0000:03:03.4: PCI bridge to [bus 20]
+[    0.034111] pci 0000:03:03.4:   bridge window [mem 0x87b00000-0x87cfffff]
+[    0.034149] pci 0000:03:03.4:   bridge window [mem 0x40001e000000-0x40001effffff 64bit pref]
+[    0.034582] pci 0000:03:03.5: [1d0f:0200] type 01 class 0x060400 PCIe Switch Downstream Port
+[    0.034687] pci 0000:03:03.5: BAR 0 [mem 0x84207400-0x842077ff]
+[    0.034702] pci 0000:03:03.5: PCI bridge to [bus 21]
+[    0.034728] pci 0000:03:03.5:   bridge window [mem 0x87d00000-0x87efffff]
+[    0.034766] pci 0000:03:03.5:   bridge window [mem 0x40001f000000-0x40001fffffff 64bit pref]
+[    0.035201] pci 0000:03:03.6: [1d0f:0200] type 01 class 0x060400 PCIe Switch Downstream Port
+[    0.035307] pci 0000:03:03.6: BAR 0 [mem 0x84207800-0x84207bff]
+[    0.035321] pci 0000:03:03.6: PCI bridge to [bus 22]
+[    0.035347] pci 0000:03:03.6:   bridge window [mem 0x87f00000-0x880fffff]
+[    0.035385] pci 0000:03:03.6:   bridge window [mem 0x400020000000-0x400020ffffff 64bit pref]
+[    0.035817] pci 0000:03:03.7: [1d0f:0200] type 01 class 0x060400 PCIe Switch Downstream Port
+[    0.035922] pci 0000:03:03.7: BAR 0 [mem 0x84207c00-0x84207fff]
+[    0.035936] pci 0000:03:03.7: PCI bridge to [bus 23]
+[    0.035962] pci 0000:03:03.7:   bridge window [mem 0x88100000-0x882fffff]
+[    0.036003] pci 0000:03:03.7:   bridge window [mem 0x400021000000-0x400021ffffff 64bit pref]
+[    0.040707] pci_bus 0000:01: on NUMA node 0
+[    0.040709] pci 0000:01:00.0: PCI bridge to [bus 02-23]
+[    0.040745] pci 0000:01:00.0: bridge window [io  0x0000-0x0fff]: can't claim; no compatible bridge window
+[    0.040761] pci 0000:02:00.0: PCI bridge to [bus 03-23]
+[    0.040796] pci 0000:02:00.0: bridge window [io  0x0000-0x0fff]: can't claim; no compatible bridge window
+[    0.040811] pci 0000:03:00.0: PCI bridge to [bus 04]
+[    0.040845] pci 0000:03:00.0: bridge window [io  0x0000-0x0fff]: can't claim; no compatible bridge window
+[    0.040860] pci 0000:03:00.1: PCI bridge to [bus 05]
+[    0.040894] pci 0000:03:00.1: bridge window [io  0x0000-0x0fff]: can't claim; no compatible bridge window
+[    0.040909] pci 0000:03:00.2: PCI bridge to [bus 06]
+[    0.040945] pci 0000:03:00.2: bridge window [io  0x0000-0x0fff]: can't claim; no compatible bridge window
+[    0.040960] pci 0000:03:00.3: PCI bridge to [bus 07]
+[    0.040995] pci 0000:03:00.3: bridge window [io  0x0000-0x0fff]: can't claim; no compatible bridge window
+[    0.041010] pci 0000:03:00.4: PCI bridge to [bus 08]
+[    0.041044] pci 0000:03:00.4: bridge window [io  0x0000-0x0fff]: can't claim; no compatible bridge window
+[    0.041059] pci 0000:03:00.5: PCI bridge to [bus 09]
+[    0.041093] pci 0000:03:00.5: bridge window [io  0x0000-0x0fff]: can't claim; no compatible bridge window
+[    0.041108] pci 0000:03:00.6: PCI bridge to [bus 0a]
+[    0.041142] pci 0000:03:00.6: bridge window [io  0x0000-0x0fff]: can't claim; no compatible bridge window
+[    0.041157] pci 0000:03:00.7: PCI bridge to [bus 0b]
+[    0.041191] pci 0000:03:00.7: bridge window [io  0x0000-0x0fff]: can't claim; no compatible bridge window
+[    0.041206] pci 0000:03:01.0: PCI bridge to [bus 0c]
+[    0.041240] pci 0000:03:01.0: bridge window [io  0x0000-0x0fff]: can't claim; no compatible bridge window
+[    0.041255] pci 0000:03:01.1: PCI bridge to [bus 0d]
+[    0.041289] pci 0000:03:01.1: bridge window [io  0x0000-0x0fff]: can't claim; no compatible bridge window
+[    0.041304] pci 0000:03:01.2: PCI bridge to [bus 0e]
+[    0.041338] pci 0000:03:01.2: bridge window [io  0x0000-0x0fff]: can't claim; no compatible bridge window
+[    0.041352] pci 0000:03:01.3: PCI bridge to [bus 0f]
+[    0.041387] pci 0000:03:01.3: bridge window [io  0x0000-0x0fff]: can't claim; no compatible bridge window
+[    0.041401] pci 0000:03:01.4: PCI bridge to [bus 10]
+[    0.041436] pci 0000:03:01.4: bridge window [io  0x0000-0x0fff]: can't claim; no compatible bridge window
+[    0.041450] pci 0000:03:01.5: PCI bridge to [bus 11]
+[    0.041485] pci 0000:03:01.5: bridge window [io  0x0000-0x0fff]: can't claim; no compatible bridge window
+[    0.041499] pci 0000:03:01.6: PCI bridge to [bus 12]
+[    0.041534] pci 0000:03:01.6: bridge window [io  0x0000-0x0fff]: can't claim; no compatible bridge window
+[    0.041548] pci 0000:03:01.7: PCI bridge to [bus 13]
+[    0.041583] pci 0000:03:01.7: bridge window [io  0x0000-0x0fff]: can't claim; no compatible bridge window
+[    0.041597] pci 0000:03:02.0: PCI bridge to [bus 14]
+[    0.041632] pci 0000:03:02.0: bridge window [io  0x0000-0x0fff]: can't claim; no compatible bridge window
+[    0.041646] pci 0000:03:02.1: PCI bridge to [bus 15]
+[    0.041681] pci 0000:03:02.1: bridge window [io  0x0000-0x0fff]: can't claim; no compatible bridge window
+[    0.041696] pci 0000:03:02.2: PCI bridge to [bus 16]
+[    0.041730] pci 0000:03:02.2: bridge window [io  0x0000-0x0fff]: can't claim; no compatible bridge window
+[    0.041745] pci 0000:03:02.3: PCI bridge to [bus 17]
+[    0.041779] pci 0000:03:02.3: bridge window [io  0x0000-0x0fff]: can't claim; no compatible bridge window
+[    0.041793] pci 0000:03:02.4: PCI bridge to [bus 18]
+[    0.041828] pci 0000:03:02.4: bridge window [io  0x0000-0x0fff]: can't claim; no compatible bridge window
+[    0.041842] pci 0000:03:02.5: PCI bridge to [bus 19]
+[    0.041877] pci 0000:03:02.5: bridge window [io  0x0000-0x0fff]: can't claim; no compatible bridge window
+[    0.041892] pci 0000:03:02.6: PCI bridge to [bus 1a]
+[    0.041926] pci 0000:03:02.6: bridge window [io  0x0000-0x0fff]: can't claim; no compatible bridge window
+[    0.041941] pci 0000:03:02.7: PCI bridge to [bus 1b]
+[    0.041975] pci 0000:03:02.7: bridge window [io  0x0000-0x0fff]: can't claim; no compatible bridge window
+[    0.041991] pci 0000:03:03.0: PCI bridge to [bus 1c]
+[    0.042025] pci 0000:03:03.0: bridge window [io  0x0000-0x0fff]: can't claim; no compatible bridge window
+[    0.042040] pci 0000:03:03.1: PCI bridge to [bus 1d]
+[    0.042074] pci 0000:03:03.1: bridge window [io  0x0000-0x0fff]: can't claim; no compatible bridge window
+[    0.042089] pci 0000:03:03.2: PCI bridge to [bus 1e]
+[    0.042123] pci 0000:03:03.2: bridge window [io  0x0000-0x0fff]: can't claim; no compatible bridge window
+[    0.042138] pci 0000:03:03.3: PCI bridge to [bus 1f]
+[    0.042173] pci 0000:03:03.3: bridge window [io  0x0000-0x0fff]: can't claim; no compatible bridge window
+[    0.042188] pci 0000:03:03.4: PCI bridge to [bus 20]
+[    0.042222] pci 0000:03:03.4: bridge window [io  0x0000-0x0fff]: can't claim; no compatible bridge window
+[    0.042237] pci 0000:03:03.5: PCI bridge to [bus 21]
+[    0.042271] pci 0000:03:03.5: bridge window [io  0x0000-0x0fff]: can't claim; no compatible bridge window
+[    0.042286] pci 0000:03:03.6: PCI bridge to [bus 22]
+[    0.042320] pci 0000:03:03.6: bridge window [io  0x0000-0x0fff]: can't claim; no compatible bridge window
+[    0.042335] pci 0000:03:03.7: PCI bridge to [bus 23]
+[    0.042369] pci 0000:03:03.7: bridge window [io  0x0000-0x0fff]: can't claim; no compatible bridge window
+[    0.042395] pci 0000:01:00.0: bridge window [io  size 0x20000]: can't assign; no space
+[    0.042398] pci 0000:01:00.0: bridge window [io  size 0x20000]: failed to assign
+[    0.042401] pci 0000:01:00.0: bridge window [io  size 0x20000]: can't assign; no space
+[    0.042403] pci 0000:01:00.0: bridge window [io  size 0x20000]: failed to assign
+[    0.042406] pci 0000:02:00.0: bridge window [io  size 0x20000]: can't assign; no space
+[    0.042408] pci 0000:02:00.0: bridge window [io  size 0x20000]: failed to assign
+[    0.042410] pci 0000:02:00.0: bridge window [io  size 0x20000]: can't assign; no space
+[    0.042412] pci 0000:02:00.0: bridge window [io  size 0x20000]: failed to assign
+[    0.042418] pci 0000:03:00.0: bridge window [io  size 0x1000]: can't assign; no space
+[    0.042421] pci 0000:03:00.0: bridge window [io  size 0x1000]: failed to assign
+[    0.042423] pci 0000:03:00.1: bridge window [io  size 0x1000]: can't assign; no space
+[    0.042425] pci 0000:03:00.1: bridge window [io  size 0x1000]: failed to assign
+[    0.042427] pci 0000:03:00.2: bridge window [io  size 0x1000]: can't assign; no space
+[    0.042429] pci 0000:03:00.2: bridge window [io  size 0x1000]: failed to assign
+[    0.042431] pci 0000:03:00.3: bridge window [io  size 0x1000]: can't assign; no space
+[    0.042433] pci 0000:03:00.3: bridge window [io  size 0x1000]: failed to assign
+[    0.042435] pci 0000:03:00.4: bridge window [io  size 0x1000]: can't assign; no space
+[    0.042437] pci 0000:03:00.4: bridge window [io  size 0x1000]: failed to assign
+[    0.042439] pci 0000:03:00.5: bridge window [io  size 0x1000]: can't assign; no space
+[    0.042441] pci 0000:03:00.5: bridge window [io  size 0x1000]: failed to assign
+[    0.042443] pci 0000:03:00.6: bridge window [io  size 0x1000]: can't assign; no space
+[    0.042445] pci 0000:03:00.6: bridge window [io  size 0x1000]: failed to assign
+[    0.042447] pci 0000:03:00.7: bridge window [io  size 0x1000]: can't assign; no space
+[    0.042449] pci 0000:03:00.7: bridge window [io  size 0x1000]: failed to assign
+[    0.042451] pci 0000:03:01.0: bridge window [io  size 0x1000]: can't assign; no space
+[    0.042453] pci 0000:03:01.0: bridge window [io  size 0x1000]: failed to assign
+[    0.042455] pci 0000:03:01.1: bridge window [io  size 0x1000]: can't assign; no space
+[    0.042457] pci 0000:03:01.1: bridge window [io  size 0x1000]: failed to assign
+[    0.042459] pci 0000:03:01.2: bridge window [io  size 0x1000]: can't assign; no space
+[    0.042461] pci 0000:03:01.2: bridge window [io  size 0x1000]: failed to assign
+[    0.042463] pci 0000:03:01.3: bridge window [io  size 0x1000]: can't assign; no space
+[    0.042465] pci 0000:03:01.3: bridge window [io  size 0x1000]: failed to assign
+[    0.042467] pci 0000:03:01.4: bridge window [io  size 0x1000]: can't assign; no space
+[    0.042469] pci 0000:03:01.4: bridge window [io  size 0x1000]: failed to assign
+[    0.042471] pci 0000:03:01.5: bridge window [io  size 0x1000]: can't assign; no space
+[    0.042474] pci 0000:03:01.5: bridge window [io  size 0x1000]: failed to assign
+[    0.042476] pci 0000:03:01.6: bridge window [io  size 0x1000]: can't assign; no space
+[    0.042478] pci 0000:03:01.6: bridge window [io  size 0x1000]: failed to assign
+[    0.042480] pci 0000:03:01.7: bridge window [io  size 0x1000]: can't assign; no space
+[    0.042482] pci 0000:03:01.7: bridge window [io  size 0x1000]: failed to assign
+[    0.042484] pci 0000:03:02.0: bridge window [io  size 0x1000]: can't assign; no space
+[    0.042486] pci 0000:03:02.0: bridge window [io  size 0x1000]: failed to assign
+[    0.042488] pci 0000:03:02.1: bridge window [io  size 0x1000]: can't assign; no space
+[    0.042490] pci 0000:03:02.1: bridge window [io  size 0x1000]: failed to assign
+[    0.042492] pci 0000:03:02.2: bridge window [io  size 0x1000]: can't assign; no space
+[    0.042494] pci 0000:03:02.2: bridge window [io  size 0x1000]: failed to assign
+[    0.042496] pci 0000:03:02.3: bridge window [io  size 0x1000]: can't assign; no space
+[    0.042498] pci 0000:03:02.3: bridge window [io  size 0x1000]: failed to assign
+[    0.042500] pci 0000:03:02.4: bridge window [io  size 0x1000]: can't assign; no space
+[    0.042502] pci 0000:03:02.4: bridge window [io  size 0x1000]: failed to assign
+[    0.042504] pci 0000:03:02.5: bridge window [io  size 0x1000]: can't assign; no space
+[    0.042506] pci 0000:03:02.5: bridge window [io  size 0x1000]: failed to assign
+[    0.042508] pci 0000:03:02.6: bridge window [io  size 0x1000]: can't assign; no space
+[    0.042510] pci 0000:03:02.6: bridge window [io  size 0x1000]: failed to assign
+[    0.042512] pci 0000:03:02.7: bridge window [io  size 0x1000]: can't assign; no space
+[    0.042514] pci 0000:03:02.7: bridge window [io  size 0x1000]: failed to assign
+[    0.042516] pci 0000:03:03.0: bridge window [io  size 0x1000]: can't assign; no space
+[    0.042518] pci 0000:03:03.0: bridge window [io  size 0x1000]: failed to assign
+[    0.042521] pci 0000:03:03.1: bridge window [io  size 0x1000]: can't assign; no space
+[    0.042523] pci 0000:03:03.1: bridge window [io  size 0x1000]: failed to assign
+[    0.042525] pci 0000:03:03.2: bridge window [io  size 0x1000]: can't assign; no space
+[    0.042527] pci 0000:03:03.2: bridge window [io  size 0x1000]: failed to assign
+[    0.042529] pci 0000:03:03.3: bridge window [io  size 0x1000]: can't assign; no space
+[    0.042531] pci 0000:03:03.3: bridge window [io  size 0x1000]: failed to assign
+[    0.042533] pci 0000:03:03.4: bridge window [io  size 0x1000]: can't assign; no space
+[    0.042535] pci 0000:03:03.4: bridge window [io  size 0x1000]: failed to assign
+[    0.042537] pci 0000:03:03.5: bridge window [io  size 0x1000]: can't assign; no space
+[    0.042539] pci 0000:03:03.5: bridge window [io  size 0x1000]: failed to assign
+[    0.042541] pci 0000:03:03.6: bridge window [io  size 0x1000]: can't assign; no space
+[    0.042543] pci 0000:03:03.6: bridge window [io  size 0x1000]: failed to assign
+[    0.042545] pci 0000:03:03.7: bridge window [io  size 0x1000]: can't assign; no space
+[    0.042547] pci 0000:03:03.7: bridge window [io  size 0x1000]: failed to assign
+[    0.042550] pci 0000:03:00.0: bridge window [io  size 0x1000]: can't assign; no space
+[    0.042552] pci 0000:03:00.0: bridge window [io  size 0x1000]: failed to assign
+[    0.042554] pci 0000:03:00.1: bridge window [io  size 0x1000]: can't assign; no space
+[    0.042556] pci 0000:03:00.1: bridge window [io  size 0x1000]: failed to assign
+[    0.042558] pci 0000:03:00.2: bridge window [io  size 0x1000]: can't assign; no space
+[    0.042560] pci 0000:03:00.2: bridge window [io  size 0x1000]: failed to assign
+[    0.042562] pci 0000:03:00.3: bridge window [io  size 0x1000]: can't assign; no space
+[    0.042564] pci 0000:03:00.3: bridge window [io  size 0x1000]: failed to assign
+[    0.042566] pci 0000:03:00.4: bridge window [io  size 0x1000]: can't assign; no space
+[    0.042568] pci 0000:03:00.4: bridge window [io  size 0x1000]: failed to assign
+[    0.042570] pci 0000:03:00.5: bridge window [io  size 0x1000]: can't assign; no space
+[    0.042572] pci 0000:03:00.5: bridge window [io  size 0x1000]: failed to assign
+[    0.042574] pci 0000:03:00.6: bridge window [io  size 0x1000]: can't assign; no space
+[    0.042576] pci 0000:03:00.6: bridge window [io  size 0x1000]: failed to assign
+[    0.042578] pci 0000:03:00.7: bridge window [io  size 0x1000]: can't assign; no space
+[    0.042580] pci 0000:03:00.7: bridge window [io  size 0x1000]: failed to assign
+[    0.042582] pci 0000:03:01.0: bridge window [io  size 0x1000]: can't assign; no space
+[    0.042584] pci 0000:03:01.0: bridge window [io  size 0x1000]: failed to assign
+[    0.042586] pci 0000:03:01.1: bridge window [io  size 0x1000]: can't assign; no space
+[    0.042588] pci 0000:03:01.1: bridge window [io  size 0x1000]: failed to assign
+[    0.042590] pci 0000:03:01.2: bridge window [io  size 0x1000]: can't assign; no space
+[    0.042592] pci 0000:03:01.2: bridge window [io  size 0x1000]: failed to assign
+[    0.042594] pci 0000:03:01.3: bridge window [io  size 0x1000]: can't assign; no space
+[    0.042596] pci 0000:03:01.3: bridge window [io  size 0x1000]: failed to assign
+[    0.042598] pci 0000:03:01.4: bridge window [io  size 0x1000]: can't assign; no space
+[    0.042600] pci 0000:03:01.4: bridge window [io  size 0x1000]: failed to assign
+[    0.042603] pci 0000:03:01.5: bridge window [io  size 0x1000]: can't assign; no space
+[    0.042604] pci 0000:03:01.5: bridge window [io  size 0x1000]: failed to assign
+[    0.042606] pci 0000:03:01.6: bridge window [io  size 0x1000]: can't assign; no space
+[    0.042608] pci 0000:03:01.6: bridge window [io  size 0x1000]: failed to assign
+[    0.042610] pci 0000:03:01.7: bridge window [io  size 0x1000]: can't assign; no space
+[    0.042612] pci 0000:03:01.7: bridge window [io  size 0x1000]: failed to assign
+[    0.042614] pci 0000:03:02.0: bridge window [io  size 0x1000]: can't assign; no space
+[    0.042617] pci 0000:03:02.0: bridge window [io  size 0x1000]: failed to assign
+[    0.042619] pci 0000:03:02.1: bridge window [io  size 0x1000]: can't assign; no space
+[    0.042620] pci 0000:03:02.1: bridge window [io  size 0x1000]: failed to assign
+[    0.042622] pci 0000:03:02.2: bridge window [io  size 0x1000]: can't assign; no space
+[    0.042625] pci 0000:03:02.2: bridge window [io  size 0x1000]: failed to assign
+[    0.042626] pci 0000:03:02.3: bridge window [io  size 0x1000]: can't assign; no space
+[    0.042628] pci 0000:03:02.3: bridge window [io  size 0x1000]: failed to assign
+[    0.042630] pci 0000:03:02.4: bridge window [io  size 0x1000]: can't assign; no space
+[    0.042632] pci 0000:03:02.4: bridge window [io  size 0x1000]: failed to assign
+[    0.042635] pci 0000:03:02.5: bridge window [io  size 0x1000]: can't assign; no space
+[    0.042637] pci 0000:03:02.5: bridge window [io  size 0x1000]: failed to assign
+[    0.042639] pci 0000:03:02.6: bridge window [io  size 0x1000]: can't assign; no space
+[    0.042640] pci 0000:03:02.6: bridge window [io  size 0x1000]: failed to assign
+[    0.042642] pci 0000:03:02.7: bridge window [io  size 0x1000]: can't assign; no space
+[    0.042644] pci 0000:03:02.7: bridge window [io  size 0x1000]: failed to assign
+[    0.042646] pci 0000:03:03.0: bridge window [io  size 0x1000]: can't assign; no space
+[    0.042648] pci 0000:03:03.0: bridge window [io  size 0x1000]: failed to assign
+[    0.042651] pci 0000:03:03.1: bridge window [io  size 0x1000]: can't assign; no space
+[    0.042653] pci 0000:03:03.1: bridge window [io  size 0x1000]: failed to assign
+[    0.042655] pci 0000:03:03.2: bridge window [io  size 0x1000]: can't assign; no space
+[    0.042657] pci 0000:03:03.2: bridge window [io  size 0x1000]: failed to assign
+[    0.042659] pci 0000:03:03.3: bridge window [io  size 0x1000]: can't assign; no space
+[    0.042661] pci 0000:03:03.3: bridge window [io  size 0x1000]: failed to assign
+[    0.042663] pci 0000:03:03.4: bridge window [io  size 0x1000]: can't assign; no space
+[    0.042665] pci 0000:03:03.4: bridge window [io  size 0x1000]: failed to assign
+[    0.042667] pci 0000:03:03.5: bridge window [io  size 0x1000]: can't assign; no space
+[    0.042669] pci 0000:03:03.5: bridge window [io  size 0x1000]: failed to assign
+[    0.042671] pci 0000:03:03.6: bridge window [io  size 0x1000]: can't assign; no space
+[    0.042673] pci 0000:03:03.6: bridge window [io  size 0x1000]: failed to assign
+[    0.042675] pci 0000:03:03.7: bridge window [io  size 0x1000]: can't assign; no space
+[    0.042677] pci 0000:03:03.7: bridge window [io  size 0x1000]: failed to assign
+[    0.042681] pci 0000:03:00.0: PCI bridge to [bus 04]
+[    0.042696] pci 0000:03:00.0:   bridge window [mem 0x84300000-0x844fffff]
+[    0.042706] pci 0000:03:00.0:   bridge window [mem 0x400002000000-0x400002ffffff 64bit pref]
+[    0.042725] pci 0000:03:00.1: PCI bridge to [bus 05]
+[    0.042739] pci 0000:03:00.1:   bridge window [mem 0x84500000-0x846fffff]
+[    0.042749] pci 0000:03:00.1:   bridge window [mem 0x400003000000-0x400003ffffff 64bit pref]
+[    0.042768] pci 0000:03:00.2: PCI bridge to [bus 06]
+[    0.042782] pci 0000:03:00.2:   bridge window [mem 0x84700000-0x848fffff]
+[    0.042792] pci 0000:03:00.2:   bridge window [mem 0x400004000000-0x400004ffffff 64bit pref]
+[    0.042810] pci 0000:03:00.3: PCI bridge to [bus 07]
+[    0.042824] pci 0000:03:00.3:   bridge window [mem 0x84900000-0x84afffff]
+[    0.042834] pci 0000:03:00.3:   bridge window [mem 0x400005000000-0x400005ffffff 64bit pref]
+[    0.042853] pci 0000:03:00.4: PCI bridge to [bus 08]
+[    0.042867] pci 0000:03:00.4:   bridge window [mem 0x84b00000-0x84cfffff]
+[    0.042877] pci 0000:03:00.4:   bridge window [mem 0x400006000000-0x400006ffffff 64bit pref]
+[    0.042895] pci 0000:03:00.5: PCI bridge to [bus 09]
+[    0.042909] pci 0000:03:00.5:   bridge window [mem 0x84d00000-0x84efffff]
+[    0.042919] pci 0000:03:00.5:   bridge window [mem 0x400007000000-0x400007ffffff 64bit pref]
+[    0.042938] pci 0000:03:00.6: PCI bridge to [bus 0a]
+[    0.042952] pci 0000:03:00.6:   bridge window [mem 0x84f00000-0x850fffff]
+[    0.042962] pci 0000:03:00.6:   bridge window [mem 0x400008000000-0x400008ffffff 64bit pref]
+[    0.042980] pci 0000:03:00.7: PCI bridge to [bus 0b]
+[    0.042995] pci 0000:03:00.7:   bridge window [mem 0x85100000-0x852fffff]
+[    0.043005] pci 0000:03:00.7:   bridge window [mem 0x400009000000-0x400009ffffff 64bit pref]
+[    0.043024] pci 0000:03:01.0: PCI bridge to [bus 0c]
+[    0.043038] pci 0000:03:01.0:   bridge window [mem 0x85300000-0x854fffff]
+[    0.043048] pci 0000:03:01.0:   bridge window [mem 0x40000a000000-0x40000affffff 64bit pref]
+[    0.043067] pci 0000:03:01.1: PCI bridge to [bus 0d]
+[    0.043080] pci 0000:03:01.1:   bridge window [mem 0x85500000-0x856fffff]
+[    0.043091] pci 0000:03:01.1:   bridge window [mem 0x40000b000000-0x40000bffffff 64bit pref]
+[    0.043109] pci 0000:03:01.2: PCI bridge to [bus 0e]
+[    0.043123] pci 0000:03:01.2:   bridge window [mem 0x85700000-0x858fffff]
+[    0.043133] pci 0000:03:01.2:   bridge window [mem 0x40000c000000-0x40000cffffff 64bit pref]
+[    0.043152] pci 0000:03:01.3: PCI bridge to [bus 0f]
+[    0.043166] pci 0000:03:01.3:   bridge window [mem 0x85900000-0x85afffff]
+[    0.043176] pci 0000:03:01.3:   bridge window [mem 0x40000d000000-0x40000dffffff 64bit pref]
+[    0.043194] pci 0000:03:01.4: PCI bridge to [bus 10]
+[    0.043208] pci 0000:03:01.4:   bridge window [mem 0x85b00000-0x85cfffff]
+[    0.043218] pci 0000:03:01.4:   bridge window [mem 0x40000e000000-0x40000effffff 64bit pref]
+[    0.043237] pci 0000:03:01.5: PCI bridge to [bus 11]
+[    0.043251] pci 0000:03:01.5:   bridge window [mem 0x85d00000-0x85efffff]
+[    0.043261] pci 0000:03:01.5:   bridge window [mem 0x40000f000000-0x40000fffffff 64bit pref]
+[    0.043279] pci 0000:03:01.6: PCI bridge to [bus 12]
+[    0.043293] pci 0000:03:01.6:   bridge window [mem 0x85f00000-0x860fffff]
+[    0.043303] pci 0000:03:01.6:   bridge window [mem 0x400010000000-0x400010ffffff 64bit pref]
+[    0.043322] pci 0000:03:01.7: PCI bridge to [bus 13]
+[    0.043336] pci 0000:03:01.7:   bridge window [mem 0x86100000-0x862fffff]
+[    0.043346] pci 0000:03:01.7:   bridge window [mem 0x400011000000-0x400011ffffff 64bit pref]
+[    0.043364] pci 0000:03:02.0: PCI bridge to [bus 14]
+[    0.043378] pci 0000:03:02.0:   bridge window [mem 0x86300000-0x864fffff]
+[    0.043388] pci 0000:03:02.0:   bridge window [mem 0x400012000000-0x400012ffffff 64bit pref]
+[    0.043407] pci 0000:03:02.1: PCI bridge to [bus 15]
+[    0.043421] pci 0000:03:02.1:   bridge window [mem 0x86500000-0x866fffff]
+[    0.043431] pci 0000:03:02.1:   bridge window [mem 0x400013000000-0x400013ffffff 64bit pref]
+[    0.043449] pci 0000:03:02.2: PCI bridge to [bus 16]
+[    0.043463] pci 0000:03:02.2:   bridge window [mem 0x86700000-0x868fffff]
+[    0.043473] pci 0000:03:02.2:   bridge window [mem 0x400014000000-0x400014ffffff 64bit pref]
+[    0.043491] pci 0000:03:02.3: PCI bridge to [bus 17]
+[    0.043505] pci 0000:03:02.3:   bridge window [mem 0x86900000-0x86afffff]
+[    0.043515] pci 0000:03:02.3:   bridge window [mem 0x400015000000-0x400015ffffff 64bit pref]
+[    0.043534] pci 0000:03:02.4: PCI bridge to [bus 18]
+[    0.043548] pci 0000:03:02.4:   bridge window [mem 0x86b00000-0x86cfffff]
+[    0.043558] pci 0000:03:02.4:   bridge window [mem 0x400016000000-0x400016ffffff 64bit pref]
+[    0.043576] pci 0000:03:02.5: PCI bridge to [bus 19]
+[    0.043590] pci 0000:03:02.5:   bridge window [mem 0x86d00000-0x86efffff]
+[    0.043600] pci 0000:03:02.5:   bridge window [mem 0x400017000000-0x400017ffffff 64bit pref]
+[    0.043619] pci 0000:03:02.6: PCI bridge to [bus 1a]
+[    0.043633] pci 0000:03:02.6:   bridge window [mem 0x86f00000-0x870fffff]
+[    0.043643] pci 0000:03:02.6:   bridge window [mem 0x400018000000-0x400018ffffff 64bit pref]
+[    0.043661] pci 0000:03:02.7: PCI bridge to [bus 1b]
+[    0.043675] pci 0000:03:02.7:   bridge window [mem 0x87100000-0x872fffff]
+[    0.043685] pci 0000:03:02.7:   bridge window [mem 0x400019000000-0x400019ffffff 64bit pref]
+[    0.043704] pci 0000:03:03.0: PCI bridge to [bus 1c]
+[    0.043718] pci 0000:03:03.0:   bridge window [mem 0x87300000-0x874fffff]
+[    0.043728] pci 0000:03:03.0:   bridge window [mem 0x40001a000000-0x40001affffff 64bit pref]
+[    0.043746] pci 0000:03:03.1: PCI bridge to [bus 1d]
+[    0.043760] pci 0000:03:03.1:   bridge window [mem 0x87500000-0x876fffff]
+[    0.043770] pci 0000:03:03.1:   bridge window [mem 0x40001b000000-0x40001bffffff 64bit pref]
+[    0.043789] pci 0000:03:03.2: PCI bridge to [bus 1e]
+[    0.043802] pci 0000:03:03.2:   bridge window [mem 0x87700000-0x878fffff]
+[    0.043813] pci 0000:03:03.2:   bridge window [mem 0x40001c000000-0x40001cffffff 64bit pref]
+[    0.043831] pci 0000:03:03.3: PCI bridge to [bus 1f]
+[    0.043845] pci 0000:03:03.3:   bridge window [mem 0x87900000-0x87afffff]
+[    0.043855] pci 0000:03:03.3:   bridge window [mem 0x40001d000000-0x40001dffffff 64bit pref]
+[    0.043874] pci 0000:03:03.4: PCI bridge to [bus 20]
+[    0.043887] pci 0000:03:03.4:   bridge window [mem 0x87b00000-0x87cfffff]
+[    0.043897] pci 0000:03:03.4:   bridge window [mem 0x40001e000000-0x40001effffff 64bit pref]
+[    0.043916] pci 0000:03:03.5: PCI bridge to [bus 21]
+[    0.043930] pci 0000:03:03.5:   bridge window [mem 0x87d00000-0x87efffff]
+[    0.043940] pci 0000:03:03.5:   bridge window [mem 0x40001f000000-0x40001fffffff 64bit pref]
+[    0.043958] pci 0000:03:03.6: PCI bridge to [bus 22]
+[    0.043972] pci 0000:03:03.6:   bridge window [mem 0x87f00000-0x880fffff]
+[    0.043982] pci 0000:03:03.6:   bridge window [mem 0x400020000000-0x400020ffffff 64bit pref]
+[    0.044002] pci 0000:03:03.7: PCI bridge to [bus 23]
+[    0.044016] pci 0000:03:03.7:   bridge window [mem 0x88100000-0x882fffff]
+[    0.044026] pci 0000:03:03.7:   bridge window [mem 0x400021000000-0x400021ffffff 64bit pref]
+[    0.044044] pci 0000:02:00.0: PCI bridge to [bus 03-23]
+[    0.044058] pci 0000:02:00.0:   bridge window [mem 0x84200000-0x882fffff]
+[    0.044069] pci 0000:02:00.0:   bridge window [mem 0x400002000000-0x400021ffffff 64bit pref]
+[    0.044087] pci 0000:01:00.0: PCI bridge to [bus 02-23]
+[    0.044101] pci 0000:01:00.0:   bridge window [mem 0x84100000-0x882fffff]
+[    0.044111] pci 0000:01:00.0:   bridge window [mem 0x400002000000-0x400021ffffff 64bit pref]
+[    0.044131] pci_bus 0000:01: resource 4 [mem 0x84000000-0x882fffff window]
+[    0.044133] pci_bus 0000:01: resource 5 [mem 0x400002000000-0x400021ffffff window]
+[    0.044136] pci_bus 0000:02: resource 0 [io  size 0x20000]
+[    0.044137] pci_bus 0000:02: resource 1 [mem 0x84100000-0x882fffff]
+[    0.044139] pci_bus 0000:02: resource 2 [mem 0x400002000000-0x400021ffffff 64bit pref]
+[    0.044142] pci_bus 0000:03: resource 0 [io  size 0x20000]
+[    0.044143] pci_bus 0000:03: resource 1 [mem 0x84200000-0x882fffff]
+[    0.044145] pci_bus 0000:03: resource 2 [mem 0x400002000000-0x400021ffffff 64bit pref]
+[    0.044147] pci_bus 0000:04: resource 0 [io  size 0x1000]
+[    0.044149] pci_bus 0000:04: resource 1 [mem 0x84300000-0x844fffff]
+[    0.044151] pci_bus 0000:04: resource 2 [mem 0x400002000000-0x400002ffffff 64bit pref]
+[    0.044153] pci_bus 0000:05: resource 0 [io  size 0x1000]
+[    0.044155] pci_bus 0000:05: resource 1 [mem 0x84500000-0x846fffff]
+[    0.044156] pci_bus 0000:05: resource 2 [mem 0x400003000000-0x400003ffffff 64bit pref]
+[    0.044159] pci_bus 0000:06: resource 0 [io  size 0x1000]
+[    0.044160] pci_bus 0000:06: resource 1 [mem 0x84700000-0x848fffff]
+[    0.044162] pci_bus 0000:06: resource 2 [mem 0x400004000000-0x400004ffffff 64bit pref]
+[    0.044165] pci_bus 0000:07: resource 0 [io  size 0x1000]
+[    0.044166] pci_bus 0000:07: resource 1 [mem 0x84900000-0x84afffff]
+[    0.044168] pci_bus 0000:07: resource 2 [mem 0x400005000000-0x400005ffffff 64bit pref]
+[    0.044170] pci_bus 0000:08: resource 0 [io  size 0x1000]
+[    0.044172] pci_bus 0000:08: resource 1 [mem 0x84b00000-0x84cfffff]
+[    0.044174] pci_bus 0000:08: resource 2 [mem 0x400006000000-0x400006ffffff 64bit pref]
+[    0.044176] pci_bus 0000:09: resource 0 [io  size 0x1000]
+[    0.044178] pci_bus 0000:09: resource 1 [mem 0x84d00000-0x84efffff]
+[    0.044179] pci_bus 0000:09: resource 2 [mem 0x400007000000-0x400007ffffff 64bit pref]
+[    0.044182] pci_bus 0000:0a: resource 0 [io  size 0x1000]
+[    0.044183] pci_bus 0000:0a: resource 1 [mem 0x84f00000-0x850fffff]
+[    0.044185] pci_bus 0000:0a: resource 2 [mem 0x400008000000-0x400008ffffff 64bit pref]
+[    0.044187] pci_bus 0000:0b: resource 0 [io  size 0x1000]
+[    0.044189] pci_bus 0000:0b: resource 1 [mem 0x85100000-0x852fffff]
+[    0.044191] pci_bus 0000:0b: resource 2 [mem 0x400009000000-0x400009ffffff 64bit pref]
+[    0.044194] pci_bus 0000:0c: resource 0 [io  size 0x1000]
+[    0.044195] pci_bus 0000:0c: resource 1 [mem 0x85300000-0x854fffff]
+[    0.044197] pci_bus 0000:0c: resource 2 [mem 0x40000a000000-0x40000affffff 64bit pref]
+[    0.044199] pci_bus 0000:0d: resource 0 [io  size 0x1000]
+[    0.044201] pci_bus 0000:0d: resource 1 [mem 0x85500000-0x856fffff]
+[    0.044203] pci_bus 0000:0d: resource 2 [mem 0x40000b000000-0x40000bffffff 64bit pref]
+[    0.044205] pci_bus 0000:0e: resource 0 [io  size 0x1000]
+[    0.044207] pci_bus 0000:0e: resource 1 [mem 0x85700000-0x858fffff]
+[    0.044209] pci_bus 0000:0e: resource 2 [mem 0x40000c000000-0x40000cffffff 64bit pref]
+[    0.044211] pci_bus 0000:0f: resource 0 [io  size 0x1000]
+[    0.044212] pci_bus 0000:0f: resource 1 [mem 0x85900000-0x85afffff]
+[    0.044214] pci_bus 0000:0f: resource 2 [mem 0x40000d000000-0x40000dffffff 64bit pref]
+[    0.044216] pci_bus 0000:10: resource 0 [io  size 0x1000]
+[    0.044218] pci_bus 0000:10: resource 1 [mem 0x85b00000-0x85cfffff]
+[    0.044220] pci_bus 0000:10: resource 2 [mem 0x40000e000000-0x40000effffff 64bit pref]
+[    0.044222] pci_bus 0000:11: resource 0 [io  size 0x1000]
+[    0.044224] pci_bus 0000:11: resource 1 [mem 0x85d00000-0x85efffff]
+[    0.044225] pci_bus 0000:11: resource 2 [mem 0x40000f000000-0x40000fffffff 64bit pref]
+[    0.044228] pci_bus 0000:12: resource 0 [io  size 0x1000]
+[    0.044229] pci_bus 0000:12: resource 1 [mem 0x85f00000-0x860fffff]
+[    0.044231] pci_bus 0000:12: resource 2 [mem 0x400010000000-0x400010ffffff 64bit pref]
+[    0.044233] pci_bus 0000:13: resource 0 [io  size 0x1000]
+[    0.044235] pci_bus 0000:13: resource 1 [mem 0x86100000-0x862fffff]
+[    0.044237] pci_bus 0000:13: resource 2 [mem 0x400011000000-0x400011ffffff 64bit pref]
+[    0.044239] pci_bus 0000:14: resource 0 [io  size 0x1000]
+[    0.044240] pci_bus 0000:14: resource 1 [mem 0x86300000-0x864fffff]
+[    0.044242] pci_bus 0000:14: resource 2 [mem 0x400012000000-0x400012ffffff 64bit pref]
+[    0.044244] pci_bus 0000:15: resource 0 [io  size 0x1000]
+[    0.044246] pci_bus 0000:15: resource 1 [mem 0x86500000-0x866fffff]
+[    0.044248] pci_bus 0000:15: resource 2 [mem 0x400013000000-0x400013ffffff 64bit pref]
+[    0.044250] pci_bus 0000:16: resource 0 [io  size 0x1000]
+[    0.044252] pci_bus 0000:16: resource 1 [mem 0x86700000-0x868fffff]
+[    0.044254] pci_bus 0000:16: resource 2 [mem 0x400014000000-0x400014ffffff 64bit pref]
+[    0.044256] pci_bus 0000:17: resource 0 [io  size 0x1000]
+[    0.044257] pci_bus 0000:17: resource 1 [mem 0x86900000-0x86afffff]
+[    0.044259] pci_bus 0000:17: resource 2 [mem 0x400015000000-0x400015ffffff 64bit pref]
+[    0.044262] pci_bus 0000:18: resource 0 [io  size 0x1000]
+[    0.044263] pci_bus 0000:18: resource 1 [mem 0x86b00000-0x86cfffff]
+[    0.044265] pci_bus 0000:18: resource 2 [mem 0x400016000000-0x400016ffffff 64bit pref]
+[    0.044267] pci_bus 0000:19: resource 0 [io  size 0x1000]
+[    0.044269] pci_bus 0000:19: resource 1 [mem 0x86d00000-0x86efffff]
+[    0.044271] pci_bus 0000:19: resource 2 [mem 0x400017000000-0x400017ffffff 64bit pref]
+[    0.044273] pci_bus 0000:1a: resource 0 [io  size 0x1000]
+[    0.044275] pci_bus 0000:1a: resource 1 [mem 0x86f00000-0x870fffff]
+[    0.044276] pci_bus 0000:1a: resource 2 [mem 0x400018000000-0x400018ffffff 64bit pref]
+[    0.044279] pci_bus 0000:1b: resource 0 [io  size 0x1000]
+[    0.044280] pci_bus 0000:1b: resource 1 [mem 0x87100000-0x872fffff]
+[    0.044282] pci_bus 0000:1b: resource 2 [mem 0x400019000000-0x400019ffffff 64bit pref]
+[    0.044284] pci_bus 0000:1c: resource 0 [io  size 0x1000]
+[    0.044286] pci_bus 0000:1c: resource 1 [mem 0x87300000-0x874fffff]
+[    0.044288] pci_bus 0000:1c: resource 2 [mem 0x40001a000000-0x40001affffff 64bit pref]
+[    0.044290] pci_bus 0000:1d: resource 0 [io  size 0x1000]
+[    0.044292] pci_bus 0000:1d: resource 1 [mem 0x87500000-0x876fffff]
+[    0.044293] pci_bus 0000:1d: resource 2 [mem 0x40001b000000-0x40001bffffff 64bit pref]
+[    0.044296] pci_bus 0000:1e: resource 0 [io  size 0x1000]
+[    0.044297] pci_bus 0000:1e: resource 1 [mem 0x87700000-0x878fffff]
+[    0.044299] pci_bus 0000:1e: resource 2 [mem 0x40001c000000-0x40001cffffff 64bit pref]
+[    0.044301] pci_bus 0000:1f: resource 0 [io  size 0x1000]
+[    0.044303] pci_bus 0000:1f: resource 1 [mem 0x87900000-0x87afffff]
+[    0.044305] pci_bus 0000:1f: resource 2 [mem 0x40001d000000-0x40001dffffff 64bit pref]
+[    0.044307] pci_bus 0000:20: resource 0 [io  size 0x1000]
+[    0.044309] pci_bus 0000:20: resource 1 [mem 0x87b00000-0x87cfffff]
+[    0.044311] pci_bus 0000:20: resource 2 [mem 0x40001e000000-0x40001effffff 64bit pref]
+[    0.044313] pci_bus 0000:21: resource 0 [io  size 0x1000]
+[    0.044314] pci_bus 0000:21: resource 1 [mem 0x87d00000-0x87efffff]
+[    0.044316] pci_bus 0000:21: resource 2 [mem 0x40001f000000-0x40001fffffff 64bit pref]
+[    0.044318] pci_bus 0000:22: resource 0 [io  size 0x1000]
+[    0.044320] pci_bus 0000:22: resource 1 [mem 0x87f00000-0x880fffff]
+[    0.044322] pci_bus 0000:22: resource 2 [mem 0x400020000000-0x400020ffffff 64bit pref]
+[    0.044324] pci_bus 0000:23: resource 0 [io  size 0x1000]
+[    0.044326] pci_bus 0000:23: resource 1 [mem 0x88100000-0x882fffff]
+[    0.044328] pci_bus 0000:23: resource 2 [mem 0x400021000000-0x400021ffffff 64bit pref]
+[    0.048557] ACPI: PCI Root Bridge [PC02] (domain 0000 [bus 24-2b])
+[    0.048562] acpi PNP0A08:02: _OSC: OS supports [ExtendedConfig ASPM ClockPM Segments MSI EDR HPX-Type3]
+[    0.048594] acpi PNP0A08:02: _OSC: platform does not support [SHPCHotplug AER LTR DPC]
+[    0.048626] acpi PNP0A08:02: _OSC: OS now controls [PCIeHotplug PME PCIeCapability]
+[    0.048684] acpi PNP0A08:02: ECAM area [mem 0x22400000-0x22bfffff] reserved by PNP0C02:00
+[    0.048693] acpi PNP0A08:02: ECAM at [mem 0x22400000-0x22bfffff] for [bus 24-2b]
+[    0.048735] PCI host bridge to bus 0000:24
+[    0.048743] pci_bus 0000:24: root bus resource [mem 0x88400000-0x890fffff window]
+[    0.048745] pci_bus 0000:24: root bus resource [mem 0x400022000000-0x400026ffffff window]
+[    0.048748] pci_bus 0000:24: root bus resource [bus 24-2b]
+[    0.048749] PCI: OF: of_root node is NULL, cannot create PCI host bridge node
+[    0.048829] pci 0000:24:00.0: [1d0f:0200] type 01 class 0x060400 PCIe Root Port
+[    0.048960] pci 0000:24:00.0: BAR 0 [mem 0x88400000-0x884003ff]
+[    0.048975] pci 0000:24:00.0: PCI bridge to [bus 25-2b]
+[    0.049001] pci 0000:24:00.0:   bridge window [mem 0x88500000-0x890fffff]
+[    0.049042] pci 0000:24:00.0:   bridge window [mem 0x400022000000-0x400026ffffff 64bit pref]
+[    0.049686] pci 0000:25:00.0: [1d0f:0200] type 01 class 0x060400 PCIe Switch Upstream Port
+[    0.049792] pci 0000:25:00.0: BAR 0 [mem 0x88500000-0x885003ff]
+[    0.049807] pci 0000:25:00.0: PCI bridge to [bus 26-2b]
+[    0.049833] pci 0000:25:00.0:   bridge window [mem 0x88600000-0x890fffff]
+[    0.049871] pci 0000:25:00.0:   bridge window [mem 0x400022000000-0x400026ffffff 64bit pref]
+[    0.050406] pci 0000:26:00.0: [1d0f:0200] type 01 class 0x060400 PCIe Switch Downstream Port
+[    0.050511] pci 0000:26:00.0: BAR 0 [mem 0x88600000-0x886003ff]
+[    0.050525] pci 0000:26:00.0: PCI bridge to [bus 27]
+[    0.050552] pci 0000:26:00.0:   bridge window [mem 0x88700000-0x888fffff]
+[    0.050590] pci 0000:26:00.0:   bridge window [mem 0x400022000000-0x400022ffffff 64bit pref]
+[    0.051031] pci 0000:26:00.1: [1d0f:0200] type 01 class 0x060400 PCIe Switch Downstream Port
+[    0.051137] pci 0000:26:00.1: BAR 0 [mem 0x88600400-0x886007ff]
+[    0.051151] pci 0000:26:00.1: PCI bridge to [bus 28]
+[    0.051178] pci 0000:26:00.1:   bridge window [mem 0x88900000-0x88afffff]
+[    0.051216] pci 0000:26:00.1:   bridge window [mem 0x400023000000-0x400023ffffff 64bit pref]
+[    0.051648] pci 0000:26:00.2: [1d0f:0200] type 01 class 0x060400 PCIe Switch Downstream Port
+[    0.051753] pci 0000:26:00.2: BAR 0 [mem 0x88600800-0x88600bff]
+[    0.051768] pci 0000:26:00.2: PCI bridge to [bus 29]
+[    0.051794] pci 0000:26:00.2:   bridge window [mem 0x88b00000-0x88cfffff]
+[    0.051832] pci 0000:26:00.2:   bridge window [mem 0x400024000000-0x400024ffffff 64bit pref]
+[    0.052271] pci 0000:26:00.3: [1d0f:0200] type 01 class 0x060400 PCIe Switch Downstream Port
+[    0.052377] pci 0000:26:00.3: BAR 0 [mem 0x88600c00-0x88600fff]
+[    0.052391] pci 0000:26:00.3: PCI bridge to [bus 2a]
+[    0.052417] pci 0000:26:00.3:   bridge window [mem 0x88d00000-0x88efffff]
+[    0.052455] pci 0000:26:00.3:   bridge window [mem 0x400025000000-0x400025ffffff 64bit pref]
+[    0.052890] pci 0000:26:00.4: [1d0f:0200] type 01 class 0x060400 PCIe Switch Downstream Port
+[    0.052998] pci 0000:26:00.4: BAR 0 [mem 0x88601000-0x886013ff]
+[    0.053012] pci 0000:26:00.4: PCI bridge to [bus 2b]
+[    0.053040] pci 0000:26:00.4:   bridge window [mem 0x88f00000-0x890fffff]
+[    0.053078] pci 0000:26:00.4:   bridge window [mem 0x400026000000-0x400026ffffff 64bit pref]
+[    0.053789] pci 0000:27:00.0: [1d0f:ec20] type 00 class 0x020000 PCIe Endpoint
+[    0.054453] pci 0000:27:00.0: BAR 0 [mem 0x88700000-0x88701fff]
+[    0.054464] pci 0000:27:00.0: BAR 1 [mem 0x88702000-0x88703fff]
+[    0.054478] pci 0000:27:00.0: BAR 2 [mem 0x400022000000-0x4000220fffff 64bit pref]
+[    0.054525] pci 0000:27:00.0: enabling Extended Tags
+[    0.055533] pci_bus 0000:24: on NUMA node 0
+[    0.055535] pci 0000:24:00.0: PCI bridge to [bus 25-2b]
+[    0.055571] pci 0000:24:00.0: bridge window [io  0x0000-0x0fff]: can't claim; no compatible bridge window
+[    0.055586] pci 0000:25:00.0: PCI bridge to [bus 26-2b]
+[    0.055621] pci 0000:25:00.0: bridge window [io  0x0000-0x0fff]: can't claim; no compatible bridge window
+[    0.055635] pci 0000:26:00.0: PCI bridge to [bus 27]
+[    0.055670] pci 0000:26:00.0: bridge window [io  0x0000-0x0fff]: can't claim; no compatible bridge window
+[    0.055684] pci 0000:26:00.1: PCI bridge to [bus 28]
+[    0.055718] pci 0000:26:00.1: bridge window [io  0x0000-0x0fff]: can't claim; no compatible bridge window
+[    0.055733] pci 0000:26:00.2: PCI bridge to [bus 29]
+[    0.055767] pci 0000:26:00.2: bridge window [io  0x0000-0x0fff]: can't claim; no compatible bridge window
+[    0.055782] pci 0000:26:00.3: PCI bridge to [bus 2a]
+[    0.055816] pci 0000:26:00.3: bridge window [io  0x0000-0x0fff]: can't claim; no compatible bridge window
+[    0.055831] pci 0000:26:00.4: PCI bridge to [bus 2b]
+[    0.055865] pci 0000:26:00.4: bridge window [io  0x0000-0x0fff]: can't claim; no compatible bridge window
+[    0.055885] pci 0000:24:00.0: bridge window [io  size 0x5000]: can't assign; no space
+[    0.055887] pci 0000:24:00.0: bridge window [io  size 0x5000]: failed to assign
+[    0.055890] pci 0000:24:00.0: bridge window [io  size 0x5000]: can't assign; no space
+[    0.055892] pci 0000:24:00.0: bridge window [io  size 0x5000]: failed to assign
+[    0.055895] pci 0000:25:00.0: bridge window [io  size 0x5000]: can't assign; no space
+[    0.055897] pci 0000:25:00.0: bridge window [io  size 0x5000]: failed to assign
+[    0.055899] pci 0000:25:00.0: bridge window [io  size 0x5000]: can't assign; no space
+[    0.055901] pci 0000:25:00.0: bridge window [io  size 0x5000]: failed to assign
+[    0.055904] pci 0000:26:00.0: bridge window [io  size 0x1000]: can't assign; no space
+[    0.055906] pci 0000:26:00.0: bridge window [io  size 0x1000]: failed to assign
+[    0.055908] pci 0000:26:00.1: bridge window [io  size 0x1000]: can't assign; no space
+[    0.055911] pci 0000:26:00.1: bridge window [io  size 0x1000]: failed to assign
+[    0.055913] pci 0000:26:00.2: bridge window [io  size 0x1000]: can't assign; no space
+[    0.055915] pci 0000:26:00.2: bridge window [io  size 0x1000]: failed to assign
+[    0.055917] pci 0000:26:00.3: bridge window [io  size 0x1000]: can't assign; no space
+[    0.055919] pci 0000:26:00.3: bridge window [io  size 0x1000]: failed to assign
+[    0.055921] pci 0000:26:00.4: bridge window [io  size 0x1000]: can't assign; no space
+[    0.055923] pci 0000:26:00.4: bridge window [io  size 0x1000]: failed to assign
+[    0.055926] pci 0000:26:00.0: bridge window [io  size 0x1000]: can't assign; no space
+[    0.055928] pci 0000:26:00.0: bridge window [io  size 0x1000]: failed to assign
+[    0.055930] pci 0000:26:00.1: bridge window [io  size 0x1000]: can't assign; no space
+[    0.055932] pci 0000:26:00.1: bridge window [io  size 0x1000]: failed to assign
+[    0.055934] pci 0000:26:00.2: bridge window [io  size 0x1000]: can't assign; no space
+[    0.055936] pci 0000:26:00.2: bridge window [io  size 0x1000]: failed to assign
+[    0.055938] pci 0000:26:00.3: bridge window [io  size 0x1000]: can't assign; no space
+[    0.055940] pci 0000:26:00.3: bridge window [io  size 0x1000]: failed to assign
+[    0.055942] pci 0000:26:00.4: bridge window [io  size 0x1000]: can't assign; no space
+[    0.055944] pci 0000:26:00.4: bridge window [io  size 0x1000]: failed to assign
+[    0.055947] pci 0000:26:00.0: PCI bridge to [bus 27]
+[    0.055962] pci 0000:26:00.0:   bridge window [mem 0x88700000-0x888fffff]
+[    0.055972] pci 0000:26:00.0:   bridge window [mem 0x400022000000-0x400022ffffff 64bit pref]
+[    0.055991] pci 0000:26:00.1: PCI bridge to [bus 28]
+[    0.056005] pci 0000:26:00.1:   bridge window [mem 0x88900000-0x88afffff]
+[    0.056015] pci 0000:26:00.1:   bridge window [mem 0x400023000000-0x400023ffffff 64bit pref]
+[    0.056034] pci 0000:26:00.2: PCI bridge to [bus 29]
+[    0.056048] pci 0000:26:00.2:   bridge window [mem 0x88b00000-0x88cfffff]
+[    0.056058] pci 0000:26:00.2:   bridge window [mem 0x400024000000-0x400024ffffff 64bit pref]
+[    0.056078] pci 0000:26:00.3: PCI bridge to [bus 2a]
+[    0.056092] pci 0000:26:00.3:   bridge window [mem 0x88d00000-0x88efffff]
+[    0.056102] pci 0000:26:00.3:   bridge window [mem 0x400025000000-0x400025ffffff 64bit pref]
+[    0.056121] pci 0000:26:00.4: PCI bridge to [bus 2b]
+[    0.056135] pci 0000:26:00.4:   bridge window [mem 0x88f00000-0x890fffff]
+[    0.056145] pci 0000:26:00.4:   bridge window [mem 0x400026000000-0x400026ffffff 64bit pref]
+[    0.056164] pci 0000:25:00.0: PCI bridge to [bus 26-2b]
+[    0.056178] pci 0000:25:00.0:   bridge window [mem 0x88600000-0x890fffff]
+[    0.056188] pci 0000:25:00.0:   bridge window [mem 0x400022000000-0x400026ffffff 64bit pref]
+[    0.056206] pci 0000:24:00.0: PCI bridge to [bus 25-2b]
+[    0.056220] pci 0000:24:00.0:   bridge window [mem 0x88500000-0x890fffff]
+[    0.056231] pci 0000:24:00.0:   bridge window [mem 0x400022000000-0x400026ffffff 64bit pref]
+[    0.056250] pci_bus 0000:24: resource 4 [mem 0x88400000-0x890fffff window]
+[    0.056252] pci_bus 0000:24: resource 5 [mem 0x400022000000-0x400026ffffff window]
+[    0.056255] pci_bus 0000:25: resource 0 [io  size 0x5000]
+[    0.056257] pci_bus 0000:25: resource 1 [mem 0x88500000-0x890fffff]
+[    0.056259] pci_bus 0000:25: resource 2 [mem 0x400022000000-0x400026ffffff 64bit pref]
+[    0.056261] pci_bus 0000:26: resource 0 [io  size 0x5000]
+[    0.056263] pci_bus 0000:26: resource 1 [mem 0x88600000-0x890fffff]
+[    0.056265] pci_bus 0000:26: resource 2 [mem 0x400022000000-0x400026ffffff 64bit pref]
+[    0.056267] pci_bus 0000:27: resource 0 [io  size 0x1000]
+[    0.056269] pci_bus 0000:27: resource 1 [mem 0x88700000-0x888fffff]
+[    0.056271] pci_bus 0000:27: resource 2 [mem 0x400022000000-0x400022ffffff 64bit pref]
+[    0.056273] pci_bus 0000:28: resource 0 [io  size 0x1000]
+[    0.056275] pci_bus 0000:28: resource 1 [mem 0x88900000-0x88afffff]
+[    0.056277] pci_bus 0000:28: resource 2 [mem 0x400023000000-0x400023ffffff 64bit pref]
+[    0.056279] pci_bus 0000:29: resource 0 [io  size 0x1000]
+[    0.056280] pci_bus 0000:29: resource 1 [mem 0x88b00000-0x88cfffff]
+[    0.056282] pci_bus 0000:29: resource 2 [mem 0x400024000000-0x400024ffffff 64bit pref]
+[    0.056284] pci_bus 0000:2a: resource 0 [io  size 0x1000]
+[    0.056286] pci_bus 0000:2a: resource 1 [mem 0x88d00000-0x88efffff]
+[    0.056288] pci_bus 0000:2a: resource 2 [mem 0x400025000000-0x400025ffffff 64bit pref]
+[    0.056290] pci_bus 0000:2b: resource 0 [io  size 0x1000]
+[    0.056292] pci_bus 0000:2b: resource 1 [mem 0x88f00000-0x890fffff]
+[    0.056294] pci_bus 0000:2b: resource 2 [mem 0x400026000000-0x400026ffffff 64bit pref]
+[    0.057798] iommu: Default domain type: Translated
+[    0.057802] iommu: DMA domain TLB invalidation policy: lazy mode
+[    0.058022] SCSI subsystem initialized
+[    0.058052] libata version 3.00 loaded.
+[    0.058072] ACPI: bus type USB registered
+[    0.058091] usbcore: registered new interface driver usbfs
+[    0.058098] usbcore: registered new interface driver hub
+[    0.058104] usbcore: registered new device driver usb
+[    0.058126] pps_core: LinuxPPS API ver. 1 registered
+[    0.058128] pps_core: Software ver. 5.3.6 - Copyright 2005-2007 Rodolfo Giometti <giometti@linux.it>
+[    0.058131] PTP clock support registered
+[    0.058221] EDAC MC: Ver: 3.0.0
+[    0.058871] scmi_core: SCMI protocol bus registered
+[    0.059012] efivars: Registered efivars operations
+[    0.059278] NetLabel: Initializing
+[    0.059280] NetLabel:  domain hash size = 128
+[    0.059281] NetLabel:  protocols = UNLABELED CIPSOv4 CALIPSO
+[    0.059295] NetLabel:  unlabeled traffic allowed by default
+[    0.059355] mctp: management component transport protocol core
+[    0.059357] NET: Registered PF_MCTP protocol family
+[    0.059404] vgaarb: loaded
+[    0.060929] clocksource: Switched to clocksource arch_sys_counter
+[    0.061137] VFS: Disk quotas dquot_6.6.0
+[    0.061146] VFS: Dquot-cache hash table entries: 512 (order 0, 4096 bytes)
+[    0.061328] AppArmor: AppArmor Filesystem Enabled
+[    0.061347] acpi PNP0C02:00: Could not reserve [mem 0x20000000-0x2fffffff]
+[    0.061364] pnp: PnP ACPI init
+[    0.061414] pnp: PnP ACPI: found 0 devices
+[    0.062502] NET: Registered PF_INET protocol family
+[    0.062560] IP idents hash table entries: 262144 (order: 9, 2097152 bytes, linear)
+[    0.075780] tcp_listen_portaddr_hash hash table entries: 8192 (order: 5, 131072 bytes, linear)
+[    0.075831] Table-perturb hash table entries: 65536 (order: 6, 262144 bytes, linear)
+[    0.075867] TCP established hash table entries: 131072 (order: 8, 1048576 bytes, linear)
+[    0.076206] TCP bind hash table entries: 65536 (order: 9, 2097152 bytes, linear)
+[    0.076746] TCP: Hash tables configured (established 131072 bind 65536)
+[    0.076819] MPTCP token hash table entries: 16384 (order: 7, 393216 bytes, linear)
+[    0.076861] UDP hash table entries: 8192 (order: 7, 524288 bytes, linear)
+[    0.077064] UDP-Lite hash table entries: 8192 (order: 7, 524288 bytes, linear)
+[    0.077288] NET: Registered PF_UNIX/PF_LOCAL protocol family
+[    0.077299] NET: Registered PF_XDP protocol family
+[    0.077595] PCI: CLS 0 bytes, default 64
+[    0.077674] kvm [1]: HYP mode not available
+[    0.078045] Initialise system trusted keyrings
+[    0.078061] Key type blacklist registered
+[    0.078097] workingset: timestamp_bits=40 max_order=22 bucket_order=0
+[    0.078300] squashfs: version 4.0 (2009/01/31) Phillip Lougher
+[    0.078371] fuse: init (API version 7.45)
+[    0.078458] integrity: Platform Keyring initialized
+[    0.078462] integrity: Machine keyring initialized
+[    0.089819] Key type asymmetric registered
+[    0.089821] Asymmetric key parser 'x509' registered
+[    0.089838] Block layer SCSI generic (bsg) driver version 0.4 loaded (major 241)
+[    0.089870] io scheduler mq-deadline registered
+[    0.090480] pl061_gpio ARMH0061:00: PL061 GPIO chip registered
+[    0.090542] ledtrig-cpu: registered to indicate activity on CPUs
+[    0.090941] pcieport 0000:01:00.0: PME: Signaling with IRQ 51
+[    0.091146] pcieport 0000:01:00.0: pciehp: Slot #0 AttnBtn+ PwrCtrl+ MRL- AttnInd+ PwrInd+ HotPlug+ Surprise- Interlock- NoCompl+ IbPresDis- LLActRep+
+[    0.091684] pcieport 0000:03:00.0: pciehp: Slot #2 AttnBtn+ PwrCtrl+ MRL- AttnInd+ PwrInd+ HotPlug+ Surprise- Interlock- NoCompl+ IbPresDis- LLActRep+
+[    0.092116] pcieport 0000:03:00.1: pciehp: Slot #3 AttnBtn+ PwrCtrl+ MRL- AttnInd+ PwrInd+ HotPlug+ Surprise- Interlock- NoCompl+ IbPresDis- LLActRep+
+[    0.092531] pcieport 0000:03:00.2: pciehp: Slot #4 AttnBtn+ PwrCtrl+ MRL- AttnInd+ PwrInd+ HotPlug+ Surprise- Interlock- NoCompl+ IbPresDis- LLActRep+
+[    0.092929] pcieport 0000:03:00.3: pciehp: Slot #5 AttnBtn+ PwrCtrl+ MRL- AttnInd+ PwrInd+ HotPlug+ Surprise- Interlock- NoCompl+ IbPresDis- LLActRep+
+[    0.093318] pcieport 0000:03:00.4: pciehp: Slot #6 AttnBtn+ PwrCtrl+ MRL- AttnInd+ PwrInd+ HotPlug+ Surprise- Interlock- NoCompl+ IbPresDis- LLActRep+
+[    0.093707] pcieport 0000:03:00.5: pciehp: Slot #7 AttnBtn+ PwrCtrl+ MRL- AttnInd+ PwrInd+ HotPlug+ Surprise- Interlock- NoCompl+ IbPresDis- LLActRep+
+[    0.094095] pcieport 0000:03:00.6: pciehp: Slot #8 AttnBtn+ PwrCtrl+ MRL- AttnInd+ PwrInd+ HotPlug+ Surprise- Interlock- NoCompl+ IbPresDis- LLActRep+
+[    0.094480] pcieport 0000:03:00.7: pciehp: Slot #9 AttnBtn+ PwrCtrl+ MRL- AttnInd+ PwrInd+ HotPlug+ Surprise- Interlock- NoCompl+ IbPresDis- LLActRep+
+[    0.094864] pcieport 0000:03:01.0: pciehp: Slot #10 AttnBtn+ PwrCtrl+ MRL- AttnInd+ PwrInd+ HotPlug+ Surprise- Interlock- NoCompl+ IbPresDis- LLActRep+
+[    0.095250] pcieport 0000:03:01.1: pciehp: Slot #11 AttnBtn+ PwrCtrl+ MRL- AttnInd+ PwrInd+ HotPlug+ Surprise- Interlock- NoCompl+ IbPresDis- LLActRep+
+[    0.095641] pcieport 0000:03:01.2: pciehp: Slot #12 AttnBtn+ PwrCtrl+ MRL- AttnInd+ PwrInd+ HotPlug+ Surprise- Interlock- NoCompl+ IbPresDis- LLActRep+
+[    0.096027] pcieport 0000:03:01.3: pciehp: Slot #13 AttnBtn+ PwrCtrl+ MRL- AttnInd+ PwrInd+ HotPlug+ Surprise- Interlock- NoCompl+ IbPresDis- LLActRep+
+[    0.096414] pcieport 0000:03:01.4: pciehp: Slot #14 AttnBtn+ PwrCtrl+ MRL- AttnInd+ PwrInd+ HotPlug+ Surprise- Interlock- NoCompl+ IbPresDis- LLActRep+
+[    0.096802] pcieport 0000:03:01.5: pciehp: Slot #15 AttnBtn+ PwrCtrl+ MRL- AttnInd+ PwrInd+ HotPlug+ Surprise- Interlock- NoCompl+ IbPresDis- LLActRep+
+[    0.097195] pcieport 0000:03:01.6: pciehp: Slot #16 AttnBtn+ PwrCtrl+ MRL- AttnInd+ PwrInd+ HotPlug+ Surprise- Interlock- NoCompl+ IbPresDis- LLActRep+
+[    0.097581] pcieport 0000:03:01.7: pciehp: Slot #17 AttnBtn+ PwrCtrl+ MRL- AttnInd+ PwrInd+ HotPlug+ Surprise- Interlock- NoCompl+ IbPresDis- LLActRep+
+[    0.097979] pcieport 0000:03:02.0: pciehp: Slot #18 AttnBtn+ PwrCtrl+ MRL- AttnInd+ PwrInd+ HotPlug+ Surprise- Interlock- NoCompl+ IbPresDis- LLActRep+
+[    0.098375] pcieport 0000:03:02.1: pciehp: Slot #19 AttnBtn+ PwrCtrl+ MRL- AttnInd+ PwrInd+ HotPlug+ Surprise- Interlock- NoCompl+ IbPresDis- LLActRep+
+[    0.098761] pcieport 0000:03:02.2: pciehp: Slot #20 AttnBtn+ PwrCtrl+ MRL- AttnInd+ PwrInd+ HotPlug+ Surprise- Interlock- NoCompl+ IbPresDis- LLActRep+
+[    0.099152] pcieport 0000:03:02.3: pciehp: Slot #21 AttnBtn+ PwrCtrl+ MRL- AttnInd+ PwrInd+ HotPlug+ Surprise- Interlock- NoCompl+ IbPresDis- LLActRep+
+[    0.099548] pcieport 0000:03:02.4: pciehp: Slot #22 AttnBtn+ PwrCtrl+ MRL- AttnInd+ PwrInd+ HotPlug+ Surprise- Interlock- NoCompl+ IbPresDis- LLActRep+
+[    0.099940] pcieport 0000:03:02.5: pciehp: Slot #23 AttnBtn+ PwrCtrl+ MRL- AttnInd+ PwrInd+ HotPlug+ Surprise- Interlock- NoCompl+ IbPresDis- LLActRep+
+[    0.100328] pcieport 0000:03:02.6: pciehp: Slot #24 AttnBtn+ PwrCtrl+ MRL- AttnInd+ PwrInd+ HotPlug+ Surprise- Interlock- NoCompl+ IbPresDis- LLActRep+
+[    0.100715] pcieport 0000:03:02.7: pciehp: Slot #25 AttnBtn+ PwrCtrl+ MRL- AttnInd+ PwrInd+ HotPlug+ Surprise- Interlock- NoCompl+ IbPresDis- LLActRep+
+[    0.101120] pcieport 0000:03:03.0: pciehp: Slot #26 AttnBtn+ PwrCtrl+ MRL- AttnInd+ PwrInd+ HotPlug+ Surprise- Interlock- NoCompl+ IbPresDis- LLActRep+
+[    0.101503] pcieport 0000:03:03.1: pciehp: Slot #27 AttnBtn+ PwrCtrl+ MRL- AttnInd+ PwrInd+ HotPlug+ Surprise- Interlock- NoCompl+ IbPresDis- LLActRep+
+[    0.101898] pcieport 0000:03:03.2: pciehp: Slot #28 AttnBtn+ PwrCtrl+ MRL- AttnInd+ PwrInd+ HotPlug+ Surprise- Interlock- NoCompl+ IbPresDis- LLActRep+
+[    0.102295] pcieport 0000:03:03.3: pciehp: Slot #29 AttnBtn+ PwrCtrl+ MRL- AttnInd+ PwrInd+ HotPlug+ Surprise- Interlock- NoCompl+ IbPresDis- LLActRep+
+[    0.102683] pcieport 0000:03:03.4: pciehp: Slot #30 AttnBtn+ PwrCtrl+ MRL- AttnInd+ PwrInd+ HotPlug+ Surprise- Interlock- NoCompl+ IbPresDis- LLActRep+
+[    0.103100] pcieport 0000:03:03.5: pciehp: Slot #31 AttnBtn+ PwrCtrl+ MRL- AttnInd+ PwrInd+ HotPlug+ Surprise- Interlock- NoCompl+ IbPresDis- LLActRep+
+[    0.103485] pcieport 0000:03:03.6: pciehp: Slot #32 AttnBtn+ PwrCtrl+ MRL- AttnInd+ PwrInd+ HotPlug+ Surprise- Interlock- NoCompl+ IbPresDis- LLActRep+
+[    0.103877] pcieport 0000:03:03.7: pciehp: Slot #33 AttnBtn+ PwrCtrl+ MRL- AttnInd+ PwrInd+ HotPlug+ Surprise- Interlock- NoCompl+ IbPresDis- LLActRep+
+[    0.104351] pcieport 0000:24:00.0: PME: Signaling with IRQ 84
+[    0.104434] pcieport 0000:24:00.0: pciehp: Slot #1 AttnBtn+ PwrCtrl+ MRL- AttnInd+ PwrInd+ HotPlug+ Surprise- Interlock- NoCompl+ IbPresDis- LLActRep+
+[    0.104921] pcieport 0000:26:00.0: pciehp: Slot #34 AttnBtn+ PwrCtrl+ MRL- AttnInd+ PwrInd+ HotPlug+ Surprise- Interlock- NoCompl+ IbPresDis- LLActRep+
+[    0.105322] pcieport 0000:26:00.1: pciehp: Slot #35 AttnBtn+ PwrCtrl+ MRL- AttnInd+ PwrInd+ HotPlug+ Surprise- Interlock- NoCompl+ IbPresDis- LLActRep+
+[    0.105710] pcieport 0000:26:00.2: pciehp: Slot #36 AttnBtn+ PwrCtrl+ MRL- AttnInd+ PwrInd+ HotPlug+ Surprise- Interlock- NoCompl+ IbPresDis- LLActRep+
+[    0.106107] pcieport 0000:26:00.3: pciehp: Slot #37 AttnBtn+ PwrCtrl+ MRL- AttnInd+ PwrInd+ HotPlug+ Surprise- Interlock- NoCompl+ IbPresDis- LLActRep+
+[    0.106510] pcieport 0000:26:00.4: pciehp: Slot #38 AttnBtn+ PwrCtrl+ MRL- AttnInd+ PwrInd+ HotPlug+ Surprise- Interlock- NoCompl+ IbPresDis- LLActRep+
+[    0.108015] input: Power Button as /devices/platform/PNP0C0C:00/input/input0
+[    0.108036] ACPI: button: Power Button [PWRB]
+[    0.108063] input: Sleep Button as /devices/platform/PNP0C0E:00/input/input1
+[    0.108074] ACPI: button: Sleep Button [SLPB]
+[    0.109124] Serial: 8250/16550 driver, 32 ports, IRQ sharing enabled
+[    0.110528] ACPI: \_SB_.PCI0.GSI2: Enabled at IRQ 37
+[    0.110698] printk: console [ttyS0] disabled
+[    0.135952] 0000:00:01.0: ttyS0 at MMIO 0x80000000 (irq = 14, base_baud = 115200) is a 16550A
+[    0.136053] printk: console [ttyS0] enabled
+[    0.136224] msm_serial: driver initialized
+[    0.136257] SuperH (H)SCI(F) driver initialized
+[    0.137422] loop: module loaded
+[    0.137646] Key type psk registered
+[    0.137797] ACPI: bus type drm_connector registered
+[    0.137884] tun: Universal TUN/TAP device driver, 1.6
+[    0.137908] ACPI: \_SB_.PCI0.GSI0: Enabled at IRQ 35
+[    0.137969] PPP generic driver version 2.4.2
+[    0.137982] nvme nvme0: pci function 0000:00:04.0
+[    0.138084] mousedev: PS/2 mouse device common for all mice
+[    0.138345] rtc-efi rtc-efi.0: registered as rtc0
+[    0.138366] rtc-efi rtc-efi.0: setting system clock to 2026-12-14T04:04:25 UTC (1797221065)
+[    0.138417] i2c_dev: i2c /dev entries driver
+[    0.138520] device-mapper: core: CONFIG_IMA_DISABLE_HTABLE is disabled. Duplicate IMA measurements will not be recorded in the IMA log.
+[    0.138542] device-mapper: uevent: version 1.0.3
+[    0.138600] device-mapper: ioctl: 4.50.0-ioctl (2025-04-28) initialised: dm-devel@lists.linux.dev
+[    0.143206] hw perfevents: enabled with armv8_pmuv3_0 PMU driver, 3 (0,80000003) counters available
+[    0.143312] drop_monitor: Initializing network drop monitor service
+[    0.143408] NET: Registered PF_INET6 protocol family
+[    0.143596] watchdog: NMI not fully supported
+[    0.143598] watchdog: Hard watchdog permanently disabled
+[    0.143659] Segment Routing with IPv6
+[    0.143665] In-situ OAM (IOAM) with IPv6
+[    0.143682] NET: Registered PF_PACKET protocol family
+[    0.143713] Key type dns_resolver registered
+[    0.144312] nvme nvme0: 2/0/0 default/read/poll queues
+[    0.145695] registered taskstats version 1
+[    0.147163] Loading compiled-in X.509 certificates
+[    0.147545] Loaded X.509 cert 'Build time autogenerated kernel key: f080edc287033d2ef10517fb70f2598373ecffca'
+[    0.147854] Loaded X.509 cert 'Canonical Ltd. Live Patch Signing 2025 Kmod: d541cef61dc7e793b7eb7e899970a2eef0b5dc8c'
+[    0.148170] Loaded X.509 cert 'Canonical Ltd. Live Patch Signing: 14df34d1a87cf37625abec039ef2bf521249b969'
+[    0.148481] Loaded X.509 cert 'Canonical Ltd. Kernel Module Signing 2025 Kmod: 4627603d2357a2a3f81006370894c221175893e9'
+[    0.148790] Loaded X.509 cert 'Canonical Ltd. Kernel Module Signing: 88f752e560a1e0737e31163a466ad7b70a850c19'
+[    0.148793] blacklist: Loading compiled-in revocation X.509 certificates
+[    0.148812] Loaded X.509 cert 'Canonical Ltd. Secure Boot Signing: 61482aa2830d0ab2ad5af10b7250da9033ddcef0'
+[    0.148820] Loaded X.509 cert 'Canonical Ltd. Secure Boot Signing (2017): 242ade75ac4a15e50d50c84b0d45ff3eae707a03'
+[    0.148828] Loaded X.509 cert 'Canonical Ltd. Secure Boot Signing (ESM 2018): 365188c1d374d6b07c3c8f240f8ef722433d6a8b'
+[    0.148839] Loaded X.509 cert 'Canonical Ltd. Secure Boot Signing (2019): c0746fd6c5da3ae827864651ad66ae47fe24b3e8'
+[    0.148846] Loaded X.509 cert 'Canonical Ltd. Secure Boot Signing (2021 v1): a8d54bbb3825cfb94fa13c9f8a594a195c107b8d'
+[    0.148853] Loaded X.509 cert 'Canonical Ltd. Secure Boot Signing (2021 v2): 4cf046892d6fd3c9a5b03f98d845f90851dc6a8c'
+[    0.148860] Loaded X.509 cert 'Canonical Ltd. Secure Boot Signing (2021 v3): 100437bb6de6e469b581e61cd66bce3ef4ed53af'
+[    0.148867] Loaded X.509 cert 'Canonical Ltd. Secure Boot Signing (Ubuntu Core 2019): c1d57b8f6b743f23ee41f4f7ee292f06eecadfb9'
+[    0.149635] GPT:Primary header thinks Alt. header is not at the end of the disk.
+[    0.149639] GPT:16777215 != 104857599
+[    0.149641] GPT:Alternate GPT header not at the end of the disk.
+[    0.149642] GPT:16777215 != 104857599
+[    0.149644] GPT: Use GNU Parted to correct GPT errors.
+[    0.149650]  nvme0n1: p1 p15 p16
+[    0.153307] Demotion targets for Node 0: null
+[    0.153362] Key type .fscrypt registered
+[    0.153364] Key type fscrypt-provisioning registered
+[    0.153420] Key type big_key registered
+[    0.153706] Key type encrypted registered
+[    0.153709] AppArmor: AppArmor sha256 policy hashing enabled
+[    0.153834] integrity: secureboot mode disabled
+[    0.153837] ima: No TPM chip found, activating TPM-bypass!
+[    0.153840] Loading compiled-in module X.509 certificates
+[    0.154175] Loaded X.509 cert 'Build time autogenerated kernel key: f080edc287033d2ef10517fb70f2598373ecffca'
+[    0.154178] ima: Allocated hash algorithm: sha256
+[    0.154192] ima: No architecture policies found
+[    0.154209] evm: Initialising EVM extended attributes:
+[    0.154211] evm: security.selinux
+[    0.154212] evm: security.SMACK64
+[    0.154214] evm: security.SMACK64EXEC
+[    0.154215] evm: security.SMACK64TRANSMUTE
+[    0.154216] evm: security.SMACK64MMAP
+[    0.154218] evm: security.apparmor
+[    0.154219] evm: security.ima
+[    0.154220] evm: security.capability
+[    0.154222] evm: HMAC attrs: 0x1
+[    0.154931] clk: Disabling unused clocks
+[    0.154936] PM: genpd: Disabling unused power domains
+[    0.163165] md: Waiting for all devices to be available before autodetect
+[    0.163168] md: If you don't use raid, use raid=noautodetect
+[    0.163171] md: Autodetecting RAID arrays.
+[    0.163173] md: autorun ...
+[    0.163175] md: ... autorun DONE.
+[    0.173237] EXT4-fs (nvme0n1p1): Supports (experimental) DIO atomic writes awu_min: 4096, awu_max: 4096
+[    0.175341] EXT4-fs (nvme0n1p1): mounted filesystem 7eb4d3bf-2f2c-4b7d-ba6c-887e15d83fd5 ro with ordered data mode. Quota mode: none.
+[    0.175355] VFS: Mounted root (ext4 filesystem) readonly on device 259:1.
+[    0.175935] devtmpfs: mounted
+[    0.176660] VFS: Pivoted into new rootfs
+[    0.179024] Freeing unused kernel memory: 14976K
+[    0.206626] Checked W+X mappings: passed, no W+X pages found
+[    0.206636] Run /sbin/init as init process
+[    0.206638]   with arguments:
+[    0.206639]     /sbin/init
+[    0.206640]   with environment:
+[    0.206641]     HOME=/
+[    0.206642]     TERM=linux
+[    0.423593] systemd[1]: Inserted module 'autofs4'
+[    0.593620] systemd[1]: systemd 255.4-1ubuntu8.19 running in system mode (+PAM +AUDIT +SELINUX +APPARMOR +IMA +SMACK +SECCOMP +GCRYPT -GNUTLS +OPENSSL +ACL +BLKID +CURL +ELFUTILS +FIDO2 +IDN2 -IDN +IPTC +KMOD +LIBCRYPTSETUP +LIBFDISK +PCRE2 -PWQUALITY +P11KIT +QRENCODE +TPM2 +BZIP2 +LZ4 +XZ +ZLIB +ZSTD -BPF_FRAMEWORK -XKBCOMMON +UTMP +SYSVINIT default-hierarchy=unified)
+[    0.593637] systemd[1]: Detected virtualization amazon.
+[    0.593642] systemd[1]: Detected architecture arm64.
+[    0.612880] systemd[1]: Hostname set to <ubuntu>.
+[    0.619023] systemd[1]: Initializing machine ID from VM UUID.
+[    0.619063] systemd[1]: Installed transient /etc/machine-id file.
+[    0.988852] systemd[1]: Queued start job for default target graphical.target.
+[    1.191136] systemd[1]: Created slice system-modprobe.slice - Slice /system/modprobe.
+[    1.206854] systemd[1]: Created slice system-serial\x2dgetty.slice - Slice /system/serial-getty.
+[    1.228791] systemd[1]: Created slice system-systemd\x2dfsck.slice - Slice /system/systemd-fsck.
+[    1.253469] systemd[1]: Created slice user.slice - User and Session Slice.
+[    1.255624] systemd[1]: Started systemd-ask-password-wall.path - Forward Password Requests to Wall Directory Watch.
+[    1.258508] systemd[1]: Set up automount proc-sys-fs-binfmt_misc.automount - Arbitrary Executable File Formats File System Automount Point.
+[    1.261600] systemd[1]: Expecting device dev-disk-by\x2dlabel-BOOT.device - /dev/disk/by-label/BOOT...
+[    1.264138] systemd[1]: Expecting device dev-disk-by\x2dlabel-UEFI.device - /dev/disk/by-label/UEFI...
+[    1.266677] systemd[1]: Expecting device dev-ttyS0.device - /dev/ttyS0...
+[    1.268615] systemd[1]: Reached target integritysetup.target - Local Integrity Protected Volumes.
+[    1.271204] systemd[1]: Reached target slices.target - Slice Units.
+[    1.273057] systemd[1]: Reached target snapd.mounts-pre.target - Mounting snaps.
+[    1.275255] systemd[1]: Reached target swap.target - Swaps.
+[    1.276938] systemd[1]: Reached target time-set.target - System Time Set.
+[    1.279020] systemd[1]: Reached target veritysetup.target - Local Verity Protected Volumes.
+[    1.281464] systemd[1]: Listening on dm-event.socket - Device-mapper event daemon FIFOs.
+[    1.284007] systemd[1]: Listening on lvm2-lvmpolld.socket - LVM2 poll daemon socket.
+[    1.286379] systemd[1]: Listening on multipathd.socket - multipathd control socket.
+[    1.288682] systemd[1]: Listening on syslog.socket - Syslog Socket.
+[    1.290618] systemd[1]: Listening on systemd-fsckd.socket - fsck to fsckd communication Socket.
+[    1.297231] systemd[1]: Listening on systemd-initctl.socket - initctl Compatibility Named Pipe.
+[    1.301047] systemd[1]: Listening on systemd-journald-dev-log.socket - Journal Socket (/dev/log).
+[    1.305273] systemd[1]: Listening on systemd-journald.socket - Journal Socket.
+[    1.307548] systemd[1]: Listening on systemd-networkd.socket - Network Service Netlink Socket.
+[    1.310122] systemd[1]: systemd-pcrextend.socket - TPM2 PCR Extension (Varlink) was skipped because of an unmet condition check (ConditionSecurity=measured-uki).
+[    1.310248] systemd[1]: Listening on systemd-udevd-control.socket - udev Control Socket.
+[    1.314661] systemd[1]: Listening on systemd-udevd-kernel.socket - udev Kernel Socket.
+[    1.322994] systemd[1]: Mounting dev-hugepages.mount - Huge Pages File System...
+[    1.325703] systemd[1]: Mounting dev-mqueue.mount - POSIX Message Queue File System...
+[    1.328532] systemd[1]: Mounting sys-kernel-debug.mount - Kernel Debug File System...
+[    1.331386] systemd[1]: Mounting sys-kernel-tracing.mount - Kernel Trace File System...
+[    1.334861] systemd[1]: Starting systemd-journald.service - Journal Service...
+[    1.336913] systemd[1]: Starting keyboard-setup.service - Set the console keyboard layout...
+[    1.342879] systemd[1]: Starting kmod-static-nodes.service - Create List of Static Device Nodes...
+[    1.346193] systemd[1]: Starting lvm2-monitor.service - Monitoring of LVM2 mirrors, snapshots etc. using dmeventd or progress polling...
+[    1.353266] systemd-journald[210]: Collecting audit messages is disabled.
+[    1.355679] systemd[1]: Starting modprobe@configfs.service - Load Kernel Module configfs...
+[    1.359080] systemd[1]: Starting modprobe@dm_mod.service - Load Kernel Module dm_mod...
+[    1.362327] systemd[1]: Starting modprobe@drm.service - Load Kernel Module drm...
+[    1.366015] systemd[1]: Starting modprobe@efi_pstore.service - Load Kernel Module efi_pstore...
+[    1.368533] systemd[1]: Starting modprobe@fuse.service - Load Kernel Module fuse...
+[    1.372913] systemd[1]: Starting modprobe@loop.service - Load Kernel Module loop...
+[    1.375277] systemd[1]: netplan-ovs-cleanup.service - OpenVSwitch configuration for cleanup was skipped because of an unmet condition check (ConditionFileIsExecutable=/usr/bin/ovs-vsctl).
+[    1.378239] pstore: Using crash dump compression: deflate
+[    1.380097] systemd[1]: Starting systemd-fsck-root.service - File System Check on Root Device...
+[    1.384268] pstore: Registered efi_pstore as persistent store backend
+[    1.385327] systemd[1]: Starting systemd-modules-load.service - Load Kernel Modules...
+[    1.387894] systemd[1]: systemd-pcrmachine.service - TPM2 PCR Machine ID Measurement was skipped because of an unmet condition check (ConditionSecurity=measured-uki).
+[    1.388006] systemd[1]: systemd-tpm2-setup-early.service - TPM2 SRK Setup (Early) was skipped because of an unmet condition check (ConditionSecurity=measured-uki).
+[    1.388816] systemd[1]: Starting systemd-udev-trigger.service - Coldplug All udev Devices...
+[    1.395954] systemd[1]: Mounted dev-hugepages.mount - Huge Pages File System.
+[    1.398068] systemd[1]: Mounted dev-mqueue.mount - POSIX Message Queue File System.
+[    1.401093] systemd[1]: Mounted sys-kernel-debug.mount - Kernel Debug File System.
+[    1.401319] systemd[1]: Mounted sys-kernel-tracing.mount - Kernel Trace File System.
+[    1.401581] systemd[1]: Finished keyboard-setup.service - Set the console keyboard layout.
+[    1.401791] systemd[1]: Finished kmod-static-nodes.service - Create List of Static Device Nodes.
+[    1.404295] systemd[1]: Started systemd-journald.service - Journal Service.
+[    1.509774] EXT4-fs (nvme0n1p1): re-mounted 7eb4d3bf-2f2c-4b7d-ba6c-887e15d83fd5 r/w.
+[    1.530614] systemd-journald[210]: Received client request to flush runtime journal.
+[    1.604888] loop0: detected capacity change from 0 to 49832
+[    1.607726] loop1: detected capacity change from 0 to 141448
+[    1.614384] loop2: detected capacity change from 0 to 57152
+[    1.758166] nvme nvme0: using unchecked data buffer
+[    1.834910] vmclock AMZNC10C:00: vmclock0: registered miscdev
+[    1.901832] ena 0000:27:00.0: ENA device version: 0.10
+[    1.901840] ena 0000:27:00.0: ENA controller version: 0.0.1 implementation version 1
+[    1.915970] ena 0000:27:00.0: Elastic Network Adapter (ENA) found at mem 88700000, mac addr <mac>
+[    1.920741] ena 0000:27:00.0 ens34: renamed from eth0
+[    2.407376] EXT4-fs (nvme0n1p16): Supports (experimental) DIO atomic writes awu_min: 4096, awu_max: 4096
+[    2.409104] EXT4-fs (nvme0n1p16): mounted filesystem 20d21daa-ef51-4d42-8505-1cd2c7db0c66 r/w with ordered data mode. Quota mode: none.
+[    2.498805] audit: type=1400 audit(1797221067.859:2): apparmor="STATUS" operation="profile_load" profile="unconfined" name="1password" pid=400 comm="apparmor_parser"
+[    2.498824] audit: type=1400 audit(1797221067.859:3): apparmor="STATUS" operation="profile_load" profile="unconfined" name="Discord" pid=401 comm="apparmor_parser"
+[    2.498879] audit: type=1400 audit(1797221067.859:4): apparmor="STATUS" operation="profile_load" profile="unconfined" name=4D6F6E676F444220436F6D70617373 pid=402 comm="apparmor_parser"
+[    2.499693] audit: type=1400 audit(1797221067.860:5): apparmor="STATUS" operation="profile_load" profile="unconfined" name="QtWebEngineProcess" pid=403 comm="apparmor_parser"
+[    2.501674] audit: type=1400 audit(1797221067.862:6): apparmor="STATUS" operation="profile_load" profile="unconfined" name="balena-etcher" pid=416 comm="apparmor_parser"
+[    2.501682] audit: type=1400 audit(1797221067.862:7): apparmor="STATUS" operation="profile_load" profile="unconfined" name="cam" pid=419 comm="apparmor_parser"
+[    2.502677] audit: type=1400 audit(1797221067.863:8): apparmor="STATUS" operation="profile_load" profile="unconfined" name="buildah" pid=418 comm="apparmor_parser"
+[    2.502860] audit: type=1400 audit(1797221067.863:9): apparmor="STATUS" operation="profile_load" profile="unconfined" name="brave" pid=417 comm="apparmor_parser"
+[    2.504499] audit: type=1400 audit(1797221067.864:10): apparmor="STATUS" operation="profile_load" profile="unconfined" name="chrome" pid=423 comm="apparmor_parser"
+[    3.212087] 8021q: 802.1Q VLAN Support v1.8
+[    3.230690] cfg80211: Loading compiled-in X.509 certificates for regulatory database
+[    3.230910] Loaded X.509 cert 'sforshee: 00b28ddf47aef9cea7'
+[    3.231030] Loaded X.509 cert 'wens: 61c038651aabdcf94bd0ac7ff06c7248db18c600'
+[    3.231092] faux_driver regulatory: Direct firmware load for regulatory.db failed with error -2
+[    3.231095] cfg80211: failed to load regulatory.db
+[    5.967456] EXT4-fs (nvme0n1p1): resizing filesystem from 1834747 to 12844795 blocks
+[    6.408331] EXT4-fs (nvme0n1p1): resized filesystem to 12844795
+[    8.136607] kauditd_printk_skb: 113 callbacks suppressed
+[    8.136611] audit: type=1400 audit(1797221073.497:124): apparmor="STATUS" operation="profile_replace" info="same as current profile, skipping" profile="unconfined" name="rsyslogd" pid=761 comm="apparmor_parser"
+[    8.318334] loop3: detected capacity change from 0 to 8
+[    8.451667] audit: type=1400 audit(1797221073.811:125): apparmor="STATUS" operation="profile_replace" profile="unconfined" name="/usr/lib/snapd/snap-confine" pid=1031 comm="apparmor_parser"
+[    8.492612] NET: Registered PF_QIPCRTR protocol family
+[ 3708.328680] ena 0000:27:00.0: Type was not set for devlink port.
+[ 4890.341318] python3 invoked oom-killer: gfp_mask=0x440dc0(GFP_KERNEL_ACCOUNT|__GFP_ZERO|__GFP_COMP), order=0, oom_score_adj=0
+[ 4890.341329] CPU: 3 UID: 1000 PID: 1367121 Comm: python3 Not tainted 7.0.0-1021-aws #22~24.04.1-Ubuntu PREEMPTLAZY 
+[ 4890.341331] Hardware name: Amazon EC2 m8g.xlarge/, BIOS 1.0 11/1/2018
+[ 4890.341333] Call trace:
+[ 4890.341334]  show_stack+0x24/0x50 (C)
+[ 4890.341342]  dump_stack_lvl+0x80/0x140
+[ 4890.341346]  dump_stack+0x1c/0x38
+[ 4890.341348]  dump_header+0x48/0x2b0
+[ 4890.341352]  oom_kill_process+0x108/0x380
+[ 4890.341354]  out_of_memory+0xe8/0x3c8
+[ 4890.341356]  __alloc_pages_may_oom+0x144/0x218
+[ 4890.341359]  __alloc_pages_slowpath.constprop.0+0x444/0x940
+[ 4890.341361]  __alloc_frozen_pages_noprof+0x2a8/0x370
+[ 4890.341362]  alloc_pages_mpol+0xc4/0x208
+[ 4890.341364]  alloc_frozen_pages_noprof+0x6c/0x120
+[ 4890.341366]  alloc_pages_noprof+0x1c/0x50
+[ 4890.341367]  pgd_alloc+0x48/0x100
+[ 4890.341370]  mm_init+0x140/0x320
+[ 4890.341372]  mm_alloc+0x54/0x88
+[ 4890.341373]  alloc_bprm+0x118/0x2d8
+[ 4890.341375]  do_execveat_common.isra.0+0x8c/0x220
+[ 4890.341377]  __arm64_sys_execve+0x54/0xa8
+[ 4890.341378]  invoke_syscall+0x64/0xf8
+[ 4890.341380]  el0_svc_common.constprop.0+0x4c/0x140
+[ 4890.341382]  do_el0_svc+0x28/0x58
+[ 4890.341383]  el0_svc+0x40/0x1d0
+[ 4890.341386]  el0t_64_sync_handler+0xc0/0x108
+[ 4890.341388]  el0t_64_sync+0x1b8/0x1c0
+[ 4890.341390] Mem-Info:
+[ 4890.341394] active_anon:3104913 inactive_anon:741711 isolated_anon:0
+                active_file:144 inactive_file:197 isolated_file:0
+                unevictable:12295 dirty:0 writeback:0
+                slab_reclaimable:20865 slab_unreclaimable:25873
+                mapped:4550 shmem:276 pagetables:54717
+                sec_pagetables:0 bounce:0
+                kernel_misc_reclaimable:0
+                free:36120 free_pcp:128 free_cma:299
+[ 4890.341398] Node 0 active_anon:12419652kB inactive_anon:2966844kB active_file:576kB inactive_file:788kB unevictable:49180kB isolated(anon):0kB isolated(file):0kB mapped:18200kB dirty:0kB writeback:0kB shmem:1104kB shmem_thp:0kB shmem_pmdmapped:0kB anon_thp:28672kB kernel_stack:5904kB shadow_call_stack:1496kB pagetables:218868kB sec_pagetables:0kB all_unreclaimable? yes Balloon:0kB gpu_active:0kB gpu_reclaim:0kB
+[ 4890.341401] Node 0 DMA free:61080kB boost:0kB min:2596kB low:3440kB high:4284kB reserved_highatomic:0KB free_highatomic:0KB active_anon:805052kB inactive_anon:105384kB active_file:624kB inactive_file:540kB unevictable:220kB writepending:0kB zspages:0kB present:1048576kB managed:977908kB mlocked:220kB bounce:0kB free_pcp:512kB local_pcp:0kB free_cma:972kB
+[ 4890.341406] lowmem_reserve[]: 0 0 14710 14710 14710
+[ 4890.341410] Node 0 Normal free:83400kB boost:43008kB min:85464kB low:99292kB high:113120kB reserved_highatomic:0KB free_highatomic:0KB active_anon:11614600kB inactive_anon:2861460kB active_file:0kB inactive_file:596kB unevictable:48960kB writepending:0kB zspages:0kB present:15433728kB managed:15063880kB mlocked:48960kB bounce:0kB free_pcp:0kB local_pcp:0kB free_cma:224kB
+[ 4890.341413] lowmem_reserve[]: 0 0 0 0 0
+[ 4890.341416] Node 0 DMA: 71*4kB (UEC) 89*8kB (UMEC) 76*16kB (UMEC) 84*32kB (UMEC) 67*64kB (UMEC) 53*128kB (UME) 44*256kB (UME) 38*512kB (UM) 12*1024kB (UM) 1*2048kB (U) 0*4096kB 0*8192kB 0*16384kB 0*32768kB = 61028kB
+[ 4890.341431] Node 0 Normal: 2185*4kB (UMEC) 1422*8kB (UMEC) 1456*16kB (UMEC) 730*32kB (UMEC) 178*64kB (UMEC) 37*128kB (UME) 2*256kB (ME) 0*512kB 0*1024kB 0*2048kB 0*4096kB 0*8192kB 0*16384kB 0*32768kB = 83412kB
+[ 4890.341445] Node 0 hugepages_total=0 hugepages_free=0 hugepages_surp=0 hugepages_size=1048576kB
+[ 4890.341446] Node 0 hugepages_total=0 hugepages_free=0 hugepages_surp=0 hugepages_size=32768kB
+[ 4890.341447] Node 0 hugepages_total=0 hugepages_free=0 hugepages_surp=0 hugepages_size=2048kB
+[ 4890.341448] Node 0 hugepages_total=0 hugepages_free=0 hugepages_surp=0 hugepages_size=64kB
+[ 4890.341449] 5140 total pagecache pages
+[ 4890.341450] 0 pages in swap cache
+[ 4890.341451] Free swap  = 0kB
+[ 4890.341452] Total swap = 0kB
+[ 4890.341452] 4120576 pages RAM
+[ 4890.341453] 0 pages HighMem/MovableOnly
+[ 4890.341454] 110129 pages reserved
+[ 4890.341454] 0 pages cma reserved
+[ 4890.341455] 0 pages hwpoisoned
+[ 4890.341456] Memory cgroup min protection 0kB -- low protection 0kB
+[ 4890.341457] Tasks state (memory values in pages):
+[ 4890.341458] [  pid  ]   uid  tgid total_vm      rss rss_anon rss_file rss_shmem pgtables_bytes swapents oom_score_adj name
+[ 4890.341465] [    210]     0   210    12590      918      291      625         2   102400        0          -250 systemd-journal
+[ 4890.341469] [    283]     0   283     7525     1456      963      493         0    90112        0         -1000 systemd-udevd
+[ 4890.341472] [    409]   991   409     5359     1084      540      544         0    94208        0             0 systemd-resolve
+[ 4890.341474] [    614]   998   614     5551      887      290      597         0    94208        0             0 systemd-network
+[ 4890.341476] [    721]     0   721      576      391       32      359         0    49152        0             0 acpid
+[ 4890.341479] [    725]     0   725     1790      567       61      506         0    57344        0             0 cron
+[ 4890.341481] [    726]   101   726     2467      939      209      730         0    65536        0          -900 dbus-daemon
+[ 4890.341483] [    733]     0   733    20726      777      121      656         0    69632        0             0 irqbalance
+[ 4890.341485] [    734]     0   734     8301     4365     2529     1836         0   102400        0             0 networkd-dispat
+[ 4890.341487] [    737]   989   737    96160     1437      628      809         0   114688        0             0 polkitd
+[ 4890.341489] [    742]     0   742   537139     4034     3657      377         0   307200        0          -900 snapd
+[ 4890.341491] [    755]     0   755     4523      912      336      576         0    81920        0             0 systemd-logind
+[ 4890.341493] [    769]     0   769   118141     1252      533      719         0   155648        0             0 udisksd
+[ 4890.341495] [    788]   102   788    55705     1060      416      644         0    90112        0             0 rsyslogd
+[ 4890.341497] [    905]   109   905     4930      671      188      483         0    69632        0             0 chronyd
+[ 4890.341499] [    914]     0   914    27726     4206     2339     1867         0   118784        0             0 unattended-upgr
+[ 4890.341501] [    920]   109   920     2833      470      149      321         0    69632        0             0 chronyd
+[ 4890.341503] [    976]     0   976     1433      430       32      398         0    45056        0             0 agetty
+[ 4890.341505] [    999]     0   999    81271     1170      515      655         0   147456        0             0 ModemManager
+[ 4890.341507] [   1007]     0  1007     1422      429       30      399         0    53248        0             0 agetty
+[ 4890.341509] [   1100]     0  1100   494893     2279     2277        2         0   204800        0             0 amazon-ssm-agen
+[ 4890.341511] [   1226]     0  1226     3031      742      273      469         0    69632        0          -900 sshd
+[ 4890.341513] [   1566]  1000  1566     5066     1051      523      528         0    90112        0           100 systemd
+[ 4890.341515] [   1567]  1000  1567     5567      621      366      255         0    86016        0           100 (sd-pam)
+[ 4890.341517] [   1641]  1000  1641     3030      819      268      551         0    69632        0             0 tmux: server
+[ 4890.341519] [   1642]  1000  1642     1865      477       65      412         0    57344        0             0 bash
+[ 4890.341521] [   1643]  1000  1643     2343      837      107      730         0    65536        0           200 dbus-daemon
+[ 4890.341523] [   3634]     0  3634    56155     6528     4663     1865         0   118784        0         -1000 multipathd
+[ 4890.341525] [   7767]  1000  7767     2060      682      266      416         0    61440        0             0 bash
+[ 4890.341527] [   7792]  1000  7792     1426      407       26      381         0    57344        0             0 tee
+[ 4890.341529] [   7880]  1000  7880     4864     2754     1289     1465         0    73728        0             0 python3
+[ 4890.341532] [1366239]  1000 1366239   186675     6406     3238     3168         0   139264        0             0 python3
+[ 4890.341534] [1366242]  1000 1366242  1224169   966898   966452      446         0 57638912        0          1000 MainThread
+[ 4890.341536] [1366254]  1000 1366254  1208941   950735   950273      462         0 56631296        0          1000 MainThread
+[ 4890.341538] [1366265]  1000 1366265  1180870   919161   918700      461         0 55328768        0          1000 MainThread
+[ 4890.341540] [1366277]  1000 1366277  7530890   145212   144697      515         0  8728576        0          1000 MainThread
+[ 4890.341542] [1366312]  1000 1366312   320129    12147    12145        2         0   253952        0          1000 go
+[ 4890.341544] [1366410]  1000 1366410   536123    12821    12508      313         0   495616        0          1000 tsdb.test
+[ 4890.341546] [1366417]  1000 1366417   888291   616981   616503      478         0 38121472        0          1000 MainThread
+[ 4890.341548] [1366428]  1000 1366428   486878     5774     5461      313         0   335872        0          1000 agent.test
+[ 4890.341550] [1366474]  1000 1366474   103827    38947    38405      542         0   458752        0          1000 pytest
+[ 4890.341552] [1366486]  1000 1366486   104894    26484    24700     1784         0   339968        0          1000 pytest
+[ 4890.341554] [1366503]  1000 1366503    56154    32687    30900     1787         0   356352        0          1000 python
+[ 4890.341556] [1366507]  1000 1366507    59851    36519    34732     1787         0   385024        0          1000 python
+[ 4890.341557] [1366511]  1000 1366511    74087    32267    30433     1834         0   360448        0          1000 python
+[ 4890.341559] [1366518]  1000 1366518   151561    38009    36207     1802         0   446464        0          1000 python
+[ 4890.341561] [1366614]  1000 1366614   466039     2863     2550      313         0   237568        0          1000 wlog.test
+[ 4890.341563] [1366947]  1000 1366947     4885     2899     1395     1504         0    77824        0          1000 python
+[ 4890.341565] [1367121]  1000 1367121     4864     2754     1289     1465         0    73728        0             0 python3
+[ 4890.341566] oom-kill:constraint=CONSTRAINT_NONE,nodemask=(null),cpuset=/,mems_allowed=0,global_oom,task_memcg=/user.slice/user-1000.slice/user@1000.service/tmux-spawn-d4dbca04-9248-4b9f-92ef-7ed36a60c931.scope,task=MainThread,pid=1366242,uid=1000
+[ 4890.341598] Out of memory: Killed process 1366242 (MainThread) total-vm:4896676kB, anon-rss:3865808kB, file-rss:1784kB, shmem-rss:0kB, UID:1000 pgtables:56288kB oom_score_adj:1000
+[ 7723.351749] python invoked oom-killer: gfp_mask=0x500cc2(GFP_HIGHUSER|__GFP_ACCOUNT), order=0, oom_score_adj=1000
+[ 7723.351761] CPU: 1 UID: 1000 PID: 1385973 Comm: python Not tainted 7.0.0-1021-aws #22~24.04.1-Ubuntu PREEMPTLAZY 
+[ 7723.351763] Hardware name: Amazon EC2 m8g.xlarge/, BIOS 1.0 11/1/2018
+[ 7723.351765] Call trace:
+[ 7723.351766]  show_stack+0x24/0x50 (C)
+[ 7723.351772]  dump_stack_lvl+0x80/0x140
+[ 7723.351776]  dump_stack+0x1c/0x38
+[ 7723.351778]  dump_header+0x48/0x2b0
+[ 7723.351781]  oom_kill_process+0x108/0x380
+[ 7723.351784]  out_of_memory+0xe8/0x3c8
+[ 7723.351786]  __alloc_pages_may_oom+0x144/0x218
+[ 7723.351789]  __alloc_pages_slowpath.constprop.0+0x444/0x940
+[ 7723.351790]  __alloc_frozen_pages_noprof+0x2a8/0x370
+[ 7723.351792]  alloc_pages_mpol+0xc4/0x208
+[ 7723.351794]  alloc_frozen_pages_noprof+0x6c/0x120
+[ 7723.351796]  alloc_pages_noprof+0x1c/0x50
+[ 7723.351797]  anon_pipe_write+0x170/0x568
+[ 7723.351800]  vfs_write+0x340/0x3a8
+[ 7723.351802]  ksys_write+0x114/0x138
+[ 7723.351804]  __arm64_sys_write+0x28/0x50
+[ 7723.351805]  invoke_syscall+0x64/0xf8
+[ 7723.351807]  el0_svc_common.constprop.0+0x4c/0x140
+[ 7723.351809]  do_el0_svc+0x28/0x58
+[ 7723.351810]  el0_svc+0x40/0x1d0
+[ 7723.351813]  el0t_64_sync_handler+0xc0/0x108
+[ 7723.351815]  el0t_64_sync+0x1b8/0x1c0
+[ 7723.351816] Mem-Info:
+[ 7723.351820] active_anon:286212 inactive_anon:3560858 isolated_anon:0
+                active_file:641 inactive_file:1455 isolated_file:0
+                unevictable:12023 dirty:6 writeback:6
+                slab_reclaimable:22731 slab_unreclaimable:24725
+                mapped:5650 shmem:278 pagetables:54521
+                sec_pagetables:0 bounce:0
+                kernel_misc_reclaimable:0
+                free:33903 free_pcp:0 free_cma:7476
+[ 7723.351824] Node 0 active_anon:1144848kB inactive_anon:14243432kB active_file:2564kB inactive_file:5820kB unevictable:48092kB isolated(anon):0kB isolated(file):0kB mapped:22600kB dirty:24kB writeback:24kB shmem:1112kB shmem_thp:0kB shmem_pmdmapped:0kB anon_thp:81920kB kernel_stack:6064kB shadow_call_stack:1536kB pagetables:218084kB sec_pagetables:0kB all_unreclaimable? yes Balloon:0kB gpu_active:0kB gpu_reclaim:0kB
+[ 7723.351827] Node 0 DMA free:62500kB boost:0kB min:2596kB low:3440kB high:4284kB reserved_highatomic:0KB free_highatomic:0KB active_anon:92036kB inactive_anon:814068kB active_file:776kB inactive_file:3784kB unevictable:0kB writepending:12kB zspages:0kB present:1048576kB managed:977908kB mlocked:0kB bounce:0kB free_pcp:0kB local_pcp:0kB free_cma:24912kB
+[ 7723.351831] lowmem_reserve[]: 0 0 14710 14710 14710
+[ 7723.351849] Node 0 Normal free:73112kB boost:30720kB min:73176kB low:87004kB high:100832kB reserved_highatomic:0KB free_highatomic:0KB active_anon:1052612kB inactive_anon:13429364kB active_file:1472kB inactive_file:2064kB unevictable:48092kB writepending:36kB zspages:0kB present:15433728kB managed:15063880kB mlocked:48092kB bounce:0kB free_pcp:0kB local_pcp:0kB free_cma:4992kB
+[ 7723.351852] lowmem_reserve[]: 0 0 0 0 0
+[ 7723.351856] Node 0 DMA: 147*4kB (UMEC) 141*8kB (UMEC) 149*16kB (UMEC) 123*32kB (UMEC) 73*64kB (UMEC) 48*128kB (UMEC) 28*256kB (UMEC) 17*512kB (UMEC) 15*1024kB (UM) 4*2048kB (MC) 1*4096kB (C) 0*8192kB 0*16384kB 0*32768kB = 62372kB
+[ 7723.351871] Node 0 Normal: 2976*4kB (UMEC) 1126*8kB (UMEC) 691*16kB (UMEC) 238*32kB (UMEC) 228*64kB (UMEC) 117*128kB (UMEC) 16*256kB (UME) 0*512kB 0*1024kB 0*2048kB 0*4096kB 0*8192kB 0*16384kB 0*32768kB = 73248kB
+[ 7723.351884] Node 0 hugepages_total=0 hugepages_free=0 hugepages_surp=0 hugepages_size=1048576kB
+[ 7723.351886] Node 0 hugepages_total=0 hugepages_free=0 hugepages_surp=0 hugepages_size=32768kB
+[ 7723.351887] Node 0 hugepages_total=0 hugepages_free=0 hugepages_surp=0 hugepages_size=2048kB
+[ 7723.351888] Node 0 hugepages_total=0 hugepages_free=0 hugepages_surp=0 hugepages_size=64kB
+[ 7723.351889] 6558 total pagecache pages
+[ 7723.351890] 0 pages in swap cache
+[ 7723.351890] Free swap  = 0kB
+[ 7723.351891] Total swap = 0kB
+[ 7723.351892] 4120576 pages RAM
+[ 7723.351893] 0 pages HighMem/MovableOnly
+[ 7723.351894] 110129 pages reserved
+[ 7723.351894] 0 pages cma reserved
+[ 7723.351895] 0 pages hwpoisoned
+[ 7723.351896] Memory cgroup min protection 0kB -- low protection 0kB
+[ 7723.351897] Tasks state (memory values in pages):
+[ 7723.351898] [  pid  ]   uid  tgid total_vm      rss rss_anon rss_file rss_shmem pgtables_bytes swapents oom_score_adj name
+[ 7723.351906] [    210]     0   210    12590      906      311      593         2   106496        0          -250 systemd-journal
+[ 7723.351909] [    283]     0   283     7525     1456      963      493         0    90112        0         -1000 systemd-udevd
+[ 7723.351912] [    409]   991   409     5359     1084      540      544         0    94208        0             0 systemd-resolve
+[ 7723.351914] [    614]   998   614     5551      887      290      597         0    94208        0             0 systemd-network
+[ 7723.351917] [    721]     0   721      576      391       32      359         0    49152        0             0 acpid
+[ 7723.351919] [    725]     0   725     1790      567       61      506         0    57344        0             0 cron
+[ 7723.351921] [    726]   101   726     2492      961      231      730         0    65536        0          -900 dbus-daemon
+[ 7723.351923] [    733]     0   733    20726      762      121      641         0    69632        0             0 irqbalance
+[ 7723.351925] [    734]     0   734     8301     4270     2529     1741         0   102400        0             0 networkd-dispat
+[ 7723.351927] [    737]   989   737    96160     1438      628      810         0   114688        0             0 polkitd
+[ 7723.351929] [    742]     0   742   537139     4054     3677      377         0   307200        0          -900 snapd
+[ 7723.351931] [    755]     0   755     4523      912      336      576         0    81920        0             0 systemd-logind
+[ 7723.351933] [    769]     0   769   118141     1259      539      720         0   155648        0             0 udisksd
+[ 7723.351935] [    788]   102   788    55705     1065      421      644         0    90112        0             0 rsyslogd
+[ 7723.351937] [    905]   109   905     4930      655      188      467         0    69632        0             0 chronyd
+[ 7723.351939] [    914]     0   914    27726     4110     2339     1771         0   118784        0             0 unattended-upgr
+[ 7723.351941] [    920]   109   920     2833      470      149      321         0    69632        0             0 chronyd
+[ 7723.351943] [    976]     0   976     1433      430       32      398         0    45056        0             0 agetty
+[ 7723.351944] [    999]     0   999    81271     1171      515      656         0   147456        0             0 ModemManager
+[ 7723.351946] [   1007]     0  1007     1422      429       30      399         0    53248        0             0 agetty
+[ 7723.351948] [   1100]     0  1100   494893     2290     2288        2         0   204800        0             0 amazon-ssm-agen
+[ 7723.351950] [   1226]     0  1226     3031      742      273      469         0    69632        0          -900 sshd
+[ 7723.351952] [   3634]     0  3634    56155     6256     4663     1593         0   118784        0         -1000 multipathd
+[ 7723.351955] [1369026]     0 1369026   141065     2712     1918      794         0   286720        0             0 fwupd
+[ 7723.351957] [1370717]  1000 1370717     5067     1053      525      528         0    86016        0           100 systemd
+[ 7723.351959] [1370718]  1000 1370718     5567      624      366      258         0    81920        0           100 (sd-pam)
+[ 7723.351961] [1370793]  1000 1370793     3032      803      267      536         0    69632        0             0 tmux: server
+[ 7723.351963] [1370794]  1000 1370794     1865      481       66      415         0    57344        0             0 bash
+[ 7723.351965] [1370795]  1000 1370795     2343      837      107      730         0    65536        0           200 dbus-daemon
+[ 7723.351967] [1370796]  1000 1370796     4442      793      242      551         0    81920        0             0 sudo
+[ 7723.351969] [1370797]  1000 1370797     4442      504      242      262         0    73728        0             0 sudo
+[ 7723.351971] [1370798]     0 1370798     4484      798      250      548         0    77824        0             0 sudo
+[ 7723.351973] [1370801]     0 1370801     4484      534      250      284         0    65536        0             0 sudo
+[ 7723.351974] [1370802]  1000 1370802     1931      550      134      416         0    53248        0             0 bash
+[ 7723.351976] [1370828]  1000 1370828     1426      410       26      384         0    53248        0             0 tee
+[ 7723.351978] [1370924]  1000 1370924     4863     2735     1289     1446         0    77824        0             0 python3
+[ 7723.351980] [1385592]  1000 1385592   186675     6374     3238     3136         0   139264        0             0 python3
+[ 7723.351982] [1385595]  1000 1385595  1227009   970286   969632      654         0 57782272        0          1000 MainThread
+[ 7723.351984] [1385606]  1000 1385606  1194493   936075   935501      574         0 55930880        0          1000 MainThread
+[ 7723.351986] [1385618]  1000 1385618  1169158   903165   902367      798         0 54370304        0          1000 MainThread
+[ 7723.351988] [1385629]  1000 1385629  7499025   144172   143401      771         0  7843840        0          1000 MainThread
+[ 7723.351990] [1385664]  1000 1385664   336611    13184    13182        2         0   274432        0          1000 go
+[ 7723.351992] [1385760]  1000 1385760   519637    28007    27597      410         0   581632        0          1000 tsdb.test
+[ 7723.351995] [1385773]  1000 1385773   470540     5474     5072      402         0   331776        0          1000 agent.test
+[ 7723.351997] [1385781]  1000 1385781   902646   631001   630475      526         0 38912000        0          1000 MainThread
+[ 7723.351999] [1385834]  1000 1385834    85385    38953    38393      560         0   454656        0          1000 pytest
+[ 7723.352000] [1385844]  1000 1385844    99775    21270    19491     1779         0   294912        0          1000 pytest
+[ 7723.352002] [1385968]  1000 1385968    54623    31096    29309     1787         0   348160        0          1000 python
+[ 7723.352004] [1385973]  1000 1385973    56094    32766    30687     2079         0   360448        0          1000 python
+[ 7723.352006] [1385987]  1000 1385987    57405    34202    32124     2078         0   372736        0          1000 python
+[ 7723.352008] [1385995]  1000 1385995    98359    36155    34062     2093         0   409600        0          1000 python
+[ 7723.352010] [1386058]  1000 1386058   482393     2579     2187      392         0   237568        0          1000 wlog.test
+[ 7723.352012] [1386213]  1000 1386213     4885     2882     1395     1487         0    77824        0          1000 python
+[ 7723.352014] [1386224]  1000 1386224    15248    10796     9145     1651         0   167936        0          1000 python
+[ 7723.352015] [1386358]  1000 1386358      505       45       13       32         0    40960        0             0 robosled
+[ 7723.352017] oom-kill:constraint=CONSTRAINT_NONE,nodemask=(null),cpuset=/,mems_allowed=0,global_oom,task_memcg=/system.slice/run-r8fd6814416c547a3a34ced8f2e346a55.scope,task=MainThread,pid=1385595,uid=1000
+[ 7723.352046] Out of memory: Killed process 1385595 (MainThread) total-vm:4908036kB, anon-rss:3878528kB, file-rss:2616kB, shmem-rss:0kB, UID:1000 pgtables:56428kB oom_score_adj:1000
+[ 7803.466803] V8Worker invoked oom-killer: gfp_mask=0x440dc0(GFP_KERNEL_ACCOUNT|__GFP_ZERO|__GFP_COMP), order=0, oom_score_adj=1000
+[ 7803.466814] CPU: 0 UID: 1000 PID: 1385613 Comm: V8Worker Not tainted 7.0.0-1021-aws #22~24.04.1-Ubuntu PREEMPTLAZY 
+[ 7803.466816] Hardware name: Amazon EC2 m8g.xlarge/, BIOS 1.0 11/1/2018
+[ 7803.466817] Call trace:
+[ 7803.466818]  show_stack+0x24/0x50 (C)
+[ 7803.466826]  dump_stack_lvl+0x80/0x140
+[ 7803.466831]  dump_stack+0x1c/0x38
+[ 7803.466832]  dump_header+0x48/0x2b0
+[ 7803.466836]  oom_kill_process+0x108/0x380
+[ 7803.466838]  out_of_memory+0xe8/0x3c8
+[ 7803.466841]  __alloc_pages_may_oom+0x144/0x218
+[ 7803.466843]  __alloc_pages_slowpath.constprop.0+0x444/0x940
+[ 7803.466845]  __alloc_frozen_pages_noprof+0x2a8/0x370
+[ 7803.466847]  alloc_pages_mpol+0xc4/0x208
+[ 7803.466849]  alloc_frozen_pages_noprof+0x6c/0x120
+[ 7803.466850]  alloc_pages_noprof+0x1c/0x50
+[ 7803.466852]  __pte_alloc+0x48/0x150
+[ 7803.466855]  do_anonymous_page+0x334/0x4f8
+[ 7803.466857]  handle_pte_fault+0x29c/0x2b8
+[ 7803.466858]  __handle_mm_fault+0x228/0x530
+[ 7803.466859]  handle_mm_fault+0x120/0x2f0
+[ 7803.466861]  do_page_fault+0x1c4/0x7a8
+[ 7803.466864]  do_translation_fault+0x74/0xc0
+[ 7803.466866]  do_mem_abort+0x50/0xd0
+[ 7803.466868]  el0_da+0x54/0x1e0
+[ 7803.466870]  el0t_64_sync_handler+0xf0/0x108
+[ 7803.466872]  el0t_64_sync+0x1b8/0x1c0
+[ 7803.466874] Mem-Info:
+[ 7803.466878] active_anon:3617487 inactive_anon:226392 isolated_anon:0
+                active_file:2040 inactive_file:2148 isolated_file:0
+                unevictable:11975 dirty:33 writeback:0
+                slab_reclaimable:22483 slab_unreclaimable:24593
+                mapped:8072 shmem:278 pagetables:54122
+                sec_pagetables:0 bounce:0
+                kernel_misc_reclaimable:0
+                free:27723 free_pcp:8430 free_cma:7801
+[ 7803.466882] Node 0 active_anon:14469948kB inactive_anon:905568kB active_file:8160kB inactive_file:8592kB unevictable:47900kB isolated(anon):0kB isolated(file):0kB mapped:32288kB dirty:132kB writeback:0kB shmem:1112kB shmem_thp:0kB shmem_pmdmapped:0kB anon_thp:0kB kernel_stack:4608kB shadow_call_stack:1168kB pagetables:216488kB sec_pagetables:0kB all_unreclaimable? no Balloon:0kB gpu_active:0kB gpu_reclaim:0kB
+[ 7803.466886] Node 0 DMA free:72660kB boost:0kB min:2596kB low:3440kB high:4284kB reserved_highatomic:0KB free_highatomic:0KB active_anon:793200kB inactive_anon:92100kB active_file:5032kB inactive_file:3188kB unevictable:0kB writepending:0kB zspages:0kB present:1048576kB managed:977908kB mlocked:0kB bounce:0kB free_pcp:2396kB local_pcp:4kB free_cma:31076kB
+[ 7803.466890] lowmem_reserve[]: 0 0 14710 14710 14710
+[ 7803.466894] Node 0 Normal free:39032kB boost:18432kB min:60888kB low:74716kB high:88544kB reserved_highatomic:0KB free_highatomic:0KB active_anon:13676920kB inactive_anon:813468kB active_file:3168kB inactive_file:5440kB unevictable:47900kB writepending:132kB zspages:0kB present:15433728kB managed:15063880kB mlocked:47900kB bounce:0kB free_pcp:30476kB local_pcp:0kB free_cma:128kB
+[ 7803.466898] lowmem_reserve[]: 0 0 0 0 0
+[ 7803.466901] Node 0 DMA: 183*4kB (UMEC) 226*8kB (UEC) 217*16kB (UMEC) 182*32kB (UMEC) 147*64kB (UMEC) 53*128kB (UMEC) 30*256kB (UEC) 12*512kB (UMEC) 11*1024kB (UM) 6*2048kB (MC) 2*4096kB (MC) 0*8192kB 0*16384kB 0*32768kB = 73596kB
+[ 7803.466916] Node 0 Normal: 3210*4kB (UME) 1126*8kB (UME) 210*16kB (UME) 123*32kB (UME) 23*64kB (UME) 100*128kB (UME) 15*256kB (UME) 0*512kB 0*1024kB 0*2048kB 0*4096kB 0*8192kB 0*16384kB 0*32768kB = 47256kB
+[ 7803.467112] Node 0 hugepages_total=0 hugepages_free=0 hugepages_surp=0 hugepages_size=1048576kB
+[ 7803.467114] Node 0 hugepages_total=0 hugepages_free=0 hugepages_surp=0 hugepages_size=32768kB
+[ 7803.467115] Node 0 hugepages_total=0 hugepages_free=0 hugepages_surp=0 hugepages_size=2048kB
+[ 7803.467116] Node 0 hugepages_total=0 hugepages_free=0 hugepages_surp=0 hugepages_size=64kB
+[ 7803.467117] 8549 total pagecache pages
+[ 7803.467118] 0 pages in swap cache
+[ 7803.467119] Free swap  = 0kB
+[ 7803.467119] Total swap = 0kB
+[ 7803.467120] 4120576 pages RAM
+[ 7803.467121] 0 pages HighMem/MovableOnly
+[ 7803.467121] 110129 pages reserved
+[ 7803.467122] 0 pages cma reserved
+[ 7803.467123] 0 pages hwpoisoned
+[ 7803.467124] Memory cgroup min protection 0kB -- low protection 0kB
+[ 7803.467125] Tasks state (memory values in pages):
+[ 7803.467126] [  pid  ]   uid  tgid total_vm      rss rss_anon rss_file rss_shmem pgtables_bytes swapents oom_score_adj name
+[ 7803.467130] [    210]     0   210    12590      906      311      593         2   106496        0          -250 systemd-journal
+[ 7803.467133] [    283]     0   283     7525     1456      963      493         0    90112        0         -1000 systemd-udevd
+[ 7803.467136] [    409]   991   409     5359     1084      540      544         0    94208        0             0 systemd-resolve
+[ 7803.467138] [    614]   998   614     5551      887      290      597         0    94208        0             0 systemd-network
+[ 7803.467140] [    721]     0   721      576      391       32      359         0    49152        0             0 acpid
+[ 7803.467142] [    725]     0   725     1790      567       61      506         0    57344        0             0 cron
+[ 7803.467144] [    726]   101   726     2492      961      231      730         0    65536        0          -900 dbus-daemon
+[ 7803.467147] [    733]     0   733    20726      762      121      641         0    69632        0             0 irqbalance
+[ 7803.467148] [    734]     0   734     8301     4190     2529     1661         0   102400        0             0 networkd-dispat
+[ 7803.467151] [    737]   989   737    96160     1438      628      810         0   114688        0             0 polkitd
+[ 7803.467153] [    742]     0   742   537139     4054     3677      377         0   307200        0          -900 snapd
+[ 7803.467155] [    755]     0   755     4523      912      336      576         0    81920        0             0 systemd-logind
+[ 7803.467156] [    769]     0   769   118141     1259      539      720         0   155648        0             0 udisksd
+[ 7803.467158] [    788]   102   788    55705     1067      423      644         0    90112        0             0 rsyslogd
+[ 7803.467160] [    905]   109   905     4930      655      188      467         0    69632        0             0 chronyd
+[ 7803.467162] [    914]     0   914    27726     4030     2339     1691         0   118784        0             0 unattended-upgr
+[ 7803.467164] [    920]   109   920     2833      470      149      321         0    69632        0             0 chronyd
+[ 7803.467166] [    976]     0   976     1433      430       32      398         0    45056        0             0 agetty
+[ 7803.467168] [    999]     0   999    81271     1171      515      656         0   147456        0             0 ModemManager
+[ 7803.467170] [   1007]     0  1007     1422      429       30      399         0    53248        0             0 agetty
+[ 7803.467172] [   1100]     0  1100   494893     2290     2287        3         0   204800        0             0 amazon-ssm-agen
+[ 7803.467174] [   1226]     0  1226     3031      742      273      469         0    69632        0          -900 sshd
+[ 7803.467176] [   3634]     0  3634    56155     6256     4663     1593         0   118784        0         -1000 multipathd
+[ 7803.467179] [1369026]     0 1369026   141065     2712     1918      794         0   286720        0             0 fwupd
+[ 7803.467181] [1370717]  1000 1370717     5067     1053      525      528         0    86016        0           100 systemd
+[ 7803.467183] [1370718]  1000 1370718     5567      624      366      258         0    81920        0           100 (sd-pam)
+[ 7803.467185] [1370793]  1000 1370793     3032      803      267      536         0    69632        0             0 tmux: server
+[ 7803.467187] [1370794]  1000 1370794     1865      481       66      415         0    57344        0             0 bash
+[ 7803.467189] [1370795]  1000 1370795     2343      837      107      730         0    65536        0           200 dbus-daemon
+[ 7803.467191] [1370796]  1000 1370796     4442      793      242      551         0    81920        0             0 sudo
+[ 7803.467193] [1370797]  1000 1370797     4442      504      242      262         0    73728        0             0 sudo
+[ 7803.467195] [1370798]     0 1370798     4484      798      250      548         0    77824        0             0 sudo
+[ 7803.467196] [1370801]     0 1370801     4484      534      250      284         0    65536        0             0 sudo
+[ 7803.467198] [1370802]  1000 1370802     1931      550      134      416         0    53248        0             0 bash
+[ 7803.467200] [1370828]  1000 1370828     1426      410       26      384         0    53248        0             0 tee
+[ 7803.467202] [1370924]  1000 1370924     4863     2719     1289     1430         0    77824        0             0 python3
+[ 7803.467204] [1385592]  1000 1385592   186659     6326     3222     3104         0   139264        0             0 python3
+[ 7803.467205] [1385606]  1000 1385606  1553139  1305740  1302774     2966         0 74813440        0          1000 MainThread
+[ 7803.467208] [1385618]  1000 1385618  1532142  1283870  1281066     2804         0 73449472        0          1000 MainThread
+[ 7803.467210] [1385781]  1000 1385781  1430139  1183108  1179838     3270         0 68247552        0          1000 MainThread
+[ 7803.467212] [1385834]  1000 1385834   198323    50859    50087      772         0   593920        0          1000 pytest
+[ 7803.467214] [1392170]  1000 1392170    14623     8556     7199     1357         0   159744        0          1000 python
+[ 7803.467216] oom-kill:constraint=CONSTRAINT_NONE,nodemask=(null),cpuset=/,mems_allowed=0,global_oom,task_memcg=/system.slice/run-r8fd6814416c547a3a34ced8f2e346a55.scope,task=MainThread,pid=1385606,uid=1000
+[ 7803.467247] Out of memory: Killed process 1385606 (MainThread) total-vm:6212556kB, anon-rss:5211096kB, file-rss:11864kB, shmem-rss:0kB, UID:1000 pgtables:73060kB oom_score_adj:1000
+[ 8740.233845] V8Worker invoked oom-killer: gfp_mask=0x440dc0(GFP_KERNEL_ACCOUNT|__GFP_ZERO|__GFP_COMP), order=0, oom_score_adj=1000
+[ 8740.233857] CPU: 2 UID: 1000 PID: 1419900 Comm: V8Worker Not tainted 7.0.0-1021-aws #22~24.04.1-Ubuntu PREEMPTLAZY 
+[ 8740.233859] Hardware name: Amazon EC2 m8g.xlarge/, BIOS 1.0 11/1/2018
+[ 8740.233861] Call trace:
+[ 8740.233862]  show_stack+0x24/0x50 (C)
+[ 8740.233869]  dump_stack_lvl+0x80/0x140
+[ 8740.233874]  dump_stack+0x1c/0x38
+[ 8740.233876]  dump_header+0x48/0x2b0
+[ 8740.233880]  oom_kill_process+0x108/0x380
+[ 8740.233882]  out_of_memory+0xe8/0x3c8
+[ 8740.233884]  __alloc_pages_may_oom+0x144/0x218
+[ 8740.233887]  __alloc_pages_slowpath.constprop.0+0x444/0x940
+[ 8740.233889]  __alloc_frozen_pages_noprof+0x2a8/0x370
+[ 8740.233890]  alloc_pages_mpol+0xc4/0x208
+[ 8740.233892]  alloc_frozen_pages_noprof+0x6c/0x120
+[ 8740.233894]  alloc_pages_noprof+0x1c/0x50
+[ 8740.233896]  __pte_alloc+0x48/0x150
+[ 8740.233899]  do_anonymous_page+0x334/0x4f8
+[ 8740.233900]  handle_pte_fault+0x29c/0x2b8
+[ 8740.233901]  __handle_mm_fault+0x228/0x530
+[ 8740.233903]  handle_mm_fault+0x120/0x2f0
+[ 8740.233904]  do_page_fault+0x1c4/0x7a8
+[ 8740.233907]  do_translation_fault+0x74/0xc0
+[ 8740.233909]  do_mem_abort+0x50/0xd0
+[ 8740.233911]  el0_da+0x54/0x1e0
+[ 8740.233913]  el0t_64_sync_handler+0xf0/0x108
+[ 8740.233915]  el0t_64_sync+0x1b8/0x1c0
+[ 8740.233917] Mem-Info:
+[ 8740.233921] active_anon:3708113 inactive_anon:142322 isolated_anon:0
+                active_file:97 inactive_file:461 isolated_file:0
+                unevictable:12051 dirty:0 writeback:0
+                slab_reclaimable:22700 slab_unreclaimable:24428
+                mapped:4314 shmem:280 pagetables:53768
+                sec_pagetables:0 bounce:0
+                kernel_misc_reclaimable:0
+                free:33205 free_pcp:0 free_cma:2566
+[ 8740.233926] Node 0 active_anon:14832452kB inactive_anon:569288kB active_file:388kB inactive_file:1844kB unevictable:48204kB isolated(anon):0kB isolated(file):0kB mapped:17256kB dirty:0kB writeback:0kB shmem:1120kB shmem_thp:0kB shmem_pmdmapped:0kB anon_thp:0kB kernel_stack:5760kB shadow_call_stack:1456kB pagetables:215072kB sec_pagetables:0kB all_unreclaimable? yes Balloon:0kB gpu_active:0kB gpu_reclaim:0kB
+[ 8740.233929] Node 0 DMA free:61948kB boost:0kB min:2596kB low:3440kB high:4284kB reserved_highatomic:0KB free_highatomic:0KB active_anon:831940kB inactive_anon:64388kB active_file:316kB inactive_file:1652kB unevictable:64kB writepending:0kB zspages:0kB present:1048576kB managed:977908kB mlocked:64kB bounce:0kB free_pcp:0kB local_pcp:0kB free_cma:9296kB
+[ 8740.233933] lowmem_reserve[]: 0 0 14710 14710 14710
+[ 8740.233937] Node 0 Normal free:70872kB boost:30720kB min:73176kB low:87004kB high:100832kB reserved_highatomic:0KB free_highatomic:0KB active_anon:14000512kB inactive_anon:504900kB active_file:0kB inactive_file:156kB unevictable:48140kB writepending:0kB zspages:0kB present:15433728kB managed:15063880kB mlocked:48140kB bounce:0kB free_pcp:0kB local_pcp:0kB free_cma:968kB
+[ 8740.233941] lowmem_reserve[]: 0 0 0 0 0
+[ 8740.233944] Node 0 DMA: 88*4kB (UEC) 52*8kB (UEC) 85*16kB (UMEC) 149*32kB (UMEC) 64*64kB (UMEC) 41*128kB (UEC) 17*256kB (UEC) 7*512kB (UEC) 3*1024kB (UC) 1*2048kB (C) 2*4096kB (UC) 1*8192kB (U) 1*16384kB (E) 0*32768kB = 62064kB
+[ 8740.233960] Node 0 Normal: 1668*4kB (UMEC) 992*8kB (UMEC) 387*16kB (UMEC) 189*32kB (UMEC) 405*64kB (UMEC) 121*128kB (UME) 10*256kB (UM) 0*512kB 0*1024kB 0*2048kB 0*4096kB 0*8192kB 0*16384kB 0*32768kB = 70816kB
+[ 8740.233973] Node 0 hugepages_total=0 hugepages_free=0 hugepages_surp=0 hugepages_size=1048576kB
+[ 8740.233975] Node 0 hugepages_total=0 hugepages_free=0 hugepages_surp=0 hugepages_size=32768kB
+[ 8740.233976] Node 0 hugepages_total=0 hugepages_free=0 hugepages_surp=0 hugepages_size=2048kB
+[ 8740.233977] Node 0 hugepages_total=0 hugepages_free=0 hugepages_surp=0 hugepages_size=64kB
+[ 8740.233977] 5023 total pagecache pages
+[ 8740.233978] 0 pages in swap cache
+[ 8740.233979] Free swap  = 0kB
+[ 8740.233980] Total swap = 0kB
+[ 8740.233981] 4120576 pages RAM
+[ 8740.233982] 0 pages HighMem/MovableOnly
+[ 8740.233982] 110129 pages reserved
+[ 8740.233983] 0 pages cma reserved
+[ 8740.233984] 0 pages hwpoisoned
+[ 8740.233985] Memory cgroup min protection 0kB -- low protection 0kB
+[ 8740.233985] Tasks state (memory values in pages):
+[ 8740.233986] [  pid  ]   uid  tgid total_vm      rss rss_anon rss_file rss_shmem pgtables_bytes swapents oom_score_adj name
+[ 8740.233998] [    210]     0   210    12590      906      311      593         2   106496        0          -250 systemd-journal
+[ 8740.234001] [    283]     0   283     7525     1456      963      493         0    90112        0         -1000 systemd-udevd
+[ 8740.234004] [    409]   991   409     5359     1084      540      544         0    94208        0             0 systemd-resolve
+[ 8740.234007] [    614]   998   614     5551      887      290      597         0    94208        0             0 systemd-network
+[ 8740.234009] [    721]     0   721      576      391       32      359         0    49152        0             0 acpid
+[ 8740.234011] [    725]     0   725     1790      551       61      490         0    57344        0             0 cron
+[ 8740.234013] [    726]   101   726     2492      947      233      714         0    65536        0          -900 dbus-daemon
+[ 8740.234015] [    733]     0   733    20726      761      121      640         0    69632        0             0 irqbalance
+[ 8740.234017] [    734]     0   734     8301     4141     2529     1612         0   102400        0             0 networkd-dispat
+[ 8740.234019] [    737]   989   737    96160     1389      628      761         0   114688        0             0 polkitd
+[ 8740.234021] [    742]     0   742   537139     4039     3678      361         0   307200        0          -900 snapd
+[ 8740.234023] [    755]     0   755     4523      912      336      576         0    81920        0             0 systemd-logind
+[ 8740.234025] [    769]     0   769   118141     1242      539      703         0   155648        0             0 udisksd
+[ 8740.234027] [    788]   102   788    55705     1051      423      628         0    90112        0             0 rsyslogd
+[ 8740.234029] [    905]   109   905     4930      607      188      419         0    69632        0             0 chronyd
+[ 8740.234031] [    914]     0   914    27726     3982     2339     1643         0   118784        0             0 unattended-upgr
+[ 8740.234033] [    920]   109   920     2833      454      149      305         0    69632        0             0 chronyd
+[ 8740.234035] [    976]     0   976     1433      430       32      398         0    45056        0             0 agetty
+[ 8740.234038] [    999]     0   999    81271     1170      515      655         0   147456        0             0 ModemManager
+[ 8740.234040] [   1007]     0  1007     1422      429       30      399         0    53248        0             0 agetty
+[ 8740.234042] [   1100]     0  1100   494893     2289     2287        2         0   204800        0             0 amazon-ssm-agen
+[ 8740.234044] [   1226]     0  1226     3031      726      273      453         0    69632        0          -900 sshd
+[ 8740.234046] [   3634]     0  3634    56155     6208     4663     1545         0   118784        0         -1000 multipathd
+[ 8740.234049] [1370717]  1000 1370717     5067     1053      525      528         0    86016        0           100 systemd
+[ 8740.234052] [1370718]  1000 1370718     5567      624      366      258         0    81920        0           100 (sd-pam)
+[ 8740.234054] [1370793]  1000 1370793     3032      787      267      520         0    69632        0             0 tmux: server
+[ 8740.234056] [1370794]  1000 1370794     1865      481       66      415         0    57344        0             0 bash
+[ 8740.234058] [1370795]  1000 1370795     2343      821      107      714         0    65536        0           200 dbus-daemon
+[ 8740.234060] [1370796]  1000 1370796     4442      777      242      535         0    81920        0             0 sudo
+[ 8740.234062] [1370797]  1000 1370797     4442      504      242      262         0    73728        0             0 sudo
+[ 8740.234064] [1370798]     0 1370798     4484      782      250      532         0    77824        0             0 sudo
+[ 8740.234066] [1370801]     0 1370801     4484      534      250      284         0    65536        0             0 sudo
+[ 8740.234068] [1370802]  1000 1370802     1931      550      134      416         0    53248        0             0 bash
+[ 8740.234070] [1370828]  1000 1370828     1426      410       26      384         0    53248        0             0 tee
+[ 8740.234072] [1370924]  1000 1370924     4863     2693     1295     1398         0    77824        0             0 python3
+[ 8740.234075] [1419297]     0 1419297    94235     1515      740      775         0   196608        0             0 packagekitd
+[ 8740.234077] [1419365]     0 1419365   138076     2105     1363      742         0   270336        0             0 fwupd
+[ 8740.234079] [1419608]  1000 1419608   186671     6402     3234     3168         0   147456        0             0 python3
+[ 8740.234081] [1419650]  1000 1419650   115903    37918    36147     1771         0   413696        0          1000 pytest
+[ 8740.234083] [1419661]  1000 1419661    76232    34281    32464     1817         0   380928        0          1000 python
+[ 8740.234085] [1419664]  1000 1419664   556737    33998    32211     1787         0   512000        0          1000 python
+[ 8740.234087] [1419667]  1000 1419667   117996    39361    37574     1787         0   430080        0          1000 python
+[ 8740.234089] [1419672]  1000 1419672    63983    40351    38580     1771         0   417792        0          1000 python
+[ 8740.234091] [1419686]  1000 1419686  1200704   941802   941356      446         0 56381440        0          1000 MainThread
+[ 8740.234093] [1419711]  1000 1419711   160576    43254    42726      528         0   516096        0          1000 pytest
+[ 8740.234096] [1419764]  1000 1419764  1178740   914045   913599      446         0 54992896        0          1000 MainThread
+[ 8740.234098] [1419812]  1000 1419812   336579    16060    16058        2         0   262144        0          1000 go
+[ 8740.234100] [1419849]  1000 1419849     4883     2881     1393     1488         0    73728        0          1000 python
+[ 8740.234102] [1419891]  1000 1419891  1073188   806080   805618      462         0 48939008        0          1000 MainThread
+[ 8740.234104] [1419939]  1000 1419939  1098649   831574   831128      446         0 50470912        0          1000 MainThread
+[ 8740.234106] [1419952]  1000 1419952   655689    79350    79037      313         0   987136        0          1000 tsdb.test
+[ 8740.234108] [1419961]  1000 1419961   486878     6120     5810      310         0   319488        0          1000 agent.test
+[ 8740.234110] [1420115]  1000 1420115   463881     5605     5292      313         0   233472        0          1000 wlog.test
+[ 8740.234112] [1421983]  1000 1421983    13330     9806     8230     1576         0   147456        0          1000 python
+[ 8740.234114] [1422021]  1000 1422021      498        9        9        0         0    40960        0             0 robosled
+[ 8740.234116] oom-kill:constraint=CONSTRAINT_NONE,nodemask=(null),cpuset=/,mems_allowed=0,global_oom,task_memcg=/system.slice/run-r8fd6814416c547a3a34ced8f2e346a55.scope,task=MainThread,pid=1419686,uid=1000
+[ 8740.234145] Out of memory: Killed process 1419686 (MainThread) total-vm:4802816kB, anon-rss:3765424kB, file-rss:1784kB, shmem-rss:0kB, UID:1000 pgtables:55060kB oom_score_adj:1000
+[ 8799.682939] V8Worker invoked oom-killer: gfp_mask=0x440dc0(GFP_KERNEL_ACCOUNT|__GFP_ZERO|__GFP_COMP), order=0, oom_score_adj=1000
+[ 8799.682950] CPU: 3 UID: 1000 PID: 1419944 Comm: V8Worker Not tainted 7.0.0-1021-aws #22~24.04.1-Ubuntu PREEMPTLAZY 
+[ 8799.682952] Hardware name: Amazon EC2 m8g.xlarge/, BIOS 1.0 11/1/2018
+[ 8799.682953] Call trace:
+[ 8799.682954]  show_stack+0x24/0x50 (C)
+[ 8799.682961]  dump_stack_lvl+0x80/0x140
+[ 8799.682965]  dump_stack+0x1c/0x38
+[ 8799.682966]  dump_header+0x48/0x2b0
+[ 8799.682970]  oom_kill_process+0x108/0x380
+[ 8799.682972]  out_of_memory+0xe8/0x3c8
+[ 8799.682974]  __alloc_pages_may_oom+0x144/0x218
+[ 8799.682976]  __alloc_pages_slowpath.constprop.0+0x444/0x940
+[ 8799.682978]  __alloc_frozen_pages_noprof+0x2a8/0x370
+[ 8799.682980]  alloc_pages_mpol+0xc4/0x208
+[ 8799.682982]  alloc_frozen_pages_noprof+0x6c/0x120
+[ 8799.682983]  alloc_pages_noprof+0x1c/0x50
+[ 8799.682985]  __pte_alloc+0x48/0x150
+[ 8799.682988]  do_anonymous_page+0x334/0x4f8
+[ 8799.682990]  handle_pte_fault+0x29c/0x2b8
+[ 8799.682991]  __handle_mm_fault+0x228/0x530
+[ 8799.682992]  handle_mm_fault+0x120/0x2f0
+[ 8799.682994]  do_page_fault+0x1c4/0x7a8
+[ 8799.682996]  do_translation_fault+0x74/0xc0
+[ 8799.682999]  do_mem_abort+0x50/0xd0
+[ 8799.683001]  el0_da+0x54/0x1e0
+[ 8799.683003]  el0t_64_sync_handler+0xf0/0x108
+[ 8799.683005]  el0t_64_sync+0x1b8/0x1c0
+[ 8799.683007] Mem-Info:
+[ 8799.683011] active_anon:2481921 inactive_anon:1366831 isolated_anon:0
+                active_file:442 inactive_file:771 isolated_file:0
+                unevictable:12039 dirty:0 writeback:40
+                slab_reclaimable:22451 slab_unreclaimable:24519
+                mapped:5148 shmem:280 pagetables:54376
+                sec_pagetables:0 bounce:0
+                kernel_misc_reclaimable:0
+                free:31304 free_pcp:2720 free_cma:3412
+[ 8799.683015] Node 0 active_anon:9927684kB inactive_anon:5467324kB active_file:1768kB inactive_file:3084kB unevictable:48156kB isolated(anon):0kB isolated(file):0kB mapped:20592kB dirty:0kB writeback:160kB shmem:1120kB shmem_thp:0kB shmem_pmdmapped:0kB anon_thp:0kB kernel_stack:4752kB shadow_call_stack:1204kB pagetables:217504kB sec_pagetables:0kB all_unreclaimable? no Balloon:0kB gpu_active:0kB gpu_reclaim:0kB
+[ 8799.683018] Node 0 DMA free:65184kB boost:0kB min:2596kB low:3440kB high:4284kB reserved_highatomic:0KB free_highatomic:0KB active_anon:717696kB inactive_anon:174444kB active_file:60kB inactive_file:2056kB unevictable:64kB writepending:0kB zspages:0kB present:1048576kB managed:977908kB mlocked:64kB bounce:0kB free_pcp:0kB local_pcp:0kB free_cma:13724kB
+[ 8799.683022] lowmem_reserve[]: 0 0 14710 14710 14710
+[ 8799.683026] Node 0 Normal free:61012kB boost:12288kB min:54744kB low:68572kB high:82400kB reserved_highatomic:0KB free_highatomic:0KB active_anon:9209908kB inactive_anon:5292880kB active_file:1272kB inactive_file:1172kB unevictable:48092kB writepending:160kB zspages:0kB present:15433728kB managed:15063880kB mlocked:48092kB bounce:0kB free_pcp:9960kB local_pcp:9920kB free_cma:0kB
+[ 8799.683029] lowmem_reserve[]: 0 0 0 0 0
+[ 8799.683033] Node 0 DMA: 66*4kB (UEC) 59*8kB (UEC) 114*16kB (UMEC) 158*32kB (UEC) 81*64kB (UEC) 46*128kB (UEC) 18*256kB (UEC) 8*512kB (UEC) 3*1024kB (UC) 1*2048kB (U) 0*4096kB 2*8192kB (UC) 1*16384kB (E) 0*32768kB = 65280kB
+[ 8799.683048] Node 0 Normal: 2053*4kB (UEC) 1503*8kB (UE) 290*16kB (UME) 118*32kB (UME) 270*64kB (UME) 129*128kB (UME) 12*256kB (UM) 0*512kB 0*1024kB 0*2048kB 0*4096kB 0*8192kB 0*16384kB 0*32768kB = 65516kB
+[ 8799.683103] Node 0 hugepages_total=0 hugepages_free=0 hugepages_surp=0 hugepages_size=1048576kB
+[ 8799.683104] Node 0 hugepages_total=0 hugepages_free=0 hugepages_surp=0 hugepages_size=32768kB
+[ 8799.683105] Node 0 hugepages_total=0 hugepages_free=0 hugepages_surp=0 hugepages_size=2048kB
+[ 8799.683106] Node 0 hugepages_total=0 hugepages_free=0 hugepages_surp=0 hugepages_size=64kB
+[ 8799.683107] 5651 total pagecache pages
+[ 8799.683108] 0 pages in swap cache
+[ 8799.683109] Free swap  = 0kB
+[ 8799.683110] Total swap = 0kB
+[ 8799.683110] 4120576 pages RAM
+[ 8799.683111] 0 pages HighMem/MovableOnly
+[ 8799.683112] 110129 pages reserved
+[ 8799.683112] 0 pages cma reserved
+[ 8799.683113] 0 pages hwpoisoned
+[ 8799.683114] Memory cgroup min protection 0kB -- low protection 0kB
+[ 8799.683115] Tasks state (memory values in pages):
+[ 8799.683116] [  pid  ]   uid  tgid total_vm      rss rss_anon rss_file rss_shmem pgtables_bytes swapents oom_score_adj name
+[ 8799.683122] [    210]     0   210    12590      906      311      593         2   106496        0          -250 systemd-journal
+[ 8799.683126] [    283]     0   283     7525     1456      963      493         0    90112        0         -1000 systemd-udevd
+[ 8799.683129] [    409]   991   409     5359     1084      540      544         0    94208        0             0 systemd-resolve
+[ 8799.683131] [    614]   998   614     5551      887      290      597         0    94208        0             0 systemd-network
+[ 8799.683133] [    721]     0   721      576      391       32      359         0    49152        0             0 acpid
+[ 8799.683135] [    725]     0   725     1790      551       61      490         0    57344        0             0 cron
+[ 8799.683137] [    726]   101   726     2492      947      233      714         0    65536        0          -900 dbus-daemon
+[ 8799.683139] [    733]     0   733    20726      761      121      640         0    69632        0             0 irqbalance
+[ 8799.683141] [    734]     0   734     8301     4141     2529     1612         0   102400        0             0 networkd-dispat
+[ 8799.683143] [    737]   989   737    96160     1389      628      761         0   114688        0             0 polkitd
+[ 8799.683145] [    742]     0   742   537139     4039     3678      361         0   307200        0          -900 snapd
+[ 8799.683147] [    755]     0   755     4523      912      336      576         0    81920        0             0 systemd-logind
+[ 8799.683149] [    769]     0   769   118141     1242      539      703         0   155648        0             0 udisksd
+[ 8799.683151] [    788]   102   788    55705     1052      424      628         0    90112        0             0 rsyslogd
+[ 8799.683153] [    905]   109   905     4930      607      188      419         0    69632        0             0 chronyd
+[ 8799.683155] [    914]     0   914    27726     3982     2339     1643         0   118784        0             0 unattended-upgr
+[ 8799.683156] [    920]   109   920     2833      454      149      305         0    69632        0             0 chronyd
+[ 8799.683158] [    976]     0   976     1433      430       32      398         0    45056        0             0 agetty
+[ 8799.683160] [    999]     0   999    81271     1170      515      655         0   147456        0             0 ModemManager
+[ 8799.683162] [   1007]     0  1007     1422      429       30      399         0    53248        0             0 agetty
+[ 8799.683164] [   1100]     0  1100   494893     2289     2287        2         0   204800        0             0 amazon-ssm-agen
+[ 8799.683166] [   1226]     0  1226     3031      726      273      453         0    69632        0          -900 sshd
+[ 8799.683168] [   3634]     0  3634    56155     6208     4663     1545         0   118784        0         -1000 multipathd
+[ 8799.683171] [1370717]  1000 1370717     5067     1053      525      528         0    86016        0           100 systemd
+[ 8799.683173] [1370718]  1000 1370718     5567      624      366      258         0    81920        0           100 (sd-pam)
+[ 8799.683175] [1370793]  1000 1370793     3032      787      267      520         0    69632        0             0 tmux: server
+[ 8799.683177] [1370794]  1000 1370794     1865      481       66      415         0    57344        0             0 bash
+[ 8799.683179] [1370795]  1000 1370795     2343      821      107      714         0    65536        0           200 dbus-daemon
+[ 8799.683181] [1370796]  1000 1370796     4442      777      242      535         0    81920        0             0 sudo
+[ 8799.683182] [1370797]  1000 1370797     4442      504      242      262         0    73728        0             0 sudo
+[ 8799.683184] [1370798]     0 1370798     4484      782      250      532         0    77824        0             0 sudo
+[ 8799.683186] [1370801]     0 1370801     4484      534      250      284         0    65536        0             0 sudo
+[ 8799.683188] [1370802]  1000 1370802     1931      550      134      416         0    53248        0             0 bash
+[ 8799.683190] [1370828]  1000 1370828     1426      410       26      384         0    53248        0             0 tee
+[ 8799.683192] [1370924]  1000 1370924     4863     2693     1295     1398         0    77824        0             0 python3
+[ 8799.683194] [1419297]     0 1419297    94235     1515      740      775         0   196608        0             0 packagekitd
+[ 8799.683196] [1419365]     0 1419365   138076     2105     1363      742         0   270336        0             0 fwupd
+[ 8799.683198] [1419608]  1000 1419608   186659     6390     3222     3168         0   147456        0             0 python3
+[ 8799.683200] [1419711]  1000 1419711   205254    51067    50483      584         0   598016        0          1000 pytest
+[ 8799.683202] [1419764]  1000 1419764  1530018  1280968  1279978      990         0 73666560        0          1000 MainThread
+[ 8799.683204] [1419891]  1000 1419891  1485946  1237244  1236174     1070         0 71319552        0          1000 MainThread
+[ 8799.683206] [1419939]  1000 1419939  1504763  1255228  1254190     1038         0 72359936        0          1000 MainThread
+[ 8799.683208] [1425911]  1000 1425911    10454     5313     4745      568         0   131072        0          1000 python
+[ 8799.683209] oom-kill:constraint=CONSTRAINT_NONE,nodemask=(null),cpuset=/,mems_allowed=0,global_oom,task_memcg=/system.slice/run-r8fd6814416c547a3a34ced8f2e346a55.scope,task=MainThread,pid=1419764,uid=1000
+[ 8799.683240] Out of memory: Killed process 1419764 (MainThread) total-vm:6120072kB, anon-rss:5119912kB, file-rss:3960kB, shmem-rss:0kB, UID:1000 pgtables:71940kB oom_score_adj:1000
+[ 9016.084712] tsdb.test invoked oom-killer: gfp_mask=0x140cca(GFP_HIGHUSER_MOVABLE|__GFP_COMP), order=0, oom_score_adj=1000
+[ 9016.084723] CPU: 1 UID: 1000 PID: 1430831 Comm: tsdb.test Not tainted 7.0.0-1021-aws #22~24.04.1-Ubuntu PREEMPTLAZY 
+[ 9016.084725] Hardware name: Amazon EC2 m8g.xlarge/, BIOS 1.0 11/1/2018
+[ 9016.084727] Call trace:
+[ 9016.084728]  show_stack+0x24/0x50 (C)
+[ 9016.084736]  dump_stack_lvl+0x80/0x140
+[ 9016.084741]  dump_stack+0x1c/0x38
+[ 9016.084742]  dump_header+0x48/0x2b0
+[ 9016.084745]  oom_kill_process+0x108/0x380
+[ 9016.084748]  out_of_memory+0xe8/0x3c8
+[ 9016.084750]  __alloc_pages_may_oom+0x144/0x218
+[ 9016.084753]  __alloc_pages_slowpath.constprop.0+0x444/0x940
+[ 9016.084754]  __alloc_frozen_pages_noprof+0x2a8/0x370
+[ 9016.084756]  alloc_pages_mpol+0xc4/0x208
+[ 9016.084758]  alloc_frozen_pages_noprof+0x6c/0x120
+[ 9016.084760]  folio_alloc_noprof+0x20/0xb0
+[ 9016.084762]  filemap_alloc_folio_noprof.part.0+0x154/0x170
+[ 9016.084764]  __filemap_get_folio_mpol+0x284/0x470
+[ 9016.084766]  filemap_fault+0x130/0x9b0
+[ 9016.084768]  __do_fault+0x48/0x1e8
+[ 9016.084769]  do_read_fault+0x12c/0x2d0
+[ 9016.084770]  do_fault+0x144/0x3a0
+[ 9016.084771]  handle_pte_fault+0x1f4/0x2b8
+[ 9016.084773]  __handle_mm_fault+0x228/0x530
+[ 9016.084774]  handle_mm_fault+0x120/0x2f0
+[ 9016.084775]  do_page_fault+0x1c4/0x7a8
+[ 9016.084779]  do_translation_fault+0x74/0xc0
+[ 9016.084781]  do_mem_abort+0x50/0xd0
+[ 9016.084783]  el0_da+0x54/0x1e0
+[ 9016.084786]  el0t_64_sync_handler+0xf0/0x108
+[ 9016.084788]  el0t_64_sync+0x1b8/0x1c0
+[ 9016.084790] Mem-Info:
+[ 9016.084794] active_anon:237486 inactive_anon:3617916 isolated_anon:0
+                active_file:0 inactive_file:312 isolated_file:0
+                unevictable:11958 dirty:6 writeback:0
+                slab_reclaimable:22729 slab_unreclaimable:23729
+                mapped:4301 shmem:278 pagetables:49849
+                sec_pagetables:0 bounce:0
+                kernel_misc_reclaimable:0
+                free:32934 free_pcp:0 free_cma:1091
+[ 9016.084798] Node 0 active_anon:949944kB inactive_anon:14471664kB active_file:0kB inactive_file:1248kB unevictable:47832kB isolated(anon):0kB isolated(file):0kB mapped:17204kB dirty:24kB writeback:0kB shmem:1112kB shmem_thp:0kB shmem_pmdmapped:0kB anon_thp:67584kB kernel_stack:6192kB shadow_call_stack:1568kB pagetables:199396kB sec_pagetables:0kB all_unreclaimable? yes Balloon:0kB gpu_active:0kB gpu_reclaim:0kB
+[ 9016.084802] Node 0 DMA free:61392kB boost:0kB min:2596kB low:3440kB high:4284kB reserved_highatomic:0KB free_highatomic:0KB active_anon:64616kB inactive_anon:838744kB active_file:124kB inactive_file:336kB unevictable:64kB writepending:0kB zspages:0kB present:1048576kB managed:977908kB mlocked:64kB bounce:0kB free_pcp:0kB local_pcp:0kB free_cma:4360kB
+[ 9016.084806] lowmem_reserve[]: 0 0 14710 14710 14710
+[ 9016.084810] Node 0 Normal free:70344kB boost:30720kB min:73176kB low:87004kB high:100832kB reserved_highatomic:0KB free_highatomic:0KB active_anon:885328kB inactive_anon:13632920kB active_file:0kB inactive_file:912kB unevictable:47768kB writepending:24kB zspages:0kB present:15433728kB managed:15063880kB mlocked:47768kB bounce:0kB free_pcp:0kB local_pcp:0kB free_cma:4kB
+[ 9016.084813] lowmem_reserve[]: 0 0 0 0 0
+[ 9016.084816] Node 0 DMA: 237*4kB (UEC) 163*8kB (UEC) 84*16kB (UEC) 156*32kB (UEC) 65*64kB (UEC) 44*128kB (UEC) 18*256kB (UEC) 9*512kB (UEC) 3*1024kB (UC) 3*2048kB (UC) 0*4096kB 1*8192kB (U) 1*16384kB (E) 0*32768kB = 61388kB
+[ 9016.084832] Node 0 Normal: 1150*4kB (UMEC) 3682*8kB (UME) 1455*16kB (UME) 236*32kB (UME) 51*64kB (UME) 14*128kB (UE) 3*256kB (U) 0*512kB 0*1024kB 0*2048kB 0*4096kB 0*8192kB 0*16384kB 0*32768kB = 70712kB
+[ 9016.084846] Node 0 hugepages_total=0 hugepages_free=0 hugepages_surp=0 hugepages_size=1048576kB
+[ 9016.084847] Node 0 hugepages_total=0 hugepages_free=0 hugepages_surp=0 hugepages_size=32768kB
+[ 9016.084849] Node 0 hugepages_total=0 hugepages_free=0 hugepages_surp=0 hugepages_size=2048kB
+[ 9016.084850] Node 0 hugepages_total=0 hugepages_free=0 hugepages_surp=0 hugepages_size=64kB
+[ 9016.084851] 4788 total pagecache pages
+[ 9016.084852] 0 pages in swap cache
+[ 9016.084852] Free swap  = 0kB
+[ 9016.084853] Total swap = 0kB
+[ 9016.084854] 4120576 pages RAM
+[ 9016.084854] 0 pages HighMem/MovableOnly
+[ 9016.084855] 110129 pages reserved
+[ 9016.084856] 0 pages cma reserved
+[ 9016.084856] 0 pages hwpoisoned
+[ 9016.084857] Memory cgroup min protection 0kB -- low protection 0kB
+[ 9016.084858] Tasks state (memory values in pages):
+[ 9016.084859] [  pid  ]   uid  tgid total_vm      rss rss_anon rss_file rss_shmem pgtables_bytes swapents oom_score_adj name
+[ 9016.084868] [    210]     0   210    12590      906      311      593         2   106496        0          -250 systemd-journal
+[ 9016.084872] [    283]     0   283     7525     1456      963      493         0    90112        0         -1000 systemd-udevd
+[ 9016.084874] [    409]   991   409     5359     1084      540      544         0    94208        0             0 systemd-resolve
+[ 9016.084877] [    614]   998   614     5551      887      290      597         0    94208        0             0 systemd-network
+[ 9016.084879] [    721]     0   721      576      391       32      359         0    49152        0             0 acpid
+[ 9016.084881] [    725]     0   725     1790      551       61      490         0    57344        0             0 cron
+[ 9016.084883] [    726]   101   726     2492      947      233      714         0    65536        0          -900 dbus-daemon
+[ 9016.084885] [    733]     0   733    20726      761      121      640         0    69632        0             0 irqbalance
+[ 9016.084887] [    734]     0   734     8301     4238     2530     1708         0   102400        0             0 networkd-dispat
+[ 9016.084889] [    737]   989   737    96160     1389      628      761         0   114688        0             0 polkitd
+[ 9016.084891] [    742]     0   742   537139     4039     3678      361         0   307200        0          -900 snapd
+[ 9016.084893] [    755]     0   755     4523      912      336      576         0    81920        0             0 systemd-logind
+[ 9016.084895] [    769]     0   769   118141     1242      539      703         0   155648        0             0 udisksd
+[ 9016.084897] [    788]   102   788    55705     1053      425      628         0    90112        0             0 rsyslogd
+[ 9016.084899] [    905]   109   905     4930      607      188      419         0    69632        0             0 chronyd
+[ 9016.084901] [    914]     0   914    27726     3982     2339     1643         0   118784        0             0 unattended-upgr
+[ 9016.084903] [    920]   109   920     2833      454      149      305         0    69632        0             0 chronyd
+[ 9016.084904] [    976]     0   976     1433      430       32      398         0    45056        0             0 agetty
+[ 9016.084906] [    999]     0   999    81271     1170      515      655         0   147456        0             0 ModemManager
+[ 9016.084908] [   1007]     0  1007     1422      429       30      399         0    53248        0             0 agetty
+[ 9016.084910] [   1100]     0  1100   494893     2289     2287        2         0   204800        0             0 amazon-ssm-agen
+[ 9016.084912] [   1226]     0  1226     3031      726      273      453         0    69632        0          -900 sshd
+[ 9016.084915] [   3634]     0  3634    56155     6208     4663     1545         0   118784        0         -1000 multipathd
+[ 9016.084917] [1370717]  1000 1370717     5067     1053      525      528         0    86016        0           100 systemd
+[ 9016.084919] [1370718]  1000 1370718     5567      624      366      258         0    81920        0           100 (sd-pam)
+[ 9016.084921] [1370793]  1000 1370793     3032      787      267      520         0    69632        0             0 tmux: server
+[ 9016.084923] [1370794]  1000 1370794     1865      481       66      415         0    57344        0             0 bash
+[ 9016.084925] [1370795]  1000 1370795     2343      821      107      714         0    65536        0           200 dbus-daemon
+[ 9016.084927] [1370796]  1000 1370796     4442      777      242      535         0    81920        0             0 sudo
+[ 9016.084929] [1370797]  1000 1370797     4442      504      242      262         0    73728        0             0 sudo
+[ 9016.084931] [1370798]     0 1370798     4484      782      250      532         0    77824        0             0 sudo
+[ 9016.084933] [1370801]     0 1370801     4484      534      250      284         0    65536        0             0 sudo
+[ 9016.084935] [1370802]  1000 1370802     1931      550      134      416         0    53248        0             0 bash
+[ 9016.084937] [1370828]  1000 1370828     1426      410       26      384         0    53248        0             0 tee
+[ 9016.084939] [1370924]  1000 1370924     4863     2696     1298     1398         0    77824        0             0 python3
+[ 9016.084942] [1430629]  1000 1430629   170211     6309     3141     3168         0   135168        0             0 python3
+[ 9016.084944] [1430690]  1000 1430690   336515    11112    11110        2         0   225280        0          1000 go
+[ 9016.084946] [1430729]  1000 1430729   115135    36966    35197     1769         0   417792        0          1000 pytest
+[ 9016.084948] [1430772]  1000 1430772    62276    38711    36942     1769         0   405504        0          1000 python
+[ 9016.084949] [1430776]  1000 1430776   566126    36778    34991     1787         0   552960        0          1000 python
+[ 9016.084951] [1430779]  1000 1430779   153074    39377    37590     1787         0   446464        0          1000 python
+[ 9016.084953] [1430788]  1000 1430788    76163    34305    32487     1818         0   376832        0          1000 python
+[ 9016.084955] [1430803]  1000 1430803  1047714   780868   780425      443         0 47665152        0          1000 MainThread
+[ 9016.084957] [1430831]  1000 1430831  1203808   449847   449534      313         0  5033984        0          1000 tsdb.test
+[ 9016.084959] [1430844]  1000 1430844   486942     6845     6532      313         0   323584        0          1000 agent.test
+[ 9016.084960] [1430884]  1000 1430884  1051651   784336   783890      446         0 47726592        0          1000 MainThread
+[ 9016.084962] [1430895]  1000 1430895   140978    39447    38919      528         0   483328        0          1000 pytest
+[ 9016.084964] [1430902]  1000 1430902  7612922   163542   163052      490         0  9834496        0          1000 MainThread
+[ 9016.084966] [1430937]  1000 1430937   997388   730587   730125      462         0 44560384        0          1000 MainThread
+[ 9016.084968] [1430967]  1000 1430967   482393     4017     3704      313         0   245760        0          1000 wlog.test
+[ 9016.084970] [1430979]  1000 1430979   943063   673214   672768      446         0 41291776        0          1000 MainThread
+[ 9016.084972] [1430989]  1000 1430989     4884     2881     1393     1488         0    73728        0          1000 python
+[ 9016.084974] [1431686]  1000 1431686    12790     9328     7743     1585         0   143360        0          1000 python
+[ 9016.084976] [1431689]  1000 1431689    13087     9469     7895     1574         0   143360        0          1000 python
+[ 9016.084977] oom-kill:constraint=CONSTRAINT_NONE,nodemask=(null),cpuset=/,mems_allowed=0,global_oom,task_memcg=/system.slice/run-r8fd6814416c547a3a34ced8f2e346a55.scope,task=MainThread,pid=1430884,uid=1000
+[ 9016.085004] Out of memory: Killed process 1430884 (MainThread) total-vm:4206604kB, anon-rss:3135560kB, file-rss:1784kB, shmem-rss:0kB, UID:1000 pgtables:46608kB oom_score_adj:1000
+[ 9089.750424] MainThread invoked oom-killer: gfp_mask=0x140dca(GFP_HIGHUSER_MOVABLE|__GFP_ZERO|__GFP_COMP), order=0, oom_score_adj=1000
+[ 9089.750436] CPU: 0 UID: 1000 PID: 1430803 Comm: MainThread Not tainted 7.0.0-1021-aws #22~24.04.1-Ubuntu PREEMPTLAZY 
+[ 9089.750439] Hardware name: Amazon EC2 m8g.xlarge/, BIOS 1.0 11/1/2018
+[ 9089.750440] Call trace:
+[ 9089.750441]  show_stack+0x24/0x50 (C)
+[ 9089.750449]  dump_stack_lvl+0x80/0x140
+[ 9089.750453]  dump_stack+0x1c/0x38
+[ 9089.750454]  dump_header+0x48/0x2b0
+[ 9089.750458]  oom_kill_process+0x108/0x380
+[ 9089.750460]  out_of_memory+0xe8/0x3c8
+[ 9089.750463]  __alloc_pages_may_oom+0x144/0x218
+[ 9089.750465]  __alloc_pages_slowpath.constprop.0+0x444/0x940
+[ 9089.750467]  __alloc_frozen_pages_noprof+0x2a8/0x370
+[ 9089.750469]  alloc_pages_mpol+0xc4/0x208
+[ 9089.750471]  folio_alloc_mpol_noprof+0x20/0xb8
+[ 9089.750472]  vma_alloc_folio_noprof+0x8c/0x108
+[ 9089.750474]  vma_alloc_zeroed_movable_folio+0x40/0x78
+[ 9089.750477]  alloc_anon_folio+0x1b0/0x578
+[ 9089.750478]  do_anonymous_page+0xe4/0x4f8
+[ 9089.750480]  handle_pte_fault+0x29c/0x2b8
+[ 9089.750481]  __handle_mm_fault+0x228/0x530
+[ 9089.750483]  handle_mm_fault+0x120/0x2f0
+[ 9089.750484]  do_page_fault+0x1c4/0x7a8
+[ 9089.750487]  do_translation_fault+0x74/0xc0
+[ 9089.750489]  do_mem_abort+0x50/0xd0
+[ 9089.750491]  el0_da+0x54/0x1e0
+[ 9089.750493]  el0t_64_sync_handler+0xf0/0x108
+[ 9089.750495]  el0t_64_sync+0x1b8/0x1c0
+[ 9089.750506] Mem-Info:
+[ 9089.750511] active_anon:2140374 inactive_anon:1705294 isolated_anon:0
+                active_file:1935 inactive_file:417 isolated_file:0
+                unevictable:11942 dirty:0 writeback:0
+                slab_reclaimable:22427 slab_unreclaimable:24363
+                mapped:6311 shmem:278 pagetables:54212
+                sec_pagetables:0 bounce:0
+                kernel_misc_reclaimable:0
+                free:35739 free_pcp:921 free_cma:2986
+[ 9089.750515] Node 0 active_anon:8561496kB inactive_anon:6821176kB active_file:7740kB inactive_file:1668kB unevictable:47768kB isolated(anon):0kB isolated(file):0kB mapped:25244kB dirty:0kB writeback:0kB shmem:1112kB shmem_thp:0kB shmem_pmdmapped:0kB anon_thp:0kB kernel_stack:4592kB shadow_call_stack:1164kB pagetables:216848kB sec_pagetables:0kB all_unreclaimable? no Balloon:0kB gpu_active:0kB gpu_reclaim:0kB
+[ 9089.750518] Node 0 DMA free:59592kB boost:0kB min:2596kB low:3440kB high:4284kB reserved_highatomic:0KB free_highatomic:0KB active_anon:301740kB inactive_anon:594396kB active_file:1608kB inactive_file:448kB unevictable:64kB writepending:0kB zspages:0kB present:1048576kB managed:977908kB mlocked:64kB bounce:0kB free_pcp:3684kB local_pcp:0kB free_cma:11884kB
+[ 9089.750523] lowmem_reserve[]: 0 0 14710 14710 14710
+[ 9089.750527] Node 0 Normal free:83364kB boost:43008kB min:85464kB low:99292kB high:113120kB reserved_highatomic:0KB free_highatomic:0KB active_anon:8259756kB inactive_anon:6226780kB active_file:6096kB inactive_file:1260kB unevictable:47704kB writepending:0kB zspages:0kB present:15433728kB managed:15063880kB mlocked:47704kB bounce:0kB free_pcp:0kB local_pcp:0kB free_cma:60kB
+[ 9089.750530] lowmem_reserve[]: 0 0 0 0 0
+[ 9089.750534] Node 0 DMA: 192*4kB (UEC) 119*8kB (UMEC) 168*16kB (UMEC) 165*32kB (UMEC) 38*64kB (UMEC) 32*128kB (UMEC) 25*256kB (UMEC) 12*512kB (UEC) 4*1024kB (UC) 5*2048kB (UMC) 2*4096kB (M) 1*8192kB (U) 0*16384kB 0*32768kB = 59480kB
+[ 9089.750550] Node 0 Normal: 4143*4kB (U) 2049*8kB (UE) 1299*16kB (UME) 537*32kB (UME) 154*64kB (UMEC) 17*128kB (UE) 2*256kB (U) 0*512kB 0*1024kB 0*2048kB 0*4096kB 0*8192kB 0*16384kB 0*32768kB = 83476kB
+[ 9089.750563] Node 0 hugepages_total=0 hugepages_free=0 hugepages_surp=0 hugepages_size=1048576kB
+[ 9089.750565] Node 0 hugepages_total=0 hugepages_free=0 hugepages_surp=0 hugepages_size=32768kB
+[ 9089.750566] Node 0 hugepages_total=0 hugepages_free=0 hugepages_surp=0 hugepages_size=2048kB
+[ 9089.750567] Node 0 hugepages_total=0 hugepages_free=0 hugepages_surp=0 hugepages_size=64kB
+[ 9089.750568] 6800 total pagecache pages
+[ 9089.750569] 0 pages in swap cache
+[ 9089.750570] Free swap  = 0kB
+[ 9089.750571] Total swap = 0kB
+[ 9089.750571] 4120576 pages RAM
+[ 9089.750572] 0 pages HighMem/MovableOnly
+[ 9089.750573] 110129 pages reserved
+[ 9089.750574] 0 pages cma reserved
+[ 9089.750574] 0 pages hwpoisoned
+[ 9089.750575] Memory cgroup min protection 0kB -- low protection 0kB
+[ 9089.750576] Tasks state (memory values in pages):
+[ 9089.750577] [  pid  ]   uid  tgid total_vm      rss rss_anon rss_file rss_shmem pgtables_bytes swapents oom_score_adj name
+[ 9089.750590] [    210]     0   210    12590      906      311      593         2   106496        0          -250 systemd-journal
+[ 9089.750594] [    283]     0   283     7525     1456      963      493         0    90112        0         -1000 systemd-udevd
+[ 9089.750597] [    409]   991   409     5359     1084      540      544         0    94208        0             0 systemd-resolve
+[ 9089.750599] [    614]   998   614     5551      887      290      597         0    94208        0             0 systemd-network
+[ 9089.750601] [    721]     0   721      576      391       32      359         0    49152        0             0 acpid
+[ 9089.750603] [    725]     0   725     1790      551       61      490         0    57344        0             0 cron
+[ 9089.750605] [    726]   101   726     2492      947      233      714         0    65536        0          -900 dbus-daemon
+[ 9089.750608] [    733]     0   733    20726      761      121      640         0    69632        0             0 irqbalance
+[ 9089.750610] [    734]     0   734     8301     4238     2530     1708         0   102400        0             0 networkd-dispat
+[ 9089.750612] [    737]   989   737    96160     1389      628      761         0   114688        0             0 polkitd
+[ 9089.750614] [    742]     0   742   537139     4039     3678      361         0   307200        0          -900 snapd
+[ 9089.750616] [    755]     0   755     4523      912      336      576         0    81920        0             0 systemd-logind
+[ 9089.750618] [    769]     0   769   118141     1242      539      703         0   155648        0             0 udisksd
+[ 9089.750620] [    788]   102   788    55705     1053      425      628         0    90112        0             0 rsyslogd
+[ 9089.750622] [    905]   109   905     4930      607      188      419         0    69632        0             0 chronyd
+[ 9089.750624] [    914]     0   914    27726     3982     2339     1643         0   118784        0             0 unattended-upgr
+[ 9089.750626] [    920]   109   920     2833      454      149      305         0    69632        0             0 chronyd
+[ 9089.750628] [    976]     0   976     1433      430       32      398         0    45056        0             0 agetty
+[ 9089.750630] [    999]     0   999    81271     1170      515      655         0   147456        0             0 ModemManager
+[ 9089.750632] [   1007]     0  1007     1422      429       30      399         0    53248        0             0 agetty
+[ 9089.750634] [   1100]     0  1100   494893     2290     2287        3         0   204800        0             0 amazon-ssm-agen
+[ 9089.750636] [   1226]     0  1226     3031      726      273      453         0    69632        0          -900 sshd
+[ 9089.750638] [   3634]     0  3634    56155     6208     4663     1545         0   118784        0         -1000 multipathd
+[ 9089.750641] [1370717]  1000 1370717     5067     1053      525      528         0    86016        0           100 systemd
+[ 9089.750643] [1370718]  1000 1370718     5567      624      366      258         0    81920        0           100 (sd-pam)
+[ 9089.750645] [1370793]  1000 1370793     3032      787      267      520         0    69632        0             0 tmux: server
+[ 9089.750647] [1370794]  1000 1370794     1865      481       66      415         0    57344        0             0 bash
+[ 9089.750649] [1370795]  1000 1370795     2343      821      107      714         0    65536        0           200 dbus-daemon
+[ 9089.750651] [1370796]  1000 1370796     4442      777      242      535         0    81920        0             0 sudo
+[ 9089.750653] [1370797]  1000 1370797     4442      504      242      262         0    73728        0             0 sudo
+[ 9089.750655] [1370798]     0 1370798     4484      782      250      532         0    77824        0             0 sudo
+[ 9089.750657] [1370801]     0 1370801     4484      534      250      284         0    65536        0             0 sudo
+[ 9089.750658] [1370802]  1000 1370802     1931      550      134      416         0    53248        0             0 bash
+[ 9089.750660] [1370828]  1000 1370828     1426      410       26      384         0    53248        0             0 tee
+[ 9089.750662] [1370924]  1000 1370924     4863     2696     1298     1398         0    77824        0             0 python3
+[ 9089.750665] [1430629]  1000 1430629   170195     6293     3125     3168         0   135168        0             0 python3
+[ 9089.750666] [1430803]  1000 1430803  1525312  1277058  1274693     2365         0 73457664        0          1000 MainThread
+[ 9089.750669] [1430895]  1000 1430895   203792    50523    49963      560         0   606208        0          1000 pytest
+[ 9089.750671] [1430937]  1000 1430937  1523416  1276658  1274578     2080         0 73379840        0          1000 MainThread
+[ 9089.750673] [1430979]  1000 1430979  1474211  1227786  1225338     2448         0 70500352        0          1000 MainThread
+[ 9089.750674] oom-kill:constraint=CONSTRAINT_NONE,nodemask=(null),cpuset=/,mems_allowed=0,global_oom,task_memcg=/system.slice/run-r8fd6814416c547a3a34ced8f2e346a55.scope,task=MainThread,pid=1430803,uid=1000
+[ 9089.750704] Out of memory: Killed process 1430803 (MainThread) total-vm:6101248kB, anon-rss:5098772kB, file-rss:9460kB, shmem-rss:0kB, UID:1000 pgtables:71736kB oom_score_adj:1000
+[ 9089.782386] workqueue: mmput_async_fn hogged CPU for >20000us 4 times, consider switching to WQ_UNBOUND
+[ 9586.503003] python3 invoked oom-killer: gfp_mask=0x140dca(GFP_HIGHUSER_MOVABLE|__GFP_ZERO|__GFP_COMP), order=0, oom_score_adj=500
+[ 9586.503013] CPU: 3 UID: 1000 PID: 1452887 Comm: python3 Not tainted 7.0.0-1021-aws #22~24.04.1-Ubuntu PREEMPTLAZY 
+[ 9586.503016] Hardware name: Amazon EC2 m8g.xlarge/, BIOS 1.0 11/1/2018
+[ 9586.503017] Call trace:
+[ 9586.503018]  show_stack+0x24/0x50 (C)
+[ 9586.503025]  dump_stack_lvl+0x80/0x140
+[ 9586.503028]  dump_stack+0x1c/0x38
+[ 9586.503030]  dump_header+0x48/0x2b0
+[ 9586.503033]  oom_kill_process+0x108/0x380
+[ 9586.503035]  out_of_memory+0xe8/0x3c8
+[ 9586.503038]  __alloc_pages_may_oom+0x144/0x218
+[ 9586.503040]  __alloc_pages_slowpath.constprop.0+0x444/0x940
+[ 9586.503042]  __alloc_frozen_pages_noprof+0x2a8/0x370
+[ 9586.503044]  alloc_pages_mpol+0xc4/0x208
+[ 9586.503046]  folio_alloc_mpol_noprof+0x20/0xb8
+[ 9586.503048]  vma_alloc_folio_noprof+0x8c/0x108
+[ 9586.503049]  vma_alloc_zeroed_movable_folio+0x40/0x78
+[ 9586.503052]  alloc_anon_folio+0x1b0/0x578
+[ 9586.503054]  do_anonymous_page+0xe4/0x4f8
+[ 9586.503055]  handle_pte_fault+0x29c/0x2b8
+[ 9586.503056]  __handle_mm_fault+0x228/0x530
+[ 9586.503057]  handle_mm_fault+0x120/0x2f0
+[ 9586.503059]  do_page_fault+0x1c4/0x7a8
+[ 9586.503062]  do_translation_fault+0x74/0xc0
+[ 9586.503064]  do_mem_abort+0x50/0xd0
+[ 9586.503066]  el0_da+0x54/0x1e0
+[ 9586.503068]  el0t_64_sync_handler+0xf0/0x108
+[ 9586.503070]  el0t_64_sync+0x1b8/0x1c0
+[ 9586.503072] Mem-Info:
+[ 9586.503077] active_anon:51387 inactive_anon:3855614 isolated_anon:0
+                active_file:66 inactive_file:56 isolated_file:0
+                unevictable:6183 dirty:0 writeback:3
+                slab_reclaimable:22267 slab_unreclaimable:20700
+                mapped:1639 shmem:278 pagetables:8714
+                sec_pagetables:0 bounce:0
+                kernel_misc_reclaimable:0
+                free:30742 free_pcp:2015 free_cma:2085
+[ 9586.503081] Node 0 active_anon:205548kB inactive_anon:15422456kB active_file:264kB inactive_file:224kB unevictable:24732kB isolated(anon):0kB isolated(file):0kB mapped:6556kB dirty:0kB writeback:12kB shmem:1112kB shmem_thp:0kB shmem_pmdmapped:0kB anon_thp:0kB kernel_stack:4224kB shadow_call_stack:1072kB pagetables:34856kB sec_pagetables:0kB all_unreclaimable? yes Balloon:0kB gpu_active:0kB gpu_reclaim:0kB
+[ 9586.503084] Node 0 DMA free:59660kB boost:0kB min:2596kB low:3440kB high:4284kB reserved_highatomic:0KB free_highatomic:0KB active_anon:28kB inactive_anon:906524kB active_file:64kB inactive_file:140kB unevictable:0kB writepending:0kB zspages:0kB present:1048576kB managed:977908kB mlocked:0kB bounce:0kB free_pcp:8060kB local_pcp:8060kB free_cma:5224kB
+[ 9586.503088] lowmem_reserve[]: 0 0 14710 14710 14710
+[ 9586.503092] Node 0 Normal free:63308kB boost:24576kB min:67032kB low:80860kB high:94688kB reserved_highatomic:0KB free_highatomic:0KB active_anon:205520kB inactive_anon:14515932kB active_file:156kB inactive_file:124kB unevictable:24732kB writepending:12kB zspages:0kB present:15433728kB managed:15063880kB mlocked:24732kB bounce:0kB free_pcp:0kB local_pcp:0kB free_cma:3116kB
+[ 9586.503096] lowmem_reserve[]: 0 0 0 0 0
+[ 9586.503099] Node 0 DMA: 217*4kB (UMEC) 197*8kB (UMEC) 171*16kB (UEC) 152*32kB (UEC) 113*64kB (UEC) 71*128kB (UEC) 32*256kB (UEC) 13*512kB (UME) 6*1024kB (UEC) 2*2048kB (EC) 2*4096kB (ME) 0*8192kB 0*16384kB 0*32768kB = 59644kB
+[ 9586.503114] Node 0 Normal: 1954*4kB (UE) 145*8kB (UEC) 165*16kB (UEC) 75*32kB (UC) 582*64kB (UEC) 87*128kB (UE) 2*256kB (C) 1*512kB (C) 0*1024kB 0*2048kB 0*4096kB 0*8192kB 0*16384kB 0*32768kB = 63424kB
+[ 9586.503128] Node 0 hugepages_total=0 hugepages_free=0 hugepages_surp=0 hugepages_size=1048576kB
+[ 9586.503129] Node 0 hugepages_total=0 hugepages_free=0 hugepages_surp=0 hugepages_size=32768kB
+[ 9586.503130] Node 0 hugepages_total=0 hugepages_free=0 hugepages_surp=0 hugepages_size=2048kB
+[ 9586.503131] Node 0 hugepages_total=0 hugepages_free=0 hugepages_surp=0 hugepages_size=64kB
+[ 9586.503132] 1971 total pagecache pages
+[ 9586.503133] 0 pages in swap cache
+[ 9586.503134] Free swap  = 0kB
+[ 9586.503135] Total swap = 0kB
+[ 9586.503136] 4120576 pages RAM
+[ 9586.503136] 0 pages HighMem/MovableOnly
+[ 9586.503137] 110129 pages reserved
+[ 9586.503138] 0 pages cma reserved
+[ 9586.503139] 0 pages hwpoisoned
+[ 9586.503140] Memory cgroup min protection 0kB -- low protection 0kB
+[ 9586.503140] Tasks state (memory values in pages):
+[ 9586.503141] [  pid  ]   uid  tgid total_vm      rss rss_anon rss_file rss_shmem pgtables_bytes swapents oom_score_adj name
+[ 9586.503149] [    210]     0   210    12590      906      311      593         2   106496        0          -250 systemd-journal
+[ 9586.503152] [    283]     0   283     7525     1440      963      477         0    90112        0         -1000 systemd-udevd
+[ 9586.503155] [    409]   991   409     5359     1084      540      544         0    94208        0             0 systemd-resolve
+[ 9586.503157] [    614]   998   614     5551      832      290      542         0    94208        0             0 systemd-network
+[ 9586.503159] [    721]     0   721      576      391       32      359         0    49152        0             0 acpid
+[ 9586.503161] [    725]     0   725     1790      496       61      435         0    57344        0             0 cron
+[ 9586.503163] [    726]   101   726     2492      905      233      672         0    65536        0          -900 dbus-daemon
+[ 9586.503165] [    733]     0   733    20726      761      121      640         0    69632        0             0 irqbalance
+[ 9586.503167] [    734]     0   734     8301     3092     2530      562         0   102400        0             0 networkd-dispat
+[ 9586.503169] [    737]   989   737    96160     1316      628      688         0   114688        0             0 polkitd
+[ 9586.503171] [    742]     0   742   537139     4039     3678      361         0   307200        0          -900 snapd
+[ 9586.503173] [    755]     0   755     4523      896      336      560         0    81920        0             0 systemd-logind
+[ 9586.503175] [    769]     0   769   118141     1211      539      672         0   155648        0             0 udisksd
+[ 9586.503177] [    788]   102   788    55705     1037      425      612         0    90112        0             0 rsyslogd
+[ 9586.503179] [    905]   109   905     4930      607      188      419         0    69632        0             0 chronyd
+[ 9586.503181] [    914]     0   914    27726     2919     2339      580         0   118784        0             0 unattended-upgr
+[ 9586.503183] [    920]   109   920     2833      454      149      305         0    69632        0             0 chronyd
+[ 9586.503185] [    976]     0   976     1433      375       32      343         0    45056        0             0 agetty
+[ 9586.503187] [    999]     0   999    81271     1139      515      624         0   147456        0             0 ModemManager
+[ 9586.503189] [   1007]     0  1007     1422      374       30      344         0    53248        0             0 agetty
+[ 9586.503191] [   1100]     0  1100   494893     2289     2287        2         0   204800        0             0 amazon-ssm-agen
+[ 9586.503193] [   1226]     0  1226     3031      710      273      437         0    69632        0          -900 sshd
+[ 9586.503195] [   3634]     0  3634    56155     6208     4663     1545         0   118784        0         -1000 multipathd
+[ 9586.503198] [1370717]  1000 1370717     5067     1053      525      528         0    86016        0           100 systemd
+[ 9586.503200] [1370718]  1000 1370718     5567      624      366      258         0    81920        0           100 (sd-pam)
+[ 9586.503202] [1370793]  1000 1370793     3032      748      267      481         0    69632        0             0 tmux: server
+[ 9586.503204] [1370794]  1000 1370794     1865      426       66      360         0    57344        0             0 bash
+[ 9586.503206] [1370795]  1000 1370795     2343      779      107      672         0    65536        0           200 dbus-daemon
+[ 9586.503208] [1370796]  1000 1370796     4442      706      242      464         0    81920        0             0 sudo
+[ 9586.503210] [1370797]  1000 1370797     4442      504      242      262         0    73728        0             0 sudo
+[ 9586.503212] [1370798]     0 1370798     4484      711      250      461         0    77824        0             0 sudo
+[ 9586.503214] [1370801]     0 1370801     4484      534      250      284         0    65536        0             0 sudo
+[ 9586.503216] [1370802]  1000 1370802     1931      497      136      361         0    53248        0             0 bash
+[ 9586.503218] [1370828]  1000 1370828     1426      355       26      329         0    53248        0             0 tee
+[ 9586.503220] [1370924]  1000 1370924     4863     1657     1299      358         0    77824        0             0 python3
+[ 9586.503222] [1452868]  1000 1452868     4783     1564     1189      375         0    77824        0             0 python3
+[ 9586.503224] [1452869]  1000 1452869     1964      382      157      225         0    49152        0             0 bash
+[ 9586.503226] [1452872]  1000 1452872      513       30       28        2         0    40960        0           500 robosled
+[ 9586.503228] [1452876]  1000 1452876  1511799  1508691  1508318      373         0 12152832        0           500 python3
+[ 9586.503230] [1452877]     0 1452877     3032      702      266      436         0    69632        0             0 sshd
+[ 9586.503232] [1452878]  1000 1452878      512       29       27        2         0    40960        0           500 robosled
+[ 9586.503234] [1452882]  1000 1452882  1511799  1508710  1508317      393         0 12152832        0           500 python3
+[ 9586.503236] [1452884]  1000 1452884      508       24       22        2         0    40960        0           500 robosled
+[ 9586.503238] [1452885]  1000 1452885     1424      370       25      345         0    53248        0             0 sleep
+[ 9586.503240] [1452887]  1000 1452887   921966   867971   867594      377         0  7024640        0           500 python3
+[ 9586.503242] [1452888]  1000 1452888     1424      369       24      345         0    49152        0             0 sleep
+[ 9586.503243] oom-kill:constraint=CONSTRAINT_NONE,nodemask=(null),cpuset=/,mems_allowed=0,global_oom,task_memcg=/system.slice/run-r8fd6814416c547a3a34ced8f2e346a55.scope,task=python3,pid=1452882,uid=1000
+[ 9586.503259] Out of memory: Killed process 1452882 (python3) total-vm:6047196kB, anon-rss:6033268kB, file-rss:1572kB, shmem-rss:0kB, UID:1000 pgtables:11868kB oom_score_adj:500

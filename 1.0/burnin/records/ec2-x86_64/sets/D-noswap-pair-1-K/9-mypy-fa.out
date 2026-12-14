@@ -1,0 +1,4 @@
+robosled: waiting for mem 326 MiB: position 5 (0s); needs 326 MiB, 0 MiB free; holders: check:tsc-vscode pid 1359298 mem 6.5 GiB (23s), check:tsc-vscode pid 1359310 mem 6.5 GiB (21s), check:vitest-vue pid 1359326 mem 754 MiB (15s), check:go-prom pid 1359362 mem 629 MiB (6s); if your tool has a time limit, run this in the background or raise the limit
+robosled: waiting for mem 326 MiB: position 5 (30s); needs 326 MiB, 0 MiB free; holders: check:tsc-vscode pid 1359298 mem 6.5 GiB (54s), check:tsc-vscode pid 1359310 mem 6.5 GiB (51s), check:vitest-vue pid 1359326 mem 754 MiB (45s), check:go-prom pid 1359362 mem 629 MiB (37s)
+Success: no issues found in 54 source files
+robosled: check:mypy-fa peaked at 326 MiB; its next run reserves 326 MiB

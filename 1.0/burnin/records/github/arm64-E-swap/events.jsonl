@@ -1,0 +1,6 @@
+{"t": 1797228245.2493918, "step": "E", "what": "taught", "mode": "swap", "n": 1, "taught": true}
+{"t": 1797228353.191308, "step": "E", "what": "trial", "mode": "swap", "n": 1, "hog_mib": 7626, "t0": 1797228275.2634053, "t1": 1797228353.1748307, "rc": [0, 0, 0], "sshd_lost": [], "since_boot": 294.87, "oom_kills": 0, "ssh_s": 0.94, "guard": null}
+{"t": 1797228443.3602314, "step": "E", "what": "taught", "mode": "swap", "n": 2, "taught": true}
+{"t": 1797228550.3787115, "step": "E", "what": "trial", "mode": "swap", "n": 2, "hog_mib": 7636, "t0": 1797228473.3770447, "t1": 1797228550.3606908, "rc": [0, 0, 0], "sshd_lost": [], "since_boot": 492.99, "oom_kills": 0, "ssh_s": 0.71, "guard": null}
+{"t": 1797228640.5463407, "step": "E", "what": "taught", "mode": "swap", "n": 3, "taught": true}
+{"t": 1797228745.5587502, "step": "E", "what": "trial", "mode": "swap", "n": 3, "hog_mib": 7640, "t0": 1797228670.5622358, "t1": 1797228745.5400836, "rc": [0, 0, 0], "sshd_lost": [], "since_boot": 690.17, "oom_kills": 0, "ssh_s": 0.4, "guard": null}

@@ -1,0 +1,18 @@
+=========================== sqlalchemy installation ============================
+SQLAlchemy 2.1.10 (user site loaded)
+Path: $HOME/burnin/src/sqlalchemy/lib/sqlalchemy/__init__.py
+compiled extension not enabled; Modules sqlalchemy.util._collections_cy, sqlalchemy.util._immutabledict_cy, sqlalchemy.engine._processors_cy, sqlalchemy.engine._result_cy, sqlalchemy.engine._row_cy, sqlalchemy.engine._util_cy, sqlalchemy.sql._cache_key_cy, sqlalchemy.sql._util_cy are not compiled
+============================= test session starts ==============================
+platform linux -- Python 3.12.3, pytest-9.2.0, pluggy-1.7.0
+rootdir: $HOME/burnin/src/sqlalchemy
+configfile: pyproject.toml
+plugins: xdist-3.9.0
+created: 4/4 workers
+4 workers [10876 items]
+
+........................................................................ [  0%]
+........................................................................ [  1%]
+........................................................................ [  1%]
+........................................................................ [  2%]
+........................................................................ [  3%]
+..................

@@ -1,0 +1,1431 @@
+{
+ "arm": "K",
+ "keys_by": "the label (--label demo-hog or demo-hog-S)",
+ "hog_command": [
+  "/Library/Frameworks/Python.framework/Versions/3.13/bin/python3",
+  "-I",
+  "<repo>/evidence/air-v04/hogenv.py"
+ ],
+ "hog_gib": 6.0,
+ "hog_s": 90,
+ "teach_s": {
+  "demo-hog": 30
+ },
+ "hogs_spec": "3",
+ "taught": {
+  "time_ns": 1797240581017587000,
+  "label": "demo-hog",
+  "waited_s": 0.001227417,
+  "ran_s": 30.399231667,
+  "user_s": 30.337048,
+  "sys_s": 0.057973,
+  "tick_share": 0.001220565538435678,
+  "mem_peak_kib": 275776,
+  "mem_sustained_kib": 275776,
+  "mem_window_s": 1,
+  "exit": 0,
+  "fail_open": ""
+ },
+ "cooldown": {
+  "cooldown_s": 15.3,
+  "gave_up": false,
+  "level": 1,
+  "swap_mib": 1061
+ },
+ "stopped_by": null,
+ "end_s": 257.1,
+ "swap_start_mib": 1061,
+ "hogs": [
+  {
+   "hog": 1,
+   "gib": 6.0,
+   "hold_s": 90,
+   "label": "demo-hog",
+   "planned_start_s": 0.0,
+   "start_s": 0.0,
+   "exit": 0,
+   "attempts": 1,
+   "restarts": 0,
+   "stops": 0,
+   "gave_up": false,
+   "kept": 0
+  },
+  {
+   "hog": 2,
+   "gib": 6.0,
+   "hold_s": 90,
+   "label": "demo-hog",
+   "planned_start_s": 1.0,
+   "start_s": 1.0,
+   "exit": 0,
+   "attempts": 2,
+   "restarts": 1,
+   "stops": 1,
+   "gave_up": false,
+   "kept": 0
+  },
+  {
+   "hog": 3,
+   "gib": 6.0,
+   "hold_s": 90,
+   "label": "demo-hog",
+   "planned_start_s": 2.0,
+   "start_s": 2.0,
+   "exit": 0,
+   "attempts": 2,
+   "restarts": 1,
+   "stops": 1,
+   "gave_up": false,
+   "kept": 0
+  }
+ ],
+ "runlog": [
+  {
+   "time_ns": 1797240628727646000,
+   "label": "demo-hog",
+   "waited_s": 0.0024275,
+   "ran_s": 20.011502083,
+   "user_s": 0.030131,
+   "sys_s": 0.025071,
+   "mem_peak_kib": 6308116,
+   "mem_sustained_kib": 6308116,
+   "mem_window_s": 2,
+   "stops": 1,
+   "exit": 137,
+   "fail_open": ""
+  },
+  {
+   "time_ns": 1797240627724554000,
+   "label": "demo-hog",
+   "waited_s": 0.001161542,
+   "ran_s": 38.011467208,
+   "user_s": 0.02756,
+   "sys_s": 0.022092,
+   "mem_peak_kib": 6308068,
+   "mem_sustained_kib": 6308068,
+   "mem_window_s": 1,
+   "stops": 1,
+   "exit": 137,
+   "fail_open": ""
+  },
+  {
+   "time_ns": 1797240626724812000,
+   "label": "demo-hog",
+   "waited_s": 0.0024955,
+   "ran_s": 91.316660875,
+   "user_s": 61.125696,
+   "sys_s": 11.370233,
+   "tick_share": 0.0012424308125558508,
+   "mem_peak_kib": 6308116,
+   "mem_sustained_kib": 6308116,
+   "mem_window_s": 1,
+   "exit": 0,
+   "fail_open": ""
+  },
+  {
+   "time_ns": 1797240665737760000,
+   "label": "demo-hog",
+   "waited_s": 52.498050666,
+   "ran_s": 91.475383417,
+   "user_s": 86.522617,
+   "sys_s": 4.723653,
+   "tick_share": 0.0018468675401832738,
+   "mem_peak_kib": 6308196,
+   "mem_sustained_kib": 6308196,
+   "mem_window_s": 1,
+   "exit": 0,
+   "fail_open": ""
+  },
+  {
+   "time_ns": 1797240648742397000,
+   "label": "demo-hog",
+   "waited_s": 143.057219708,
+   "ran_s": 91.650434792,
+   "user_s": 86.481694,
+   "sys_s": 4.871532,
+   "tick_share": 0.0011659556102003952,
+   "mem_peak_kib": 6308132,
+   "mem_sustained_kib": 6308132,
+   "mem_window_s": 1,
+   "exit": 0,
+   "fail_open": ""
+  }
+ ],
+ "samples": [
+  {
+   "t": 2.0,
+   "level": 1,
+   "swap_mib": 1061
+  },
+  {
+   "t": 3.1,
+   "level": 2,
+   "swap_mib": 1061
+  },
+  {
+   "t": 4.1,
+   "level": 4,
+   "swap_mib": 2004
+  },
+  {
+   "t": 5.1,
+   "level": 4,
+   "swap_mib": 2490
+  },
+  {
+   "t": 6.0,
+   "level": 4,
+   "swap_mib": 2985
+  },
+  {
+   "t": 7.1,
+   "level": 4,
+   "swap_mib": 3440
+  },
+  {
+   "t": 8.0,
+   "level": 4,
+   "swap_mib": 3823
+  },
+  {
+   "t": 9.1,
+   "level": 2,
+   "swap_mib": 4024
+  },
+  {
+   "t": 10.1,
+   "level": 1,
+   "swap_mib": 3632
+  },
+  {
+   "t": 11.1,
+   "level": 1,
+   "swap_mib": 3142
+  },
+  {
+   "t": 12.1,
+   "level": 2,
+   "swap_mib": 2822
+  },
+  {
+   "t": 13.1,
+   "level": 2,
+   "swap_mib": 2852
+  },
+  {
+   "t": 14.1,
+   "level": 2,
+   "swap_mib": 2840
+  },
+  {
+   "t": 15.1,
+   "level": 2,
+   "swap_mib": 2818
+  },
+  {
+   "t": 16.1,
+   "level": 2,
+   "swap_mib": 2812
+  },
+  {
+   "t": 17.1,
+   "level": 2,
+   "swap_mib": 2770
+  },
+  {
+   "t": 18.1,
+   "level": 2,
+   "swap_mib": 2782
+  },
+  {
+   "t": 19.1,
+   "level": 2,
+   "swap_mib": 2774
+  },
+  {
+   "t": 20.1,
+   "level": 2,
+   "swap_mib": 2741
+  },
+  {
+   "t": 21.1,
+   "level": 2,
+   "swap_mib": 2719
+  },
+  {
+   "t": 22.1,
+   "level": 2,
+   "swap_mib": 2725
+  },
+  {
+   "t": 23.1,
+   "level": 2,
+   "swap_mib": 2280
+  },
+  {
+   "t": 24.1,
+   "level": 2,
+   "swap_mib": 1900
+  },
+  {
+   "t": 25.1,
+   "level": 2,
+   "swap_mib": 1524
+  },
+  {
+   "t": 26.1,
+   "level": 1,
+   "swap_mib": 1274
+  },
+  {
+   "t": 27.1,
+   "level": 1,
+   "swap_mib": 1170
+  },
+  {
+   "t": 28.1,
+   "level": 1,
+   "swap_mib": 1170
+  },
+  {
+   "t": 29.0,
+   "level": 1,
+   "swap_mib": 1170
+  },
+  {
+   "t": 30.1,
+   "level": 1,
+   "swap_mib": 1170
+  },
+  {
+   "t": 31.1,
+   "level": 1,
+   "swap_mib": 1170
+  },
+  {
+   "t": 32.1,
+   "level": 1,
+   "swap_mib": 1162
+  },
+  {
+   "t": 33.1,
+   "level": 1,
+   "swap_mib": 1162
+  },
+  {
+   "t": 34.1,
+   "level": 1,
+   "swap_mib": 1162
+  },
+  {
+   "t": 35.0,
+   "level": 1,
+   "swap_mib": 1162
+  },
+  {
+   "t": 36.0,
+   "level": 1,
+   "swap_mib": 1162
+  },
+  {
+   "t": 37.1,
+   "level": 1,
+   "swap_mib": 1162
+  },
+  {
+   "t": 38.0,
+   "level": 1,
+   "swap_mib": 1162
+  },
+  {
+   "t": 39.1,
+   "level": 1,
+   "swap_mib": 1162
+  },
+  {
+   "t": 40.1,
+   "level": 1,
+   "swap_mib": 1162
+  },
+  {
+   "t": 41.1,
+   "level": 1,
+   "swap_mib": 1162
+  },
+  {
+   "t": 42.1,
+   "level": 1,
+   "swap_mib": 1162
+  },
+  {
+   "t": 43.1,
+   "level": 1,
+   "swap_mib": 1162
+  },
+  {
+   "t": 44.1,
+   "level": 1,
+   "swap_mib": 1162
+  },
+  {
+   "t": 45.1,
+   "level": 1,
+   "swap_mib": 1162
+  },
+  {
+   "t": 46.1,
+   "level": 1,
+   "swap_mib": 1154
+  },
+  {
+   "t": 47.1,
+   "level": 1,
+   "swap_mib": 1154
+  },
+  {
+   "t": 48.1,
+   "level": 1,
+   "swap_mib": 1154
+  },
+  {
+   "t": 49.1,
+   "level": 1,
+   "swap_mib": 1154
+  },
+  {
+   "t": 50.1,
+   "level": 1,
+   "swap_mib": 1154
+  },
+  {
+   "t": 51.1,
+   "level": 1,
+   "swap_mib": 1154
+  },
+  {
+   "t": 52.1,
+   "level": 1,
+   "swap_mib": 1154
+  },
+  {
+   "t": 53.1,
+   "level": 1,
+   "swap_mib": 1154
+  },
+  {
+   "t": 54.1,
+   "level": 1,
+   "swap_mib": 1154
+  },
+  {
+   "t": 55.1,
+   "level": 1,
+   "swap_mib": 1154
+  },
+  {
+   "t": 56.1,
+   "level": 1,
+   "swap_mib": 1154
+  },
+  {
+   "t": 57.1,
+   "level": 1,
+   "swap_mib": 1154
+  },
+  {
+   "t": 58.1,
+   "level": 1,
+   "swap_mib": 1154
+  },
+  {
+   "t": 59.1,
+   "level": 1,
+   "swap_mib": 1154
+  },
+  {
+   "t": 60.1,
+   "level": 1,
+   "swap_mib": 1154
+  },
+  {
+   "t": 61.1,
+   "level": 1,
+   "swap_mib": 1154
+  },
+  {
+   "t": 62.1,
+   "level": 1,
+   "swap_mib": 1154
+  },
+  {
+   "t": 63.1,
+   "level": 1,
+   "swap_mib": 1154
+  },
+  {
+   "t": 64.1,
+   "level": 1,
+   "swap_mib": 1154
+  },
+  {
+   "t": 65.1,
+   "level": 1,
+   "swap_mib": 1154
+  },
+  {
+   "t": 66.1,
+   "level": 1,
+   "swap_mib": 1154
+  },
+  {
+   "t": 67.1,
+   "level": 1,
+   "swap_mib": 1154
+  },
+  {
+   "t": 68.1,
+   "level": 1,
+   "swap_mib": 1154
+  },
+  {
+   "t": 69.1,
+   "level": 1,
+   "swap_mib": 1154
+  },
+  {
+   "t": 70.1,
+   "level": 1,
+   "swap_mib": 1154
+  },
+  {
+   "t": 71.1,
+   "level": 1,
+   "swap_mib": 1154
+  },
+  {
+   "t": 72.1,
+   "level": 1,
+   "swap_mib": 1154
+  },
+  {
+   "t": 73.1,
+   "level": 1,
+   "swap_mib": 1154
+  },
+  {
+   "t": 74.1,
+   "level": 1,
+   "swap_mib": 1146
+  },
+  {
+   "t": 75.1,
+   "level": 1,
+   "swap_mib": 1146
+  },
+  {
+   "t": 76.1,
+   "level": 1,
+   "swap_mib": 1146
+  },
+  {
+   "t": 77.1,
+   "level": 1,
+   "swap_mib": 1146
+  },
+  {
+   "t": 78.1,
+   "level": 1,
+   "swap_mib": 1146
+  },
+  {
+   "t": 79.1,
+   "level": 1,
+   "swap_mib": 1146
+  },
+  {
+   "t": 80.1,
+   "level": 1,
+   "swap_mib": 1122
+  },
+  {
+   "t": 81.1,
+   "level": 1,
+   "swap_mib": 1122
+  },
+  {
+   "t": 82.1,
+   "level": 1,
+   "swap_mib": 1122
+  },
+  {
+   "t": 83.1,
+   "level": 1,
+   "swap_mib": 1122
+  },
+  {
+   "t": 84.1,
+   "level": 1,
+   "swap_mib": 1122
+  },
+  {
+   "t": 85.1,
+   "level": 1,
+   "swap_mib": 1122
+  },
+  {
+   "t": 86.1,
+   "level": 1,
+   "swap_mib": 1122
+  },
+  {
+   "t": 87.1,
+   "level": 1,
+   "swap_mib": 1122
+  },
+  {
+   "t": 88.1,
+   "level": 1,
+   "swap_mib": 1122
+  },
+  {
+   "t": 89.1,
+   "level": 1,
+   "swap_mib": 1122
+  },
+  {
+   "t": 90.1,
+   "level": 1,
+   "swap_mib": 1122
+  },
+  {
+   "t": 91.1,
+   "level": 1,
+   "swap_mib": 1122
+  },
+  {
+   "t": 92.1,
+   "level": 1,
+   "swap_mib": 1122
+  },
+  {
+   "t": 93.1,
+   "level": 1,
+   "swap_mib": 1114
+  },
+  {
+   "t": 94.1,
+   "level": 1,
+   "swap_mib": 1114
+  },
+  {
+   "t": 95.1,
+   "level": 1,
+   "swap_mib": 1114
+  },
+  {
+   "t": 96.1,
+   "level": 1,
+   "swap_mib": 1114
+  },
+  {
+   "t": 97.1,
+   "level": 1,
+   "swap_mib": 1114
+  },
+  {
+   "t": 98.1,
+   "level": 1,
+   "swap_mib": 1114
+  },
+  {
+   "t": 99.1,
+   "level": 1,
+   "swap_mib": 1114
+  },
+  {
+   "t": 100.1,
+   "level": 1,
+   "swap_mib": 1114
+  },
+  {
+   "t": 101.1,
+   "level": 1,
+   "swap_mib": 1114
+  },
+  {
+   "t": 102.1,
+   "level": 1,
+   "swap_mib": 1114
+  },
+  {
+   "t": 103.1,
+   "level": 1,
+   "swap_mib": 1098
+  },
+  {
+   "t": 104.1,
+   "level": 1,
+   "swap_mib": 1098
+  },
+  {
+   "t": 105.1,
+   "level": 1,
+   "swap_mib": 1098
+  },
+  {
+   "t": 106.1,
+   "level": 1,
+   "swap_mib": 1098
+  },
+  {
+   "t": 107.1,
+   "level": 1,
+   "swap_mib": 1098
+  },
+  {
+   "t": 108.1,
+   "level": 1,
+   "swap_mib": 1090
+  },
+  {
+   "t": 109.1,
+   "level": 1,
+   "swap_mib": 1090
+  },
+  {
+   "t": 110.1,
+   "level": 1,
+   "swap_mib": 1090
+  },
+  {
+   "t": 111.1,
+   "level": 1,
+   "swap_mib": 1090
+  },
+  {
+   "t": 112.1,
+   "level": 1,
+   "swap_mib": 1090
+  },
+  {
+   "t": 113.1,
+   "level": 1,
+   "swap_mib": 1090
+  },
+  {
+   "t": 114.1,
+   "level": 1,
+   "swap_mib": 1090
+  },
+  {
+   "t": 115.1,
+   "level": 1,
+   "swap_mib": 1090
+  },
+  {
+   "t": 116.1,
+   "level": 1,
+   "swap_mib": 1090
+  },
+  {
+   "t": 117.1,
+   "level": 1,
+   "swap_mib": 1090
+  },
+  {
+   "t": 118.1,
+   "level": 1,
+   "swap_mib": 1090
+  },
+  {
+   "t": 119.1,
+   "level": 1,
+   "swap_mib": 1090
+  },
+  {
+   "t": 120.1,
+   "level": 1,
+   "swap_mib": 1090
+  },
+  {
+   "t": 121.1,
+   "level": 1,
+   "swap_mib": 1090
+  },
+  {
+   "t": 122.1,
+   "level": 1,
+   "swap_mib": 1090
+  },
+  {
+   "t": 123.1,
+   "level": 1,
+   "swap_mib": 1090
+  },
+  {
+   "t": 124.1,
+   "level": 1,
+   "swap_mib": 1090
+  },
+  {
+   "t": 125.1,
+   "level": 1,
+   "swap_mib": 1090
+  },
+  {
+   "t": 126.1,
+   "level": 1,
+   "swap_mib": 1090
+  },
+  {
+   "t": 127.1,
+   "level": 1,
+   "swap_mib": 1090
+  },
+  {
+   "t": 128.1,
+   "level": 1,
+   "swap_mib": 1090
+  },
+  {
+   "t": 129.1,
+   "level": 1,
+   "swap_mib": 1090
+  },
+  {
+   "t": 130.1,
+   "level": 1,
+   "swap_mib": 1090
+  },
+  {
+   "t": 131.1,
+   "level": 1,
+   "swap_mib": 1090
+  },
+  {
+   "t": 132.1,
+   "level": 1,
+   "swap_mib": 1090
+  },
+  {
+   "t": 133.1,
+   "level": 1,
+   "swap_mib": 1090
+  },
+  {
+   "t": 134.1,
+   "level": 1,
+   "swap_mib": 1090
+  },
+  {
+   "t": 135.1,
+   "level": 1,
+   "swap_mib": 1090
+  },
+  {
+   "t": 136.1,
+   "level": 1,
+   "swap_mib": 1090
+  },
+  {
+   "t": 137.1,
+   "level": 1,
+   "swap_mib": 1090
+  },
+  {
+   "t": 138.1,
+   "level": 1,
+   "swap_mib": 1090
+  },
+  {
+   "t": 139.1,
+   "level": 1,
+   "swap_mib": 1090
+  },
+  {
+   "t": 140.1,
+   "level": 1,
+   "swap_mib": 1090
+  },
+  {
+   "t": 141.1,
+   "level": 1,
+   "swap_mib": 1090
+  },
+  {
+   "t": 142.1,
+   "level": 1,
+   "swap_mib": 1090
+  },
+  {
+   "t": 143.1,
+   "level": 1,
+   "swap_mib": 1090
+  },
+  {
+   "t": 144.1,
+   "level": 1,
+   "swap_mib": 1090
+  },
+  {
+   "t": 145.1,
+   "level": 1,
+   "swap_mib": 1090
+  },
+  {
+   "t": 146.1,
+   "level": 1,
+   "swap_mib": 1090
+  },
+  {
+   "t": 147.1,
+   "level": 1,
+   "swap_mib": 1090
+  },
+  {
+   "t": 148.1,
+   "level": 1,
+   "swap_mib": 1090
+  },
+  {
+   "t": 149.1,
+   "level": 1,
+   "swap_mib": 1090
+  },
+  {
+   "t": 150.1,
+   "level": 1,
+   "swap_mib": 1090
+  },
+  {
+   "t": 151.1,
+   "level": 1,
+   "swap_mib": 1090
+  },
+  {
+   "t": 152.1,
+   "level": 1,
+   "swap_mib": 1090
+  },
+  {
+   "t": 153.1,
+   "level": 1,
+   "swap_mib": 1090
+  },
+  {
+   "t": 154.1,
+   "level": 1,
+   "swap_mib": 1090
+  },
+  {
+   "t": 155.1,
+   "level": 1,
+   "swap_mib": 1090
+  },
+  {
+   "t": 156.1,
+   "level": 1,
+   "swap_mib": 1090
+  },
+  {
+   "t": 157.1,
+   "level": 1,
+   "swap_mib": 1090
+  },
+  {
+   "t": 158.1,
+   "level": 1,
+   "swap_mib": 1090
+  },
+  {
+   "t": 159.1,
+   "level": 1,
+   "swap_mib": 1090
+  },
+  {
+   "t": 160.1,
+   "level": 1,
+   "swap_mib": 1090
+  },
+  {
+   "t": 161.1,
+   "level": 1,
+   "swap_mib": 1090
+  },
+  {
+   "t": 162.1,
+   "level": 1,
+   "swap_mib": 1090
+  },
+  {
+   "t": 163.1,
+   "level": 1,
+   "swap_mib": 1090
+  },
+  {
+   "t": 164.0,
+   "level": 1,
+   "swap_mib": 1074
+  },
+  {
+   "t": 165.1,
+   "level": 1,
+   "swap_mib": 1074
+  },
+  {
+   "t": 166.1,
+   "level": 1,
+   "swap_mib": 1074
+  },
+  {
+   "t": 167.1,
+   "level": 1,
+   "swap_mib": 1074
+  },
+  {
+   "t": 168.0,
+   "level": 1,
+   "swap_mib": 1074
+  },
+  {
+   "t": 169.1,
+   "level": 1,
+   "swap_mib": 1074
+  },
+  {
+   "t": 170.0,
+   "level": 1,
+   "swap_mib": 1074
+  },
+  {
+   "t": 171.1,
+   "level": 1,
+   "swap_mib": 1074
+  },
+  {
+   "t": 172.1,
+   "level": 1,
+   "swap_mib": 1074
+  },
+  {
+   "t": 173.1,
+   "level": 1,
+   "swap_mib": 1074
+  },
+  {
+   "t": 174.1,
+   "level": 1,
+   "swap_mib": 1074
+  },
+  {
+   "t": 175.1,
+   "level": 1,
+   "swap_mib": 1074
+  },
+  {
+   "t": 176.1,
+   "level": 1,
+   "swap_mib": 1074
+  },
+  {
+   "t": 177.1,
+   "level": 1,
+   "swap_mib": 1074
+  },
+  {
+   "t": 178.1,
+   "level": 1,
+   "swap_mib": 1074
+  },
+  {
+   "t": 179.1,
+   "level": 1,
+   "swap_mib": 1074
+  },
+  {
+   "t": 180.1,
+   "level": 1,
+   "swap_mib": 1074
+  },
+  {
+   "t": 181.1,
+   "level": 1,
+   "swap_mib": 1074
+  },
+  {
+   "t": 182.1,
+   "level": 1,
+   "swap_mib": 1074
+  },
+  {
+   "t": 183.1,
+   "level": 1,
+   "swap_mib": 1074
+  },
+  {
+   "t": 184.1,
+   "level": 1,
+   "swap_mib": 1074
+  },
+  {
+   "t": 185.1,
+   "level": 1,
+   "swap_mib": 1074
+  },
+  {
+   "t": 186.1,
+   "level": 1,
+   "swap_mib": 1074
+  },
+  {
+   "t": 187.1,
+   "level": 1,
+   "swap_mib": 1074
+  },
+  {
+   "t": 188.1,
+   "level": 1,
+   "swap_mib": 1074
+  },
+  {
+   "t": 189.1,
+   "level": 1,
+   "swap_mib": 1074
+  },
+  {
+   "t": 190.1,
+   "level": 1,
+   "swap_mib": 1074
+  },
+  {
+   "t": 191.1,
+   "level": 1,
+   "swap_mib": 1074
+  },
+  {
+   "t": 192.1,
+   "level": 1,
+   "swap_mib": 1074
+  },
+  {
+   "t": 193.1,
+   "level": 1,
+   "swap_mib": 1074
+  },
+  {
+   "t": 194.1,
+   "level": 1,
+   "swap_mib": 1066
+  },
+  {
+   "t": 195.1,
+   "level": 1,
+   "swap_mib": 1066
+  },
+  {
+   "t": 196.1,
+   "level": 1,
+   "swap_mib": 1066
+  },
+  {
+   "t": 197.1,
+   "level": 1,
+   "swap_mib": 1066
+  },
+  {
+   "t": 198.1,
+   "level": 1,
+   "swap_mib": 1066
+  },
+  {
+   "t": 199.1,
+   "level": 1,
+   "swap_mib": 1066
+  },
+  {
+   "t": 200.1,
+   "level": 1,
+   "swap_mib": 1066
+  },
+  {
+   "t": 201.1,
+   "level": 1,
+   "swap_mib": 1066
+  },
+  {
+   "t": 202.1,
+   "level": 1,
+   "swap_mib": 1066
+  },
+  {
+   "t": 203.1,
+   "level": 1,
+   "swap_mib": 1066
+  },
+  {
+   "t": 204.1,
+   "level": 1,
+   "swap_mib": 1066
+  },
+  {
+   "t": 205.1,
+   "level": 1,
+   "swap_mib": 1066
+  },
+  {
+   "t": 206.1,
+   "level": 1,
+   "swap_mib": 1066
+  },
+  {
+   "t": 207.1,
+   "level": 1,
+   "swap_mib": 1066
+  },
+  {
+   "t": 208.1,
+   "level": 1,
+   "swap_mib": 1058
+  },
+  {
+   "t": 209.1,
+   "level": 1,
+   "swap_mib": 1058
+  },
+  {
+   "t": 210.1,
+   "level": 1,
+   "swap_mib": 1058
+  },
+  {
+   "t": 211.1,
+   "level": 1,
+   "swap_mib": 1058
+  },
+  {
+   "t": 212.1,
+   "level": 1,
+   "swap_mib": 1058
+  },
+  {
+   "t": 213.1,
+   "level": 1,
+   "swap_mib": 1058
+  },
+  {
+   "t": 214.1,
+   "level": 1,
+   "swap_mib": 1058
+  },
+  {
+   "t": 215.1,
+   "level": 1,
+   "swap_mib": 1058
+  },
+  {
+   "t": 216.1,
+   "level": 1,
+   "swap_mib": 1058
+  },
+  {
+   "t": 217.1,
+   "level": 1,
+   "swap_mib": 1058
+  },
+  {
+   "t": 218.1,
+   "level": 1,
+   "swap_mib": 1058
+  },
+  {
+   "t": 219.1,
+   "level": 1,
+   "swap_mib": 1058
+  },
+  {
+   "t": 220.1,
+   "level": 1,
+   "swap_mib": 1058
+  },
+  {
+   "t": 221.1,
+   "level": 1,
+   "swap_mib": 1058
+  },
+  {
+   "t": 222.1,
+   "level": 1,
+   "swap_mib": 1058
+  },
+  {
+   "t": 223.1,
+   "level": 1,
+   "swap_mib": 1058
+  },
+  {
+   "t": 224.1,
+   "level": 1,
+   "swap_mib": 1058
+  },
+  {
+   "t": 225.1,
+   "level": 1,
+   "swap_mib": 1058
+  },
+  {
+   "t": 226.1,
+   "level": 1,
+   "swap_mib": 1058
+  },
+  {
+   "t": 227.1,
+   "level": 1,
+   "swap_mib": 1058
+  },
+  {
+   "t": 228.1,
+   "level": 1,
+   "swap_mib": 1058
+  },
+  {
+   "t": 229.1,
+   "level": 1,
+   "swap_mib": 1058
+  },
+  {
+   "t": 230.1,
+   "level": 1,
+   "swap_mib": 1058
+  },
+  {
+   "t": 231.1,
+   "level": 1,
+   "swap_mib": 1058
+  },
+  {
+   "t": 232.1,
+   "level": 1,
+   "swap_mib": 1058
+  },
+  {
+   "t": 233.1,
+   "level": 1,
+   "swap_mib": 1058
+  },
+  {
+   "t": 234.1,
+   "level": 1,
+   "swap_mib": 1058
+  },
+  {
+   "t": 235.1,
+   "level": 1,
+   "swap_mib": 1058
+  },
+  {
+   "t": 236.1,
+   "level": 1,
+   "swap_mib": 1058
+  },
+  {
+   "t": 237.1,
+   "level": 1,
+   "swap_mib": 1050
+  },
+  {
+   "t": 238.1,
+   "level": 1,
+   "swap_mib": 1050
+  },
+  {
+   "t": 239.1,
+   "level": 1,
+   "swap_mib": 1050
+  },
+  {
+   "t": 240.1,
+   "level": 1,
+   "swap_mib": 1050
+  },
+  {
+   "t": 241.1,
+   "level": 1,
+   "swap_mib": 1050
+  },
+  {
+   "t": 242.1,
+   "level": 1,
+   "swap_mib": 1050
+  },
+  {
+   "t": 243.1,
+   "level": 1,
+   "swap_mib": 1050
+  },
+  {
+   "t": 244.1,
+   "level": 1,
+   "swap_mib": 1050
+  },
+  {
+   "t": 245.1,
+   "level": 1,
+   "swap_mib": 1050
+  },
+  {
+   "t": 246.1,
+   "level": 1,
+   "swap_mib": 1050
+  },
+  {
+   "t": 247.1,
+   "level": 1,
+   "swap_mib": 1050
+  },
+  {
+   "t": 248.1,
+   "level": 1,
+   "swap_mib": 1050
+  },
+  {
+   "t": 249.1,
+   "level": 1,
+   "swap_mib": 1050
+  },
+  {
+   "t": 250.1,
+   "level": 1,
+   "swap_mib": 1050
+  },
+  {
+   "t": 251.1,
+   "level": 1,
+   "swap_mib": 1050
+  },
+  {
+   "t": 252.1,
+   "level": 1,
+   "swap_mib": 1050
+  },
+  {
+   "t": 253.1,
+   "level": 1,
+   "swap_mib": 1050
+  },
+  {
+   "t": 254.1,
+   "level": 1,
+   "swap_mib": 1050
+  },
+  {
+   "t": 255.1,
+   "level": 1,
+   "swap_mib": 1050
+  },
+  {
+   "t": 256.1,
+   "level": 1,
+   "swap_mib": 1050
+  }
+ ]
+}

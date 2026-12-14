@@ -1,0 +1,166 @@
+name: burnin
+
+# The Linux burn-in (1.0/burnin/kit/README.md) on GitHub-hosted runners, x86_64 and arm64. Each architecture runs the kit
+# in five jobs, each on a fresh machine: A, B, C, F; C then D, swapless and with a 4 GiB swapfile; E, the same two
+# ways. C runs before D and F so that both start from learned labels, as one long run would. Each swap mode has its
+# own job because a runner whose memory runs out with no swap is shut down, and its job's record with it.
+
+on:
+  push:
+    branches: ["burnin/**"]
+  workflow_dispatch:
+    inputs:
+      tag:
+        description: "Release tag of robosled/robosled (empty: use the URLs below, or 1.0/burnin/kit/binary.env)"
+        required: false
+      url_amd64:
+        description: "URL of the x86_64 binary, archive or zip"
+        required: false
+      sha256_amd64:
+        description: "sha256 of the file url_amd64 serves"
+        required: false
+      url_arm64:
+        description: "URL of the arm64 binary, archive or zip"
+        required: false
+      sha256_arm64:
+        description: "sha256 of the file url_arm64 serves"
+        required: false
+      quick:
+        description: "A check of the kit (60 s B phases, one D pair, one E trial)"
+        type: boolean
+        default: false
+
+permissions:
+  contents: read
+
+jobs:
+  burnin:
+    name: ${{ matrix.arch }} ${{ matrix.part }}
+    runs-on: ${{ matrix.arch == 'arm64' && 'ubuntu-24.04-arm' || 'ubuntu-24.04' }}
+    timeout-minutes: ${{ matrix.minutes }}
+    strategy:
+      fail-fast: false
+      matrix:
+        arch: [amd64, arm64]
+        part: [ABCF, CD-noswap, CD-swap, E-noswap, E-swap]
+        include:
+          - {part: ABCF, steps: "A,B,C,F", swap: 0, minutes: 240}
+          - {part: CD-noswap, steps: "C,D", swap: 0, minutes: 300}
+          - {part: CD-swap, steps: "C,D", swap: 4, minutes: 300}
+          - {part: E-noswap, steps: "E", swap: 0, minutes: 120}
+          - {part: E-swap, steps: "E", swap: 4, minutes: 120}
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Test the verdict rules
+        run: python3 -I 1.0/burnin/kit/test_verdict.py
+
+      - name: Fetch the binary and check its sha256
+        env:
+          GH_TOKEN: ${{ github.token }}
+          IN_TAG: ${{ inputs.tag }}
+          IN_URL: ${{ matrix.arch == 'arm64' && inputs.url_arm64 || inputs.url_amd64 }}
+          IN_SHA: ${{ matrix.arch == 'arm64' && inputs.sha256_arm64 || inputs.sha256_amd64 }}
+          IN_QUICK: ${{ inputs.quick }}
+          ARCH: ${{ matrix.arch }}
+        run: |
+          set -euo pipefail
+          . 1.0/burnin/kit/binary.env
+          A=$(echo "$ARCH" | tr a-z A-Z); eval "URL=\${URL_$A:-}; SHA=\${SHA256_$A:-}"
+          if [ "$GITHUB_EVENT_NAME" = workflow_dispatch ]; then
+            TAG=$IN_TAG; URL=$IN_URL; SHA=$IN_SHA; QUICK=$([ "$IN_QUICK" = true ] && echo 1 || true)
+          fi
+          d=$RUNNER_TEMP/bin; mkdir -p "$d/x"; cd "$d"
+          if [ -n "${TAG:-}" ]; then
+            gh release download "$TAG" -R robosled/robosled -p "*_linux_$ARCH.tar.gz" -p checksums.txt
+            sha256sum -c --ignore-missing checksums.txt
+            f=$(ls ./*_linux_"$ARCH".tar.gz); src="release $TAG, $f"
+          else
+            [ -n "$URL" ] && [ -n "$SHA" ] || { echo "no TAG, and no URL with its sha256 for $ARCH"; exit 2; }
+            auth=(); case $URL in https://api.github.com/*) auth=(-H "Authorization: Bearer $GH_TOKEN") ;; esac
+            curl -fsSL "${auth[@]}" -o download "$URL"
+            echo "$SHA  download" | sha256sum -c -
+            f=download; src="$URL"
+          fi
+          case $(file -b "$f") in
+            gzip*) tar xzf "$f" -C x ;;
+            Zip*) unzip -q "$f" -d x; for t in x/*.tar.gz; do [ -e "$t" ] && tar xzf "$t" -C x; done ;;
+            *) cp "$f" x/ ;;
+          esac
+          b=$(find x -type f \( -name robosled -o -name coreslot -o -name download \) | head -1)
+          chmod +x "$b"; name=$("$b" version | cut -d' ' -f1)
+          case $name in robosled|coreslot) ;; *) echo "the binary says '$("$b" version)'"; exit 2 ;; esac
+          echo "BIN=$d/$b" >> "$GITHUB_ENV"; echo "NAME=$name" >> "$GITHUB_ENV"
+          echo "BIN_SHA=$(sha256sum "$b" | cut -d' ' -f1)" >> "$GITHUB_ENV"
+          echo "QUICK=${QUICK:-}" >> "$GITHUB_ENV"
+          echo "binary: $src; $("$b" version); sha256 $(sha256sum "$b" | cut -d' ' -f1)" | tee -a "$GITHUB_STEP_SUMMARY"
+
+      - name: Prepare the machine
+        run: |
+          set -euo pipefail
+          echo "umask $(umask), in a user session $(sudo -u "$(id -un)" -H bash -c umask)"
+          free -m; swapon --show; df -h / /mnt 2>/dev/null || df -h /; nproc; uname -a
+          # the swapless passes need a machine with no swap; the kit adds its own 4 GiB swapfile for the others
+          for s in $(swapon --show=NAME --noheadings); do sudo swapoff "$s"; [ -f "$s" ] && sudo rm -f "$s"; done
+          # the kit's apt packages all come from Ubuntu's archive; the image's other sources (a 403 from one of them
+          # fails apt-get update) are not needed
+          sudo find /etc/apt/sources.list.d -type f ! -name ubuntu.sources -print -delete
+          # the burn-in's tree goes on the filesystem with the most room
+          if [ -d /mnt ] && [ "$(df --output=avail /mnt | tail -1)" -gt "$(df --output=avail "$HOME" | tail -1)" ]; then
+            sudo mkdir -p /mnt/burnin && sudo chown "$(id -u):$(id -g)" /mnt/burnin && ln -sfn /mnt/burnin "$HOME/burnin"
+          fi
+          # sshd answers the E step's probe; the runner's own processes are kept out of the kernel's OOM choice
+          systemctl is-active ssh || sudo systemctl start ssh || { sudo apt-get install -yq openssh-server && sudo systemctl start ssh; }
+          pgrep -a -x -P 1 sshd || { echo "no sshd listener under PID 1: every swapless E trial would fail"; exit 1; }
+          # a shorter OOM report, so the kernel's "Killed process" line reaches the job log before the runner stops
+          sudo sysctl -qw vm.oom_dump_tasks=0
+          for p in $(pgrep -f 'Runner\.Listener|Runner\.Worker|provjobd|hosted-compute|runsvc'); do
+            echo -1000 | sudo tee "/proc/$p/oom_score_adj" >/dev/null || true
+            echo "protected: $p $(cat "/proc/$p/comm") $(cat "/proc/$p/oom_score_adj")"
+          done
+          ps -eo pid,rss,comm --sort=-rss | head -25 || true
+
+      - name: Set up the projects and tools
+        env:
+          GITHUB_TOKEN: ${{ github.token }}  # vscode's ripgrep download calls api.github.com, rate-limited per runner IP
+        run: ./1.0/burnin/kit/setup-ubuntu.sh --install-tools
+
+      - name: A ${{ matrix.swap }} GiB swapfile
+        if: matrix.swap != 0
+        run: |
+          sudo fallocate -l ${{ matrix.swap }}G /swapfile-burnin && sudo chmod 600 /swapfile-burnin
+          sudo mkswap -q /swapfile-burnin && sudo swapon /swapfile-burnin && swapon --show
+
+      - name: Burn-in, steps ${{ matrix.steps }}
+        run: |
+          # the system journal (kernel OOM lines, stopped services) streams into the job log as it happens, so a
+          # machine that dies mid-step still leaves its last minutes here
+          sudo journalctl -f -n 0 -o short-iso | sed -u 's/^/journal: /' &
+          sudo dmesg -W -T | sed -u 's/^/kmsg: /' &
+          while :; do echo "mem: $(date -u +%T) $(awk '/^(MemAvailable|SwapFree):/{printf "%s %d MiB ", $1, $2/1024}' /proc/meminfo)$(head -1 /proc/pressure/memory)"; sleep 5; done &
+          echo 0 > /proc/self/oom_score_adj  # the kit runs as it would from a login shell, not with the runner's -1000
+          # The job's processes live in the runner agent's service, which systemd stops (and the job with it) when the
+          # kernel kills any process in it for memory. A login session's scope has OOMPolicy=continue: so has the kit's.
+          sudo systemd-run --scope --quiet -p OOMPolicy=continue -- sudo -u "$(id -un)" -H ./1.0/burnin/kit/burnin.sh --bin "$BIN" --sha256 "$BIN_SHA" --name "$NAME" --steps "${{ matrix.steps }}" --skip-swap --f-guard 2048,5 \
+            --out "$HOME/burnin/out/${{ matrix.arch }}-${{ matrix.part }}" ${QUICK:+--quick}
+
+      - name: Verdict
+        if: always()
+        env:
+          PART: ${{ matrix.part }}
+        run: |
+          v="$HOME/burnin/out/${{ matrix.arch }}-${{ matrix.part }}/verdict.md"
+          if [ "$PART" = E-noswap ] && [ -e "$v" ]; then  # the row label travels in the published verdict.md
+            { echo "Row label (E watchdog, noswap): hosted runner, kit in its own scope with OOMPolicy=continue (as a logind session scope); systemd's default for the runner's service is OOMPolicy=stop, which ends the job at the first kernel OOM kill."; echo; cat "$v"; } > "$v.new" && mv "$v.new" "$v"
+          fi
+          cat "$v" >> "$GITHUB_STEP_SUMMARY" || true
+
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: burnin-${{ matrix.arch }}-${{ matrix.part }}
+          path: |
+            ~/burnin/out/${{ matrix.arch }}-${{ matrix.part }}.tar.gz
+            ~/burnin/out/${{ matrix.arch }}-${{ matrix.part }}/verdict.md
+          if-no-files-found: warn
+          retention-days: 90

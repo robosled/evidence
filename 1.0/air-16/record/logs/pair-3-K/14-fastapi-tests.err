@@ -1,0 +1,4 @@
+robosled: waiting for mem 2.4 GiB: position 7 (0s); needs 2.4 GiB, 0 MiB free; holders: check:caddy-ctr-build pid 95664 mem 15 MiB (11s), check:vscode-typecheck pid 95699 mem 8.6 GiB (6s), check:caddy-gotest pid 95732 mem 1.4 GiB (6s); if your tool has a time limit, run this in the background or raise the limit
+robosled: waiting for mem 2.4 GiB: position 7 (30s); needs 2.4 GiB, 494 MiB free; holders: check:vscode-typecheck pid 95699 mem 8.6 GiB (36s), check:caddy-gotest pid 95732 mem 1.4 GiB (36s)
+robosled: waiting for mem 2.4 GiB: position 1 (1m00s); needs 2.4 GiB, 1.7 GiB free; holders: check:caddy-gotest pid 95732 mem 1.4 GiB (1m06s), check:vue-vitest pid 95808 mem 1.6 GiB (26s), check:vue2-vitest pid 95829 mem 1.6 GiB (20s), check:sqlalchemy-sql pid 95836 mem 1.4 GiB (7s), check:sqlalchemy2-orm pid 95852 mem 2 GiB (7s), check:sqlalchemy-orm pid 95963 mem 1.9 GiB (7s)
+robosled: check:fastapi-tests peaked at 2.4 GiB; its next run reserves 2.4 GiB

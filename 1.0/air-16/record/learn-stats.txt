@@ -1,0 +1,84 @@
+check:caddy-ctr-build  3 runs
+  window  3 runs 2026-12-14
+  need  14 MiB sustained (mem = "32M")
+  reserve  follows use over a 120 s window
+  waited  0s
+  current  none
+check:caddy-gotest  3 runs
+  window  3 runs 2026-12-14
+  need  1.4 GiB sustained (mem = "2470M")
+  reserve  follows use over a 120 s window
+  waited  0s
+  current  none
+check:fastapi-mypy  3 runs
+  window  3 runs 2026-12-14
+  need  354 MiB (mem = "354M")
+  reserve  follows use over a 120 s window
+  waited  0s
+  current  none
+check:fastapi-ruff  3 runs
+  window  3 runs 2026-12-14
+  need  42 MiB (mem = "42M")
+  reserve  follows use over a 600 s window (default)
+  waited  0s
+  current  none
+check:fastapi-tests  3 runs
+  window  3 runs 2026-12-14
+  need  1.7 GiB sustained (mem = "2505M")
+  reserve  follows use over a 120 s window
+  waited  0s
+  current  none
+check:fastapi2-tests  3 runs
+  window  3 runs 2026-12-14
+  need  1.7 GiB sustained (mem = "2498M")
+  reserve  follows use over a 120 s window
+  waited  0s
+  current  none
+check:sqlalchemy-engine  3 runs
+  window  3 runs 2026-12-14
+  need  729 MiB sustained (mem = "730M")
+  reserve  follows use over a 120 s window
+  waited  0s
+  current  none
+check:sqlalchemy-orm  3 runs
+  window  3 runs 2026-12-14
+  need  1.7 GiB sustained (mem = "2200M")
+  reserve  follows use over a 120 s window
+  waited  0s
+  current  none
+check:sqlalchemy-sql  3 runs
+  window  3 runs 2026-12-14
+  need  1.4 GiB (mem = "1423M")
+  reserve  follows use over a 120 s window
+  waited  0s
+  current  none
+check:sqlalchemy2-orm  3 runs
+  window  3 runs 2026-12-14
+  need  1.6 GiB sustained (mem = "2181M")
+  reserve  follows use over a 120 s window
+  waited  0s
+  current  none
+check:vscode-typecheck  3 runs
+  window  3 runs 2026-12-14
+  need  8.6 GiB (mem = "8818M")
+  reserve  follows use over a 120 s window
+  waited  0s
+  current  none
+check:vscode2-typecheck  3 runs
+  window  3 runs 2026-12-14
+  need  8.6 GiB (mem = "8833M")
+  reserve  follows use over a 120 s window
+  waited  0s
+  current  none
+check:vue-vitest  3 runs
+  window  3 runs 2026-12-14
+  need  1.6 GiB (mem = "1667M")
+  reserve  follows use over a 120 s window
+  waited  0s
+  current  none
+check:vue2-vitest  3 runs
+  window  3 runs 2026-12-14
+  need  1.6 GiB (mem = "1671M")
+  reserve  follows use over a 120 s window
+  waited  0s
+  current  none

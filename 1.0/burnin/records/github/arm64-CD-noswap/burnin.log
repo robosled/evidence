@@ -1,0 +1,16 @@
+[2026-12-14T06:04:25Z] step C
+[2026-12-14T06:06:25Z] set C-learn-tsc-vscode K: failed 0 of 1 rc [0] timed out 0 memory stops 0 mean s 117.5 makespan s 117.5 survivors 0
+[2026-12-14T06:06:47Z] set C-learn-lint-vscode K: failed 0 of 1 rc [0] timed out 0 memory stops 0 mean s 18.8 makespan s 18.8 survivors 0
+[2026-12-14T06:07:09Z] set C-learn-vitest-vue K: failed 0 of 1 rc [0] timed out 0 memory stops 0 mean s 20.0 makespan s 20.0 survivors 0
+[2026-12-14T06:07:53Z] set C-learn-pytest-sa K: failed 0 of 1 rc [0] timed out 0 memory stops 0 mean s 40.9 makespan s 40.9 survivors 0
+[2026-12-14T06:08:00Z] set C-learn-mypy-fa K: failed 0 of 1 rc [0] timed out 0 memory stops 0 mean s 4.8 makespan s 4.8 survivors 0
+[2026-12-14T06:10:03Z] set C-learn-pytest-fa K: failed 0 of 1 rc [0] timed out 0 memory stops 0 mean s 119.7 makespan s 119.7 survivors 0
+[2026-12-14T06:11:43Z] set C-learn-go-prom K: failed 0 of 1 rc [0] timed out 0 memory stops 0 mean s 97.7 makespan s 97.7 survivors 0
+[2026-12-14T06:12:13Z] set C-learn-cargo-rg K: failed 0 of 1 rc [0] timed out 0 memory stops 0 mean s 27.5 makespan s 27.5 survivors 0
+[2026-12-14T06:12:13Z] step D-noswap
+[2026-12-14T06:14:06Z] set D-noswap-pair-1 F: failed 8 of 9 rc [137, 137, 137, 137, 137, 137, 137, 137, 0] timed out 0 memory stops 0 mean s 37.3 makespan s 49.7 survivors 0 GUARD: MemAvailable 1647 MiB under 2048 MiB for 5 s
+[2026-12-14T06:20:10Z] set D-noswap-pair-1 K: failed 0 of 9 rc [0, 0, 0, 0, 0, 0, 0, 0, 0] timed out 0 memory stops 0 mean s 165.1 makespan s 301.3 survivors 0
+[2026-12-14T06:26:25Z] set D-noswap-pair-2 K: failed 0 of 9 rc [0, 0, 0, 0, 0, 0, 0, 0, 0] timed out 0 memory stops 0 mean s 148.3 makespan s 312.1 survivors 0
+[2026-12-14T06:28:41Z] set D-noswap-pair-2 F: failed 8 of 9 rc [137, 137, 137, 137, 0, 137, 137, 137, 137] timed out 0 memory stops 0 mean s 56.9 makespan s 73.7 survivors 0 GUARD: MemAvailable 777 MiB under 2048 MiB for 5 s
+[2026-12-14T06:30:51Z] set D-noswap-pair-3 F: failed 8 of 9 rc [0, 137, 137, 137, 137, 137, 137, 137, 137] timed out 0 memory stops 0 mean s 47.5 makespan s 66.7 survivors 0 GUARD: MemAvailable 984 MiB under 2048 MiB for 5 s
+[2026-12-14T06:37:18Z] set D-noswap-pair-3 K: failed 0 of 9 rc [0, 0, 0, 0, 0, 0, 0, 0, 0] timed out 0 memory stops 0 mean s 150.2 makespan s 324.8 survivors 0

@@ -1,0 +1,5 @@
+{"time_ns":1797234869504955937,"label":"burnin:hog","waited_s":0.001404588,"ran_s":30.229696153,"user_s":0.099152,"sys_s":0.119809,"tick_share":0.125,"mem_peak_kib":272684,"mem_sustained_kib":266100,"mem_window_s":1,"exit":0,"fail_open":""}
+{"time_ns":1797234931794352504,"label":"burnin:hog","waited_s":0.00339475,"ran_s":20.172954605,"user_s":0.186142,"sys_s":4.05795,"mem_peak_kib":3736464,"mem_sustained_kib":3261416,"mem_window_s":16,"stops":1,"exit":137,"fail_open":""}
+{"time_ns":1797234930791894448,"label":"burnin:hog","waited_s":0.002949529,"ran_s":81.830043327,"user_s":4.884441,"sys_s":5.423458,"mem_peak_kib":7611064,"mem_sustained_kib":7606264,"mem_window_s":22,"exit":0,"fail_open":""}
+{"time_ns":1797234929790254715,"label":"burnin:hog","waited_s":0.002490099,"ran_s":87.474975056,"user_s":1.127461,"sys_s":6.404284,"mem_peak_kib":7612900,"mem_sustained_kib":7606264,"mem_window_s":3,"exit":0,"fail_open":""}
+{"time_ns":1797234951971515356,"label":"burnin:hog","waited_s":60.930640305,"ran_s":5.177894662,"user_s":0.043788,"sys_s":0.107568,"mem_peak_kib":272728,"mem_window_s":1,"exit":0,"fail_open":""}

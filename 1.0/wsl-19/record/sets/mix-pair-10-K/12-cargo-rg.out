@@ -1,0 +1,18 @@
+robosled: waiting for mem 564 MiB: position 4 (0s); holders: check:vitest-vue pid 687583 mem 1.4 GiB (33s), check:pytest-sa pid 687645 mem 749 MiB (30s), check:lint-vscode pid 687704 mem 4.9 GiB (27s), check:lint-vscode pid 688198 mem 4.9 GiB (24s), check:lint-vscode pid 688269 mem 4.9 GiB (21s), check:pytest-fa pid 688760 mem 249 MiB (18s), check:go-prom pid 689178 mem 1.6 GiB (15s), check:tsc-vscode pid 689218 mem 6.8 GiB (12s); if your tool has a time limit, run this in the background or raise the limit
+robosled: waiting for mem 564 MiB: position 4 (30s); holders: check:pytest-sa pid 687645 mem 749 MiB (1m00s), check:lint-vscode pid 687704 mem 4.9 GiB (57s), check:lint-vscode pid 688198 mem 4.9 GiB (54s), check:lint-vscode pid 688269 mem 4.9 GiB (51s), check:pytest-fa pid 688760 mem 249 MiB (48s), check:go-prom pid 689178 mem 1.6 GiB (45s), check:tsc-vscode pid 689218 mem 6.8 GiB (42s)
+
+running 118 tests
+....................................................................................... 87/118
+...............................
+test result: ok. 118 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s
+
+
+running 386 tests
+....................................................................................... 87/386
+....................................................................................... 174/386
+....................................................................................... 261/386
+....................................................................................... 348/386
+......................................
+test result: ok. 386 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 1.26s
+
+robosled: check:cargo-rg peaked at 615 MiB; its next run reserves 560 MiB

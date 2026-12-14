@@ -1,0 +1,16 @@
+[2026-12-14T06:04:36Z] step A
+[2026-12-14T06:04:36Z] step B
+[2026-12-14T06:14:36Z] B idle done
+[2026-12-14T06:24:36Z] B cpu-loops done
+[2026-12-14T06:34:36Z] B cargo-rg done
+[2026-12-14T06:34:36Z] step C
+[2026-12-14T06:36:45Z] set C-learn-tsc-vscode K: failed 0 of 1 rc [0] timed out 0 memory stops 0 mean s 126.6 makespan s 126.6 survivors 0
+[2026-12-14T06:37:11Z] set C-learn-lint-vscode K: failed 0 of 1 rc [0] timed out 0 memory stops 0 mean s 22.8 makespan s 22.8 survivors 0
+[2026-12-14T06:37:35Z] set C-learn-vitest-vue K: failed 0 of 1 rc [0] timed out 0 memory stops 0 mean s 21.9 makespan s 21.9 survivors 0
+[2026-12-14T06:38:20Z] set C-learn-pytest-sa K: failed 0 of 1 rc [0] timed out 0 memory stops 0 mean s 42.4 makespan s 42.4 survivors 0
+[2026-12-14T06:38:28Z] set C-learn-mypy-fa K: failed 0 of 1 rc [0] timed out 0 memory stops 0 mean s 5.2 makespan s 5.2 survivors 0
+[2026-12-14T06:40:39Z] set C-learn-pytest-fa K: failed 0 of 1 rc [0] timed out 0 memory stops 0 mean s 128.1 makespan s 128.1 survivors 0
+[2026-12-14T06:42:23Z] set C-learn-go-prom K: failed 0 of 1 rc [0] timed out 0 memory stops 0 mean s 101.2 makespan s 101.2 survivors 0
+[2026-12-14T06:42:54Z] set C-learn-cargo-rg K: failed 0 of 1 rc [0] timed out 0 memory stops 0 mean s 28.8 makespan s 28.8 survivors 0
+[2026-12-14T06:42:54Z] step F
+[2026-12-14T06:47:39Z] set F-mix K: failed 0 of 6 rc [0, 0, 0, 0, 0, 0] timed out 0 memory stops 0 mean s 118.6 makespan s 272.2 survivors 0

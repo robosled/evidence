@@ -1,0 +1,7 @@
+{
+	"extends": "./tsconfig.json",
+	"exclude": [
+		"vs/workbench/contrib/webview/browser/pre/service-worker.js",
+		"vs/**/test/**"
+	]
+}

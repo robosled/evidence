@@ -1,0 +1,54 @@
+[2026-12-14T10:44:09Z] bin $HOME/k/cand/robosled sha256 8ed260c6f872ff514ecd02c74ac156c925d88c760e25503c6ae01725db49ce61: robosled 1.0.0 (protocol formats: 8)
+Linux wsl-pc 6.18.58.1-microsoft-standard-WSL2 #1 SMP PREEMPT_DYNAMIC Tue Oct 27 00:24:11 UTC 2026 x86_64 x86_64 x86_64 GNU/Linux
+initrd=\initrd.img WSL_ROOT_INIT=1 panic=-1 nr_cpus=12 hv_utils.timesync_implicit=1 printk.devkmsg=on page_reporting.page_reporting_order=5 hv_storvsc.storvsc_max_hw_queues=4 console=hvc0 debug pty.legacy_count=0 WSL_ENABLE_CRASH_DUMP=1
+pagesize 4096
+nproc 12
+               total        used        free      shared  buff/cache   available
+Mem:           32098        1075       31005           1         376       31023
+Swap:           8192          81        8110
+NAME     TYPE      SIZE  USED PRIO
+/dev/sdc partition   8G 81.1M   -2
+lru_gen cat: /sys/kernel/mm/lru_gen/enabled: No such file or directory
+zswap cat: /sys/module/zswap/parameters/enabled: No such file or directory
+oomd inactive
+cgroup 0::/non-systemd, umask 0022
+sudo 'none', unshare '1', steps ABCDE, quick 'no', F guard 128 MiB for 60 s
+cpu
+io
+memory
+[boot]
+systemd=true
+[user]
+default=<user>
+[automount]
+enabled=false
+mountFsTab=false
+[interop]
+enabled=false
+appendWindowsPath=false
+
+[network]
+hostname=wsl-pc
+37a19929a91b00674967144a3df956136e8f9dc036799b579b5ab5277d7934e6  $HOME/burnin-1.0/burnin.sh
+2cbdd25a27fdc86580cfa65c5bdc61fabd0a97cf7ada73ed710691be95b07650  $HOME/burnin-1.0/checks.sh
+46b417ef4202b78d7427960c14890cc4e7ea48c9018baad5ff695dce4080350d  $HOME/burnin-1.0/setup-ubuntu.sh
+66aeb801483ae0978fe3c035eae4f67b744c3bf954118b41848830be2dd5160e  $HOME/burnin-1.0/hog.py
+1f1d062461fe64f81aa3fe92771d8f57ff19bc16ab90dbaef2303aafa4e0ad66  $HOME/burnin-1.0/killtree.py
+30309f55ba60c2d696e6055e875d9450d881376401504f4eba1db1eac5b3d987  $HOME/burnin-1.0/sampler.py
+8685743a93d9253fb69a6310b1a92be4a2c01b6e5bf9d097cbffded483f9bc51  $HOME/burnin-1.0/setrun.py
+ddde6713c990bcb7f0e14e58809879697a69f7314490bdde70eb301f4c80a9c2  $HOME/burnin-1.0/test_verdict.py
+81016e9b89d9cadcfb2c4a2c7c0703b635fc34168f83e94ce3302d4efac895b9  $HOME/burnin-1.0/verdict.py
+state directory: $HOME/k/count/out/kit/state (ROBOSLED_STATE_DIR)
+filesystem: host-local
+permissions: every entry of the layout is the user's, a regular file or directory, not group- or world-writable
+format: FORMAT not written yet (the first client writes 8)
+configuration: $HOME/k/count/out/kit/state/config.toml (present)
+mem: reserved 0 MiB, free 30.3 GiB
+local record: on, for runs started from now on
+degraded: no
+reading of paging counters, swap and clocks: readable
+reading of free memory: readable
+reading of process times: readable
+reading of page wait: not reported by this system (optional)
+newest machine sample: none yet (no job has run)
+no problems found

@@ -1,0 +1,23 @@
+robosled: waiting for mem 1.6 GiB: position 2 (0s); holders: check:caddy-ctr-build pid 18950 mem 14 MiB (8s), check:sqlalchemy2-orm pid 18957 mem 2 GiB (6s), check:sqlalchemy-engine pid 19019 mem 732 MiB (2s); if your tool has a time limit, run this in the background or raise the limit
+robosled: waiting for mem 1.6 GiB: position 2 (30s); holders: check:caddy-ctr-build pid 18950 mem 14 MiB (38s), check:sqlalchemy2-orm pid 18957 mem 2 GiB (36s), check:caddy-ctr-build pid 19084 mem 14 MiB (25s), check:caddy-ctr-build pid 19116 mem 14 MiB (20s)
+robosled: waiting for mem 1.6 GiB: position 1 (1m00s); needs 1.6 GiB, 0 MiB free; holders: check:vscode-typecheck pid 19013 mem 8.6 GiB (1s)
+(node:19431) [DEP0169] DeprecationWarning: `url.parse()` behavior is not standardized and prone to errors that have security implications. Use the WHATWG URL API instead. CVEs are not issued for `url.parse()` vulnerabilities.
+(Use `node --trace-deprecation ...` to show where the warning was created)
+DEPRECATION WARNING [import]: Sass @import rules are deprecated and will be removed in Dart Sass 3.0.0.
+
+More info and automated migrator: https://sass-lang.com/d/import
+
+  ╷
+2 │         @import "./import.scss";
+  │                 ^^^^^^^^^^^^^^^
+  ╵
+    packages/compiler-sfc/__tests__/fixture/test.scss 2:17  root stylesheet
+
+(node:19431) [DEP0169] DeprecationWarning: `url.parse()` behavior is not standardized and prone to errors that have security implications. Use the WHATWG URL API instead. CVEs are not issued for `url.parse()` vulnerabilities.
+(Use `node --trace-deprecation ...` to show where the warning was created)
+(node:19431) [DEP0169] DeprecationWarning: `url.parse()` behavior is not standardized and prone to errors that have security implications. Use the WHATWG URL API instead. CVEs are not issued for `url.parse()` vulnerabilities.
+(Use `node --trace-deprecation ...` to show where the warning was created)
+[90mstderr[2m | packages/server-renderer/__tests__/ssrRenderAttrs.spec.ts[2m > [22m[2mssr: renderAttrs[2m > [22m[2mignore attr names containing carriage returns
+[22m[39munsafe attribute name: xautofocusonfocus
+
+robosled: check:vue-vitest peaked at 1.5 GiB; its next run reserves 1.6 GiB

@@ -1,0 +1,1395 @@
+[146430.610626] [    422]     0   422      781      452        0      452         0    49152       32             0 agetty
+[146430.610630] [    428]     0   428    26765      812       64      748         0   110592     2304             0 unattended-upgr
+[146430.610633] [    484]     0   484   710508     2129     1586      543         0   573440     7205          -500 dockerd
+[146430.610636] [    823]     0   823     1707      645       32      613         0    61440      128             0 login
+[146430.610639] [    870]  1000   870     5114      764       64      700         0    86016      480           100 systemd
+[146430.610643] [    871]  1000   871     5293      525      143      382         0    77824      288           100 (sd-pam)
+[146430.610648] [    897]  1000   897     1520      556        0      556         0    53248      384             0 bash
+[146430.610652] [    925]     0   925     1666      622        0      622         0    57344      160             0 login
+[146430.610655] [    958]  1001   958     5098      813      128      685         0    81920      384           100 systemd
+[146430.610658] [    959]  1001   959     5294      499      112      387         0    73728      320           100 (sd-pam)
+[146430.610662] [    981]  1001   981     1520      621       64      557         0    57344      352             0 bash
+[146430.610665] [  20326]   990 20326    77047      783       64      719         0    98304      192             0 polkitd
+[146430.610669] [  12896]  1001 12896   334514     1372     1215      157         0   147456     1391             0 shuntman
+[146430.610672] [  32661]     0 32661      956      133       34        0        99    45056        0             0 SessionLeader
+[146430.610675] [  32663]     0 32663      973      129       33        0        96    49152        0             0 Relay(73553)
+[146430.610679] [  32667]  1000 32667      783      447        0      447         0    45056        0             0 sleep
+[146430.610682] [    358]  1000   358     2330      712       32      680         0    57344       64           200 dbus-daemon
+[146430.610686] [   5967]     0  5967      973      106       32        0        74    49152        0             0 Relay(337109)
+[146430.610690] [   5979]  1000  5979     2418      687      175      512         0    57344       32             0 tmux: server
+[146430.610694] [   5980]  1000  5980     1190      532       32      500         0    49152        0             0 bash
+[146430.610698] [   5981]  1000  5981     1190      564       64      500         0    40960        0             0 bash
+[146430.610702] [   5995]  1000  5995     1352      615       96      519         0    57344      128             0 bash
+[146430.610706] [   6017]  1000  6017     4326     2232      544     1688         0    69632      800             0 python3
+[146430.610710] [   6073]     0  6073    12582      746       32      714         0   106496      224          -250 systemd-journal
+[146430.610715] [  29337]  1000 29337     6216     6085     3424     2661         0    86016        0             0 python3
+[146430.610718] [  29875]  1000 29875  1937448  1254594  1253690      904         0 179703808   370720          1000 MainThread
+[146430.610722] [  29915]  1000 29915   203265    56485    55741      744         0   638976     2816          1000 pytest
+[146430.610726] [  30068]  1000 30068  1931414  1260925  1259927      998         0 178888704   358304          1000 MainThread
+[146430.610730] [  30492]  1000 30492  1950682  1317689  1316803      886         0 180273152   322208          1000 MainThread
+[146430.610733] [  30546]  1000 30546  1928079  1305669  1304749      920         0 178757632   309696          1000 MainThread
+[146430.610737] [  31371]  1000 31371  1973613  1302824  1302045      779         0 182816768   360832          1000 MainThread
+[146430.610740] [  31460]  1000 31460  1936542  1280732  1279799      933         0 179429376   344224          1000 MainThread
+[146430.610745] [  15439]  1000 15439     1140      143        0      143         0    49152        0             0 sh
+[146430.610748] [  15447]  1000 15447      921      153       32        0       121    45056        0             0 init
+[146430.610752] [  15451]  1000 15451      580      136        0      136         0    40960        0             0 robosled
+[146430.610756] [  15452]     0 15452      955       76        0        0        76    45056        0             0 SessionLeader
+[146430.610760] [  15453]     0 15453     6187      630      100      530         0    65536      180             0 (udev-worker)
+[146430.610763] oom-kill:constraint=CONSTRAINT_NONE,nodemask=(null),cpuset=docker.service,mems_allowed=0,global_oom,task_memcg=/wsl-user/distro-172/non-systemd,task=MainThread,pid=31371,uid=1000
+[146430.610827] Out of memory: Killed process 31371 (MainThread) total-vm:7894452kB, anon-rss:5208180kB, file-rss:3116kB, shmem-rss:0kB, UID:1000 pgtables:178532kB oom_score_adj:1000
+[146430.762778] systemd-journald[497992]: Under memory pressure, flushing caches.
+[146431.159313] systemd-journald[497992]: Under memory pressure, flushing caches.
+[146460.216160] WSL (668060 - SessionLeader) ERROR: UtilAcceptVsock:281: accept4 failed 110
+[146460.217087] WSL (668060 - SessionLeader) ERROR: operator():1329: UtilAcceptVsock() failed for session leader 110
+[146535.837864] weston[15439]: segfault at 218 ip 00007bb9ea7f5ffb sp 00007ffe437c3b10 error 4 in rdp-backend.so[1cffb,7bb9ea7df000+18000] likely on CPU 0 (core 0, socket 0)
+[146535.837877] Code: 00 00 48 8d 3d 59 71 00 00 e8 b1 94 fe ff 90 41 55 41 54 49 89 d4 55 48 89 f5 53 48 89 fb 48 83 ec 08 48 8b 07 bf ba 00 00 00 <44> 8b a8 18 02 00 00 31 c0 e8 57 90 fe ff 41 39 c5 75 2d 48 8b 7b
+[146535.837885] weston: weston: potentially unexpected fatal signal 11.
+[146535.837889] CPU: 0 UID: 1000 PID: 15439 Comm: weston Not tainted 6.18.58.1-microsoft-standard-WSL2 #1 PREEMPT(none) 
+[146535.837893] RIP: 0033:0x7bb9ea7f5ffb
+[146535.837897] Code: 00 00 48 8d 3d 59 71 00 00 e8 b1 94 fe ff 90 41 55 41 54 49 89 d4 55 48 89 f5 53 48 89 fb 48 83 ec 08 48 8b 07 bf ba 00 00 00 <44> 8b a8 18 02 00 00 31 c0 e8 57 90 fe ff 41 39 c5 75 2d 48 8b 7b
+[146535.837899] RSP: 002b:00007ffe437c3b10 EFLAGS: 00010202
+[146535.837901] RAX: 0000000000000000 RBX: 00005b0bcd896490 RCX: 00007bb9ee24da2d
+[146535.837903] RDX: 0000000000000000 RSI: 00007bb9ea7ee580 RDI: 00000000000000ba
+[146535.837904] RBP: 00007bb9ea7ee580 R08: 0000000000000003 R09: 00005b0bcd895ee0
+[146535.837906] R10: 0000000000000004 R11: 0000000000000246 R12: 0000000000000000
+[146535.837907] R13: 0000000000000000 R14: 00005b0bcd896490 R15: 00005b0bcd896910
+[146535.837909] FS:  00007bb9ead07d80 GS:  0000000000000000
+[146535.839012] WSL (15954 - CaptureCrash): Capturing crash for pid: 692197, executable: !usr!bin!weston, signal: 11, port: 50005
+[146640.971926] weston[15957]: segfault at 218 ip 00007088e848fffb sp 00007ffd9200ca90 error 4 in rdp-backend.so[1cffb,7088e8479000+18000] likely on CPU 9 (core 4, socket 0)
+[146640.971945] Code: 00 00 48 8d 3d 59 71 00 00 e8 b1 94 fe ff 90 41 55 41 54 49 89 d4 55 48 89 f5 53 48 89 fb 48 83 ec 08 48 8b 07 bf ba 00 00 00 <44> 8b a8 18 02 00 00 31 c0 e8 57 90 fe ff 41 39 c5 75 2d 48 8b 7b
+[146640.971958] weston: weston: potentially unexpected fatal signal 11.
+[146640.971963] CPU: 9 UID: 1000 PID: 15957 Comm: weston Not tainted 6.18.58.1-microsoft-standard-WSL2 #1 PREEMPT(none) 
+[146640.971968] RIP: 0033:0x7088e848fffb
+[146640.971974] Code: 00 00 48 8d 3d 59 71 00 00 e8 b1 94 fe ff 90 41 55 41 54 49 89 d4 55 48 89 f5 53 48 89 fb 48 83 ec 08 48 8b 07 bf ba 00 00 00 <44> 8b a8 18 02 00 00 31 c0 e8 57 90 fe ff 41 39 c5 75 2d 48 8b 7b
+[146640.971976] RSP: 002b:00007ffd9200ca90 EFLAGS: 00010206
+[146640.971980] RAX: 0000000000000000 RBX: 00005e334c75e490 RCX: 00007088ebee7a2d
+[146640.971982] RDX: 0000000000000000 RSI: 00007088e8488580 RDI: 00000000000000ba
+[146640.971984] RBP: 00007088e8488580 R08: 0000000000000003 R09: 00005e334c75dee0
+[146640.971986] R10: 0000000000000004 R11: 0000000000000246 R12: 0000000000000000
+[146640.971988] R13: 0000000000000000 R14: 00005e334c75e490 R15: 00005e334c75e910
+[146640.971990] FS:  00007088e89a1d80 GS:  0000000000000000
+[146640.984666] WSL (17679 - CaptureCrash): Capturing crash for pid: 692711, executable: !usr!bin!weston, signal: 11, port: 50005
+[146747.718812] weston[17683]: segfault at 218 ip 0000770370f9effb sp 00007ffddaae2b50 error 4 in rdp-backend.so[1cffb,770370f88000+18000] likely on CPU 5 (core 2, socket 0)
+[146747.718832] Code: 00 00 48 8d 3d 59 71 00 00 e8 b1 94 fe ff 90 41 55 41 54 49 89 d4 55 48 89 f5 53 48 89 fb 48 83 ec 08 48 8b 07 bf ba 00 00 00 <44> 8b a8 18 02 00 00 31 c0 e8 57 90 fe ff 41 39 c5 75 2d 48 8b 7b
+[146747.718846] weston: weston: potentially unexpected fatal signal 11.
+[146747.718852] CPU: 5 UID: 1000 PID: 17683 Comm: weston Not tainted 6.18.58.1-microsoft-standard-WSL2 #1 PREEMPT(none) 
+[146747.718857] RIP: 0033:0x770370f9effb
+[146747.718864] Code: 00 00 48 8d 3d 59 71 00 00 e8 b1 94 fe ff 90 41 55 41 54 49 89 d4 55 48 89 f5 53 48 89 fb 48 83 ec 08 48 8b 07 bf ba 00 00 00 <44> 8b a8 18 02 00 00 31 c0 e8 57 90 fe ff 41 39 c5 75 2d 48 8b 7b
+[146747.718867] RSP: 002b:00007ffddaae2b50 EFLAGS: 00010206
+[146747.718871] RAX: 0000000000000000 RBX: 000055d388710490 RCX: 00007703749f6a2d
+[146747.718874] RDX: 0000000000000000 RSI: 0000770370f97580 RDI: 00000000000000ba
+[146747.718876] RBP: 0000770370f97580 R08: 0000000000000003 R09: 000055d38870fee0
+[146747.718879] R10: 0000000000000004 R11: 0000000000000246 R12: 0000000000000000
+[146747.718881] R13: 0000000000000000 R14: 000055d388710490 R15: 000055d388710910
+[146747.718883] FS:  00007703714b0d80 GS:  0000000000000000
+[146747.728116] WSL (25204 - CaptureCrash): Capturing crash for pid: 694432, executable: !usr!bin!weston, signal: 11, port: 50005
+[146852.100244] weston[25260]: segfault at 218 ip 00007332c4018ffb sp 00007fffdf79fc60 error 4 in rdp-backend.so[1cffb,7332c4002000+18000] likely on CPU 9 (core 4, socket 0)
+[146852.100263] Code: 00 00 48 8d 3d 59 71 00 00 e8 b1 94 fe ff 90 41 55 41 54 49 89 d4 55 48 89 f5 53 48 89 fb 48 83 ec 08 48 8b 07 bf ba 00 00 00 <44> 8b a8 18 02 00 00 31 c0 e8 57 90 fe ff 41 39 c5 75 2d 48 8b 7b
+[146852.100273] weston: weston: potentially unexpected fatal signal 11.
+[146852.100279] CPU: 9 UID: 1000 PID: 25260 Comm: weston Not tainted 6.18.58.1-microsoft-standard-WSL2 #1 PREEMPT(none) 
+[146852.100285] RIP: 0033:0x7332c4018ffb
+[146852.100291] Code: 00 00 48 8d 3d 59 71 00 00 e8 b1 94 fe ff 90 41 55 41 54 49 89 d4 55 48 89 f5 53 48 89 fb 48 83 ec 08 48 8b 07 bf ba 00 00 00 <44> 8b a8 18 02 00 00 31 c0 e8 57 90 fe ff 41 39 c5 75 2d 48 8b 7b
+[146852.100293] RSP: 002b:00007fffdf79fc60 EFLAGS: 00010206
+[146852.100297] RAX: 0000000000000000 RBX: 00005aa7f921d490 RCX: 00007332c7a70a2d
+[146852.100301] RDX: 0000000000000000 RSI: 00007332c4011580 RDI: 00000000000000ba
+[146852.100303] RBP: 00007332c4011580 R08: 0000000000000003 R09: 00005aa7f921cee0
+[146852.100305] R10: 0000000000000004 R11: 0000000000000246 R12: 0000000000000000
+[146852.100307] R13: 0000000000000000 R14: 00005aa7f921d490 R15: 00005aa7f921d910
+[146852.100309] FS:  00007332c452ad80 GS:  0000000000000000
+[146852.101467] WSL (30862 - CaptureCrash): Capturing crash for pid: 701997, executable: !usr!bin!weston, signal: 11, port: 50005
+[146955.225134] weston[30873]: segfault at 218 ip 00007858d3d41ffb sp 00007fffcf555790 error 4 in rdp-backend.so[1cffb,7858d3d2b000+18000] likely on CPU 2 (core 1, socket 0)
+[146955.225152] Code: 00 00 48 8d 3d 59 71 00 00 e8 b1 94 fe ff 90 41 55 41 54 49 89 d4 55 48 89 f5 53 48 89 fb 48 83 ec 08 48 8b 07 bf ba 00 00 00 <44> 8b a8 18 02 00 00 31 c0 e8 57 90 fe ff 41 39 c5 75 2d 48 8b 7b
+[146955.225162] weston: weston: potentially unexpected fatal signal 11.
+[146955.225166] CPU: 2 UID: 1000 PID: 30873 Comm: weston Not tainted 6.18.58.1-microsoft-standard-WSL2 #1 PREEMPT(none) 
+[146955.225171] RIP: 0033:0x7858d3d41ffb
+[146955.225176] Code: 00 00 48 8d 3d 59 71 00 00 e8 b1 94 fe ff 90 41 55 41 54 49 89 d4 55 48 89 f5 53 48 89 fb 48 83 ec 08 48 8b 07 bf ba 00 00 00 <44> 8b a8 18 02 00 00 31 c0 e8 57 90 fe ff 41 39 c5 75 2d 48 8b 7b
+[146955.225178] RSP: 002b:00007fffcf555790 EFLAGS: 00010206
+[146955.225180] RAX: 0000000000000000 RBX: 000055e2e9b28490 RCX: 00007858d7799a2d
+[146955.225182] RDX: 0000000000000000 RSI: 00007858d3d3a580 RDI: 00000000000000ba
+[146955.225183] RBP: 00007858d3d3a580 R08: 0000000000000003 R09: 000055e2e9b27ee0
+[146955.225185] R10: 0000000000000004 R11: 0000000000000246 R12: 0000000000000000
+[146955.225186] R13: 0000000000000000 R14: 000055e2e9b28490 R15: 000055e2e9b28910
+[146955.225188] FS:  00007858d4253d80 GS:  0000000000000000
+[146955.226170] WSL (2426 - CaptureCrash): Capturing crash for pid: 707600, executable: !usr!bin!weston, signal: 11, port: 50005
+[147058.082464] weston[2427]: segfault at 218 ip 0000712571db5ffb sp 00007fff4a8ff7c0 error 4 in rdp-backend.so[1cffb,712571d9f000+18000] likely on CPU 5 (core 2, socket 0)
+[147058.082477] Code: 00 00 48 8d 3d 59 71 00 00 e8 b1 94 fe ff 90 41 55 41 54 49 89 d4 55 48 89 f5 53 48 89 fb 48 83 ec 08 48 8b 07 bf ba 00 00 00 <44> 8b a8 18 02 00 00 31 c0 e8 57 90 fe ff 41 39 c5 75 2d 48 8b 7b
+[147058.082485] weston: weston: potentially unexpected fatal signal 11.
+[147058.082489] CPU: 5 UID: 1000 PID: 2427 Comm: weston Not tainted 6.18.58.1-microsoft-standard-WSL2 #1 PREEMPT(none) 
+[147058.082492] RIP: 0033:0x712571db5ffb
+[147058.082498] Code: 00 00 48 8d 3d 59 71 00 00 e8 b1 94 fe ff 90 41 55 41 54 49 89 d4 55 48 89 f5 53 48 89 fb 48 83 ec 08 48 8b 07 bf ba 00 00 00 <44> 8b a8 18 02 00 00 31 c0 e8 57 90 fe ff 41 39 c5 75 2d 48 8b 7b
+[147058.082499] RSP: 002b:00007fff4a8ff7c0 EFLAGS: 00010206
+[147058.082502] RAX: 0000000000000000 RBX: 000063ee35a0d490 RCX: 000071257580da2d
+[147058.082503] RDX: 0000000000000000 RSI: 0000712571dae580 RDI: 00000000000000ba
+[147058.082505] RBP: 0000712571dae580 R08: 0000000000000003 R09: 000063ee35a0cee0
+[147058.082506] R10: 0000000000000004 R11: 0000000000000246 R12: 0000000000000000
+[147058.082508] R13: 0000000000000000 R14: 000063ee35a0d490 R15: 000063ee35a0d910
+[147058.082509] FS:  00007125722c7d80 GS:  0000000000000000
+[147058.083990] WSL (2543 - CaptureCrash): Capturing crash for pid: 711549, executable: !usr!bin!weston, signal: 11, port: 50005
+[147161.864118] weston[2547]: segfault at 218 ip 00007d0b732efffb sp 00007fffc7127d90 error 4 in rdp-backend.so[1cffb,7d0b732d9000+18000] likely on CPU 0 (core 0, socket 0)
+[147161.864137] Code: 00 00 48 8d 3d 59 71 00 00 e8 b1 94 fe ff 90 41 55 41 54 49 89 d4 55 48 89 f5 53 48 89 fb 48 83 ec 08 48 8b 07 bf ba 00 00 00 <44> 8b a8 18 02 00 00 31 c0 e8 57 90 fe ff 41 39 c5 75 2d 48 8b 7b
+[147161.864150] weston: weston: potentially unexpected fatal signal 11.
+[147161.864154] CPU: 0 UID: 1000 PID: 2547 Comm: weston Not tainted 6.18.58.1-microsoft-standard-WSL2 #1 PREEMPT(none) 
+[147161.864159] RIP: 0033:0x7d0b732efffb
+[147161.864164] Code: 00 00 48 8d 3d 59 71 00 00 e8 b1 94 fe ff 90 41 55 41 54 49 89 d4 55 48 89 f5 53 48 89 fb 48 83 ec 08 48 8b 07 bf ba 00 00 00 <44> 8b a8 18 02 00 00 31 c0 e8 57 90 fe ff 41 39 c5 75 2d 48 8b 7b
+[147161.864167] RSP: 002b:00007fffc7127d90 EFLAGS: 00010206
+[147161.864171] RAX: 0000000000000000 RBX: 000062ded908f490 RCX: 00007d0b76d47a2d
+[147161.864173] RDX: 0000000000000000 RSI: 00007d0b732e8580 RDI: 00000000000000ba
+[147161.864175] RBP: 00007d0b732e8580 R08: 0000000000000003 R09: 000062ded908eee0
+[147161.864176] R10: 0000000000000004 R11: 0000000000000246 R12: 0000000000000000
+[147161.864178] R13: 0000000000000000 R14: 000062ded908f490 R15: 000062ded908f910
+[147161.864180] FS:  00007d0b73801d80 GS:  0000000000000000
+[147161.869034] WSL (4387 - CaptureCrash): Capturing crash for pid: 711667, executable: !usr!bin!weston, signal: 11, port: 50005
+[147269.938658] weston[4392]: segfault at 218 ip 00007d79c7b21ffb sp 00007ffc16bdc7a0 error 4 in rdp-backend.so[1cffb,7d79c7b0b000+18000] likely on CPU 11 (core 5, socket 0)
+[147269.938707] Code: 00 00 48 8d 3d 59 71 00 00 e8 b1 94 fe ff 90 41 55 41 54 49 89 d4 55 48 89 f5 53 48 89 fb 48 83 ec 08 48 8b 07 bf ba 00 00 00 <44> 8b a8 18 02 00 00 31 c0 e8 57 90 fe ff 41 39 c5 75 2d 48 8b 7b
+[147269.938719] weston: weston: potentially unexpected fatal signal 11.
+[147269.938727] CPU: 11 UID: 1000 PID: 4392 Comm: weston Not tainted 6.18.58.1-microsoft-standard-WSL2 #1 PREEMPT(none) 
+[147269.938732] RIP: 0033:0x7d79c7b21ffb
+[147269.938738] Code: 00 00 48 8d 3d 59 71 00 00 e8 b1 94 fe ff 90 41 55 41 54 49 89 d4 55 48 89 f5 53 48 89 fb 48 83 ec 08 48 8b 07 bf ba 00 00 00 <44> 8b a8 18 02 00 00 31 c0 e8 57 90 fe ff 41 39 c5 75 2d 48 8b 7b
+[147269.938741] RSP: 002b:00007ffc16bdc7a0 EFLAGS: 00010206
+[147269.938746] RAX: 0000000000000000 RBX: 0000578745d0e490 RCX: 00007d79cb579a2d
+[147269.938749] RDX: 0000000000000000 RSI: 00007d79c7b1a580 RDI: 00000000000000ba
+[147269.938751] RBP: 00007d79c7b1a580 R08: 0000000000000003 R09: 0000578745d0dee0
+[147269.938753] R10: 0000000000000004 R11: 0000000000000246 R12: 0000000000000000
+[147269.938755] R13: 0000000000000000 R14: 0000578745d0e490 R15: 0000578745d0e910
+[147269.938758] FS:  00007d79c8033d80 GS:  0000000000000000
+[147269.940638] WSL (8510 - CaptureCrash): Capturing crash for pid: 713504, executable: !usr!bin!weston, signal: 11, port: 50005
+[147375.162523] weston[8529]: segfault at 218 ip 00007c66144c7ffb sp 00007ffe30cadd80 error 4 in rdp-backend.so[1cffb,7c66144b1000+18000] likely on CPU 4 (core 2, socket 0)
+[147375.162542] Code: 00 00 48 8d 3d 59 71 00 00 e8 b1 94 fe ff 90 41 55 41 54 49 89 d4 55 48 89 f5 53 48 89 fb 48 83 ec 08 48 8b 07 bf ba 00 00 00 <44> 8b a8 18 02 00 00 31 c0 e8 57 90 fe ff 41 39 c5 75 2d 48 8b 7b
+[147375.162554] weston: weston: potentially unexpected fatal signal 11.
+[147375.162559] CPU: 4 UID: 1000 PID: 8529 Comm: weston Not tainted 6.18.58.1-microsoft-standard-WSL2 #1 PREEMPT(none) 
+[147375.162564] RIP: 0033:0x7c66144c7ffb
+[147375.162570] Code: 00 00 48 8d 3d 59 71 00 00 e8 b1 94 fe ff 90 41 55 41 54 49 89 d4 55 48 89 f5 53 48 89 fb 48 83 ec 08 48 8b 07 bf ba 00 00 00 <44> 8b a8 18 02 00 00 31 c0 e8 57 90 fe ff 41 39 c5 75 2d 48 8b 7b
+[147375.162572] RSP: 002b:00007ffe30cadd80 EFLAGS: 00010202
+[147375.162576] RAX: 0000000000000000 RBX: 000059bacdf95490 RCX: 00007c6617f1fa2d
+[147375.162578] RDX: 0000000000000000 RSI: 00007c66144c0580 RDI: 00000000000000ba
+[147375.162579] RBP: 00007c66144c0580 R08: 0000000000000003 R09: 000059bacdf94ee0
+[147375.162581] R10: 0000000000000004 R11: 0000000000000246 R12: 0000000000000000
+[147375.162583] R13: 0000000000000000 R14: 000059bacdf95490 R15: 000059bacdf95910
+[147375.162584] FS:  00007c66149d9d80 GS:  0000000000000000
+[147375.163923] WSL (17218 - CaptureCrash): Capturing crash for pid: 717626, executable: !usr!bin!weston, signal: 11, port: 50005
+[147478.222977] weston[17221]: segfault at 218 ip 000079ab82712ffb sp 00007ffd82746e00 error 4 in rdp-backend.so[1cffb,79ab826fc000+18000] likely on CPU 6 (core 3, socket 0)
+[147478.222990] Code: 00 00 48 8d 3d 59 71 00 00 e8 b1 94 fe ff 90 41 55 41 54 49 89 d4 55 48 89 f5 53 48 89 fb 48 83 ec 08 48 8b 07 bf ba 00 00 00 <44> 8b a8 18 02 00 00 31 c0 e8 57 90 fe ff 41 39 c5 75 2d 48 8b 7b
+[147478.222998] weston: weston: potentially unexpected fatal signal 11.
+[147478.223001] CPU: 6 UID: 1000 PID: 17221 Comm: weston Not tainted 6.18.58.1-microsoft-standard-WSL2 #1 PREEMPT(none) 
+[147478.223005] RIP: 0033:0x79ab82712ffb
+[147478.223010] Code: 00 00 48 8d 3d 59 71 00 00 e8 b1 94 fe ff 90 41 55 41 54 49 89 d4 55 48 89 f5 53 48 89 fb 48 83 ec 08 48 8b 07 bf ba 00 00 00 <44> 8b a8 18 02 00 00 31 c0 e8 57 90 fe ff 41 39 c5 75 2d 48 8b 7b
+[147478.223012] RSP: 002b:00007ffd82746e00 EFLAGS: 00010206
+[147478.223014] RAX: 0000000000000000 RBX: 00005eb2aef1b490 RCX: 000079ab8616aa2d
+[147478.223016] RDX: 0000000000000000 RSI: 000079ab8270b580 RDI: 00000000000000ba
+[147478.223017] RBP: 000079ab8270b580 R08: 0000000000000003 R09: 00005eb2aef1aee0
+[147478.223019] R10: 0000000000000004 R11: 0000000000000246 R12: 0000000000000000
+[147478.223020] R13: 0000000000000000 R14: 00005eb2aef1b490 R15: 00005eb2aef1b910
+[147478.223022] FS:  000079ab82c24d80 GS:  0000000000000000
+[147478.223792] WSL (21407 - CaptureCrash): Capturing crash for pid: 726285, executable: !usr!bin!weston, signal: 11, port: 50005
+[147581.201661] weston[21410]: segfault at 218 ip 00007d09313d6ffb sp 00007ffd3291e050 error 4 in rdp-backend.so[1cffb,7d09313c0000+18000] likely on CPU 6 (core 3, socket 0)
+[147581.201675] Code: 00 00 48 8d 3d 59 71 00 00 e8 b1 94 fe ff 90 41 55 41 54 49 89 d4 55 48 89 f5 53 48 89 fb 48 83 ec 08 48 8b 07 bf ba 00 00 00 <44> 8b a8 18 02 00 00 31 c0 e8 57 90 fe ff 41 39 c5 75 2d 48 8b 7b
+[147581.201685] weston: weston: potentially unexpected fatal signal 11.
+[147581.201689] CPU: 6 UID: 1000 PID: 21410 Comm: weston Not tainted 6.18.58.1-microsoft-standard-WSL2 #1 PREEMPT(none) 
+[147581.201693] RIP: 0033:0x7d09313d6ffb
+[147581.201698] Code: 00 00 48 8d 3d 59 71 00 00 e8 b1 94 fe ff 90 41 55 41 54 49 89 d4 55 48 89 f5 53 48 89 fb 48 83 ec 08 48 8b 07 bf ba 00 00 00 <44> 8b a8 18 02 00 00 31 c0 e8 57 90 fe ff 41 39 c5 75 2d 48 8b 7b
+[147581.201700] RSP: 002b:00007ffd3291e050 EFLAGS: 00010206
+[147581.201702] RAX: 0000000000000000 RBX: 000058cf515cd490 RCX: 00007d0934e2ea2d
+[147581.201704] RDX: 0000000000000000 RSI: 00007d09313cf580 RDI: 00000000000000ba
+[147581.201706] RBP: 00007d09313cf580 R08: 0000000000000003 R09: 000058cf515ccee0
+[147581.201707] R10: 0000000000000004 R11: 0000000000000246 R12: 0000000000000000
+[147581.201708] R13: 0000000000000000 R14: 000058cf515cd490 R15: 000058cf515cd910
+[147581.201710] FS:  00007d09318e8d80 GS:  0000000000000000
+[147581.205115] WSL (21552 - CaptureCrash): Capturing crash for pid: 730466, executable: !usr!bin!weston, signal: 11, port: 50005
+[147684.059129] weston[21554]: segfault at 218 ip 000072c88b277ffb sp 00007fff5699ed00 error 4 in rdp-backend.so[1cffb,72c88b261000+18000] likely on CPU 8 (core 4, socket 0)
+[147684.059142] Code: 00 00 48 8d 3d 59 71 00 00 e8 b1 94 fe ff 90 41 55 41 54 49 89 d4 55 48 89 f5 53 48 89 fb 48 83 ec 08 48 8b 07 bf ba 00 00 00 <44> 8b a8 18 02 00 00 31 c0 e8 57 90 fe ff 41 39 c5 75 2d 48 8b 7b
+[147684.059151] weston: weston: potentially unexpected fatal signal 11.
+[147684.059155] CPU: 8 UID: 1000 PID: 21554 Comm: weston Not tainted 6.18.58.1-microsoft-standard-WSL2 #1 PREEMPT(none) 
+[147684.059158] RIP: 0033:0x72c88b277ffb
+[147684.059161] Code: 00 00 48 8d 3d 59 71 00 00 e8 b1 94 fe ff 90 41 55 41 54 49 89 d4 55 48 89 f5 53 48 89 fb 48 83 ec 08 48 8b 07 bf ba 00 00 00 <44> 8b a8 18 02 00 00 31 c0 e8 57 90 fe ff 41 39 c5 75 2d 48 8b 7b
+[147684.059163] RSP: 002b:00007fff5699ed00 EFLAGS: 00010206
+[147684.059166] RAX: 0000000000000000 RBX: 00006476e04ee490 RCX: 000072c88eccfa2d
+[147684.059167] RDX: 0000000000000000 RSI: 000072c88b270580 RDI: 00000000000000ba
+[147684.059169] RBP: 000072c88b270580 R08: 0000000000000003 R09: 00006476e04edee0
+[147684.059170] R10: 0000000000000004 R11: 0000000000000246 R12: 0000000000000000
+[147684.059172] R13: 0000000000000000 R14: 00006476e04ee490 R15: 00006476e04ee910
+[147684.059173] FS:  000072c88b789d80 GS:  0000000000000000
+[147684.060065] WSL (21696 - CaptureCrash): Capturing crash for pid: 730606, executable: !usr!bin!weston, signal: 11, port: 50005
+[147792.060588] weston[21699]: segfault at 218 ip 00007e9baa03bffb sp 00007ffcda2a9a00 error 4 in rdp-backend.so[1cffb,7e9baa025000+18000] likely on CPU 11 (core 5, socket 0)
+[147792.060606] Code: 00 00 48 8d 3d 59 71 00 00 e8 b1 94 fe ff 90 41 55 41 54 49 89 d4 55 48 89 f5 53 48 89 fb 48 83 ec 08 48 8b 07 bf ba 00 00 00 <44> 8b a8 18 02 00 00 31 c0 e8 57 90 fe ff 41 39 c5 75 2d 48 8b 7b
+[147792.060614] weston: weston: potentially unexpected fatal signal 11.
+[147792.060619] CPU: 11 UID: 1000 PID: 21699 Comm: weston Not tainted 6.18.58.1-microsoft-standard-WSL2 #1 PREEMPT(none) 
+[147792.060624] RIP: 0033:0x7e9baa03bffb
+[147792.060629] Code: 00 00 48 8d 3d 59 71 00 00 e8 b1 94 fe ff 90 41 55 41 54 49 89 d4 55 48 89 f5 53 48 89 fb 48 83 ec 08 48 8b 07 bf ba 00 00 00 <44> 8b a8 18 02 00 00 31 c0 e8 57 90 fe ff 41 39 c5 75 2d 48 8b 7b
+[147792.060632] RSP: 002b:00007ffcda2a9a00 EFLAGS: 00010206
+[147792.060635] RAX: 0000000000000000 RBX: 000058add1e36490 RCX: 00007e9bada93a2d
+[147792.060637] RDX: 0000000000000000 RSI: 00007e9baa034580 RDI: 00000000000000ba
+[147792.060639] RBP: 00007e9baa034580 R08: 0000000000000003 R09: 000058add1e35ee0
+[147792.060641] R10: 0000000000000004 R11: 0000000000000246 R12: 0000000000000000
+[147792.060643] R13: 0000000000000000 R14: 000058add1e36490 R15: 000058add1e36910
+[147792.060645] FS:  00007e9baa54dd80 GS:  0000000000000000
+[147792.089197] WSL (24818 - CaptureCrash): Capturing crash for pid: 730746, executable: !usr!bin!weston, signal: 11, port: 50005
+[147899.559423] weston[24846]: segfault at 218 ip 000074ec77985ffb sp 00007fff400376e0 error 4 in rdp-backend.so[1cffb,74ec7796f000+18000] likely on CPU 8 (core 4, socket 0)
+[147899.559441] Code: 00 00 48 8d 3d 59 71 00 00 e8 b1 94 fe ff 90 41 55 41 54 49 89 d4 55 48 89 f5 53 48 89 fb 48 83 ec 08 48 8b 07 bf ba 00 00 00 <44> 8b a8 18 02 00 00 31 c0 e8 57 90 fe ff 41 39 c5 75 2d 48 8b 7b
+[147899.559450] weston: weston: potentially unexpected fatal signal 11.
+[147899.559456] CPU: 8 UID: 1000 PID: 24846 Comm: weston Not tainted 6.18.58.1-microsoft-standard-WSL2 #1 PREEMPT(none) 
+[147899.559460] RIP: 0033:0x74ec77985ffb
+[147899.559465] Code: 00 00 48 8d 3d 59 71 00 00 e8 b1 94 fe ff 90 41 55 41 54 49 89 d4 55 48 89 f5 53 48 89 fb 48 83 ec 08 48 8b 07 bf ba 00 00 00 <44> 8b a8 18 02 00 00 31 c0 e8 57 90 fe ff 41 39 c5 75 2d 48 8b 7b
+[147899.559467] RSP: 002b:00007fff400376e0 EFLAGS: 00010202
+[147899.559471] RAX: 0000000000000000 RBX: 00005920bea6a490 RCX: 000074ec7b3dda2d
+[147899.559473] RDX: 0000000000000000 RSI: 000074ec7797e580 RDI: 00000000000000ba
+[147899.559475] RBP: 000074ec7797e580 R08: 0000000000000003 R09: 00005920bea69ee0
+[147899.559477] R10: 0000000000000004 R11: 0000000000000246 R12: 0000000000000000
+[147899.559795] R13: 0000000000000000 R14: 00005920bea6a490 R15: 00005920bea6a910
+[147899.559797] FS:  000074ec77e97d80 GS:  0000000000000000
+[147899.562821] WSL (32590 - CaptureCrash): Capturing crash for pid: 733888, executable: !usr!bin!weston, signal: 11, port: 50005
+[148004.977269] weston[32594]: segfault at 218 ip 000075089c552ffb sp 00007ffc50f866d0 error 4 in rdp-backend.so[1cffb,75089c53c000+18000] likely on CPU 7 (core 3, socket 0)
+[148004.977283] Code: 00 00 48 8d 3d 59 71 00 00 e8 b1 94 fe ff 90 41 55 41 54 49 89 d4 55 48 89 f5 53 48 89 fb 48 83 ec 08 48 8b 07 bf ba 00 00 00 <44> 8b a8 18 02 00 00 31 c0 e8 57 90 fe ff 41 39 c5 75 2d 48 8b 7b
+[148004.977294] weston: weston: potentially unexpected fatal signal 11.
+[148004.977300] CPU: 7 UID: 1000 PID: 32594 Comm: weston Not tainted 6.18.58.1-microsoft-standard-WSL2 #1 PREEMPT(none) 
+[148004.977304] RIP: 0033:0x75089c552ffb
+[148004.977310] Code: 00 00 48 8d 3d 59 71 00 00 e8 b1 94 fe ff 90 41 55 41 54 49 89 d4 55 48 89 f5 53 48 89 fb 48 83 ec 08 48 8b 07 bf ba 00 00 00 <44> 8b a8 18 02 00 00 31 c0 e8 57 90 fe ff 41 39 c5 75 2d 48 8b 7b
+[148004.977312] RSP: 002b:00007ffc50f866d0 EFLAGS: 00010202
+[148004.977316] RAX: 0000000000000000 RBX: 000059eb355ca490 RCX: 000075089ffaaa2d
+[148004.977318] RDX: 0000000000000000 RSI: 000075089c54b580 RDI: 00000000000000ba
+[148004.977320] RBP: 000075089c54b580 R08: 0000000000000003 R09: 000059eb355c9ee0
+[148004.977321] R10: 0000000000000004 R11: 0000000000000246 R12: 0000000000000000
+[148004.977323] R13: 0000000000000000 R14: 000059eb355ca490 R15: 000059eb355ca910
+[148004.977325] FS:  000075089ca64d80 GS:  0000000000000000
+[148004.978464] WSL (3929 - CaptureCrash): Capturing crash for pid: 741627, executable: !usr!bin!weston, signal: 11, port: 50005
+[148066.145198] warn_alloc: 3 callbacks suppressed
+[148066.145202] kworker/0:0: page allocation failure: order:7, mode:0xdc0(GFP_KERNEL|__GFP_ZERO), nodemask=(null),cpuset=/,mems_allowed=0
+[148066.145218] CPU: 0 UID: 0 PID: 16681 Comm: kworker/0:0 Not tainted 6.18.58.1-microsoft-standard-WSL2 #1 PREEMPT(none) 
+[148066.145223] Workqueue: hv_pri_chan vmbus_add_channel_work
+[148066.145230] Call Trace:
+[148066.145232]  <TASK>
+[148066.145236]  dump_stack_lvl+0x5f/0x80
+[148066.145242]  dump_stack+0x14/0x20
+[148066.145244]  warn_alloc+0x10a/0x180
+[148066.145251]  __alloc_pages_slowpath.constprop.0+0x2a3/0xe50
+[148066.145258]  __alloc_frozen_pages_noprof+0x31c/0x330
+[148066.145262]  __alloc_pages_noprof+0x12/0x30
+[148066.145264]  vmbus_alloc_ring+0x78/0xd0
+[148066.145267]  ? __pfx_hvs_channel_cb+0x10/0x10
+[148066.145270]  vmbus_open+0x29/0x80
+[148066.145274]  hvs_probe+0x1f6/0x4c0
+[148066.145279]  vmbus_probe+0x42/0xa0
+[148066.145283]  really_probe+0xdf/0x3b0
+[148066.145288]  ? __pfx___device_attach_driver+0x10/0x10
+[148066.145291]  __driver_probe_device+0x8a/0x190
+[148066.145295]  driver_probe_device+0x24/0x90
+[148066.145298]  __device_attach_driver+0x98/0x120
+[148066.145301]  bus_for_each_drv+0x8a/0xe0
+[148066.145305]  __device_attach+0xb5/0x1c0
+[148066.145308]  device_initial_probe+0x17/0x20
+[148066.145312]  bus_probe_device+0x9d/0xa0
+[148066.145315]  device_add+0x679/0x8b0
+[148066.145317]  ? srso_alias_return_thunk+0x5/0xfbef5
+[148066.145320]  ? hrtimer_setup+0x27/0x80
+[148066.145326]  device_register+0x1e/0x30
+[148066.145328]  vmbus_device_register+0x87/0x130
+[148066.145331]  vmbus_add_channel_work+0x169/0x220
+[148066.145334]  process_one_work+0x1a2/0x3d0
+[148066.145340]  worker_thread+0x1ae/0x330
+[148066.145343]  ? srso_alias_return_thunk+0x5/0xfbef5
+[148066.145345]  ? __pfx_worker_thread+0x10/0x10
+[148066.145348]  kthread+0x111/0x260
+[148066.145351]  ? __pfx_kthread+0x10/0x10
+[148066.145353]  ? srso_alias_return_thunk+0x5/0xfbef5
+[148066.145356]  ? _raw_spin_unlock+0x12/0x30
+[148066.145359]  ? srso_alias_return_thunk+0x5/0xfbef5
+[148066.145361]  ? finish_task_switch.isra.0+0x8d/0x2b0
+[148066.145365]  ? srso_alias_return_thunk+0x5/0xfbef5
+[148066.145367]  ? _raw_spin_unlock_irq+0x12/0x30
+[148066.145369]  ? __pfx_kthread+0x10/0x10
+[148066.145372]  ret_from_fork+0x137/0x190
+[148066.145376]  ? __pfx_kthread+0x10/0x10
+[148066.145378]  ret_from_fork_asm+0x1a/0x30
+[148066.145384]  </TASK>
+[148066.145385] Mem-Info:
+[148066.145396] active_anon:5781600 inactive_anon:1988842 isolated_anon:32
+                 active_file:406 inactive_file:3083 isolated_file:94
+                 unevictable:6194 dirty:2 writeback:0
+                 slab_reclaimable:22535 slab_unreclaimable:36669
+                 mapped:2984 shmem:85 pagetables:269358
+                 sec_pagetables:0 bounce:0
+                 kernel_misc_reclaimable:0
+                 free:50486 free_pcp:138 free_cma:0
+[148066.145402] Node 0 active_anon:23126400kB inactive_anon:7955368kB active_file:1624kB inactive_file:12332kB unevictable:24776kB isolated(anon):128kB isolated(file):376kB mapped:11936kB dirty:8kB writeback:0kB shmem:340kB shmem_thp:0kB shmem_pmdmapped:0kB anon_thp:0kB kernel_stack:5840kB pagetables:1077432kB sec_pagetables:0kB all_unreclaimable? no Balloon:0kB
+[148066.145408] Node 0 DMA32 free:117748kB boost:0kB min:5472kB low:9464kB high:13456kB reserved_highatomic:0KB free_highatomic:0KB active_anon:3609124kB inactive_anon:146656kB active_file:0kB inactive_file:6636kB unevictable:0kB writepending:4kB zspages:0kB present:4061820kB managed:3995648kB mlocked:0kB bounce:0kB free_pcp:500kB local_pcp:0kB free_cma:0kB
+[148066.145415] lowmem_reserve[]: 0 28196 28196 28196
+[148066.145421] Node 0 Normal free:84196kB boost:51200kB min:90780kB low:119644kB high:148508kB reserved_highatomic:2048KB free_highatomic:16KB active_anon:19516312kB inactive_anon:7809812kB active_file:1548kB inactive_file:4740kB unevictable:24776kB writepending:0kB zspages:0kB present:29491200kB managed:28873472kB mlocked:24776kB bounce:0kB free_pcp:52kB local_pcp:0kB free_cma:0kB
+[148066.145428] lowmem_reserve[]: 0 0 0 0
+[148066.145434] Node 0 DMA32: 68*4kB (UME) 110*8kB (UME) 114*16kB (UME) 67*32kB (UME) 36*64kB (UME) 15*128kB (UME) 18*256kB (UE) 10*512kB (UE) 46*1024kB (M) 25*2048kB (M) 0*4096kB = 117376kB
+[148066.145464] Node 0 Normal: 10068*4kB (UM) 919*8kB (UM) 530*16kB (UMH) 227*32kB (UM) 87*64kB (UM) 31*128kB (M) 20*256kB (M) 12*512kB (UM) 0*1024kB 0*2048kB 0*4096kB = 84168kB
+[148066.145489] Node 0 hugepages_total=0 hugepages_free=0 hugepages_surp=0 hugepages_size=1048576kB
+[148066.145491] Node 0 hugepages_total=0 hugepages_free=0 hugepages_surp=0 hugepages_size=2048kB
+[148066.145493] 13074 total pagecache pages
+[148066.145495] 6628 pages in swap cache
+[148066.145496] Free swap  = 0kB
+[148066.145498] Total swap = 8388608kB
+[148066.145499] 8388255 pages RAM
+[148066.145501] 0 pages HighMem/MovableOnly
+[148066.145502] 170975 pages reserved
+[148066.145504] 0 pages hwpoisoned
+[148185.531510] systemd-journald: systemd-journal: potentially unexpected fatal signal 6.
+[148185.531521] CPU: 7 UID: 0 PID: 6073 Comm: systemd-journal Not tainted 6.18.58.1-microsoft-standard-WSL2 #1 PREEMPT(none) 
+[148185.531526] RIP: 0033:0x741d8368a104
+[148185.531556] Code: 10 f4 ff 0f 1f 00 f3 0f 1e fa 55 48 89 e5 41 54 53 48 85 ff 74 50 49 89 f4 48 85 f6 74 68 48 8b 97 d0 00 00 00 48 89 fb 31 c0 <f6> 42 08 01 74 30 48 8b bf b8 01 00 00 e8 fa fe ff ff 48 8b 93 a8
+[148185.531559] RSP: 002b:00007ffc75eb1660 EFLAGS: 00010246
+[148185.531563] RAX: 0000000000000000 RBX: 000059988b89a2c0 RCX: 00000000000239b4
+[148185.531565] RDX: 0000741d8385e000 RSI: 00007ffc75eb1690 RDI: 000059988b89a2c0
+[148185.531568] RBP: 00007ffc75eb1670 R08: 0000000003394b0a R09: 000451e3fb2833aa
+[148185.531570] R10: 0000741d83863000 R11: 0000000000000001 R12: 00007ffc75eb1690
+[148185.531572] R13: 00007ffc75eb1690 R14: ffffffffffffffff R15: 0000741d838a3000
+[148185.531575] FS:  0000741d83799440 GS:  0000000000000000
+[148185.626290] WSL (4198 - CaptureCrash): Capturing crash for pid: 497992, executable: !usr!lib!systemd!systemd-journald, signal: 6, port: 50005
+[148222.946041] systemd-journald[721211]: Collecting audit messages is disabled.
+[148222.956336] systemd-journald[721211]: File /var/log/journal/7df0a4a5e6b845648a6e928806223389/system.journal corrupted or uncleanly shut down, renaming and replacing.
+[148257.787643] weston[3931]: segfault at 218 ip 000078e5a5867ffb sp 00007ffc395d02a0 error 4 in rdp-backend.so[1cffb,78e5a5851000+18000] likely on CPU 0 (core 0, socket 0)
+[148257.787657] Code: 00 00 48 8d 3d 59 71 00 00 e8 b1 94 fe ff 90 41 55 41 54 49 89 d4 55 48 89 f5 53 48 89 fb 48 83 ec 08 48 8b 07 bf ba 00 00 00 <44> 8b a8 18 02 00 00 31 c0 e8 57 90 fe ff 41 39 c5 75 2d 48 8b 7b
+[148257.787667] weston: weston: potentially unexpected fatal signal 11.
+[148257.787671] CPU: 0 UID: 1000 PID: 3931 Comm: weston Not tainted 6.18.58.1-microsoft-standard-WSL2 #1 PREEMPT(none) 
+[148257.787674] RIP: 0033:0x78e5a5867ffb
+[148257.787679] Code: 00 00 48 8d 3d 59 71 00 00 e8 b1 94 fe ff 90 41 55 41 54 49 89 d4 55 48 89 f5 53 48 89 fb 48 83 ec 08 48 8b 07 bf ba 00 00 00 <44> 8b a8 18 02 00 00 31 c0 e8 57 90 fe ff 41 39 c5 75 2d 48 8b 7b
+[148257.787681] RSP: 002b:00007ffc395d02a0 EFLAGS: 00010206
+[148257.787684] RAX: 0000000000000000 RBX: 000064818647f490 RCX: 000078e5a92bfa2d
+[148257.787685] RDX: 0000000000000000 RSI: 000078e5a5860580 RDI: 00000000000000ba
+[148257.787687] RBP: 000078e5a5860580 R08: 0000000000000003 R09: 000064818647eee0
+[148257.787688] R10: 0000000000000004 R11: 0000000000000246 R12: 0000000000000000
+[148257.787689] R13: 0000000000000000 R14: 000064818647f490 R15: 000064818647f910
+[148257.787691] FS:  000078e5a5d79d80 GS:  0000000000000000
+[148257.789038] WSL (4419 - CaptureCrash): Capturing crash for pid: 745355, executable: !usr!bin!weston, signal: 11, port: 50005
+[148347.598364] MemoryReclaim (159): drop_caches: 3
+[148360.766008] weston[4422]: segfault at 218 ip 00007f8282087ffb sp 00007ffd20e07500 error 4 in rdp-backend.so[1cffb,7f8282071000+18000] likely on CPU 4 (core 2, socket 0)
+[148360.766021] Code: 00 00 48 8d 3d 59 71 00 00 e8 b1 94 fe ff 90 41 55 41 54 49 89 d4 55 48 89 f5 53 48 89 fb 48 83 ec 08 48 8b 07 bf ba 00 00 00 <44> 8b a8 18 02 00 00 31 c0 e8 57 90 fe ff 41 39 c5 75 2d 48 8b 7b
+[148360.766029] weston: weston: potentially unexpected fatal signal 11.
+[148360.766033] CPU: 4 UID: 1000 PID: 4422 Comm: weston Not tainted 6.18.58.1-microsoft-standard-WSL2 #1 PREEMPT(none) 
+[148360.766037] RIP: 0033:0x7f8282087ffb
+[148360.766040] Code: 00 00 48 8d 3d 59 71 00 00 e8 b1 94 fe ff 90 41 55 41 54 49 89 d4 55 48 89 f5 53 48 89 fb 48 83 ec 08 48 8b 07 bf ba 00 00 00 <44> 8b a8 18 02 00 00 31 c0 e8 57 90 fe ff 41 39 c5 75 2d 48 8b 7b
+[148360.766041] RSP: 002b:00007ffd20e07500 EFLAGS: 00010206
+[148360.766044] RAX: 0000000000000000 RBX: 000060ea719d0490 RCX: 00007f8285adfa2d
+[148360.766046] RDX: 0000000000000000 RSI: 00007f8282080580 RDI: 00000000000000ba
+[148360.766047] RBP: 00007f8282080580 R08: 0000000000000003 R09: 000060ea719cfee0
+[148360.766049] R10: 0000000000000004 R11: 0000000000000246 R12: 0000000000000000
+[148360.766050] R13: 0000000000000000 R14: 000060ea719d0490 R15: 000060ea719d0910
+[148360.766052] FS:  00007f8282599d80 GS:  0000000000000000
+[148360.766966] WSL (4548 - CaptureCrash): Capturing crash for pid: 745827, executable: !usr!bin!weston, signal: 11, port: 50005
+[148463.532675] weston[4551]: segfault at 218 ip 00007d0286a0dffb sp 00007ffed7a42f10 error 4 in rdp-backend.so[1cffb,7d02869f7000+18000] likely on CPU 10 (core 5, socket 0)
+[148463.532688] Code: 00 00 48 8d 3d 59 71 00 00 e8 b1 94 fe ff 90 41 55 41 54 49 89 d4 55 48 89 f5 53 48 89 fb 48 83 ec 08 48 8b 07 bf ba 00 00 00 <44> 8b a8 18 02 00 00 31 c0 e8 57 90 fe ff 41 39 c5 75 2d 48 8b 7b
+[148463.532695] weston: weston: potentially unexpected fatal signal 11.
+[148463.532699] CPU: 10 UID: 1000 PID: 4551 Comm: weston Not tainted 6.18.58.1-microsoft-standard-WSL2 #1 PREEMPT(none) 
+[148463.532702] RIP: 0033:0x7d0286a0dffb
+[148463.532707] Code: 00 00 48 8d 3d 59 71 00 00 e8 b1 94 fe ff 90 41 55 41 54 49 89 d4 55 48 89 f5 53 48 89 fb 48 83 ec 08 48 8b 07 bf ba 00 00 00 <44> 8b a8 18 02 00 00 31 c0 e8 57 90 fe ff 41 39 c5 75 2d 48 8b 7b
+[148463.532708] RSP: 002b:00007ffed7a42f10 EFLAGS: 00010202
+[148463.532711] RAX: 0000000000000000 RBX: 00005bfabcb4c490 RCX: 00007d028a465a2d
+[148463.532712] RDX: 0000000000000000 RSI: 00007d0286a06580 RDI: 00000000000000ba
+[148463.532714] RBP: 00007d0286a06580 R08: 0000000000000003 R09: 00005bfabcb4bee0
+[148463.532715] R10: 0000000000000004 R11: 0000000000000246 R12: 0000000000000000
+[148463.532717] R13: 0000000000000000 R14: 00005bfabcb4c490 R15: 00005bfabcb4c910
+[148463.532718] FS:  00007d0286f1fd80 GS:  0000000000000000
+[148463.533517] WSL (4677 - CaptureCrash): Capturing crash for pid: 745952, executable: !usr!bin!weston, signal: 11, port: 50005
+[148566.285199] weston[4681]: segfault at 218 ip 000077aac104cffb sp 00007ffd5a1735c0 error 4 in rdp-backend.so[1cffb,77aac1036000+18000] likely on CPU 6 (core 3, socket 0)
+[148566.285215] Code: 00 00 48 8d 3d 59 71 00 00 e8 b1 94 fe ff 90 41 55 41 54 49 89 d4 55 48 89 f5 53 48 89 fb 48 83 ec 08 48 8b 07 bf ba 00 00 00 <44> 8b a8 18 02 00 00 31 c0 e8 57 90 fe ff 41 39 c5 75 2d 48 8b 7b
+[148566.285224] weston: weston: potentially unexpected fatal signal 11.
+[148566.285228] CPU: 6 UID: 1000 PID: 4681 Comm: weston Not tainted 6.18.58.1-microsoft-standard-WSL2 #1 PREEMPT(none) 
+[148566.285233] RIP: 0033:0x77aac104cffb
+[148566.285237] Code: 00 00 48 8d 3d 59 71 00 00 e8 b1 94 fe ff 90 41 55 41 54 49 89 d4 55 48 89 f5 53 48 89 fb 48 83 ec 08 48 8b 07 bf ba 00 00 00 <44> 8b a8 18 02 00 00 31 c0 e8 57 90 fe ff 41 39 c5 75 2d 48 8b 7b
+[148566.285239] RSP: 002b:00007ffd5a1735c0 EFLAGS: 00010206
+[148566.285242] RAX: 0000000000000000 RBX: 000055dceeee6490 RCX: 000077aac4aa4a2d
+[148566.285244] RDX: 0000000000000000 RSI: 000077aac1045580 RDI: 00000000000000ba
+[148566.285246] RBP: 000077aac1045580 R08: 0000000000000003 R09: 000055dceeee5ee0
+[148566.285248] R10: 0000000000000004 R11: 0000000000000246 R12: 0000000000000000
+[148566.285249] R13: 0000000000000000 R14: 000055dceeee6490 R15: 000055dceeee6910
+[148566.285251] FS:  000077aac155ed80 GS:  0000000000000000
+[148566.286167] WSL (4805 - CaptureCrash): Capturing crash for pid: 746080, executable: !usr!bin!weston, signal: 11, port: 50005
+[148669.032297] weston[4808]: segfault at 218 ip 00007b4feaf40ffb sp 00007fff1d099e00 error 4 in rdp-backend.so[1cffb,7b4feaf2a000+18000] likely on CPU 0 (core 0, socket 0)
+[148669.032312] Code: 00 00 48 8d 3d 59 71 00 00 e8 b1 94 fe ff 90 41 55 41 54 49 89 d4 55 48 89 f5 53 48 89 fb 48 83 ec 08 48 8b 07 bf ba 00 00 00 <44> 8b a8 18 02 00 00 31 c0 e8 57 90 fe ff 41 39 c5 75 2d 48 8b 7b
+[148669.032321] weston: weston: potentially unexpected fatal signal 11.
+[148669.032325] CPU: 0 UID: 1000 PID: 4808 Comm: weston Not tainted 6.18.58.1-microsoft-standard-WSL2 #1 PREEMPT(none) 
+[148669.032330] RIP: 0033:0x7b4feaf40ffb
+[148669.032334] Code: 00 00 48 8d 3d 59 71 00 00 e8 b1 94 fe ff 90 41 55 41 54 49 89 d4 55 48 89 f5 53 48 89 fb 48 83 ec 08 48 8b 07 bf ba 00 00 00 <44> 8b a8 18 02 00 00 31 c0 e8 57 90 fe ff 41 39 c5 75 2d 48 8b 7b
+[148669.032337] RSP: 002b:00007fff1d099e00 EFLAGS: 00010206
+[148669.032340] RAX: 0000000000000000 RBX: 0000651ee3be6490 RCX: 00007b4fee998a2d
+[148669.032342] RDX: 0000000000000000 RSI: 00007b4feaf39580 RDI: 00000000000000ba
+[148669.032343] RBP: 00007b4feaf39580 R08: 0000000000000003 R09: 0000651ee3be5ee0
+[148669.032345] R10: 0000000000000004 R11: 0000000000000246 R12: 0000000000000000
+[148669.032347] R13: 0000000000000000 R14: 0000651ee3be6490 R15: 0000651ee3be6910
+[148669.032349] FS:  00007b4feb452d80 GS:  0000000000000000
+[148669.033245] WSL (4962 - CaptureCrash): Capturing crash for pid: 746206, executable: !usr!bin!weston, signal: 11, port: 50005
+[148771.828789] weston[4965]: segfault at 218 ip 00007d2964b0fffb sp 00007ffeba18a910 error 4 in rdp-backend.so[1cffb,7d2964af9000+18000] likely on CPU 6 (core 3, socket 0)
+[148771.828808] Code: 00 00 48 8d 3d 59 71 00 00 e8 b1 94 fe ff 90 41 55 41 54 49 89 d4 55 48 89 f5 53 48 89 fb 48 83 ec 08 48 8b 07 bf ba 00 00 00 <44> 8b a8 18 02 00 00 31 c0 e8 57 90 fe ff 41 39 c5 75 2d 48 8b 7b
+[148771.828819] weston: weston: potentially unexpected fatal signal 11.
+[148771.828823] CPU: 6 UID: 1000 PID: 4965 Comm: weston Not tainted 6.18.58.1-microsoft-standard-WSL2 #1 PREEMPT(none) 
+[148771.828827] RIP: 0033:0x7d2964b0fffb
+[148771.828832] Code: 00 00 48 8d 3d 59 71 00 00 e8 b1 94 fe ff 90 41 55 41 54 49 89 d4 55 48 89 f5 53 48 89 fb 48 83 ec 08 48 8b 07 bf ba 00 00 00 <44> 8b a8 18 02 00 00 31 c0 e8 57 90 fe ff 41 39 c5 75 2d 48 8b 7b
+[148771.828834] RSP: 002b:00007ffeba18a910 EFLAGS: 00010202
+[148771.828837] RAX: 0000000000000000 RBX: 00005a7f5aa2b490 RCX: 00007d2968567a2d
+[148771.828839] RDX: 0000000000000000 RSI: 00007d2964b08580 RDI: 00000000000000ba
+[148771.828842] RBP: 00007d2964b08580 R08: 0000000000000003 R09: 00005a7f5aa2aee0
+[148771.828843] R10: 0000000000000004 R11: 0000000000000246 R12: 0000000000000000
+[148771.828845] R13: 0000000000000000 R14: 00005a7f5aa2b490 R15: 00005a7f5aa2b910
+[148771.828847] FS:  00007d2965021d80 GS:  0000000000000000
+[148771.829752] WSL (5081 - CaptureCrash): Capturing crash for pid: 746361, executable: !usr!bin!weston, signal: 11, port: 50005
+[148874.756984] weston[5084]: segfault at 218 ip 0000765180974ffb sp 00007ffe6e78f090 error 4 in rdp-backend.so[1cffb,76518095e000+18000] likely on CPU 2 (core 1, socket 0)
+[148874.756999] Code: 00 00 48 8d 3d 59 71 00 00 e8 b1 94 fe ff 90 41 55 41 54 49 89 d4 55 48 89 f5 53 48 89 fb 48 83 ec 08 48 8b 07 bf ba 00 00 00 <44> 8b a8 18 02 00 00 31 c0 e8 57 90 fe ff 41 39 c5 75 2d 48 8b 7b
+[148874.757008] weston: weston: potentially unexpected fatal signal 11.
+[148874.757013] CPU: 2 UID: 1000 PID: 5084 Comm: weston Not tainted 6.18.58.1-microsoft-standard-WSL2 #1 PREEMPT(none) 
+[148874.757017] RIP: 0033:0x765180974ffb
+[148874.757021] Code: 00 00 48 8d 3d 59 71 00 00 e8 b1 94 fe ff 90 41 55 41 54 49 89 d4 55 48 89 f5 53 48 89 fb 48 83 ec 08 48 8b 07 bf ba 00 00 00 <44> 8b a8 18 02 00 00 31 c0 e8 57 90 fe ff 41 39 c5 75 2d 48 8b 7b
+[148874.757023] RSP: 002b:00007ffe6e78f090 EFLAGS: 00010206
+[148874.757026] RAX: 0000000000000000 RBX: 000058b9ae82b490 RCX: 00007651843cca2d
+[148874.757028] RDX: 0000000000000000 RSI: 000076518096d580 RDI: 00000000000000ba
+[148874.757030] RBP: 000076518096d580 R08: 0000000000000003 R09: 000058b9ae82aee0
+[148874.757032] R10: 0000000000000004 R11: 0000000000000246 R12: 0000000000000000
+[148874.757033] R13: 0000000000000000 R14: 000058b9ae82b490 R15: 000058b9ae82b910
+[148874.757035] FS:  0000765180e86d80 GS:  0000000000000000
+[148874.765338] WSL (5228 - CaptureCrash): Capturing crash for pid: 746479, executable: !usr!bin!weston, signal: 11, port: 50005
+[148977.867451] weston[5232]: segfault at 218 ip 000077ed32302ffb sp 00007ffd7390ea50 error 4 in rdp-backend.so[1cffb,77ed322ec000+18000] likely on CPU 10 (core 5, socket 0)
+[148977.867469] Code: 00 00 48 8d 3d 59 71 00 00 e8 b1 94 fe ff 90 41 55 41 54 49 89 d4 55 48 89 f5 53 48 89 fb 48 83 ec 08 48 8b 07 bf ba 00 00 00 <44> 8b a8 18 02 00 00 31 c0 e8 57 90 fe ff 41 39 c5 75 2d 48 8b 7b
+[148977.867480] weston: weston: potentially unexpected fatal signal 11.
+[148977.867484] CPU: 10 UID: 1000 PID: 5232 Comm: weston Not tainted 6.18.58.1-microsoft-standard-WSL2 #1 PREEMPT(none) 
+[148977.867511] RIP: 0033:0x77ed32302ffb
+[148977.867516] Code: 00 00 48 8d 3d 59 71 00 00 e8 b1 94 fe ff 90 41 55 41 54 49 89 d4 55 48 89 f5 53 48 89 fb 48 83 ec 08 48 8b 07 bf ba 00 00 00 <44> 8b a8 18 02 00 00 31 c0 e8 57 90 fe ff 41 39 c5 75 2d 48 8b 7b
+[148977.867518] RSP: 002b:00007ffd7390ea50 EFLAGS: 00010206
+[148977.867522] RAX: 0000000000000000 RBX: 0000583f88add490 RCX: 000077ed35d5aa2d
+[148977.867524] RDX: 0000000000000000 RSI: 000077ed322fb580 RDI: 00000000000000ba
+[148977.867526] RBP: 000077ed322fb580 R08: 0000000000000003 R09: 0000583f88adcee0
+[148977.867528] R10: 0000000000000004 R11: 0000000000000246 R12: 0000000000000000
+[148977.867530] R13: 0000000000000000 R14: 0000583f88add490 R15: 0000583f88add910
+[148977.867532] FS:  000077ed32814d80 GS:  0000000000000000
+[148977.869366] WSL (5365 - CaptureCrash): Capturing crash for pid: 746625, executable: !usr!bin!weston, signal: 11, port: 50005
+[149081.117070] weston[5368]: segfault at 218 ip 00007f2f660eeffb sp 00007ffec737e050 error 4 in rdp-backend.so[1cffb,7f2f660d8000+18000] likely on CPU 2 (core 1, socket 0)
+[149081.117086] Code: 00 00 48 8d 3d 59 71 00 00 e8 b1 94 fe ff 90 41 55 41 54 49 89 d4 55 48 89 f5 53 48 89 fb 48 83 ec 08 48 8b 07 bf ba 00 00 00 <44> 8b a8 18 02 00 00 31 c0 e8 57 90 fe ff 41 39 c5 75 2d 48 8b 7b
+[149081.117096] weston: weston: potentially unexpected fatal signal 11.
+[149081.117101] CPU: 2 UID: 1000 PID: 5368 Comm: weston Not tainted 6.18.58.1-microsoft-standard-WSL2 #1 PREEMPT(none) 
+[149081.117106] RIP: 0033:0x7f2f660eeffb
+[149081.117110] Code: 00 00 48 8d 3d 59 71 00 00 e8 b1 94 fe ff 90 41 55 41 54 49 89 d4 55 48 89 f5 53 48 89 fb 48 83 ec 08 48 8b 07 bf ba 00 00 00 <44> 8b a8 18 02 00 00 31 c0 e8 57 90 fe ff 41 39 c5 75 2d 48 8b 7b
+[149081.117112] RSP: 002b:00007ffec737e050 EFLAGS: 00010206
+[149081.117115] RAX: 0000000000000000 RBX: 000062950290f490 RCX: 00007f2f69b46a2d
+[149081.117118] RDX: 0000000000000000 RSI: 00007f2f660e7580 RDI: 00000000000000ba
+[149081.117120] RBP: 00007f2f660e7580 R08: 0000000000000003 R09: 000062950290eee0
+[149081.117122] R10: 0000000000000004 R11: 0000000000000246 R12: 0000000000000000
+[149081.117124] R13: 0000000000000000 R14: 000062950290f490 R15: 000062950290f910
+[149081.117126] FS:  00007f2f66600d80 GS:  0000000000000000
+[149081.121439] WSL (5476 - CaptureCrash): Capturing crash for pid: 746759, executable: !usr!bin!weston, signal: 11, port: 50005
+[149184.392422] weston[5479]: segfault at 218 ip 000077efc2d66ffb sp 00007ffda1713ba0 error 4 in rdp-backend.so[1cffb,77efc2d50000+18000] likely on CPU 11 (core 5, socket 0)
+[149184.392439] Code: 00 00 48 8d 3d 59 71 00 00 e8 b1 94 fe ff 90 41 55 41 54 49 89 d4 55 48 89 f5 53 48 89 fb 48 83 ec 08 48 8b 07 bf ba 00 00 00 <44> 8b a8 18 02 00 00 31 c0 e8 57 90 fe ff 41 39 c5 75 2d 48 8b 7b
+[149184.392449] weston: weston: potentially unexpected fatal signal 11.
+[149184.392454] CPU: 11 UID: 1000 PID: 5479 Comm: weston Not tainted 6.18.58.1-microsoft-standard-WSL2 #1 PREEMPT(none) 
+[149184.392459] RIP: 0033:0x77efc2d66ffb
+[149184.392465] Code: 00 00 48 8d 3d 59 71 00 00 e8 b1 94 fe ff 90 41 55 41 54 49 89 d4 55 48 89 f5 53 48 89 fb 48 83 ec 08 48 8b 07 bf ba 00 00 00 <44> 8b a8 18 02 00 00 31 c0 e8 57 90 fe ff 41 39 c5 75 2d 48 8b 7b
+[149184.392468] RSP: 002b:00007ffda1713ba0 EFLAGS: 00010206
+[149184.392471] RAX: 0000000000000000 RBX: 00005fe4a616a490 RCX: 000077efc67bea2d
+[149184.392473] RDX: 0000000000000000 RSI: 000077efc2d5f580 RDI: 00000000000000ba
+[149184.392475] RBP: 000077efc2d5f580 R08: 0000000000000003 R09: 00005fe4a6169ee0
+[149184.392477] R10: 0000000000000004 R11: 0000000000000246 R12: 0000000000000000
+[149184.392479] R13: 0000000000000000 R14: 00005fe4a616a490 R15: 00005fe4a616a910
+[149184.392482] FS:  000077efc3278d80 GS:  0000000000000000
+[149184.393428] WSL (5641 - CaptureCrash): Capturing crash for pid: 746869, executable: !usr!bin!weston, signal: 11, port: 50005
+[149287.241962] weston[5644]: segfault at 218 ip 000073acb7d72ffb sp 00007fffdaa4d310 error 4 in rdp-backend.so[1cffb,73acb7d5c000+18000] likely on CPU 11 (core 5, socket 0)
+[149287.241978] Code: 00 00 48 8d 3d 59 71 00 00 e8 b1 94 fe ff 90 41 55 41 54 49 89 d4 55 48 89 f5 53 48 89 fb 48 83 ec 08 48 8b 07 bf ba 00 00 00 <44> 8b a8 18 02 00 00 31 c0 e8 57 90 fe ff 41 39 c5 75 2d 48 8b 7b
+[149287.241987] weston: weston: potentially unexpected fatal signal 11.
+[149287.241992] CPU: 11 UID: 1000 PID: 5644 Comm: weston Not tainted 6.18.58.1-microsoft-standard-WSL2 #1 PREEMPT(none) 
+[149287.241997] RIP: 0033:0x73acb7d72ffb
+[149287.242002] Code: 00 00 48 8d 3d 59 71 00 00 e8 b1 94 fe ff 90 41 55 41 54 49 89 d4 55 48 89 f5 53 48 89 fb 48 83 ec 08 48 8b 07 bf ba 00 00 00 <44> 8b a8 18 02 00 00 31 c0 e8 57 90 fe ff 41 39 c5 75 2d 48 8b 7b
+[149287.242004] RSP: 002b:00007fffdaa4d310 EFLAGS: 00010202
+[149287.242008] RAX: 0000000000000000 RBX: 00005aa90ba86490 RCX: 000073acbb7caa2d
+[149287.242010] RDX: 0000000000000000 RSI: 000073acb7d6b580 RDI: 00000000000000ba
+[149287.242012] RBP: 000073acb7d6b580 R08: 0000000000000003 R09: 00005aa90ba85ee0
+[149287.242014] R10: 0000000000000004 R11: 0000000000000246 R12: 0000000000000000
+[149287.242016] R13: 0000000000000000 R14: 00005aa90ba86490 R15: 00005aa90ba86910
+[149287.242018] FS:  000073acb8284d80 GS:  0000000000000000
+[149287.249489] WSL (5770 - CaptureCrash): Capturing crash for pid: 747033, executable: !usr!bin!weston, signal: 11, port: 50005
+[149390.629489] weston[5773]: segfault at 218 ip 00007204a72a9ffb sp 00007ffcf299af10 error 4 in rdp-backend.so[1cffb,7204a7293000+18000] likely on CPU 6 (core 3, socket 0)
+[149390.629506] Code: 00 00 48 8d 3d 59 71 00 00 e8 b1 94 fe ff 90 41 55 41 54 49 89 d4 55 48 89 f5 53 48 89 fb 48 83 ec 08 48 8b 07 bf ba 00 00 00 <44> 8b a8 18 02 00 00 31 c0 e8 57 90 fe ff 41 39 c5 75 2d 48 8b 7b
+[149390.629515] weston: weston: potentially unexpected fatal signal 11.
+[149390.629520] CPU: 6 UID: 1000 PID: 5773 Comm: weston Not tainted 6.18.58.1-microsoft-standard-WSL2 #1 PREEMPT(none) 
+[149390.629524] RIP: 0033:0x7204a72a9ffb
+[149390.629528] Code: 00 00 48 8d 3d 59 71 00 00 e8 b1 94 fe ff 90 41 55 41 54 49 89 d4 55 48 89 f5 53 48 89 fb 48 83 ec 08 48 8b 07 bf ba 00 00 00 <44> 8b a8 18 02 00 00 31 c0 e8 57 90 fe ff 41 39 c5 75 2d 48 8b 7b
+[149390.629531] RSP: 002b:00007ffcf299af10 EFLAGS: 00010202
+[149390.629534] RAX: 0000000000000000 RBX: 00005986b1f01490 RCX: 00007204aad01a2d
+[149390.629537] RDX: 0000000000000000 RSI: 00007204a72a2580 RDI: 00000000000000ba
+[149390.629539] RBP: 00007204a72a2580 R08: 0000000000000003 R09: 00005986b1f00ee0
+[149390.629541] R10: 0000000000000004 R11: 0000000000000246 R12: 0000000000000000
+[149390.629543] R13: 0000000000000000 R14: 00005986b1f01490 R15: 00005986b1f01910
+[149390.629545] FS:  00007204a77bbd80 GS:  0000000000000000
+[149390.634508] WSL (5884 - CaptureCrash): Capturing crash for pid: 747160, executable: !usr!bin!weston, signal: 11, port: 50005
+[149493.691361] weston[5887]: segfault at 218 ip 000074ee4a11cffb sp 00007ffd1e6fa210 error 4 in rdp-backend.so[1cffb,74ee4a106000+18000] likely on CPU 2 (core 1, socket 0)
+[149493.691374] Code: 00 00 48 8d 3d 59 71 00 00 e8 b1 94 fe ff 90 41 55 41 54 49 89 d4 55 48 89 f5 53 48 89 fb 48 83 ec 08 48 8b 07 bf ba 00 00 00 <44> 8b a8 18 02 00 00 31 c0 e8 57 90 fe ff 41 39 c5 75 2d 48 8b 7b
+[149493.691382] weston: weston: potentially unexpected fatal signal 11.
+[149493.691386] CPU: 2 UID: 1000 PID: 5887 Comm: weston Not tainted 6.18.58.1-microsoft-standard-WSL2 #1 PREEMPT(none) 
+[149493.691389] RIP: 0033:0x74ee4a11cffb
+[149493.691394] Code: 00 00 48 8d 3d 59 71 00 00 e8 b1 94 fe ff 90 41 55 41 54 49 89 d4 55 48 89 f5 53 48 89 fb 48 83 ec 08 48 8b 07 bf ba 00 00 00 <44> 8b a8 18 02 00 00 31 c0 e8 57 90 fe ff 41 39 c5 75 2d 48 8b 7b
+[149493.691396] RSP: 002b:00007ffd1e6fa210 EFLAGS: 00010202
+[149493.691399] RAX: 0000000000000000 RBX: 00005ff0758b1490 RCX: 000074ee4db74a2d
+[149493.691400] RDX: 0000000000000000 RSI: 000074ee4a115580 RDI: 00000000000000ba
+[149493.691402] RBP: 000074ee4a115580 R08: 0000000000000003 R09: 00005ff0758b0ee0
+[149493.691403] R10: 0000000000000004 R11: 0000000000000246 R12: 0000000000000000
+[149493.691405] R13: 0000000000000000 R14: 00005ff0758b1490 R15: 00005ff0758b1910
+[149493.691406] FS:  000074ee4a62ed80 GS:  0000000000000000
+[149493.692209] WSL (14031 - CaptureCrash): Capturing crash for pid: 747272, executable: !usr!bin!weston, signal: 11, port: 50005
+[149596.832629] weston[14196]: segfault at 218 ip 0000721219934ffb sp 00007ffd0ea1a4a0 error 4 in rdp-backend.so[1cffb,72121991e000+18000] likely on CPU 2 (core 1, socket 0)
+[149596.832643] Code: 00 00 48 8d 3d 59 71 00 00 e8 b1 94 fe ff 90 41 55 41 54 49 89 d4 55 48 89 f5 53 48 89 fb 48 83 ec 08 48 8b 07 bf ba 00 00 00 <44> 8b a8 18 02 00 00 31 c0 e8 57 90 fe ff 41 39 c5 75 2d 48 8b 7b
+[149596.832653] weston: weston: potentially unexpected fatal signal 11.
+[149596.832657] CPU: 2 UID: 1000 PID: 14196 Comm: weston Not tainted 6.18.58.1-microsoft-standard-WSL2 #1 PREEMPT(none) 
+[149596.832661] RIP: 0033:0x721219934ffb
+[149596.832664] Code: 00 00 48 8d 3d 59 71 00 00 e8 b1 94 fe ff 90 41 55 41 54 49 89 d4 55 48 89 f5 53 48 89 fb 48 83 ec 08 48 8b 07 bf ba 00 00 00 <44> 8b a8 18 02 00 00 31 c0 e8 57 90 fe ff 41 39 c5 75 2d 48 8b 7b
+[149596.832666] RSP: 002b:00007ffd0ea1a4a0 EFLAGS: 00010206
+[149596.832669] RAX: 0000000000000000 RBX: 000063cd97eda490 RCX: 000072121d38ca2d
+[149596.832670] RDX: 0000000000000000 RSI: 000072121992d580 RDI: 00000000000000ba
+[149596.832672] RBP: 000072121992d580 R08: 0000000000000003 R09: 000063cd97ed9ee0
+[149596.832673] R10: 0000000000000004 R11: 0000000000000246 R12: 0000000000000000
+[149596.832674] R13: 0000000000000000 R14: 000063cd97eda490 R15: 000063cd97eda910
+[149596.832676] FS:  0000721219e46d80 GS:  0000000000000000
+[149596.833585] WSL (14728 - CaptureCrash): Capturing crash for pid: 917147, executable: !usr!bin!weston, signal: 11, port: 50005
+[149700.009054] weston[16849]: segfault at 218 ip 00007fd929181ffb sp 00007ffeba8da160 error 4 in rdp-backend.so[1cffb,7fd92916b000+18000] likely on CPU 8 (core 4, socket 0)
+[149700.009069] Code: 00 00 48 8d 3d 59 71 00 00 e8 b1 94 fe ff 90 41 55 41 54 49 89 d4 55 48 89 f5 53 48 89 fb 48 83 ec 08 48 8b 07 bf ba 00 00 00 <44> 8b a8 18 02 00 00 31 c0 e8 57 90 fe ff 41 39 c5 75 2d 48 8b 7b
+[149700.009079] weston: weston: potentially unexpected fatal signal 11.
+[149700.009084] CPU: 8 UID: 1000 PID: 16849 Comm: weston Not tainted 6.18.58.1-microsoft-standard-WSL2 #1 PREEMPT(none) 
+[149700.009089] RIP: 0033:0x7fd929181ffb
+[149700.009094] Code: 00 00 48 8d 3d 59 71 00 00 e8 b1 94 fe ff 90 41 55 41 54 49 89 d4 55 48 89 f5 53 48 89 fb 48 83 ec 08 48 8b 07 bf ba 00 00 00 <44> 8b a8 18 02 00 00 31 c0 e8 57 90 fe ff 41 39 c5 75 2d 48 8b 7b
+[149700.009097] RSP: 002b:00007ffeba8da160 EFLAGS: 00010206
+[149700.009100] RAX: 0000000000000000 RBX: 00005ac888fc2490 RCX: 00007fd92cbd9a2d
+[149700.009102] RDX: 0000000000000000 RSI: 00007fd92917a580 RDI: 00000000000000ba
+[149700.009103] RBP: 00007fd92917a580 R08: 0000000000000003 R09: 00005ac888fc1ee0
+[149700.009105] R10: 0000000000000004 R11: 0000000000000246 R12: 0000000000000000
+[149700.009107] R13: 0000000000000000 R14: 00005ac888fc2490 R15: 00005ac888fc2910
+[149700.009109] FS:  00007fd929693d80 GS:  0000000000000000
+[149700.010005] WSL (15413 - CaptureCrash): Capturing crash for pid: 1372254, executable: !usr!bin!weston, signal: 11, port: 50005
+[149803.215789] weston[18111]: segfault at 218 ip 00007f2ee97d7ffb sp 00007ffee1552240 error 4 in rdp-backend.so[1cffb,7f2ee97c1000+18000] likely on CPU 10 (core 5, socket 0)
+[149803.215801] Code: 00 00 48 8d 3d 59 71 00 00 e8 b1 94 fe ff 90 41 55 41 54 49 89 d4 55 48 89 f5 53 48 89 fb 48 83 ec 08 48 8b 07 bf ba 00 00 00 <44> 8b a8 18 02 00 00 31 c0 e8 57 90 fe ff 41 39 c5 75 2d 48 8b 7b
+[149803.215809] weston: weston: potentially unexpected fatal signal 11.
+[149803.215812] CPU: 10 UID: 1000 PID: 18111 Comm: weston Not tainted 6.18.58.1-microsoft-standard-WSL2 #1 PREEMPT(none) 
+[149803.215815] RIP: 0033:0x7f2ee97d7ffb
+[149803.215820] Code: 00 00 48 8d 3d 59 71 00 00 e8 b1 94 fe ff 90 41 55 41 54 49 89 d4 55 48 89 f5 53 48 89 fb 48 83 ec 08 48 8b 07 bf ba 00 00 00 <44> 8b a8 18 02 00 00 31 c0 e8 57 90 fe ff 41 39 c5 75 2d 48 8b 7b
+[149803.215822] RSP: 002b:00007ffee1552240 EFLAGS: 00010202
+[149803.215824] RAX: 0000000000000000 RBX: 000061e1beb0c490 RCX: 00007f2eed22fa2d
+[149803.215826] RDX: 0000000000000000 RSI: 00007f2ee97d0580 RDI: 00000000000000ba
+[149803.215828] RBP: 00007f2ee97d0580 R08: 0000000000000003 R09: 000061e1beb0bee0
+[149803.215829] R10: 0000000000000004 R11: 0000000000000246 R12: 0000000000000000
+[149803.215830] R13: 0000000000000000 R14: 000061e1beb0c490 R15: 000061e1beb0c910
+[149803.215832] FS:  00007f2ee9ce9d80 GS:  0000000000000000
+[149803.216553] WSL (16186 - CaptureCrash): Capturing crash for pid: 1825964, executable: !usr!bin!weston, signal: 11, port: 50005
+[149906.574424] weston[20191]: segfault at 218 ip 000079d97466cffb sp 00007ffc3ad025a0 error 4 in rdp-backend.so[1cffb,79d974656000+18000] likely on CPU 11 (core 5, socket 0)
+[149906.574436] Code: 00 00 48 8d 3d 59 71 00 00 e8 b1 94 fe ff 90 41 55 41 54 49 89 d4 55 48 89 f5 53 48 89 fb 48 83 ec 08 48 8b 07 bf ba 00 00 00 <44> 8b a8 18 02 00 00 31 c0 e8 57 90 fe ff 41 39 c5 75 2d 48 8b 7b
+[149906.574445] weston: weston: potentially unexpected fatal signal 11.
+[149906.574449] CPU: 11 UID: 1000 PID: 20191 Comm: weston Not tainted 6.18.58.1-microsoft-standard-WSL2 #1 PREEMPT(none) 
+[149906.574454] RIP: 0033:0x79d97466cffb
+[149906.574458] Code: 00 00 48 8d 3d 59 71 00 00 e8 b1 94 fe ff 90 41 55 41 54 49 89 d4 55 48 89 f5 53 48 89 fb 48 83 ec 08 48 8b 07 bf ba 00 00 00 <44> 8b a8 18 02 00 00 31 c0 e8 57 90 fe ff 41 39 c5 75 2d 48 8b 7b
+[149906.574459] RSP: 002b:00007ffc3ad025a0 EFLAGS: 00010206
+[149906.574462] RAX: 0000000000000000 RBX: 00005f563ffb3490 RCX: 000079d9780c4a2d
+[149906.574464] RDX: 0000000000000000 RSI: 000079d974665580 RDI: 00000000000000ba
+[149906.574465] RBP: 000079d974665580 R08: 0000000000000003 R09: 00005f563ffb2ee0
+[149906.574467] R10: 0000000000000004 R11: 0000000000000246 R12: 0000000000000000
+[149906.574468] R13: 0000000000000000 R14: 00005f563ffb3490 R15: 00005f563ffb3910
+[149906.574469] FS:  000079d974b7ed80 GS:  0000000000000000
+[149906.575673] WSL (19071 - CaptureCrash): Capturing crash for pid: 2280449, executable: !usr!bin!weston, signal: 11, port: 50005
+[149950.316369] WSL (171) ERROR: No buffer space available @telemetry.cpp:190 (StartTelemetryAgent)
+[150009.873888] weston[20995]: segfault at 218 ip 00007156332adffb sp 00007ffc28302520 error 4 in rdp-backend.so[1cffb,715633297000+18000] likely on CPU 5 (core 2, socket 0)
+[150009.873902] Code: 00 00 48 8d 3d 59 71 00 00 e8 b1 94 fe ff 90 41 55 41 54 49 89 d4 55 48 89 f5 53 48 89 fb 48 83 ec 08 48 8b 07 bf ba 00 00 00 <44> 8b a8 18 02 00 00 31 c0 e8 57 90 fe ff 41 39 c5 75 2d 48 8b 7b
+[150009.873911] weston: weston: potentially unexpected fatal signal 11.
+[150009.873916] CPU: 5 UID: 1000 PID: 20995 Comm: weston Not tainted 6.18.58.1-microsoft-standard-WSL2 #1 PREEMPT(none) 
+[150009.873921] RIP: 0033:0x7156332adffb
+[150009.873925] Code: 00 00 48 8d 3d 59 71 00 00 e8 b1 94 fe ff 90 41 55 41 54 49 89 d4 55 48 89 f5 53 48 89 fb 48 83 ec 08 48 8b 07 bf ba 00 00 00 <44> 8b a8 18 02 00 00 31 c0 e8 57 90 fe ff 41 39 c5 75 2d 48 8b 7b
+[150009.873927] RSP: 002b:00007ffc28302520 EFLAGS: 00010202
+[150009.873930] RAX: 0000000000000000 RBX: 00005a96ebeb5490 RCX: 0000715636d05a2d
+[150009.873932] RDX: 0000000000000000 RSI: 00007156332a6580 RDI: 00000000000000ba
+[150009.873933] RBP: 00007156332a6580 R08: 0000000000000003 R09: 00005a96ebeb4ee0
+[150009.873935] R10: 0000000000000004 R11: 0000000000000246 R12: 0000000000000000
+[150009.873937] R13: 0000000000000000 R14: 00005a96ebeb5490 R15: 00005a96ebeb5910
+[150009.873939] FS:  00007156337bfd80 GS:  0000000000000000
+[150009.874777] WSL (21764 - CaptureCrash): Capturing crash for pid: 2733630, executable: !usr!bin!weston, signal: 11, port: 50005
+[150112.596731] weston[21791]: segfault at 218 ip 000077d7b091dffb sp 00007fff4242c000 error 4 in rdp-backend.so[1cffb,77d7b0907000+18000] likely on CPU 11 (core 5, socket 0)
+[150112.596745] Code: 00 00 48 8d 3d 59 71 00 00 e8 b1 94 fe ff 90 41 55 41 54 49 89 d4 55 48 89 f5 53 48 89 fb 48 83 ec 08 48 8b 07 bf ba 00 00 00 <44> 8b a8 18 02 00 00 31 c0 e8 57 90 fe ff 41 39 c5 75 2d 48 8b 7b
+[150112.596754] weston: weston: potentially unexpected fatal signal 11.
+[150112.596758] CPU: 11 UID: 1000 PID: 21791 Comm: weston Not tainted 6.18.58.1-microsoft-standard-WSL2 #1 PREEMPT(none) 
+[150112.596762] RIP: 0033:0x77d7b091dffb
+[150112.596767] Code: 00 00 48 8d 3d 59 71 00 00 e8 b1 94 fe ff 90 41 55 41 54 49 89 d4 55 48 89 f5 53 48 89 fb 48 83 ec 08 48 8b 07 bf ba 00 00 00 <44> 8b a8 18 02 00 00 31 c0 e8 57 90 fe ff 41 39 c5 75 2d 48 8b 7b
+[150112.596769] RSP: 002b:00007fff4242c000 EFLAGS: 00010206
+[150112.596772] RAX: 0000000000000000 RBX: 000057f8f0322490 RCX: 000077d7b4375a2d
+[150112.596774] RDX: 0000000000000000 RSI: 000077d7b0916580 RDI: 00000000000000ba
+[150112.596776] RBP: 000077d7b0916580 R08: 0000000000000003 R09: 000057f8f0321ee0
+[150112.596778] R10: 0000000000000004 R11: 0000000000000246 R12: 0000000000000000
+[150112.596779] R13: 0000000000000000 R14: 000057f8f0322490 R15: 000057f8f0322910
+[150112.596781] FS:  000077d7b0e2fd80 GS:  0000000000000000
+[150112.597951] WSL (4577 - CaptureCrash): Capturing crash for pid: 3186794, executable: !usr!bin!weston, signal: 11, port: 50005
+[150215.990427] weston[4580]: segfault at 218 ip 00007b521c98dffb sp 00007ffe478f3040 error 4 in rdp-backend.so[1cffb,7b521c977000+18000] likely on CPU 10 (core 5, socket 0)
+[150215.990443] Code: 00 00 48 8d 3d 59 71 00 00 e8 b1 94 fe ff 90 41 55 41 54 49 89 d4 55 48 89 f5 53 48 89 fb 48 83 ec 08 48 8b 07 bf ba 00 00 00 <44> 8b a8 18 02 00 00 31 c0 e8 57 90 fe ff 41 39 c5 75 2d 48 8b 7b
+[150215.990452] weston: weston: potentially unexpected fatal signal 11.
+[150215.990456] CPU: 10 UID: 1000 PID: 4580 Comm: weston Not tainted 6.18.58.1-microsoft-standard-WSL2 #1 PREEMPT(none) 
+[150215.990460] RIP: 0033:0x7b521c98dffb
+[150215.990465] Code: 00 00 48 8d 3d 59 71 00 00 e8 b1 94 fe ff 90 41 55 41 54 49 89 d4 55 48 89 f5 53 48 89 fb 48 83 ec 08 48 8b 07 bf ba 00 00 00 <44> 8b a8 18 02 00 00 31 c0 e8 57 90 fe ff 41 39 c5 75 2d 48 8b 7b
+[150215.990468] RSP: 002b:00007ffe478f3040 EFLAGS: 00010202
+[150215.990471] RAX: 0000000000000000 RBX: 00005e77e95cf490 RCX: 00007b52203e5a2d
+[150215.990473] RDX: 0000000000000000 RSI: 00007b521c986580 RDI: 00000000000000ba
+[150215.990475] RBP: 00007b521c986580 R08: 0000000000000003 R09: 00005e77e95ceee0
+[150215.990476] R10: 0000000000000004 R11: 0000000000000246 R12: 0000000000000000
+[150215.990478] R13: 0000000000000000 R14: 00005e77e95cf490 R15: 00005e77e95cf910
+[150215.990480] FS:  00007b521ce9fd80 GS:  0000000000000000
+[150215.991526] WSL (5653 - CaptureCrash): Capturing crash for pid: 3266583, executable: !usr!bin!weston, signal: 11, port: 50005
+[150318.537532] weston[5656]: segfault at 218 ip 000079b98692fffb sp 00007ffd01524760 error 4 in rdp-backend.so[1cffb,79b986919000+18000] likely on CPU 10 (core 5, socket 0)
+[150318.537545] Code: 00 00 48 8d 3d 59 71 00 00 e8 b1 94 fe ff 90 41 55 41 54 49 89 d4 55 48 89 f5 53 48 89 fb 48 83 ec 08 48 8b 07 bf ba 00 00 00 <44> 8b a8 18 02 00 00 31 c0 e8 57 90 fe ff 41 39 c5 75 2d 48 8b 7b
+[150318.537554] weston: weston: potentially unexpected fatal signal 11.
+[150318.537557] CPU: 10 UID: 1000 PID: 5656 Comm: weston Not tainted 6.18.58.1-microsoft-standard-WSL2 #1 PREEMPT(none) 
+[150318.537561] RIP: 0033:0x79b98692fffb
+[150318.537565] Code: 00 00 48 8d 3d 59 71 00 00 e8 b1 94 fe ff 90 41 55 41 54 49 89 d4 55 48 89 f5 53 48 89 fb 48 83 ec 08 48 8b 07 bf ba 00 00 00 <44> 8b a8 18 02 00 00 31 c0 e8 57 90 fe ff 41 39 c5 75 2d 48 8b 7b
+[150318.537567] RSP: 002b:00007ffd01524760 EFLAGS: 00010206
+[150318.537569] RAX: 0000000000000000 RBX: 00006134f3c36490 RCX: 000079b98a387a2d
+[150318.537571] RDX: 0000000000000000 RSI: 000079b986928580 RDI: 00000000000000ba
+[150318.537572] RBP: 000079b986928580 R08: 0000000000000003 R09: 00006134f3c35ee0
+[150318.537573] R10: 0000000000000004 R11: 0000000000000246 R12: 0000000000000000
+[150318.537575] R13: 0000000000000000 R14: 00006134f3c36490 R15: 00006134f3c36910
+[150318.537576] FS:  000079b986e41d80 GS:  0000000000000000
+[150318.538320] WSL (11834 - CaptureCrash): Capturing crash for pid: 3267652, executable: !usr!bin!weston, signal: 11, port: 50005
+[150421.170082] weston[11836]: segfault at 218 ip 0000724bb6069ffb sp 00007ffff7861840 error 4 in rdp-backend.so[1cffb,724bb6053000+18000] likely on CPU 5 (core 2, socket 0)
+[150421.170095] Code: 00 00 48 8d 3d 59 71 00 00 e8 b1 94 fe ff 90 41 55 41 54 49 89 d4 55 48 89 f5 53 48 89 fb 48 83 ec 08 48 8b 07 bf ba 00 00 00 <44> 8b a8 18 02 00 00 31 c0 e8 57 90 fe ff 41 39 c5 75 2d 48 8b 7b
+[150421.170103] weston: weston: potentially unexpected fatal signal 11.
+[150421.170107] CPU: 5 UID: 1000 PID: 11836 Comm: weston Not tainted 6.18.58.1-microsoft-standard-WSL2 #1 PREEMPT(none) 
+[150421.170111] RIP: 0033:0x724bb6069ffb
+[150421.170115] Code: 00 00 48 8d 3d 59 71 00 00 e8 b1 94 fe ff 90 41 55 41 54 49 89 d4 55 48 89 f5 53 48 89 fb 48 83 ec 08 48 8b 07 bf ba 00 00 00 <44> 8b a8 18 02 00 00 31 c0 e8 57 90 fe ff 41 39 c5 75 2d 48 8b 7b
+[150421.170118] RSP: 002b:00007ffff7861840 EFLAGS: 00010202
+[150421.170121] RAX: 0000000000000000 RBX: 00005682765a8490 RCX: 0000724bb9ac1a2d
+[150421.170122] RDX: 0000000000000000 RSI: 0000724bb6062580 RDI: 00000000000000ba
+[150421.170124] RBP: 0000724bb6062580 R08: 0000000000000003 R09: 00005682765a7ee0
+[150421.170125] R10: 0000000000000004 R11: 0000000000000246 R12: 0000000000000000
+[150421.170127] R13: 0000000000000000 R14: 00005682765a8490 R15: 00005682765a8910
+[150421.170128] FS:  0000724bb657bd80 GS:  0000000000000000
+[150421.170891] WSL (16355 - CaptureCrash): Capturing crash for pid: 3273821, executable: !usr!bin!weston, signal: 11, port: 50005
+[150523.916862] weston[16358]: segfault at 218 ip 0000741087694ffb sp 00007ffc30b4bb40 error 4 in rdp-backend.so[1cffb,74108767e000+18000] likely on CPU 4 (core 2, socket 0)
+[150523.916882] Code: 00 00 48 8d 3d 59 71 00 00 e8 b1 94 fe ff 90 41 55 41 54 49 89 d4 55 48 89 f5 53 48 89 fb 48 83 ec 08 48 8b 07 bf ba 00 00 00 <44> 8b a8 18 02 00 00 31 c0 e8 57 90 fe ff 41 39 c5 75 2d 48 8b 7b
+[150523.916890] weston: weston: potentially unexpected fatal signal 11.
+[150523.916894] CPU: 4 UID: 1000 PID: 16358 Comm: weston Not tainted 6.18.58.1-microsoft-standard-WSL2 #1 PREEMPT(none) 
+[150523.916898] RIP: 0033:0x741087694ffb
+[150523.916902] Code: 00 00 48 8d 3d 59 71 00 00 e8 b1 94 fe ff 90 41 55 41 54 49 89 d4 55 48 89 f5 53 48 89 fb 48 83 ec 08 48 8b 07 bf ba 00 00 00 <44> 8b a8 18 02 00 00 31 c0 e8 57 90 fe ff 41 39 c5 75 2d 48 8b 7b
+[150523.916903] RSP: 002b:00007ffc30b4bb40 EFLAGS: 00010202
+[150523.916906] RAX: 0000000000000000 RBX: 0000611b8e07a490 RCX: 000074108b0eca2d
+[150523.916908] RDX: 0000000000000000 RSI: 000074108768d580 RDI: 00000000000000ba
+[150523.916909] RBP: 000074108768d580 R08: 0000000000000003 R09: 0000611b8e079ee0
+[150523.916910] R10: 0000000000000004 R11: 0000000000000246 R12: 0000000000000000
+[150523.916912] R13: 0000000000000000 R14: 0000611b8e07a490 R15: 0000611b8e07a910
+[150523.916913] FS:  0000741087ba6d80 GS:  0000000000000000
+[150523.917777] WSL (21743 - CaptureCrash): Capturing crash for pid: 3278318, executable: !usr!bin!weston, signal: 11, port: 50005
+[150629.126901] weston[21746]: segfault at 218 ip 00007fdc563c4ffb sp 00007ffd8b5c3280 error 4 in rdp-backend.so[1cffb,7fdc563ae000+18000] likely on CPU 8 (core 4, socket 0)
+[150629.126925] Code: 00 00 48 8d 3d 59 71 00 00 e8 b1 94 fe ff 90 41 55 41 54 49 89 d4 55 48 89 f5 53 48 89 fb 48 83 ec 08 48 8b 07 bf ba 00 00 00 <44> 8b a8 18 02 00 00 31 c0 e8 57 90 fe ff 41 39 c5 75 2d 48 8b 7b
+[150629.126939] weston: weston: potentially unexpected fatal signal 11.
+[150629.126946] CPU: 8 UID: 1000 PID: 21746 Comm: weston Not tainted 6.18.58.1-microsoft-standard-WSL2 #1 PREEMPT(none) 
+[150629.126952] RIP: 0033:0x7fdc563c4ffb
+[150629.126960] Code: 00 00 48 8d 3d 59 71 00 00 e8 b1 94 fe ff 90 41 55 41 54 49 89 d4 55 48 89 f5 53 48 89 fb 48 83 ec 08 48 8b 07 bf ba 00 00 00 <44> 8b a8 18 02 00 00 31 c0 e8 57 90 fe ff 41 39 c5 75 2d 48 8b 7b
+[150629.126964] RSP: 002b:00007ffd8b5c3280 EFLAGS: 00010202
+[150629.126968] RAX: 0000000000000000 RBX: 000062c1ece6e490 RCX: 00007fdc59e1ca2d
+[150629.126972] RDX: 0000000000000000 RSI: 00007fdc563bd580 RDI: 00000000000000ba
+[150629.126974] RBP: 00007fdc563bd580 R08: 0000000000000003 R09: 000062c1ece6dee0
+[150629.126976] R10: 0000000000000004 R11: 0000000000000246 R12: 0000000000000000
+[150629.126980] R13: 0000000000000000 R14: 000062c1ece6e490 R15: 000062c1ece6e910
+[150629.126981] FS:  00007fdc568d6d80 GS:  0000000000000000
+[150629.143767] WSL (24095 - CaptureCrash): Capturing crash for pid: 3283696, executable: !usr!bin!weston, signal: 11, port: 50005
+[150723.387619] systemd-journald[721211]: Under memory pressure, flushing caches.
+[150793.170504] weston[24157]: segfault at 218 ip 00007762ba4d5ffb sp 00007ffcb4ec0b10 error 4 in rdp-backend.so[1cffb,7762ba4bf000+18000] likely on CPU 6 (core 3, socket 0)
+[150793.170515] Code: 00 00 48 8d 3d 59 71 00 00 e8 b1 94 fe ff 90 41 55 41 54 49 89 d4 55 48 89 f5 53 48 89 fb 48 83 ec 08 48 8b 07 bf ba 00 00 00 <44> 8b a8 18 02 00 00 31 c0 e8 57 90 fe ff 41 39 c5 75 2d 48 8b 7b
+[150793.170524] weston: weston: potentially unexpected fatal signal 11.
+[150793.170528] CPU: 6 UID: 1000 PID: 24157 Comm: weston Not tainted 6.18.58.1-microsoft-standard-WSL2 #1 PREEMPT(none) 
+[150793.170531] RIP: 0033:0x7762ba4d5ffb
+[150793.170536] Code: 00 00 48 8d 3d 59 71 00 00 e8 b1 94 fe ff 90 41 55 41 54 49 89 d4 55 48 89 f5 53 48 89 fb 48 83 ec 08 48 8b 07 bf ba 00 00 00 <44> 8b a8 18 02 00 00 31 c0 e8 57 90 fe ff 41 39 c5 75 2d 48 8b 7b
+[150793.170537] RSP: 002b:00007ffcb4ec0b10 EFLAGS: 00010202
+[150793.170540] RAX: 0000000000000000 RBX: 00005e5f9f4d4490 RCX: 00007762bdf2da2d
+[150793.170542] RDX: 0000000000000000 RSI: 00007762ba4ce580 RDI: 00000000000000ba
+[150793.170543] RBP: 00007762ba4ce580 R08: 0000000000000003 R09: 00005e5f9f4d3ee0
+[150793.170544] R10: 0000000000000004 R11: 0000000000000246 R12: 0000000000000000
+[150793.170546] R13: 0000000000000000 R14: 00005e5f9f4d4490 R15: 00005e5f9f4d4910
+[150793.170547] FS:  00007762ba9e7d80 GS:  0000000000000000
+[150793.172960] WSL (26361 - CaptureCrash): Capturing crash for pid: 3286103, executable: !usr!bin!weston, signal: 11, port: 50005
+[150898.214568] weston[26365]: segfault at 218 ip 00007f6594f5effb sp 00007fff0c7d1b00 error 4 in rdp-backend.so[1cffb,7f6594f48000+18000] likely on CPU 2 (core 1, socket 0)
+[150898.214590] Code: 00 00 48 8d 3d 59 71 00 00 e8 b1 94 fe ff 90 41 55 41 54 49 89 d4 55 48 89 f5 53 48 89 fb 48 83 ec 08 48 8b 07 bf ba 00 00 00 <44> 8b a8 18 02 00 00 31 c0 e8 57 90 fe ff 41 39 c5 75 2d 48 8b 7b
+[150898.214605] weston: weston: potentially unexpected fatal signal 11.
+[150898.214612] CPU: 2 UID: 1000 PID: 26365 Comm: weston Not tainted 6.18.58.1-microsoft-standard-WSL2 #1 PREEMPT(none) 
+[150898.214617] RIP: 0033:0x7f6594f5effb
+[150898.214627] Code: 00 00 48 8d 3d 59 71 00 00 e8 b1 94 fe ff 90 41 55 41 54 49 89 d4 55 48 89 f5 53 48 89 fb 48 83 ec 08 48 8b 07 bf ba 00 00 00 <44> 8b a8 18 02 00 00 31 c0 e8 57 90 fe ff 41 39 c5 75 2d 48 8b 7b
+[150898.214630] RSP: 002b:00007fff0c7d1b00 EFLAGS: 00010206
+[150898.214634] RAX: 0000000000000000 RBX: 00005ea69b735490 RCX: 00007f65989b6a2d
+[150898.214636] RDX: 0000000000000000 RSI: 00007f6594f57580 RDI: 00000000000000ba
+[150898.214638] RBP: 00007f6594f57580 R08: 0000000000000003 R09: 00005ea69b734ee0
+[150898.214641] R10: 0000000000000004 R11: 0000000000000246 R12: 0000000000000000
+[150898.214643] R13: 0000000000000000 R14: 00005ea69b735490 R15: 00005ea69b735910
+[150898.214645] FS:  00007f6595470d80 GS:  0000000000000000
+[150898.218476] WSL (32588 - CaptureCrash): Capturing crash for pid: 3288288, executable: !usr!bin!weston, signal: 11, port: 50005
+[151001.826823] weston[32591]: segfault at 218 ip 0000792dcfe1bffb sp 00007ffc2d42d5d0 error 4 in rdp-backend.so[1cffb,792dcfe05000+18000] likely on CPU 2 (core 1, socket 0)
+[151001.826838] Code: 00 00 48 8d 3d 59 71 00 00 e8 b1 94 fe ff 90 41 55 41 54 49 89 d4 55 48 89 f5 53 48 89 fb 48 83 ec 08 48 8b 07 bf ba 00 00 00 <44> 8b a8 18 02 00 00 31 c0 e8 57 90 fe ff 41 39 c5 75 2d 48 8b 7b
+[151001.826848] weston: weston: potentially unexpected fatal signal 11.
+[151001.826853] CPU: 2 UID: 1000 PID: 32591 Comm: weston Not tainted 6.18.58.1-microsoft-standard-WSL2 #1 PREEMPT(none) 
+[151001.826857] RIP: 0033:0x792dcfe1bffb
+[151001.826864] Code: 00 00 48 8d 3d 59 71 00 00 e8 b1 94 fe ff 90 41 55 41 54 49 89 d4 55 48 89 f5 53 48 89 fb 48 83 ec 08 48 8b 07 bf ba 00 00 00 <44> 8b a8 18 02 00 00 31 c0 e8 57 90 fe ff 41 39 c5 75 2d 48 8b 7b
+[151001.826866] RSP: 002b:00007ffc2d42d5d0 EFLAGS: 00010202
+[151001.826870] RAX: 0000000000000000 RBX: 0000573a395c1490 RCX: 0000792dd3873a2d
+[151001.826872] RDX: 0000000000000000 RSI: 0000792dcfe14580 RDI: 00000000000000ba
+[151001.826874] RBP: 0000792dcfe14580 R08: 0000000000000003 R09: 0000573a395c0ee0
+[151001.826875] R10: 0000000000000004 R11: 0000000000000246 R12: 0000000000000000
+[151001.826877] R13: 0000000000000000 R14: 0000573a395c1490 R15: 0000573a395c1910
+[151001.826879] FS:  0000792dd032dd80 GS:  0000000000000000
+[151001.827687] WSL (1306 - CaptureCrash): Capturing crash for pid: 3294511, executable: !usr!bin!weston, signal: 11, port: 50005
+[151105.319627] weston[1310]: segfault at 218 ip 00007f01ae53cffb sp 00007ffc5e7fed00 error 4 in rdp-backend.so[1cffb,7f01ae526000+18000] likely on CPU 6 (core 3, socket 0)
+[151105.319640] Code: 00 00 48 8d 3d 59 71 00 00 e8 b1 94 fe ff 90 41 55 41 54 49 89 d4 55 48 89 f5 53 48 89 fb 48 83 ec 08 48 8b 07 bf ba 00 00 00 <44> 8b a8 18 02 00 00 31 c0 e8 57 90 fe ff 41 39 c5 75 2d 48 8b 7b
+[151105.319649] weston: weston: potentially unexpected fatal signal 11.
+[151105.319654] CPU: 6 UID: 1000 PID: 1310 Comm: weston Not tainted 6.18.58.1-microsoft-standard-WSL2 #1 PREEMPT(none) 
+[151105.319657] RIP: 0033:0x7f01ae53cffb
+[151105.319662] Code: 00 00 48 8d 3d 59 71 00 00 e8 b1 94 fe ff 90 41 55 41 54 49 89 d4 55 48 89 f5 53 48 89 fb 48 83 ec 08 48 8b 07 bf ba 00 00 00 <44> 8b a8 18 02 00 00 31 c0 e8 57 90 fe ff 41 39 c5 75 2d 48 8b 7b
+[151105.319664] RSP: 002b:00007ffc5e7fed00 EFLAGS: 00010206
+[151105.319666] RAX: 0000000000000000 RBX: 000059cfd9129490 RCX: 00007f01b1f94a2d
+[151105.319668] RDX: 0000000000000000 RSI: 00007f01ae535580 RDI: 00000000000000ba
+[151105.319669] RBP: 00007f01ae535580 R08: 0000000000000003 R09: 000059cfd9128ee0
+[151105.319671] R10: 0000000000000004 R11: 0000000000000246 R12: 0000000000000000
+[151105.319672] R13: 0000000000000000 R14: 000059cfd9129490 R15: 000059cfd9129910
+[151105.319674] FS:  00007f01aea4ed80 GS:  0000000000000000
+[151105.320472] WSL (5295 - CaptureCrash): Capturing crash for pid: 3295637, executable: !usr!bin!weston, signal: 11, port: 50005
+[151208.296370] weston[5296]: segfault at 218 ip 00007c588a816ffb sp 00007fffb3954510 error 4 in rdp-backend.so[1cffb,7c588a800000+18000] likely on CPU 10 (core 5, socket 0)
+[151208.296385] Code: 00 00 48 8d 3d 59 71 00 00 e8 b1 94 fe ff 90 41 55 41 54 49 89 d4 55 48 89 f5 53 48 89 fb 48 83 ec 08 48 8b 07 bf ba 00 00 00 <44> 8b a8 18 02 00 00 31 c0 e8 57 90 fe ff 41 39 c5 75 2d 48 8b 7b
+[151208.296395] weston: weston: potentially unexpected fatal signal 11.
+[151208.296399] CPU: 10 UID: 1000 PID: 5296 Comm: weston Not tainted 6.18.58.1-microsoft-standard-WSL2 #1 PREEMPT(none) 
+[151208.296403] RIP: 0033:0x7c588a816ffb
+[151208.296407] Code: 00 00 48 8d 3d 59 71 00 00 e8 b1 94 fe ff 90 41 55 41 54 49 89 d4 55 48 89 f5 53 48 89 fb 48 83 ec 08 48 8b 07 bf ba 00 00 00 <44> 8b a8 18 02 00 00 31 c0 e8 57 90 fe ff 41 39 c5 75 2d 48 8b 7b
+[151208.296411] RSP: 002b:00007fffb3954510 EFLAGS: 00010202
+[151208.296414] RAX: 0000000000000000 RBX: 000062acee6f9490 RCX: 00007c588e26ea2d
+[151208.296416] RDX: 0000000000000000 RSI: 00007c588a80f580 RDI: 00000000000000ba
+[151208.296418] RBP: 00007c588a80f580 R08: 0000000000000003 R09: 000062acee6f8ee0
+[151208.296420] R10: 0000000000000004 R11: 0000000000000246 R12: 0000000000000000
+[151208.296421] R13: 0000000000000000 R14: 000062acee6f9490 R15: 000062acee6f9910
+[151208.296423] FS:  00007c588ad28d80 GS:  0000000000000000
+[151208.297449] WSL (5424 - CaptureCrash): Capturing crash for pid: 3299596, executable: !usr!bin!weston, signal: 11, port: 50005
+[151311.176832] weston[5427]: segfault at 218 ip 00007eda88796ffb sp 00007ffd3fcd6400 error 4 in rdp-backend.so[1cffb,7eda88780000+18000] likely on CPU 5 (core 2, socket 0)
+[151311.176846] Code: 00 00 48 8d 3d 59 71 00 00 e8 b1 94 fe ff 90 41 55 41 54 49 89 d4 55 48 89 f5 53 48 89 fb 48 83 ec 08 48 8b 07 bf ba 00 00 00 <44> 8b a8 18 02 00 00 31 c0 e8 57 90 fe ff 41 39 c5 75 2d 48 8b 7b
+[151311.176854] weston: weston: potentially unexpected fatal signal 11.
+[151311.176858] CPU: 5 UID: 1000 PID: 5427 Comm: weston Not tainted 6.18.58.1-microsoft-standard-WSL2 #1 PREEMPT(none) 
+[151311.176861] RIP: 0033:0x7eda88796ffb
+[151311.176866] Code: 00 00 48 8d 3d 59 71 00 00 e8 b1 94 fe ff 90 41 55 41 54 49 89 d4 55 48 89 f5 53 48 89 fb 48 83 ec 08 48 8b 07 bf ba 00 00 00 <44> 8b a8 18 02 00 00 31 c0 e8 57 90 fe ff 41 39 c5 75 2d 48 8b 7b
+[151311.176868] RSP: 002b:00007ffd3fcd6400 EFLAGS: 00010206
+[151311.176870] RAX: 0000000000000000 RBX: 00005fde9acd9490 RCX: 00007eda8c1eea2d
+[151311.176872] RDX: 0000000000000000 RSI: 00007eda8878f580 RDI: 00000000000000ba
+[151311.176874] RBP: 00007eda8878f580 R08: 0000000000000003 R09: 00005fde9acd8ee0
+[151311.176875] R10: 0000000000000004 R11: 0000000000000246 R12: 0000000000000000
+[151311.176877] R13: 0000000000000000 R14: 00005fde9acd9490 R15: 00005fde9acd9910
+[151311.176878] FS:  00007eda88ca8d80 GS:  0000000000000000
+[151311.177706] WSL (5558 - CaptureCrash): Capturing crash for pid: 3299724, executable: !usr!bin!weston, signal: 11, port: 50005
+[151413.999608] weston[5561]: segfault at 218 ip 000076088f276ffb sp 00007fff48194010 error 4 in rdp-backend.so[1cffb,76088f260000+18000] likely on CPU 9 (core 4, socket 0)
+[151413.999620] Code: 00 00 48 8d 3d 59 71 00 00 e8 b1 94 fe ff 90 41 55 41 54 49 89 d4 55 48 89 f5 53 48 89 fb 48 83 ec 08 48 8b 07 bf ba 00 00 00 <44> 8b a8 18 02 00 00 31 c0 e8 57 90 fe ff 41 39 c5 75 2d 48 8b 7b
+[151413.999628] weston: weston: potentially unexpected fatal signal 11.
+[151413.999632] CPU: 9 UID: 1000 PID: 5561 Comm: weston Not tainted 6.18.58.1-microsoft-standard-WSL2 #1 PREEMPT(none) 
+[151413.999635] RIP: 0033:0x76088f276ffb
+[151413.999640] Code: 00 00 48 8d 3d 59 71 00 00 e8 b1 94 fe ff 90 41 55 41 54 49 89 d4 55 48 89 f5 53 48 89 fb 48 83 ec 08 48 8b 07 bf ba 00 00 00 <44> 8b a8 18 02 00 00 31 c0 e8 57 90 fe ff 41 39 c5 75 2d 48 8b 7b
+[151413.999642] RSP: 002b:00007fff48194010 EFLAGS: 00010202
+[151413.999644] RAX: 0000000000000000 RBX: 00005e1a32296490 RCX: 0000760892ccea2d
+[151413.999646] RDX: 0000000000000000 RSI: 000076088f26f580 RDI: 00000000000000ba
+[151413.999647] RBP: 000076088f26f580 R08: 0000000000000003 R09: 00005e1a32295ee0
+[151413.999649] R10: 0000000000000004 R11: 0000000000000246 R12: 0000000000000000
+[151413.999650] R13: 0000000000000000 R14: 00005e1a32296490 R15: 00005e1a32296910
+[151413.999651] FS:  000076088f788d80 GS:  0000000000000000
+[151414.002536] WSL (5793 - CaptureCrash): Capturing crash for pid: 3299855, executable: !usr!bin!weston, signal: 11, port: 50005
+[151519.039080] weston[5807]: segfault at 218 ip 00007e2a6c5c4ffb sp 00007ffced6c1fd0 error 4 in rdp-backend.so[1cffb,7e2a6c5ae000+18000] likely on CPU 8 (core 4, socket 0)
+[151519.039102] Code: 00 00 48 8d 3d 59 71 00 00 e8 b1 94 fe ff 90 41 55 41 54 49 89 d4 55 48 89 f5 53 48 89 fb 48 83 ec 08 48 8b 07 bf ba 00 00 00 <44> 8b a8 18 02 00 00 31 c0 e8 57 90 fe ff 41 39 c5 75 2d 48 8b 7b
+[151519.039113] weston: weston: potentially unexpected fatal signal 11.
+[151519.039118] CPU: 8 UID: 1000 PID: 5807 Comm: weston Not tainted 6.18.58.1-microsoft-standard-WSL2 #1 PREEMPT(none) 
+[151519.039123] RIP: 0033:0x7e2a6c5c4ffb
+[151519.039130] Code: 00 00 48 8d 3d 59 71 00 00 e8 b1 94 fe ff 90 41 55 41 54 49 89 d4 55 48 89 f5 53 48 89 fb 48 83 ec 08 48 8b 07 bf ba 00 00 00 <44> 8b a8 18 02 00 00 31 c0 e8 57 90 fe ff 41 39 c5 75 2d 48 8b 7b
+[151519.039133] RSP: 002b:00007ffced6c1fd0 EFLAGS: 00010202
+[151519.039137] RAX: 0000000000000000 RBX: 000065224ec11490 RCX: 00007e2a7001ca2d
+[151519.039139] RDX: 0000000000000000 RSI: 00007e2a6c5bd580 RDI: 00000000000000ba
+[151519.039142] RBP: 00007e2a6c5bd580 R08: 0000000000000003 R09: 000065224ec10ee0
+[151519.039144] R10: 0000000000000004 R11: 0000000000000246 R12: 0000000000000000
+[151519.039146] R13: 0000000000000000 R14: 000065224ec11490 R15: 000065224ec11910
+[151519.039149] FS:  00007e2a6cad6d80 GS:  0000000000000000
+[151519.042814] WSL (11986 - CaptureCrash): Capturing crash for pid: 3300098, executable: !usr!bin!weston, signal: 11, port: 50005
+[151622.681000] weston[12000]: segfault at 218 ip 00007364a478cffb sp 00007ffdceaacff0 error 4 in rdp-backend.so[1cffb,7364a4776000+18000] likely on CPU 4 (core 2, socket 0)
+[151622.681015] Code: 00 00 48 8d 3d 59 71 00 00 e8 b1 94 fe ff 90 41 55 41 54 49 89 d4 55 48 89 f5 53 48 89 fb 48 83 ec 08 48 8b 07 bf ba 00 00 00 <44> 8b a8 18 02 00 00 31 c0 e8 57 90 fe ff 41 39 c5 75 2d 48 8b 7b
+[151622.681026] weston: weston: potentially unexpected fatal signal 11.
+[151622.681030] CPU: 4 UID: 1000 PID: 12000 Comm: weston Not tainted 6.18.58.1-microsoft-standard-WSL2 #1 PREEMPT(none) 
+[151622.681034] RIP: 0033:0x7364a478cffb
+[151622.681040] Code: 00 00 48 8d 3d 59 71 00 00 e8 b1 94 fe ff 90 41 55 41 54 49 89 d4 55 48 89 f5 53 48 89 fb 48 83 ec 08 48 8b 07 bf ba 00 00 00 <44> 8b a8 18 02 00 00 31 c0 e8 57 90 fe ff 41 39 c5 75 2d 48 8b 7b
+[151622.681042] RSP: 002b:00007ffdceaacff0 EFLAGS: 00010206
+[151622.681045] RAX: 0000000000000000 RBX: 00005ff614f6b490 RCX: 00007364a81e4a2d
+[151622.681047] RDX: 0000000000000000 RSI: 00007364a4785580 RDI: 00000000000000ba
+[151622.681049] RBP: 00007364a4785580 R08: 0000000000000003 R09: 00005ff614f6aee0
+[151622.681051] R10: 0000000000000004 R11: 0000000000000246 R12: 0000000000000000
+[151622.681052] R13: 0000000000000000 R14: 00005ff614f6b490 R15: 00005ff614f6b910
+[151622.681055] FS:  00007364a4c9ed80 GS:  0000000000000000
+[151622.682034] WSL (13058 - CaptureCrash): Capturing crash for pid: 3306284, executable: !usr!bin!weston, signal: 11, port: 50005
+[151726.014130] weston[13062]: segfault at 218 ip 00007ff129509ffb sp 00007ffe9865dc20 error 4 in rdp-backend.so[1cffb,7ff1294f3000+18000] likely on CPU 11 (core 5, socket 0)
+[151726.014144] Code: 00 00 48 8d 3d 59 71 00 00 e8 b1 94 fe ff 90 41 55 41 54 49 89 d4 55 48 89 f5 53 48 89 fb 48 83 ec 08 48 8b 07 bf ba 00 00 00 <44> 8b a8 18 02 00 00 31 c0 e8 57 90 fe ff 41 39 c5 75 2d 48 8b 7b
+[151726.014154] weston: weston: potentially unexpected fatal signal 11.
+[151726.014158] CPU: 11 UID: 1000 PID: 13062 Comm: weston Not tainted 6.18.58.1-microsoft-standard-WSL2 #1 PREEMPT(none) 
+[151726.014161] RIP: 0033:0x7ff129509ffb
+[151726.014167] Code: 00 00 48 8d 3d 59 71 00 00 e8 b1 94 fe ff 90 41 55 41 54 49 89 d4 55 48 89 f5 53 48 89 fb 48 83 ec 08 48 8b 07 bf ba 00 00 00 <44> 8b a8 18 02 00 00 31 c0 e8 57 90 fe ff 41 39 c5 75 2d 48 8b 7b
+[151726.014169] RSP: 002b:00007ffe9865dc20 EFLAGS: 00010202
+[151726.014171] RAX: 0000000000000000 RBX: 000062acc6036490 RCX: 00007ff12cf61a2d
+[151726.014173] RDX: 0000000000000000 RSI: 00007ff129502580 RDI: 00000000000000ba
+[151726.014175] RBP: 00007ff129502580 R08: 0000000000000003 R09: 000062acc6035ee0
+[151726.014176] R10: 0000000000000004 R11: 0000000000000246 R12: 0000000000000000
+[151726.014177] R13: 0000000000000000 R14: 000062acc6036490 R15: 000062acc6036910
+[151726.014179] FS:  00007ff129a1bd80 GS:  0000000000000000
+[151726.015104] WSL (17006 - CaptureCrash): Capturing crash for pid: 3307330, executable: !usr!bin!weston, signal: 11, port: 50005
+[151828.987414] weston[17009]: segfault at 218 ip 00007f49b4c45ffb sp 00007ffcf65102b0 error 4 in rdp-backend.so[1cffb,7f49b4c2f000+18000] likely on CPU 9 (core 4, socket 0)
+[151828.987429] Code: 00 00 48 8d 3d 59 71 00 00 e8 b1 94 fe ff 90 41 55 41 54 49 89 d4 55 48 89 f5 53 48 89 fb 48 83 ec 08 48 8b 07 bf ba 00 00 00 <44> 8b a8 18 02 00 00 31 c0 e8 57 90 fe ff 41 39 c5 75 2d 48 8b 7b
+[151828.987439] weston: weston: potentially unexpected fatal signal 11.
+[151828.987443] CPU: 9 UID: 1000 PID: 17009 Comm: weston Not tainted 6.18.58.1-microsoft-standard-WSL2 #1 PREEMPT(none) 
+[151828.987447] RIP: 0033:0x7f49b4c45ffb
+[151828.987452] Code: 00 00 48 8d 3d 59 71 00 00 e8 b1 94 fe ff 90 41 55 41 54 49 89 d4 55 48 89 f5 53 48 89 fb 48 83 ec 08 48 8b 07 bf ba 00 00 00 <44> 8b a8 18 02 00 00 31 c0 e8 57 90 fe ff 41 39 c5 75 2d 48 8b 7b
+[151828.987453] RSP: 002b:00007ffcf65102b0 EFLAGS: 00010202
+[151828.987456] RAX: 0000000000000000 RBX: 0000601238577490 RCX: 00007f49b869da2d
+[151828.987457] RDX: 0000000000000000 RSI: 00007f49b4c3e580 RDI: 00000000000000ba
+[151828.987459] RBP: 00007f49b4c3e580 R08: 0000000000000003 R09: 0000601238576ee0
+[151828.987460] R10: 0000000000000004 R11: 0000000000000246 R12: 0000000000000000
+[151828.987462] R13: 0000000000000000 R14: 0000601238577490 R15: 0000601238577910
+[151828.987463] FS:  00007f49b5157d80 GS:  0000000000000000
+[151828.988377] WSL (17136 - CaptureCrash): Capturing crash for pid: 3311266, executable: !usr!bin!weston, signal: 11, port: 50005
+[151931.862893] weston[17141]: segfault at 218 ip 00007a3aae950ffb sp 00007fffc1457e40 error 4 in rdp-backend.so[1cffb,7a3aae93a000+18000] likely on CPU 1 (core 0, socket 0)
+[151931.862908] Code: 00 00 48 8d 3d 59 71 00 00 e8 b1 94 fe ff 90 41 55 41 54 49 89 d4 55 48 89 f5 53 48 89 fb 48 83 ec 08 48 8b 07 bf ba 00 00 00 <44> 8b a8 18 02 00 00 31 c0 e8 57 90 fe ff 41 39 c5 75 2d 48 8b 7b
+[151931.862916] weston: weston: potentially unexpected fatal signal 11.
+[151931.862920] CPU: 1 UID: 1000 PID: 17141 Comm: weston Not tainted 6.18.58.1-microsoft-standard-WSL2 #1 PREEMPT(none) 
+[151931.862924] RIP: 0033:0x7a3aae950ffb
+[151931.862929] Code: 00 00 48 8d 3d 59 71 00 00 e8 b1 94 fe ff 90 41 55 41 54 49 89 d4 55 48 89 f5 53 48 89 fb 48 83 ec 08 48 8b 07 bf ba 00 00 00 <44> 8b a8 18 02 00 00 31 c0 e8 57 90 fe ff 41 39 c5 75 2d 48 8b 7b
+[151931.862931] RSP: 002b:00007fffc1457e40 EFLAGS: 00010202
+[151931.862933] RAX: 0000000000000000 RBX: 00005b3470ff1490 RCX: 00007a3ab23a8a2d
+[151931.862935] RDX: 0000000000000000 RSI: 00007a3aae949580 RDI: 00000000000000ba
+[151931.862936] RBP: 00007a3aae949580 R08: 0000000000000003 R09: 00005b3470ff0ee0
+[151931.862938] R10: 0000000000000004 R11: 0000000000000246 R12: 0000000000000000
+[151931.862939] R13: 0000000000000000 R14: 00005b3470ff1490 R15: 00005b3470ff1910
+[151931.862941] FS:  00007a3aaee62d80 GS:  0000000000000000
+[151931.863656] WSL (17264 - CaptureCrash): Capturing crash for pid: 3311396, executable: !usr!bin!weston, signal: 11, port: 50005
+[152034.782527] weston[17267]: segfault at 218 ip 0000704a2c7c9ffb sp 00007fff5fc52e50 error 4 in rdp-backend.so[1cffb,704a2c7b3000+18000] likely on CPU 7 (core 3, socket 0)
+[152034.782550] Code: 00 00 48 8d 3d 59 71 00 00 e8 b1 94 fe ff 90 41 55 41 54 49 89 d4 55 48 89 f5 53 48 89 fb 48 83 ec 08 48 8b 07 bf ba 00 00 00 <44> 8b a8 18 02 00 00 31 c0 e8 57 90 fe ff 41 39 c5 75 2d 48 8b 7b
+[152034.782562] weston: weston: potentially unexpected fatal signal 11.
+[152034.782568] CPU: 7 UID: 1000 PID: 17267 Comm: weston Not tainted 6.18.58.1-microsoft-standard-WSL2 #1 PREEMPT(none) 
+[152034.782573] RIP: 0033:0x704a2c7c9ffb
+[152034.782581] Code: 00 00 48 8d 3d 59 71 00 00 e8 b1 94 fe ff 90 41 55 41 54 49 89 d4 55 48 89 f5 53 48 89 fb 48 83 ec 08 48 8b 07 bf ba 00 00 00 <44> 8b a8 18 02 00 00 31 c0 e8 57 90 fe ff 41 39 c5 75 2d 48 8b 7b
+[152034.782585] RSP: 002b:00007fff5fc52e50 EFLAGS: 00010206
+[152034.782589] RAX: 0000000000000000 RBX: 00006217d9ee6490 RCX: 0000704a30221a2d
+[152034.782592] RDX: 0000000000000000 RSI: 0000704a2c7c2580 RDI: 00000000000000ba
+[152034.782594] RBP: 0000704a2c7c2580 R08: 0000000000000003 R09: 00006217d9ee5ee0
+[152034.782596] R10: 0000000000000004 R11: 0000000000000246 R12: 0000000000000000
+[152034.782598] R13: 0000000000000000 R14: 00006217d9ee6490 R15: 00006217d9ee6910
+[152034.782600] FS:  0000704a2ccdbd80 GS:  0000000000000000
+[152034.788278] WSL (17578 - CaptureCrash): Capturing crash for pid: 3311521, executable: !usr!bin!weston, signal: 11, port: 50005
+[152142.904609] warn_alloc: 1 callbacks suppressed
+[152142.904612] kworker/0:2: page allocation failure: order:7, mode:0xdc0(GFP_KERNEL|__GFP_ZERO), nodemask=(null),cpuset=/,mems_allowed=0
+[152142.904627] CPU: 0 UID: 0 PID: 15721 Comm: kworker/0:2 Not tainted 6.18.58.1-microsoft-standard-WSL2 #1 PREEMPT(none) 
+[152142.904631] Workqueue: hv_pri_chan vmbus_add_channel_work
+[152142.904638] Call Trace:
+[152142.904640]  <TASK>
+[152142.904645]  dump_stack_lvl+0x5f/0x80
+[152142.904650]  dump_stack+0x14/0x20
+[152142.904653]  warn_alloc+0x10a/0x180
+[152142.904660]  __alloc_pages_slowpath.constprop.0+0x2a3/0xe50
+[152142.904666]  __alloc_frozen_pages_noprof+0x31c/0x330
+[152142.904670]  __alloc_pages_noprof+0x12/0x30
+[152142.904672]  vmbus_alloc_ring+0x78/0xd0
+[152142.904675]  ? __pfx_hvs_channel_cb+0x10/0x10
+[152142.904678]  vmbus_open+0x29/0x80
+[152142.904680]  ? vsock_assign_transport+0x1ed/0x270
+[152142.904685]  hvs_probe+0x1f6/0x4c0
+[152142.904689]  vmbus_probe+0x42/0xa0
+[152142.904692]  really_probe+0xdf/0x3b0
+[152142.904697]  ? __pfx___device_attach_driver+0x10/0x10
+[152142.904699]  __driver_probe_device+0x8a/0x190
+[152142.904702]  driver_probe_device+0x24/0x90
+[152142.904705]  __device_attach_driver+0x98/0x120
+[152142.904709]  bus_for_each_drv+0x8a/0xe0
+[152142.904712]  __device_attach+0xb5/0x1c0
+[152142.904716]  device_initial_probe+0x17/0x20
+[152142.904719]  bus_probe_device+0x9d/0xa0
+[152142.904722]  device_add+0x679/0x8b0
+[152142.904723]  ? srso_alias_return_thunk+0x5/0xfbef5
+[152142.904727]  ? hrtimer_setup+0x27/0x80
+[152142.904733]  device_register+0x1e/0x30
+[152142.904735]  vmbus_device_register+0x87/0x130
+[152142.904738]  vmbus_add_channel_work+0x169/0x220
+[152142.904741]  process_one_work+0x1a2/0x3d0
+[152142.904746]  worker_thread+0x1ae/0x330
+[152142.904749]  ? __pfx_worker_thread+0x10/0x10
+[152142.904752]  kthread+0x111/0x260
+[152142.904756]  ? __pfx_kthread+0x10/0x10
+[152142.904758]  ? srso_alias_return_thunk+0x5/0xfbef5
+[152142.904760]  ? _raw_spin_unlock+0x12/0x30
+[152142.904764]  ? srso_alias_return_thunk+0x5/0xfbef5
+[152142.904766]  ? finish_task_switch.isra.0+0x8d/0x2b0
+[152142.904769]  ? srso_alias_return_thunk+0x5/0xfbef5
+[152142.904771]  ? _raw_spin_unlock_irq+0x12/0x30
+[152142.904773]  ? __pfx_kthread+0x10/0x10
+[152142.904776]  ret_from_fork+0x137/0x190
+[152142.904779]  ? __pfx_kthread+0x10/0x10
+[152142.904782]  ret_from_fork_asm+0x1a/0x30
+[152142.904787]  </TASK>
+[152142.904788] Mem-Info:
+[152142.904799] active_anon:4304483 inactive_anon:3468260 isolated_anon:0
+                 active_file:6790 inactive_file:4256 isolated_file:243
+                 unevictable:5966 dirty:1 writeback:0
+                 slab_reclaimable:22589 slab_unreclaimable:35696
+                 mapped:4904 shmem:410 pagetables:270758
+                 sec_pagetables:0 bounce:0
+                 kernel_misc_reclaimable:0
+                 free:39302 free_pcp:321 free_cma:0
+[152142.904805] Node 0 active_anon:17218224kB inactive_anon:13873040kB active_file:27160kB inactive_file:17024kB unevictable:23864kB isolated(anon):0kB isolated(file):972kB mapped:19616kB dirty:4kB writeback:0kB shmem:1640kB shmem_thp:0kB shmem_pmdmapped:0kB anon_thp:0kB kernel_stack:7088kB pagetables:1083032kB sec_pagetables:0kB all_unreclaimable? no Balloon:0kB
+[152142.904810] Node 0 DMA32 free:118076kB boost:0kB min:5472kB low:9464kB high:13456kB reserved_highatomic:0KB free_highatomic:0KB active_anon:3044276kB inactive_anon:718184kB active_file:600kB inactive_file:0kB unevictable:0kB writepending:0kB zspages:0kB present:4061820kB managed:3995648kB mlocked:0kB bounce:0kB free_pcp:0kB local_pcp:0kB free_cma:0kB
+[152142.904817] lowmem_reserve[]: 0 28196 28196 28196
+[152142.904823] Node 0 Normal free:39132kB boost:0kB min:39580kB low:68444kB high:97308kB reserved_highatomic:2048KB free_highatomic:16KB active_anon:14173076kB inactive_anon:13154828kB active_file:25980kB inactive_file:16972kB unevictable:23864kB writepending:4kB zspages:0kB present:29491200kB managed:28873472kB mlocked:23864kB bounce:0kB free_pcp:1284kB local_pcp:0kB free_cma:0kB
+[152142.904829] lowmem_reserve[]: 0 0 0 0
+[152142.904834] Node 0 DMA32: 183*4kB (UME) 174*8kB (UME) 119*16kB (UME) 55*32kB (UME) 37*64kB (UME) 23*128kB (UME) 13*256kB (UME) 8*512kB (UME) 23*1024kB (M) 13*2048kB (M) 12*4096kB (M) = 117852kB
+[152142.904861] Node 0 Normal: 419*4kB (UE) 252*8kB (UME) 236*16kB (UMEH) 201*32kB (UME) 62*64kB (UME) 19*128kB (UME) 16*256kB (UM) 8*512kB (UM) 5*1024kB (UM) 2*2048kB (U) 0*4096kB = 37708kB
+[152142.904887] Node 0 hugepages_total=0 hugepages_free=0 hugepages_surp=0 hugepages_size=1048576kB
+[152142.904889] Node 0 hugepages_total=0 hugepages_free=0 hugepages_surp=0 hugepages_size=2048kB
+[152142.904891] 52707 total pagecache pages
+[152142.904893] 38214 pages in swap cache
+[152142.904894] Free swap  = 0kB
+[152142.904895] Total swap = 8388608kB
+[152142.904897] 8388255 pages RAM
+[152142.904898] 0 pages HighMem/MovableOnly
+[152142.904900] 170975 pages reserved
+[152142.904901] 0 pages hwpoisoned
+[152148.244450] systemd-journald[721211]: Under memory pressure, flushing caches.
+[152149.282340] systemd-journald[721211]: Under memory pressure, flushing caches.
+[152150.769754] systemd-journald[721211]: Under memory pressure, flushing caches.
+[152153.075866] systemd-journald[721211]: Under memory pressure, flushing caches.
+[152161.964940] systemd-journald[721211]: Under memory pressure, flushing caches.
+[152163.796594] systemd-journald[721211]: Under memory pressure, flushing caches.
+[152173.010231] WSL (3291091 - SessionLeader) ERROR: UtilAcceptVsock:281: accept4 failed 110
+[152173.017998] WSL (3291091 - SessionLeader) ERROR: operator():1329: UtilAcceptVsock() failed for session leader 110
+[152184.008802] systemd-journald[721211]: Under memory pressure, flushing caches.
+[152195.390217] systemd-journald[721211]: Under memory pressure, flushing caches.
+[152205.292971] systemd-journald[721211]: Under memory pressure, flushing caches.
+[152215.078893] systemd-journald[721211]: Under memory pressure, flushing caches.
+[152225.369692] systemd-journald[721211]: Under memory pressure, flushing caches.
+[152227.779642] weston[17587]: segfault at 218 ip 00007d53530e5ffb sp 00007ffd1b28aa60 error 4 in rdp-backend.so[1cffb,7d53530cf000+18000] likely on CPU 11 (core 5, socket 0)
+[152227.779659] Code: 00 00 48 8d 3d 59 71 00 00 e8 b1 94 fe ff 90 41 55 41 54 49 89 d4 55 48 89 f5 53 48 89 fb 48 83 ec 08 48 8b 07 bf ba 00 00 00 <44> 8b a8 18 02 00 00 31 c0 e8 57 90 fe ff 41 39 c5 75 2d 48 8b 7b
+[152227.779671] weston: weston: potentially unexpected fatal signal 11.
+[152227.779677] CPU: 11 UID: 1000 PID: 17587 Comm: weston Not tainted 6.18.58.1-microsoft-standard-WSL2 #1 PREEMPT(none) 
+[152227.779681] RIP: 0033:0x7d53530e5ffb
+[152227.779688] Code: 00 00 48 8d 3d 59 71 00 00 e8 b1 94 fe ff 90 41 55 41 54 49 89 d4 55 48 89 f5 53 48 89 fb 48 83 ec 08 48 8b 07 bf ba 00 00 00 <44> 8b a8 18 02 00 00 31 c0 e8 57 90 fe ff 41 39 c5 75 2d 48 8b 7b
+[152227.779690] RSP: 002b:00007ffd1b28aa60 EFLAGS: 00010206
+[152227.779694] RAX: 0000000000000000 RBX: 000061bbbaf0c490 RCX: 00007d5356b3da2d
+[152227.779696] RDX: 0000000000000000 RSI: 00007d53530de580 RDI: 00000000000000ba
+[152227.779699] RBP: 00007d53530de580 R08: 0000000000000003 R09: 000061bbbaf0bee0
+[152227.779701] R10: 0000000000000004 R11: 0000000000000246 R12: 0000000000000000
+[152227.779703] R13: 0000000000000000 R14: 000061bbbaf0c490 R15: 000061bbbaf0c910
+[152227.779704] FS:  00007d53535f7d80 GS:  0000000000000000
+[152227.890560] WSL (21924 - CaptureCrash): Capturing crash for pid: 3311837, executable: !usr!bin!weston, signal: 11, port: 50005
+[152234.627378] warn_alloc: 1 callbacks suppressed
+[152234.627383] kworker/0:2: page allocation failure: order:7, mode:0xdc0(GFP_KERNEL|__GFP_ZERO), nodemask=(null),cpuset=/,mems_allowed=0
+[152234.627398] CPU: 0 UID: 0 PID: 15721 Comm: kworker/0:2 Not tainted 6.18.58.1-microsoft-standard-WSL2 #1 PREEMPT(none) 
+[152234.627402] Workqueue: hv_pri_chan vmbus_add_channel_work
+[152234.627409] Call Trace:
+[152234.627411]  <TASK>
+[152234.627415]  dump_stack_lvl+0x5f/0x80
+[152234.627420]  dump_stack+0x14/0x20
+[152234.627423]  warn_alloc+0x10a/0x180
+[152234.627431]  __alloc_pages_slowpath.constprop.0+0x2a3/0xe50
+[152234.627437]  __alloc_frozen_pages_noprof+0x31c/0x330
+[152234.627441]  __alloc_pages_noprof+0x12/0x30
+[152234.627443]  vmbus_alloc_ring+0x78/0xd0
+[152234.627446]  ? __pfx_hvs_channel_cb+0x10/0x10
+[152234.627449]  vmbus_open+0x29/0x80
+[152234.627451]  ? vsock_assign_transport+0x1ed/0x270
+[152234.627456]  hvs_probe+0x1f6/0x4c0
+[152234.627460]  vmbus_probe+0x42/0xa0
+[152234.627463]  really_probe+0xdf/0x3b0
+[152234.627467]  ? __pfx___device_attach_driver+0x10/0x10
+[152234.627470]  __driver_probe_device+0x8a/0x190
+[152234.627473]  driver_probe_device+0x24/0x90
+[152234.627476]  __device_attach_driver+0x98/0x120
+[152234.627479]  bus_for_each_drv+0x8a/0xe0
+[152234.627483]  __device_attach+0xb5/0x1c0
+[152234.627486]  device_initial_probe+0x17/0x20
+[152234.627489]  bus_probe_device+0x9d/0xa0
+[152234.627492]  device_add+0x679/0x8b0
+[152234.627494]  ? srso_alias_return_thunk+0x5/0xfbef5
+[152234.627497]  ? hrtimer_setup+0x27/0x80
+[152234.627501]  device_register+0x1e/0x30
+[152234.627504]  vmbus_device_register+0x87/0x130
+[152234.627506]  vmbus_add_channel_work+0x169/0x220
+[152234.627509]  process_one_work+0x1a2/0x3d0
+[152234.627514]  worker_thread+0x1ae/0x330
+[152234.627517]  ? __pfx_worker_thread+0x10/0x10
+[152234.627520]  kthread+0x111/0x260
+[152234.627523]  ? __pfx_kthread+0x10/0x10
+[152234.627525]  ? srso_alias_return_thunk+0x5/0xfbef5
+[152234.627527]  ? _raw_spin_unlock+0x12/0x30
+[152234.627530]  ? srso_alias_return_thunk+0x5/0xfbef5
+[152234.627532]  ? finish_task_switch.isra.0+0x8d/0x2b0
+[152234.627535]  ? srso_alias_return_thunk+0x5/0xfbef5
+[152234.627537]  ? _raw_spin_unlock_irq+0x12/0x30
+[152234.627539]  ? __pfx_kthread+0x10/0x10
+[152234.627542]  ret_from_fork+0x137/0x190
+[152234.627545]  ? __pfx_kthread+0x10/0x10
+[152234.627547]  ret_from_fork_asm+0x1a/0x30
+[152234.627553]  </TASK>
+[152234.627567] Mem-Info:
+[152234.627577] active_anon:6510018 inactive_anon:1264981 isolated_anon:0
+                 active_file:2776 inactive_file:4946 isolated_file:446
+                 unevictable:5973 dirty:2 writeback:0
+                 slab_reclaimable:22552 slab_unreclaimable:35725
+                 mapped:4051 shmem:378 pagetables:271668
+                 sec_pagetables:0 bounce:0
+                 kernel_misc_reclaimable:0
+                 free:39919 free_pcp:22 free_cma:0
+[152234.627583] Node 0 active_anon:26040072kB inactive_anon:5059924kB active_file:11104kB inactive_file:19784kB unevictable:23892kB isolated(anon):0kB isolated(file):1784kB mapped:16204kB dirty:8kB writeback:0kB shmem:1512kB shmem_thp:0kB shmem_pmdmapped:0kB anon_thp:0kB kernel_stack:7120kB pagetables:1086672kB sec_pagetables:0kB all_unreclaimable? no Balloon:0kB
+[152234.627589] Node 0 DMA32 free:118332kB boost:0kB min:5472kB low:9464kB high:13456kB reserved_highatomic:0KB free_highatomic:0KB active_anon:3422172kB inactive_anon:339920kB active_file:412kB inactive_file:816kB unevictable:0kB writepending:4kB zspages:0kB present:4061820kB managed:3995648kB mlocked:0kB bounce:0kB free_pcp:0kB local_pcp:0kB free_cma:0kB
+[152234.627595] lowmem_reserve[]: 0 28196 28196 28196
+[152234.627601] Node 0 Normal free:41344kB boost:0kB min:39580kB low:68444kB high:97308kB reserved_highatomic:2048KB free_highatomic:1456KB active_anon:22617260kB inactive_anon:4720416kB active_file:10452kB inactive_file:18948kB unevictable:23892kB writepending:4kB zspages:0kB present:29491200kB managed:28873472kB mlocked:23892kB bounce:0kB free_pcp:48kB local_pcp:0kB free_cma:0kB
+[152234.627607] lowmem_reserve[]: 0 0 0 0
+[152234.627613] Node 0 DMA32: 179*4kB (UME) 286*8kB (UME) 141*16kB (UME) 57*32kB (UME) 26*64kB (UME) 27*128kB (UME) 11*256kB (UME) 6*512kB (ME) 23*1024kB (M) 13*2048kB (M) 12*4096kB (M) = 117420kB
+[152234.627639] Node 0 Normal: 203*4kB (UMH) 539*8kB (MH) 474*16kB (UMH) 365*32kB (UMH) 105*64kB (UMH) 28*128kB (UMH) 22*256kB (UMH) 0*512kB 0*1024kB 0*2048kB 0*4096kB = 40324kB
+[152234.627662] Node 0 hugepages_total=0 hugepages_free=0 hugepages_surp=0 hugepages_size=1048576kB
+[152234.627664] Node 0 hugepages_total=0 hugepages_free=0 hugepages_surp=0 hugepages_size=2048kB
+[152234.627666] 11583 total pagecache pages
+[152234.627668] 193 pages in swap cache
+[152234.627669] Free swap  = 0kB
+[152234.627670] Total swap = 8388608kB
+[152234.627672] 8388255 pages RAM
+[152234.627673] 0 pages HighMem/MovableOnly
+[152234.627675] 170975 pages reserved
+[152234.627676] 0 pages hwpoisoned
+[152264.808419] WSL (3291121 - Relay) ERROR: UtilAcceptVsock:281: accept4 failed 110
+[152288.713292] systemd-journald[721211]: Under memory pressure, flushing caches.
+[152291.002357] systemd-journald[721211]: Under memory pressure, flushing caches.
+[152391.838797] weston[21950]: segfault at 218 ip 0000767da0303ffb sp 00007ffc83816de0 error 4 in rdp-backend.so[1cffb,767da02ed000+18000] likely on CPU 3 (core 1, socket 0)
+[152391.838822] Code: 00 00 48 8d 3d 59 71 00 00 e8 b1 94 fe ff 90 41 55 41 54 49 89 d4 55 48 89 f5 53 48 89 fb 48 83 ec 08 48 8b 07 bf ba 00 00 00 <44> 8b a8 18 02 00 00 31 c0 e8 57 90 fe ff 41 39 c5 75 2d 48 8b 7b
+[152391.838834] weston: weston: potentially unexpected fatal signal 11.
+[152391.838841] CPU: 3 UID: 1000 PID: 21950 Comm: weston Not tainted 6.18.58.1-microsoft-standard-WSL2 #1 PREEMPT(none) 
+[152391.838849] RIP: 0033:0x767da0303ffb
+[152391.838857] Code: 00 00 48 8d 3d 59 71 00 00 e8 b1 94 fe ff 90 41 55 41 54 49 89 d4 55 48 89 f5 53 48 89 fb 48 83 ec 08 48 8b 07 bf ba 00 00 00 <44> 8b a8 18 02 00 00 31 c0 e8 57 90 fe ff 41 39 c5 75 2d 48 8b 7b
+[152391.838860] RSP: 002b:00007ffc83816de0 EFLAGS: 00010202
+[152391.838866] RAX: 0000000000000000 RBX: 00005c6024538490 RCX: 0000767da3d5ba2d
+[152391.838868] RDX: 0000000000000000 RSI: 0000767da02fc580 RDI: 00000000000000ba
+[152391.838871] RBP: 0000767da02fc580 R08: 0000000000000003 R09: 00005c6024537ee0
+[152391.838873] R10: 0000000000000004 R11: 0000000000000246 R12: 0000000000000000
+[152391.838875] R13: 0000000000000000 R14: 00005c6024538490 R15: 00005c6024538910
+[152391.838878] FS:  0000767da0815d80 GS:  0000000000000000
+[152391.847200] WSL (24182 - CaptureCrash): Capturing crash for pid: 3316193, executable: !usr!bin!weston, signal: 11, port: 50005
+[152456.542363] systemd-journald[721211]: Under memory pressure, flushing caches.
+[152511.624740] warn_alloc: 1 callbacks suppressed
+[152511.624743] kworker/0:2: page allocation failure: order:7, mode:0xdc0(GFP_KERNEL|__GFP_ZERO), nodemask=(null),cpuset=/,mems_allowed=0
+[152511.624758] CPU: 0 UID: 0 PID: 15721 Comm: kworker/0:2 Not tainted 6.18.58.1-microsoft-standard-WSL2 #1 PREEMPT(none) 
+[152511.624762] Workqueue: hv_pri_chan vmbus_add_channel_work
+[152511.624770] Call Trace:
+[152511.624772]  <TASK>
+[152511.624776]  dump_stack_lvl+0x5f/0x80
+[152511.624781]  dump_stack+0x14/0x20
+[152511.624783]  warn_alloc+0x10a/0x180
+[152511.624791]  __alloc_pages_slowpath.constprop.0+0x2a3/0xe50
+[152511.624797]  __alloc_frozen_pages_noprof+0x31c/0x330
+[152511.624800]  __alloc_pages_noprof+0x12/0x30
+[152511.624802]  vmbus_alloc_ring+0x78/0xd0
+[152511.624805]  ? __pfx_hvs_channel_cb+0x10/0x10
+[152511.624808]  vmbus_open+0x29/0x80
+[152511.624810]  ? vsock_assign_transport+0x1ed/0x270
+[152511.624815]  hvs_probe+0x1f6/0x4c0
+[152511.624820]  vmbus_probe+0x42/0xa0
+[152511.624824]  really_probe+0xdf/0x3b0
+[152511.624829]  ? __pfx___device_attach_driver+0x10/0x10
+[152511.624832]  __driver_probe_device+0x8a/0x190
+[152511.624835]  driver_probe_device+0x24/0x90
+[152511.624838]  __device_attach_driver+0x98/0x120
+[152511.624841]  bus_for_each_drv+0x8a/0xe0
+[152511.624845]  __device_attach+0xb5/0x1c0
+[152511.624849]  device_initial_probe+0x17/0x20
+[152511.624851]  bus_probe_device+0x9d/0xa0
+[152511.624854]  device_add+0x679/0x8b0
+[152511.624856]  ? srso_alias_return_thunk+0x5/0xfbef5
+[152511.624860]  ? hrtimer_setup+0x27/0x80
+[152511.624864]  device_register+0x1e/0x30
+[152511.624866]  vmbus_device_register+0x87/0x130
+[152511.624869]  vmbus_add_channel_work+0x169/0x220
+[152511.624904]  process_one_work+0x1a2/0x3d0
+[152511.624909]  worker_thread+0x1ae/0x330
+[152511.624912]  ? __pfx_worker_thread+0x10/0x10
+[152511.624915]  kthread+0x111/0x260
+[152511.624918]  ? __pfx_kthread+0x10/0x10
+[152511.624919]  ? srso_alias_return_thunk+0x5/0xfbef5
+[152511.624922]  ? _raw_spin_unlock+0x12/0x30
+[152511.624925]  ? srso_alias_return_thunk+0x5/0xfbef5
+[152511.624926]  ? finish_task_switch.isra.0+0x8d/0x2b0
+[152511.624930]  ? srso_alias_return_thunk+0x5/0xfbef5
+[152511.624932]  ? _raw_spin_unlock_irq+0x12/0x30
+[152511.624934]  ? __pfx_kthread+0x10/0x10
+[152511.624937]  ret_from_fork+0x137/0x190
+[152511.624940]  ? __pfx_kthread+0x10/0x10
+[152511.624942]  ret_from_fork_asm+0x1a/0x30
+[152511.624948]  </TASK>
+[152511.624950] Mem-Info:
+[152511.624960] active_anon:6564134 inactive_anon:1197743 isolated_anon:0
+                 active_file:15230 inactive_file:3197 isolated_file:345
+                 unevictable:5966 dirty:3 writeback:0
+                 slab_reclaimable:22407 slab_unreclaimable:35759
+                 mapped:6786 shmem:325 pagetables:273923
+                 sec_pagetables:0 bounce:0
+                 kernel_misc_reclaimable:0
+                 free:39910 free_pcp:33 free_cma:0
+[152511.624966] Node 0 active_anon:26256536kB inactive_anon:4790972kB active_file:60920kB inactive_file:12788kB unevictable:23864kB isolated(anon):0kB isolated(file):1380kB mapped:27144kB dirty:12kB writeback:0kB shmem:1300kB shmem_thp:0kB shmem_pmdmapped:0kB anon_thp:0kB kernel_stack:7616kB pagetables:1095692kB sec_pagetables:0kB all_unreclaimable? no Balloon:0kB
+[152511.624971] Node 0 DMA32 free:118104kB boost:0kB min:5472kB low:9464kB high:13456kB reserved_highatomic:0KB free_highatomic:0KB active_anon:3583680kB inactive_anon:176456kB active_file:4316kB inactive_file:932kB unevictable:0kB writepending:0kB zspages:0kB present:4061820kB managed:3995648kB mlocked:0kB bounce:0kB free_pcp:0kB local_pcp:0kB free_cma:0kB
+[152511.624976] lowmem_reserve[]: 0 28196 28196 28196
+[152511.624982] Node 0 Normal free:41536kB boost:0kB min:39580kB low:68444kB high:97308kB reserved_highatomic:2048KB free_highatomic:2016KB active_anon:22671420kB inactive_anon:4615032kB active_file:55772kB inactive_file:11808kB unevictable:23864kB writepending:4kB zspages:0kB present:29491200kB managed:28873472kB mlocked:23864kB bounce:0kB free_pcp:132kB local_pcp:0kB free_cma:0kB
+[152511.624988] lowmem_reserve[]: 0 0 0 0
+[152511.624993] Node 0 DMA32: 373*4kB (UME) 322*8kB (UME) 226*16kB (UME) 91*32kB (UME) 30*64kB (UME) 25*128kB (UME) 20*256kB (UME) 14*512kB (UME) 24*1024kB (M) 24*2048kB (M) 4*4096kB (M) = 118116kB
+[152511.625017] Node 0 Normal: 372*4kB (ME) 507*8kB (UME) 349*16kB (UME) 166*32kB (UMEH) 50*64kB (UMEH) 41*128kB (UMEH) 22*256kB (UMEH) 15*512kB (UMEH) 3*1024kB (MH) 0*2048kB 0*4096kB = 41272kB
+[152511.625041] Node 0 hugepages_total=0 hugepages_free=0 hugepages_surp=0 hugepages_size=1048576kB
+[152511.625043] Node 0 hugepages_total=0 hugepages_free=0 hugepages_surp=0 hugepages_size=2048kB
+[152511.625045] 23720 total pagecache pages
+[152511.625046] 1795 pages in swap cache
+[152511.625047] Free swap  = 0kB
+[152511.625048] Total swap = 8388608kB
+[152511.625050] 8388255 pages RAM
+[152511.625051] 0 pages HighMem/MovableOnly
+[152511.625052] 170975 pages reserved
+[152511.625053] 0 pages hwpoisoned
+[152564.091733] systemd-journald[721211]: Under memory pressure, flushing caches.
+[152565.562394] systemd-journald[721211]: Under memory pressure, flushing caches.
+[152568.038949] weston[24186]: segfault at 218 ip 000073d67fb12ffb sp 00007ffcd1b699b0 error 4 in rdp-backend.so[1cffb,73d67fafc000+18000] likely on CPU 1 (core 0, socket 0)
+[152568.038962] Code: 00 00 48 8d 3d 59 71 00 00 e8 b1 94 fe ff 90 41 55 41 54 49 89 d4 55 48 89 f5 53 48 89 fb 48 83 ec 08 48 8b 07 bf ba 00 00 00 <44> 8b a8 18 02 00 00 31 c0 e8 57 90 fe ff 41 39 c5 75 2d 48 8b 7b
+[152568.038970] weston: weston: potentially unexpected fatal signal 11.
+[152568.038974] CPU: 1 UID: 1000 PID: 24186 Comm: weston Not tainted 6.18.58.1-microsoft-standard-WSL2 #1 PREEMPT(none) 
+[152568.038978] RIP: 0033:0x73d67fb12ffb
+[152568.038982] Code: 00 00 48 8d 3d 59 71 00 00 e8 b1 94 fe ff 90 41 55 41 54 49 89 d4 55 48 89 f5 53 48 89 fb 48 83 ec 08 48 8b 07 bf ba 00 00 00 <44> 8b a8 18 02 00 00 31 c0 e8 57 90 fe ff 41 39 c5 75 2d 48 8b 7b
+[152568.038984] RSP: 002b:00007ffcd1b699b0 EFLAGS: 00010202
+[152568.038987] RAX: 0000000000000000 RBX: 000058b2134db490 RCX: 000073d68356aa2d
+[152568.038989] RDX: 0000000000000000 RSI: 000073d67fb0b580 RDI: 00000000000000ba
+[152568.038990] RBP: 000073d67fb0b580 R08: 0000000000000003 R09: 000058b2134daee0
+[152568.038992] R10: 0000000000000004 R11: 0000000000000246 R12: 0000000000000000
+[152568.038993] R13: 0000000000000000 R14: 000058b2134db490 R15: 000058b2134db910
+[152568.038995] FS:  000073d680024d80 GS:  0000000000000000
+[152568.042748] WSL (28070 - CaptureCrash): Capturing crash for pid: 3318410, executable: !usr!bin!weston, signal: 11, port: 50005
+[152671.618383] weston[28073]: segfault at 218 ip 00007f5bdb637ffb sp 00007fff88c53850 error 4 in rdp-backend.so[1cffb,7f5bdb621000+18000] likely on CPU 7 (core 3, socket 0)
+[152671.618405] Code: 00 00 48 8d 3d 59 71 00 00 e8 b1 94 fe ff 90 41 55 41 54 49 89 d4 55 48 89 f5 53 48 89 fb 48 83 ec 08 48 8b 07 bf ba 00 00 00 <44> 8b a8 18 02 00 00 31 c0 e8 57 90 fe ff 41 39 c5 75 2d 48 8b 7b
+[152671.618418] weston: weston: potentially unexpected fatal signal 11.
+[152671.618424] CPU: 7 UID: 1000 PID: 28073 Comm: weston Not tainted 6.18.58.1-microsoft-standard-WSL2 #1 PREEMPT(none) 
+[152671.618429] RIP: 0033:0x7f5bdb637ffb
+[152671.618435] Code: 00 00 48 8d 3d 59 71 00 00 e8 b1 94 fe ff 90 41 55 41 54 49 89 d4 55 48 89 f5 53 48 89 fb 48 83 ec 08 48 8b 07 bf ba 00 00 00 <44> 8b a8 18 02 00 00 31 c0 e8 57 90 fe ff 41 39 c5 75 2d 48 8b 7b
+[152671.618438] RSP: 002b:00007fff88c53850 EFLAGS: 00010206
+[152671.618442] RAX: 0000000000000000 RBX: 000058b5e591c490 RCX: 00007f5bdf08fa2d
+[152671.618444] RDX: 0000000000000000 RSI: 00007f5bdb630580 RDI: 00000000000000ba
+[152671.618446] RBP: 00007f5bdb630580 R08: 0000000000000003 R09: 000058b5e591bee0
+[152671.618448] R10: 0000000000000004 R11: 0000000000000246 R12: 0000000000000000
+[152671.618450] R13: 0000000000000000 R14: 000058b5e591c490 R15: 000058b5e591c910
+[152671.618452] FS:  00007f5bdbb49d80 GS:  0000000000000000
+[152671.631124] WSL (31481 - CaptureCrash): Capturing crash for pid: 3322283, executable: !usr!bin!weston, signal: 11, port: 50005
+[152776.948262] weston[31517]: segfault at 218 ip 000077e558d4cffb sp 00007fff156b4730 error 4 in rdp-backend.so[1cffb,77e558d36000+18000] likely on CPU 8 (core 4, socket 0)
+[152776.948276] Code: 00 00 48 8d 3d 59 71 00 00 e8 b1 94 fe ff 90 41 55 41 54 49 89 d4 55 48 89 f5 53 48 89 fb 48 83 ec 08 48 8b 07 bf ba 00 00 00 <44> 8b a8 18 02 00 00 31 c0 e8 57 90 fe ff 41 39 c5 75 2d 48 8b 7b
+[152776.948285] weston: weston: potentially unexpected fatal signal 11.
+[152776.948289] CPU: 8 UID: 1000 PID: 31517 Comm: weston Not tainted 6.18.58.1-microsoft-standard-WSL2 #1 PREEMPT(none) 
+[152776.948292] RIP: 0033:0x77e558d4cffb
+[152776.948298] Code: 00 00 48 8d 3d 59 71 00 00 e8 b1 94 fe ff 90 41 55 41 54 49 89 d4 55 48 89 f5 53 48 89 fb 48 83 ec 08 48 8b 07 bf ba 00 00 00 <44> 8b a8 18 02 00 00 31 c0 e8 57 90 fe ff 41 39 c5 75 2d 48 8b 7b
+[152776.948299] RSP: 002b:00007fff156b4730 EFLAGS: 00010206
+[152776.948302] RAX: 0000000000000000 RBX: 00006108138c3490 RCX: 000077e55c7a4a2d
+[152776.948303] RDX: 0000000000000000 RSI: 000077e558d45580 RDI: 00000000000000ba
+[152776.948305] RBP: 000077e558d45580 R08: 0000000000000003 R09: 00006108138c2ee0
+[152776.948306] R10: 0000000000000004 R11: 0000000000000246 R12: 0000000000000000
+[152776.948308] R13: 0000000000000000 R14: 00006108138c3490 R15: 00006108138c3910
+[152776.948309] FS:  000077e55925ed80 GS:  0000000000000000
+[152776.949117] WSL (2760 - CaptureCrash): Capturing crash for pid: 3325724, executable: !usr!bin!weston, signal: 11, port: 50005
+[152880.164580] weston[2763]: segfault at 218 ip 0000709e9191fffb sp 00007ffe42d895c0 error 4 in rdp-backend.so[1cffb,709e91909000+18000] likely on CPU 3 (core 1, socket 0)
+[152880.164601] Code: 00 00 48 8d 3d 59 71 00 00 e8 b1 94 fe ff 90 41 55 41 54 49 89 d4 55 48 89 f5 53 48 89 fb 48 83 ec 08 48 8b 07 bf ba 00 00 00 <44> 8b a8 18 02 00 00 31 c0 e8 57 90 fe ff 41 39 c5 75 2d 48 8b 7b
+[152880.164625] weston: weston: potentially unexpected fatal signal 11.
+[152880.164632] CPU: 3 UID: 1000 PID: 2763 Comm: weston Not tainted 6.18.58.1-microsoft-standard-WSL2 #1 PREEMPT(none) 
+[152880.164637] RIP: 0033:0x709e9191fffb
+[152880.164648] Code: 00 00 48 8d 3d 59 71 00 00 e8 b1 94 fe ff 90 41 55 41 54 49 89 d4 55 48 89 f5 53 48 89 fb 48 83 ec 08 48 8b 07 bf ba 00 00 00 <44> 8b a8 18 02 00 00 31 c0 e8 57 90 fe ff 41 39 c5 75 2d 48 8b 7b
+[152880.164651] RSP: 002b:00007ffe42d895c0 EFLAGS: 00010206
+[152880.164654] RAX: 0000000000000000 RBX: 00005e1dfda83490 RCX: 0000709e95377a2d
+[152880.164657] RDX: 0000000000000000 RSI: 0000709e91918580 RDI: 00000000000000ba
+[152880.164659] RBP: 0000709e91918580 R08: 0000000000000003 R09: 00005e1dfda82ee0
+[152880.164661] R10: 0000000000000004 R11: 0000000000000246 R12: 0000000000000000
+[152880.164663] R13: 0000000000000000 R14: 00005e1dfda83490 R15: 00005e1dfda83910
+[152880.164665] FS:  0000709e91e31d80 GS:  0000000000000000
+[152880.168154] WSL (6935 - CaptureCrash): Capturing crash for pid: 3329369, executable: !usr!bin!weston, signal: 11, port: 50005
+[152983.402144] weston[6938]: segfault at 218 ip 00007fdec13d8ffb sp 00007fff1aa9a650 error 4 in rdp-backend.so[1cffb,7fdec13c2000+18000] likely on CPU 7 (core 3, socket 0)
+[152983.402161] Code: 00 00 48 8d 3d 59 71 00 00 e8 b1 94 fe ff 90 41 55 41 54 49 89 d4 55 48 89 f5 53 48 89 fb 48 83 ec 08 48 8b 07 bf ba 00 00 00 <44> 8b a8 18 02 00 00 31 c0 e8 57 90 fe ff 41 39 c5 75 2d 48 8b 7b
+[152983.402171] weston: weston: potentially unexpected fatal signal 11.
+[152983.402175] CPU: 7 UID: 1000 PID: 6938 Comm: weston Not tainted 6.18.58.1-microsoft-standard-WSL2 #1 PREEMPT(none) 
+[152983.402180] RIP: 0033:0x7fdec13d8ffb
+[152983.402184] Code: 00 00 48 8d 3d 59 71 00 00 e8 b1 94 fe ff 90 41 55 41 54 49 89 d4 55 48 89 f5 53 48 89 fb 48 83 ec 08 48 8b 07 bf ba 00 00 00 <44> 8b a8 18 02 00 00 31 c0 e8 57 90 fe ff 41 39 c5 75 2d 48 8b 7b
+[152983.402186] RSP: 002b:00007fff1aa9a650 EFLAGS: 00010206
+[152983.402190] RAX: 0000000000000000 RBX: 000060a54b966490 RCX: 00007fdec4e30a2d
+[152983.402192] RDX: 0000000000000000 RSI: 00007fdec13d1580 RDI: 00000000000000ba
+[152983.402193] RBP: 00007fdec13d1580 R08: 0000000000000003 R09: 000060a54b965ee0
+[152983.402195] R10: 0000000000000004 R11: 0000000000000246 R12: 0000000000000000
+[152983.402197] R13: 0000000000000000 R14: 000060a54b966490 R15: 000060a54b966910
+[152983.402199] FS:  00007fdec18ead80 GS:  0000000000000000
+[152983.403222] WSL (7099 - CaptureCrash): Capturing crash for pid: 3333526, executable: !usr!bin!weston, signal: 11, port: 50005
+[153086.336077] weston[7102]: segfault at 218 ip 00007dc34b595ffb sp 00007ffe87648750 error 4 in rdp-backend.so[1cffb,7dc34b57f000+18000] likely on CPU 9 (core 4, socket 0)
+[153086.336090] Code: 00 00 48 8d 3d 59 71 00 00 e8 b1 94 fe ff 90 41 55 41 54 49 89 d4 55 48 89 f5 53 48 89 fb 48 83 ec 08 48 8b 07 bf ba 00 00 00 <44> 8b a8 18 02 00 00 31 c0 e8 57 90 fe ff 41 39 c5 75 2d 48 8b 7b
+[153086.336098] weston: weston: potentially unexpected fatal signal 11.
+[153086.336102] CPU: 9 UID: 1000 PID: 7102 Comm: weston Not tainted 6.18.58.1-microsoft-standard-WSL2 #1 PREEMPT(none) 
+[153086.336106] RIP: 0033:0x7dc34b595ffb
+[153086.336111] Code: 00 00 48 8d 3d 59 71 00 00 e8 b1 94 fe ff 90 41 55 41 54 49 89 d4 55 48 89 f5 53 48 89 fb 48 83 ec 08 48 8b 07 bf ba 00 00 00 <44> 8b a8 18 02 00 00 31 c0 e8 57 90 fe ff 41 39 c5 75 2d 48 8b 7b
+[153086.336113] RSP: 002b:00007ffe87648750 EFLAGS: 00010206
+[153086.336116] RAX: 0000000000000000 RBX: 00006049448f2490 RCX: 00007dc34efeda2d
+[153086.336118] RDX: 0000000000000000 RSI: 00007dc34b58e580 RDI: 00000000000000ba
+[153086.336120] RBP: 00007dc34b58e580 R08: 0000000000000003 R09: 00006049448f1ee0
+[153086.336121] R10: 0000000000000004 R11: 0000000000000246 R12: 0000000000000000
+[153086.336123] R13: 0000000000000000 R14: 00006049448f2490 R15: 00006049448f2910
+[153086.336124] FS:  00007dc34baa7d80 GS:  0000000000000000
+[153086.336855] WSL (7231 - CaptureCrash): Capturing crash for pid: 3333689, executable: !usr!bin!weston, signal: 11, port: 50005
+[153189.083296] weston[7234]: segfault at 218 ip 0000769e3a550ffb sp 00007fff5e732620 error 4 in rdp-backend.so[1cffb,769e3a53a000+18000] likely on CPU 2 (core 1, socket 0)
+[153189.083309] Code: 00 00 48 8d 3d 59 71 00 00 e8 b1 94 fe ff 90 41 55 41 54 49 89 d4 55 48 89 f5 53 48 89 fb 48 83 ec 08 48 8b 07 bf ba 00 00 00 <44> 8b a8 18 02 00 00 31 c0 e8 57 90 fe ff 41 39 c5 75 2d 48 8b 7b
+[153189.083317] weston: weston: potentially unexpected fatal signal 11.
+[153189.083321] CPU: 2 UID: 1000 PID: 7234 Comm: weston Not tainted 6.18.58.1-microsoft-standard-WSL2 #1 PREEMPT(none) 
+[153189.083325] RIP: 0033:0x769e3a550ffb
+[153189.083330] Code: 00 00 48 8d 3d 59 71 00 00 e8 b1 94 fe ff 90 41 55 41 54 49 89 d4 55 48 89 f5 53 48 89 fb 48 83 ec 08 48 8b 07 bf ba 00 00 00 <44> 8b a8 18 02 00 00 31 c0 e8 57 90 fe ff 41 39 c5 75 2d 48 8b 7b
+[153189.083332] RSP: 002b:00007fff5e732620 EFLAGS: 00010202
+[153189.083334] RAX: 0000000000000000 RBX: 00005bafdb340490 RCX: 0000769e3dfa8a2d
+[153189.083336] RDX: 0000000000000000 RSI: 0000769e3a549580 RDI: 00000000000000ba
+[153189.083337] RBP: 0000769e3a549580 R08: 0000000000000003 R09: 00005bafdb33fee0
+[153189.083339] R10: 0000000000000004 R11: 0000000000000246 R12: 0000000000000000
+[153189.083340] R13: 0000000000000000 R14: 00005bafdb340490 R15: 00005bafdb340910
+[153189.083342] FS:  0000769e3aa62d80 GS:  0000000000000000
+[153189.084185] WSL (7392 - CaptureCrash): Capturing crash for pid: 3333818, executable: !usr!bin!weston, signal: 11, port: 50005
+[153291.879028] weston[7395]: segfault at 218 ip 0000722d9500dffb sp 00007fffe6d20f60 error 4 in rdp-backend.so[1cffb,722d94ff7000+18000] likely on CPU 11 (core 5, socket 0)
+[153291.879041] Code: 00 00 48 8d 3d 59 71 00 00 e8 b1 94 fe ff 90 41 55 41 54 49 89 d4 55 48 89 f5 53 48 89 fb 48 83 ec 08 48 8b 07 bf ba 00 00 00 <44> 8b a8 18 02 00 00 31 c0 e8 57 90 fe ff 41 39 c5 75 2d 48 8b 7b
+[153291.879049] weston: weston: potentially unexpected fatal signal 11.
+[153291.879053] CPU: 11 UID: 1000 PID: 7395 Comm: weston Not tainted 6.18.58.1-microsoft-standard-WSL2 #1 PREEMPT(none) 
+[153291.879056] RIP: 0033:0x722d9500dffb
+[153291.879061] Code: 00 00 48 8d 3d 59 71 00 00 e8 b1 94 fe ff 90 41 55 41 54 49 89 d4 55 48 89 f5 53 48 89 fb 48 83 ec 08 48 8b 07 bf ba 00 00 00 <44> 8b a8 18 02 00 00 31 c0 e8 57 90 fe ff 41 39 c5 75 2d 48 8b 7b
+[153291.879063] RSP: 002b:00007fffe6d20f60 EFLAGS: 00010206
+[153291.879066] RAX: 0000000000000000 RBX: 00005b5b7ee25490 RCX: 0000722d98a65a2d
+[153291.879067] RDX: 0000000000000000 RSI: 0000722d95006580 RDI: 00000000000000ba
+[153291.879069] RBP: 0000722d95006580 R08: 0000000000000003 R09: 00005b5b7ee24ee0
+[153291.879070] R10: 0000000000000004 R11: 0000000000000246 R12: 0000000000000000
+[153291.879071] R13: 0000000000000000 R14: 00005b5b7ee25490 R15: 00005b5b7ee25910
+[153291.879073] FS:  0000722d9551fd80 GS:  0000000000000000
+[153291.880083] WSL (7647 - CaptureCrash): Capturing crash for pid: 3333976, executable: !usr!bin!weston, signal: 11, port: 50005
+[153394.882733] weston[7652]: segfault at 218 ip 000077eca536dffb sp 00007ffeae10be00 error 4 in rdp-backend.so[1cffb,77eca5357000+18000] likely on CPU 9 (core 4, socket 0)
+[153394.882746] Code: 00 00 48 8d 3d 59 71 00 00 e8 b1 94 fe ff 90 41 55 41 54 49 89 d4 55 48 89 f5 53 48 89 fb 48 83 ec 08 48 8b 07 bf ba 00 00 00 <44> 8b a8 18 02 00 00 31 c0 e8 57 90 fe ff 41 39 c5 75 2d 48 8b 7b
+[153394.882754] weston: weston: potentially unexpected fatal signal 11.
+[153394.882757] CPU: 9 UID: 1000 PID: 7652 Comm: weston Not tainted 6.18.58.1-microsoft-standard-WSL2 #1 PREEMPT(none) 
+[153394.882761] RIP: 0033:0x77eca536dffb
+[153394.882765] Code: 00 00 48 8d 3d 59 71 00 00 e8 b1 94 fe ff 90 41 55 41 54 49 89 d4 55 48 89 f5 53 48 89 fb 48 83 ec 08 48 8b 07 bf ba 00 00 00 <44> 8b a8 18 02 00 00 31 c0 e8 57 90 fe ff 41 39 c5 75 2d 48 8b 7b
+[153394.882767] RSP: 002b:00007ffeae10be00 EFLAGS: 00010206
+[153394.882769] RAX: 0000000000000000 RBX: 00005a41c696e490 RCX: 000077eca8dc5a2d
+[153394.882771] RDX: 0000000000000000 RSI: 000077eca5366580 RDI: 00000000000000ba
+[153394.882772] RBP: 000077eca5366580 R08: 0000000000000003 R09: 00005a41c696dee0
+[153394.882774] R10: 0000000000000004 R11: 0000000000000246 R12: 0000000000000000
+[153394.882775] R13: 0000000000000000 R14: 00005a41c696e490 R15: 00005a41c696e910
+[153394.882777] FS:  000077eca587fd80 GS:  0000000000000000
+[153394.883534] WSL (7881 - CaptureCrash): Capturing crash for pid: 3334230, executable: !usr!bin!weston, signal: 11, port: 50005
+[153452.631461] MemoryReclaim (159): drop_caches: 3
+[153497.640812] weston[7884]: segfault at 218 ip 00007e4c2c399ffb sp 00007ffdcaaa7f30 error 4 in rdp-backend.so[1cffb,7e4c2c383000+18000] likely on CPU 10 (core 5, socket 0)
+[153497.640846] Code: 00 00 48 8d 3d 59 71 00 00 e8 b1 94 fe ff 90 41 55 41 54 49 89 d4 55 48 89 f5 53 48 89 fb 48 83 ec 08 48 8b 07 bf ba 00 00 00 <44> 8b a8 18 02 00 00 31 c0 e8 57 90 fe ff 41 39 c5 75 2d 48 8b 7b
+[153497.640856] weston: weston: potentially unexpected fatal signal 11.
+[153497.640860] CPU: 10 UID: 1000 PID: 7884 Comm: weston Not tainted 6.18.58.1-microsoft-standard-WSL2 #1 PREEMPT(none) 
+[153497.640863] RIP: 0033:0x7e4c2c399ffb
+[153497.640868] Code: 00 00 48 8d 3d 59 71 00 00 e8 b1 94 fe ff 90 41 55 41 54 49 89 d4 55 48 89 f5 53 48 89 fb 48 83 ec 08 48 8b 07 bf ba 00 00 00 <44> 8b a8 18 02 00 00 31 c0 e8 57 90 fe ff 41 39 c5 75 2d 48 8b 7b
+[153497.640870] RSP: 002b:00007ffdcaaa7f30 EFLAGS: 00010206
+[153497.640873] RAX: 0000000000000000 RBX: 000055ad2f538490 RCX: 00007e4c2fdf1a2d
+[153497.640874] RDX: 0000000000000000 RSI: 00007e4c2c392580 RDI: 00000000000000ba
+[153497.640876] RBP: 00007e4c2c392580 R08: 0000000000000003 R09: 000055ad2f537ee0
+[153497.640877] R10: 0000000000000004 R11: 0000000000000246 R12: 0000000000000000
+[153497.640879] R13: 0000000000000000 R14: 000055ad2f538490 R15: 000055ad2f538910
+[153497.640880] FS:  00007e4c2c8abd80 GS:  0000000000000000
+[153497.641881] WSL (8099 - CaptureCrash): Capturing crash for pid: 3334459, executable: !usr!bin!weston, signal: 11, port: 50005
+[153600.561635] weston[8102]: segfault at 218 ip 0000740fe25b2ffb sp 00007ffdd4cab7d0 error 4 in rdp-backend.so[1cffb,740fe259c000+18000] likely on CPU 11 (core 5, socket 0)
+[153600.561648] Code: 00 00 48 8d 3d 59 71 00 00 e8 b1 94 fe ff 90 41 55 41 54 49 89 d4 55 48 89 f5 53 48 89 fb 48 83 ec 08 48 8b 07 bf ba 00 00 00 <44> 8b a8 18 02 00 00 31 c0 e8 57 90 fe ff 41 39 c5 75 2d 48 8b 7b
+[153600.561655] weston: weston: potentially unexpected fatal signal 11.
+[153600.561659] CPU: 11 UID: 1000 PID: 8102 Comm: weston Not tainted 6.18.58.1-microsoft-standard-WSL2 #1 PREEMPT(none) 
+[153600.561663] RIP: 0033:0x740fe25b2ffb
+[153600.561666] Code: 00 00 48 8d 3d 59 71 00 00 e8 b1 94 fe ff 90 41 55 41 54 49 89 d4 55 48 89 f5 53 48 89 fb 48 83 ec 08 48 8b 07 bf ba 00 00 00 <44> 8b a8 18 02 00 00 31 c0 e8 57 90 fe ff 41 39 c5 75 2d 48 8b 7b
+[153600.561668] RSP: 002b:00007ffdd4cab7d0 EFLAGS: 00010202
+[153600.561671] RAX: 0000000000000000 RBX: 00005dd76539e490 RCX: 0000740fe600aa2d
+[153600.561672] RDX: 0000000000000000 RSI: 0000740fe25ab580 RDI: 00000000000000ba
+[153600.561674] RBP: 0000740fe25ab580 R08: 0000000000000003 R09: 00005dd76539dee0
+[153600.561675] R10: 0000000000000004 R11: 0000000000000246 R12: 0000000000000000
+[153600.561676] R13: 0000000000000000 R14: 00005dd76539e490 R15: 00005dd76539e910
+[153600.561678] FS:  0000740fe2ac4d80 GS:  0000000000000000
+[153600.562421] WSL (8401 - CaptureCrash): Capturing crash for pid: 3334673, executable: !usr!bin!weston, signal: 11, port: 50005
+[153672.831589] MemoryReclaim (159): drop_caches: 3
+[153703.719784] weston[8405]: segfault at 218 ip 00007e24e5ebaffb sp 00007ffe2881ae10 error 4 in rdp-backend.so[1cffb,7e24e5ea4000+18000] likely on CPU 10 (core 5, socket 0)
+[153703.719813] Code: 00 00 48 8d 3d 59 71 00 00 e8 b1 94 fe ff 90 41 55 41 54 49 89 d4 55 48 89 f5 53 48 89 fb 48 83 ec 08 48 8b 07 bf ba 00 00 00 <44> 8b a8 18 02 00 00 31 c0 e8 57 90 fe ff 41 39 c5 75 2d 48 8b 7b
+[153703.719832] weston: weston: potentially unexpected fatal signal 11.
+[153703.719839] CPU: 10 UID: 1000 PID: 8405 Comm: weston Not tainted 6.18.58.1-microsoft-standard-WSL2 #1 PREEMPT(none) 
+[153703.719844] RIP: 0033:0x7e24e5ebaffb
+[153703.719853] Code: 00 00 48 8d 3d 59 71 00 00 e8 b1 94 fe ff 90 41 55 41 54 49 89 d4 55 48 89 f5 53 48 89 fb 48 83 ec 08 48 8b 07 bf ba 00 00 00 <44> 8b a8 18 02 00 00 31 c0 e8 57 90 fe ff 41 39 c5 75 2d 48 8b 7b
+[153703.719857] RSP: 002b:00007ffe2881ae10 EFLAGS: 00010202
+[153703.719864] RAX: 0000000000000000 RBX: 00005d98f8797490 RCX: 00007e24e9912a2d
+[153703.719868] RDX: 0000000000000000 RSI: 00007e24e5eb3580 RDI: 00000000000000ba
+[153703.719872] RBP: 00007e24e5eb3580 R08: 0000000000000003 R09: 00005d98f8796ee0
+[153703.719876] R10: 0000000000000004 R11: 0000000000000246 R12: 0000000000000000
+[153703.719877] R13: 0000000000000000 R14: 00005d98f8797490 R15: 00005d98f8797910
+[153703.719882] FS:  00007e24e63ccd80 GS:  0000000000000000
+[153703.762870] WSL (8582 - CaptureCrash): Capturing crash for pid: 3334975, executable: !usr!bin!weston, signal: 11, port: 50005
+[153704.818270] kworker/0:2: page allocation failure: order:7, mode:0xdc0(GFP_KERNEL|__GFP_ZERO), nodemask=(null),cpuset=/,mems_allowed=0
+[153704.818306] CPU: 0 UID: 0 PID: 7987 Comm: kworker/0:2 Not tainted 6.18.58.1-microsoft-standard-WSL2 #1 PREEMPT(none) 
+[153704.818314] Workqueue: hv_pri_chan vmbus_add_channel_work
+[153704.818324] Call Trace:
+[153704.818341]  <TASK>
+[153704.818349]  dump_stack_lvl+0x5f/0x80
+[153704.818356]  dump_stack+0x14/0x20
+[153704.818359]  warn_alloc+0x10a/0x180
+[153704.818369]  __alloc_pages_slowpath.constprop.0+0x2a3/0xe50
+[153704.818377]  __alloc_frozen_pages_noprof+0x31c/0x330
+[153704.818383]  __alloc_pages_noprof+0x12/0x30
+[153704.818387]  vmbus_alloc_ring+0x78/0xd0
+[153704.818392]  ? __pfx_hvs_channel_cb+0x10/0x10
+[153704.818395]  vmbus_open+0x29/0x80
+[153704.818399]  ? vsock_assign_transport+0x1ed/0x270
+[153704.818406]  hvs_probe+0x1f6/0x4c0
+[153704.818413]  vmbus_probe+0x42/0xa0
+[153704.818417]  really_probe+0xdf/0x3b0
+[153704.818425]  ? __pfx___device_attach_driver+0x10/0x10
+[153704.818430]  __driver_probe_device+0x8a/0x190
+[153704.818435]  driver_probe_device+0x24/0x90
+[153704.818439]  __device_attach_driver+0x98/0x120
+[153704.818444]  bus_for_each_drv+0x8a/0xe0
+[153704.818450]  __device_attach+0xb5/0x1c0
+[153704.818454]  device_initial_probe+0x17/0x20
+[153704.818456]  bus_probe_device+0x9d/0xa0
+[153704.818461]  device_add+0x679/0x8b0
+[153704.818464]  ? srso_alias_return_thunk+0x5/0xfbef5
+[153704.818667]  ? hrtimer_setup+0x27/0x80
+[153704.818675]  device_register+0x1e/0x30
+[153704.818701]  vmbus_device_register+0x87/0x130
+[153704.818706]  vmbus_add_channel_work+0x169/0x220
+[153704.818712]  process_one_work+0x1a2/0x3d0
+[153704.818720]  worker_thread+0x1ae/0x330
+[153704.818724]  ? srso_alias_return_thunk+0x5/0xfbef5
+[153704.818804]  ? __pfx_worker_thread+0x10/0x10
+[153704.818809]  kthread+0x111/0x260
+[153704.818814]  ? __pfx_kthread+0x10/0x10
+[153704.818817]  ? srso_alias_return_thunk+0x5/0xfbef5
+[153704.818820]  ? _raw_spin_unlock+0x12/0x30
+[153704.818826]  ? srso_alias_return_thunk+0x5/0xfbef5
+[153704.818829]  ? finish_task_switch.isra.0+0x8d/0x2b0
+[153704.818834]  ? srso_alias_return_thunk+0x5/0xfbef5
+[153704.818837]  ? _raw_spin_unlock_irq+0x12/0x30
+[153704.818841]  ? __pfx_kthread+0x10/0x10
+[153704.818845]  ret_from_fork+0x137/0x190
+[153704.818850]  ? __pfx_kthread+0x10/0x10
+[153704.818852]  ret_from_fork_asm+0x1a/0x30
+[153704.818861]  </TASK>
+[153704.820241] Mem-Info:
+[153704.820246] active_anon:1285 inactive_anon:8036357 isolated_anon:96
+                 active_file:10929 inactive_file:13038 isolated_file:0
+                 unevictable:0 dirty:3 writeback:1451
+                 slab_reclaimable:5772 slab_unreclaimable:20532
+                 mapped:5565 shmem:292 pagetables:20532
+                 sec_pagetables:0 bounce:0
+                 kernel_misc_reclaimable:0
+                 free:51921 free_pcp:62 free_cma:0
+[153704.820273] Node 0 active_anon:5140kB inactive_anon:32145428kB active_file:43716kB inactive_file:52152kB unevictable:0kB isolated(anon):384kB isolated(file):0kB mapped:22260kB dirty:12kB writeback:5804kB shmem:1168kB shmem_thp:0kB shmem_pmdmapped:0kB anon_thp:0kB kernel_stack:4944kB pagetables:82128kB sec_pagetables:0kB all_unreclaimable? no Balloon:0kB
+[153704.820302] Node 0 DMA32 free:118068kB boost:0kB min:5472kB low:9464kB high:13456kB reserved_highatomic:0KB free_highatomic:0KB active_anon:60kB inactive_anon:3868444kB active_file:28kB inactive_file:28kB unevictable:0kB writepending:0kB zspages:0kB present:4061820kB managed:3995648kB mlocked:0kB bounce:0kB free_pcp:0kB local_pcp:0kB free_cma:0kB
+[153704.820310] lowmem_reserve[]: 0 28196 28196 28196
+[153704.820345] Node 0 Normal free:89032kB boost:47104kB min:86684kB low:115548kB high:144412kB reserved_highatomic:2048KB free_highatomic:2016KB active_anon:5080kB inactive_anon:28276868kB active_file:43692kB inactive_file:52120kB unevictable:0kB writepending:5816kB zspages:0kB present:29491200kB managed:28873472kB mlocked:0kB bounce:0kB free_pcp:1136kB local_pcp:32kB free_cma:0kB
+[153704.820372] lowmem_reserve[]: 0 0 0 0
+[153704.820491] Node 0 DMA32: 14*4kB (UE) 39*8kB (UME) 48*16kB (UME) 78*32kB (UME) 74*64kB (UME) 77*128kB (UME) 62*256kB (UME) 40*512kB (UME) 0*1024kB 1*2048kB (M) 15*4096kB (M) = 118064kB
+[153704.821528] Node 0 Normal: 22*4kB (M) 33*8kB (UM) 34*16kB (UM) 46*32kB (UMH) 64*64kB (UMH) 258*128kB (UMH) 181*256kB (UMH) 1*512kB (H) 1*1024kB (H) 0*2048kB 0*4096kB = 87360kB
+[153704.822707] Node 0 hugepages_total=0 hugepages_free=0 hugepages_surp=0 hugepages_size=1048576kB
+[153704.822712] Node 0 hugepages_total=0 hugepages_free=0 hugepages_surp=0 hugepages_size=2048kB
+[153704.822717] 35135 total pagecache pages
+[153704.822719] 10895 pages in swap cache
+[153704.822720] Free swap  = 1425988kB
+[153704.822724] Total swap = 8388608kB
+[153704.822726] 8388255 pages RAM
+[153704.822727] 0 pages HighMem/MovableOnly
+[153704.822732] 170975 pages reserved
+[153704.822734] 0 pages hwpoisoned
+[153734.855058] WSL (3309883 - Relay) ERROR: UtilAcceptVsock:281: accept4 failed 110
+[153808.034425] weston[8592]: segfault at 218 ip 000075debeb8fffb sp 00007ffcaf9bbdf0 error 4 in rdp-backend.so[1cffb,75debeb79000+18000] likely on CPU 2 (core 1, socket 0)
+[153808.034438] Code: 00 00 48 8d 3d 59 71 00 00 e8 b1 94 fe ff 90 41 55 41 54 49 89 d4 55 48 89 f5 53 48 89 fb 48 83 ec 08 48 8b 07 bf ba 00 00 00 <44> 8b a8 18 02 00 00 31 c0 e8 57 90 fe ff 41 39 c5 75 2d 48 8b 7b
+[153808.034445] weston: weston: potentially unexpected fatal signal 11.
+[153808.034448] CPU: 2 UID: 1000 PID: 8592 Comm: weston Not tainted 6.18.58.1-microsoft-standard-WSL2 #1 PREEMPT(none) 
+[153808.034452] RIP: 0033:0x75debeb8fffb
+[153808.034455] Code: 00 00 48 8d 3d 59 71 00 00 e8 b1 94 fe ff 90 41 55 41 54 49 89 d4 55 48 89 f5 53 48 89 fb 48 83 ec 08 48 8b 07 bf ba 00 00 00 <44> 8b a8 18 02 00 00 31 c0 e8 57 90 fe ff 41 39 c5 75 2d 48 8b 7b
+[153808.034457] RSP: 002b:00007ffcaf9bbdf0 EFLAGS: 00010206
+[153808.034459] RAX: 0000000000000000 RBX: 00005abfceed1490 RCX: 000075dec25e7a2d
+[153808.034461] RDX: 0000000000000000 RSI: 000075debeb88580 RDI: 00000000000000ba
+[153808.034462] RBP: 000075debeb88580 R08: 0000000000000003 R09: 00005abfceed0ee0
+[153808.034464] R10: 0000000000000004 R11: 0000000000000246 R12: 0000000000000000
+[153808.034465] R13: 0000000000000000 R14: 00005abfceed1490 R15: 00005abfceed1910
+[153808.034466] FS:  000075debf0a1d80 GS:  0000000000000000
+[153808.035238] WSL (8883 - CaptureCrash): Capturing crash for pid: 3335159, executable: !usr!bin!weston, signal: 11, port: 50005

@@ -1,0 +1,22 @@
+{
+  "AutoDownloadUpdates": true,
+  "AutoStart": false,
+  "DesktopTerminalEnabled": false,
+  "DisplayedOnboarding": true,
+  "DockerAppLaunchPath": "/Applications/Docker.app",
+  "DockerBinInstallPath": "system",
+  "EnableCliHints": true,
+  "EnableDefaultDockerSocket": true,
+  "EnableDockerAI": false,
+  "EngineTypeMac": "docker-vmm",
+  "LastContainerdSnapshotterEnable": 0,
+  "LicenseTermsVersion": 2,
+  "MemoryMiB": 16384,
+  "SettingsVersion": 49,
+  "ShowInstallScreen": false,
+  "UpdateInstallTime": 0,
+  "UpdateInstallerPid": 0,
+  "UpdatePreviousVersion": "",
+  "UseContainerdSnapshotter": false,
+  "UseLibkrun": true
+}

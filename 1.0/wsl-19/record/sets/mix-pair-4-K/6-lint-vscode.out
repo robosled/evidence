@@ -1,0 +1,4 @@
+robosled: waiting for mem 4.7 GiB: position 1 (0s); needs 4.7 GiB, 4.1 GiB free; holders: check:lint-vscode pid 464445 mem 4.7 GiB (15s), check:tsc-vscode pid 464896 mem 6.7 GiB (12s), check:tsc-vscode pid 464942 mem 6.7 GiB (9s), check:cargo-rg pid 464953 mem 564 MiB (6s), check:tsc-vscode pid 465130 mem 6.7 GiB (2s); if your tool has a time limit, run this in the background or raise the limit
+oxlint: checking the full repository.
+oxlint: checked 15345 files in 34978ms with 9 processes (the slowest took 33506ms).
+robosled: check:lint-vscode peaked at 4.6 GiB; its next run reserves 4.5 GiB

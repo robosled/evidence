@@ -1,0 +1,23 @@
+robosled: waiting for mem 1.6 GiB: position 4 (0s); needs 1.6 GiB, 294 MiB free; holders: check:fastapi2-tests pid 24204 mem 2.4 GiB (22s), check:sqlalchemy-sql pid 24241 mem 1.4 GiB (20s), check:sqlalchemy2-orm pid 24285 mem 2.1 GiB (18s), check:caddy-gotest pid 24331 mem 1.4 GiB (16s), check:vue-vitest pid 24534 mem 1.6 GiB (14s), check:caddy-ctr-build pid 24632 mem 14 MiB (12s), check:caddy-ctr-build pid 25365 mem 14 MiB (4s); if your tool has a time limit, run this in the background or raise the limit
+robosled: waiting for mem 1.6 GiB: position 4 (30s); needs 1.6 GiB, 317 MiB free; holders: check:fastapi2-tests pid 24204 mem 2.4 GiB (52s), check:sqlalchemy-sql pid 24241 mem 1.4 GiB (50s), check:sqlalchemy2-orm pid 24285 mem 2.1 GiB (48s), check:caddy-gotest pid 24331 mem 1.4 GiB (46s), check:vue-vitest pid 24534 mem 1.6 GiB (44s), check:caddy-ctr-build pid 24632 mem 14 MiB (42s), check:caddy-ctr-build pid 25365 mem 14 MiB (34s), check:caddy-ctr-build pid 25619 mem 14 MiB (22s), check:fastapi-mypy pid 25547 mem 355 MiB (20s), check:sqlalchemy-engine pid 25575 mem 732 MiB (3s)
+robosled: waiting for mem 1.6 GiB: position 4 (1m00s); needs 1.6 GiB, 932 MiB free; holders: check:sqlalchemy-sql pid 24241 mem 1.4 GiB (1m20s), check:sqlalchemy2-orm pid 24285 mem 2.1 GiB (1m18s), check:caddy-gotest pid 24331 mem 1.4 GiB (1m16s), check:vue-vitest pid 24534 mem 1.6 GiB (1m14s), check:caddy-ctr-build pid 25365 mem 14 MiB (1m04s), check:caddy-ctr-build pid 25619 mem 14 MiB (52s), check:fastapi-mypy pid 25547 mem 355 MiB (50s), check:sqlalchemy-engine pid 25575 mem 732 MiB (34s)
+(node:27703) [DEP0169] DeprecationWarning: `url.parse()` behavior is not standardized and prone to errors that have security implications. Use the WHATWG URL API instead. CVEs are not issued for `url.parse()` vulnerabilities.
+(Use `node --trace-deprecation ...` to show where the warning was created)
+DEPRECATION WARNING [import]: Sass @import rules are deprecated and will be removed in Dart Sass 3.0.0.
+
+More info and automated migrator: https://sass-lang.com/d/import
+
+  ╷
+2 │         @import "./import.scss";
+  │                 ^^^^^^^^^^^^^^^
+  ╵
+    packages/compiler-sfc/__tests__/fixture/test.scss 2:17  root stylesheet
+
+(node:27703) [DEP0169] DeprecationWarning: `url.parse()` behavior is not standardized and prone to errors that have security implications. Use the WHATWG URL API instead. CVEs are not issued for `url.parse()` vulnerabilities.
+(Use `node --trace-deprecation ...` to show where the warning was created)
+(node:27703) [DEP0169] DeprecationWarning: `url.parse()` behavior is not standardized and prone to errors that have security implications. Use the WHATWG URL API instead. CVEs are not issued for `url.parse()` vulnerabilities.
+(Use `node --trace-deprecation ...` to show where the warning was created)
+[90mstderr[2m | packages/server-renderer/__tests__/ssrRenderAttrs.spec.ts[2m > [22m[2mssr: renderAttrs[2m > [22m[2mignore attr names containing carriage returns
+[22m[39munsafe attribute name: xautofocusonfocus
+
+robosled: check:vue2-vitest peaked at 1.5 GiB; its next run reserves 1.6 GiB

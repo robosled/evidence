@@ -1,0 +1,4 @@
+robosled: waiting for mem 6.7 GiB: position 1 (0s); needs 6.7 GiB, 6.3 GiB free; holders: check:go-prom pid 57743 mem 648 MiB (9s), check:pytest-sa pid 58402 mem 728 MiB (6s), check:tsc-vscode pid 58542 mem 6.7 GiB (3s); if your tool has a time limit, run this in the background or raise the limit
+robosled: waiting for mem 6.7 GiB: position 1 (30s); needs 6.7 GiB, 5.1 GiB free; holders: check:go-prom pid 57743 mem 648 MiB (39s), check:pytest-sa pid 58402 mem 728 MiB (36s), check:tsc-vscode pid 58542 mem 6.7 GiB (33s), check:vitest-vue pid 58663 mem 867 MiB (24s)
+robosled: waiting for mem 6.7 GiB: position 1 (1m00s); needs 6.7 GiB, 5.7 GiB free; holders: check:go-prom pid 57743 mem 648 MiB (1m09s), check:pytest-sa pid 58402 mem 728 MiB (1m06s), check:tsc-vscode pid 58542 mem 6.7 GiB (1m03s), check:vitest-vue pid 58663 mem 867 MiB (54s)
+robosled: check:tsc-vscode peaked at 7 GiB; its next run reserves 6.7 GiB

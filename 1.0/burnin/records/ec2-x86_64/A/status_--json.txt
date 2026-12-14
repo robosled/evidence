@@ -1,0 +1,50 @@
+{
+  "schema": 1,
+  "state_dir": "$HOME/burnin/out/robosled-1.0.0/state",
+  "format": 8,
+  "format_understood": true,
+  "format_error": "",
+  "gen": 3,
+  "reconciled_ns": 1797228199582910186,
+  "config_error": "",
+  "config_warnings": [],
+  "degraded": null,
+  "section": {
+    "holder": null
+  },
+  "mem": {
+    "reserved_mib": 0,
+    "free_mib": 15061,
+    "machine_mib": 15701,
+    "reserve_mib": 0,
+    "reserve_pct": 0,
+    "headroom_mib": 15061,
+    "room_mib": 15061,
+    "admits_mib": 15061,
+    "outside_mib": 640,
+    "outside_pct": 4
+  },
+  "watch": {
+    "level": "",
+    "protecting": false,
+    "reason": "no robosled job is running",
+    "next_victim": "",
+    "learning": 0,
+    "mode": "enforce",
+    "mode_source": "config",
+    "mode_until_ns": 0
+  },
+  "holds": [],
+  "tickets": [],
+  "sent": [],
+  "cancel_requests": [],
+  "start_requests": [],
+  "head": null,
+  "ignored": {
+    "queue": 0,
+    "holds": 0,
+    "cancel": 0,
+    "start": 0,
+    "order": 0
+  }
+}

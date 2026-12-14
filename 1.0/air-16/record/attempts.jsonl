@@ -1,0 +1,20 @@
+{"part": "B", "pair": 1, "tag": "pair-1", "t0": "2026-12-14T06:12:38Z", "t1": "2026-12-14T06:23:48Z", "complete": false, "rcs": [0], "pool_seen": false, "pool_jobs": [], "leftover": [], "void": false}
+{"part": "B", "pair": 1, "tag": "pair-1", "t0": "2026-12-14T06:12:38Z", "t1": "2026-12-14T06:31:13Z", "complete": true, "rcs": [0, 0], "pool_seen": false, "pool_jobs": [], "leftover": [], "void": false}
+{"part": "B", "pair": 2, "tag": "pair-2", "t0": "2026-12-14T06:31:24Z", "t1": "2026-12-14T06:38:00Z", "complete": false, "rcs": [0], "pool_seen": false, "pool_jobs": [], "leftover": [], "void": false}
+{"part": "B", "pair": 2, "tag": "pair-2", "t0": "2026-12-14T06:31:24Z", "t1": "2026-12-14T06:50:24Z", "complete": true, "rcs": [0, 0], "pool_seen": false, "pool_jobs": [], "leftover": [], "void": false}
+{"part": "B", "pair": 3, "tag": "pair-3", "t0": "2026-12-14T06:50:35Z", "t1": "2026-12-14T07:02:36Z", "complete": false, "rcs": [0], "pool_seen": false, "pool_jobs": [], "leftover": [], "void": false}
+{"part": "B", "pair": 3, "tag": "pair-3", "t0": "2026-12-14T06:50:35Z", "t1": "2026-12-14T07:09:47Z", "complete": true, "rcs": [0, 0], "pool_seen": false, "pool_jobs": [], "leftover": [], "void": false}
+{"part": "B", "pair": 4, "tag": "pair-4", "t0": "2026-12-14T07:09:58Z", "t1": "2026-12-14T07:16:44Z", "complete": false, "rcs": [0], "pool_seen": false, "pool_jobs": [], "leftover": [], "void": false}
+{"part": "B", "pair": 4, "tag": "pair-4", "t0": "2026-12-14T07:09:58Z", "t1": "2026-12-14T07:27:29Z", "complete": true, "rcs": [0, 0], "pool_seen": false, "pool_jobs": [], "leftover": [], "void": false}
+{"part": "B", "pair": 5, "tag": "pair-5", "t0": "2026-12-14T07:27:40Z", "t1": "2026-12-14T07:38:42Z", "complete": false, "rcs": [0], "pool_seen": false, "pool_jobs": [], "leftover": [], "void": false}
+{"part": "B", "pair": 5, "tag": "pair-5", "t0": "2026-12-14T07:27:40Z", "t1": "2026-12-14T07:46:02Z", "complete": true, "rcs": [0, 0], "pool_seen": false, "pool_jobs": [], "leftover": [], "void": false}
+{"part": "B", "pair": 6, "tag": "pair-6", "t0": "2026-12-14T07:46:13Z", "t1": "2026-12-14T07:52:55Z", "complete": false, "rcs": [0], "pool_seen": false, "pool_jobs": [], "leftover": [], "void": false}
+{"part": "B", "pair": 6, "tag": "pair-6", "t0": "2026-12-14T07:46:13Z", "t1": "2026-12-14T08:02:09Z", "complete": true, "rcs": [0, 0], "pool_seen": false, "pool_jobs": [], "leftover": [], "void": false}
+{"part": "B", "pair": 7, "tag": "pair-7", "t0": "2026-12-14T08:02:20Z", "t1": "2026-12-14T08:13:05Z", "complete": false, "rcs": [0], "pool_seen": false, "pool_jobs": [], "leftover": [], "void": false}
+{"part": "B", "pair": 7, "tag": "pair-7", "t0": "2026-12-14T08:02:20Z", "t1": "2026-12-14T08:20:30Z", "complete": true, "rcs": [0, 0], "pool_seen": false, "pool_jobs": [], "leftover": [], "void": false}
+{"part": "B", "pair": 8, "tag": "pair-8", "t0": "2026-12-14T08:20:40Z", "t1": "2026-12-14T08:27:24Z", "complete": false, "rcs": [0], "pool_seen": false, "pool_jobs": [], "leftover": [], "void": false}
+{"part": "B", "pair": 8, "tag": "pair-8", "t0": "2026-12-14T08:20:40Z", "t1": "2026-12-14T08:37:18Z", "complete": true, "rcs": [0, 0], "pool_seen": false, "pool_jobs": [], "leftover": [], "void": false}
+{"part": "B", "pair": 9, "tag": "pair-9", "t0": "2026-12-14T08:37:28Z", "t1": "2026-12-14T08:49:36Z", "complete": false, "rcs": [0], "pool_seen": false, "pool_jobs": [], "leftover": [], "void": false}
+{"part": "B", "pair": 9, "tag": "pair-9", "t0": "2026-12-14T08:37:28Z", "t1": "2026-12-14T08:56:30Z", "complete": true, "rcs": [0, 0], "pool_seen": false, "pool_jobs": [], "leftover": [], "void": false}
+{"part": "B", "pair": 10, "tag": "pair-10", "t0": "2026-12-14T08:56:41Z", "t1": "2026-12-14T09:03:29Z", "complete": false, "rcs": [0], "pool_seen": false, "pool_jobs": [], "leftover": [], "void": false}
+{"part": "B", "pair": 10, "tag": "pair-10", "t0": "2026-12-14T08:56:41Z", "t1": "2026-12-14T09:13:05Z", "complete": true, "rcs": [0, 0], "pool_seen": false, "pool_jobs": [], "leftover": [], "void": false}

@@ -1,0 +1,20 @@
+robosled: waiting for mem 564 MiB: position 6 (0s); holders: check:vitest-vue pid 668723 mem 1.4 GiB (42s), check:go-prom pid 668824 mem 1.6 GiB (39s), check:pytest-sa pid 668912 mem 748 MiB (36s), check:vitest-vue pid 669039 mem 1.4 GiB (33s), check:tsc-vscode pid 669212 mem 6.8 GiB (30s), check:pytest-fa pid 669254 mem 249 MiB (27s), check:lint-vscode pid 669294 mem 4.9 GiB (24s), check:tsc-vscode pid 669381 mem 6.8 GiB (21s), check:mypy-fa pid 669848 mem 331 MiB (14s); if your tool has a time limit, run this in the background or raise the limit
+robosled: waiting for mem 564 MiB: position 5 (30s); needs 564 MiB, 272 MiB free; holders: check:go-prom pid 668824 mem 1.6 GiB (1m09s), check:pytest-sa pid 668912 mem 748 MiB (1m06s), check:vitest-vue pid 669039 mem 1.4 GiB (1m03s), check:tsc-vscode pid 669212 mem 6.8 GiB (1m00s), check:pytest-fa pid 669254 mem 249 MiB (57s), check:lint-vscode pid 669294 mem 4.9 GiB (54s), check:tsc-vscode pid 669381 mem 6.8 GiB (51s), check:tsc-vscode pid 669804 mem 6.8 GiB (10s)
+robosled: waiting for mem 564 MiB: position 5 (1m00s); holders: check:go-prom pid 668824 mem 1.6 GiB (1m39s), check:pytest-sa pid 668912 mem 748 MiB (1m36s), check:tsc-vscode pid 669212 mem 6.8 GiB (1m30s), check:pytest-fa pid 669254 mem 249 MiB (1m27s), check:tsc-vscode pid 669381 mem 6.8 GiB (1m21s), check:tsc-vscode pid 669804 mem 6.8 GiB (40s), check:lint-vscode pid 670156 mem 4.9 GiB (29s)
+robosled: waiting for mem 564 MiB: position 4 (1m30s); holders: check:go-prom pid 668824 mem 1.6 GiB (2m09s), check:pytest-sa pid 668912 mem 748 MiB (2m06s), check:tsc-vscode pid 669212 mem 6.8 GiB (2m00s), check:pytest-fa pid 669254 mem 249 MiB (1m57s), check:tsc-vscode pid 669381 mem 6.8 GiB (1m51s), check:tsc-vscode pid 669804 mem 6.8 GiB (1m11s), check:lint-vscode pid 669933 mem 4.9 GiB (26s)
+
+running 118 tests
+....................................................................................... 87/118
+...............................
+test result: ok. 118 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s
+
+
+running 386 tests
+....................................................................................... 87/386
+....................................................................................... 174/386
+....................................................................................... 261/386
+....................................................................................... 348/386
+......................................
+test result: ok. 386 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.91s
+
+robosled: check:cargo-rg peaked at 610 MiB; its next run reserves 564 MiB

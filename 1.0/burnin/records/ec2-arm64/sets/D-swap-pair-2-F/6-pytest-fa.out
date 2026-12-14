@@ -1,0 +1,289 @@
+........................................................................ [  1%]
+........................................................................ [  2%]
+........................................................................ [  4%]
+.................................................................s.s.s.. [  5%]
+........................................................................ [  6%]
+........................................................................ [  8%]
+........................................................................ [  9%]
+........................................................................ [ 11%]
+........ssss.......................................................+++++++++++++++++++++++++++++++++++ Timeout ++++++++++++++++++++++++++++++++++++
+~~~~~~~~~~~~ Stack of asyncio-portal-e6eadf710f90 (253896455938464) ~~~~~~~~~~~~
+  File "$HOME/burnin/cache/uv-python/cpython-3.11.18-linux-aarch64-gnu/lib/python3.11/threading.py", line 1002, in _bootstrap
+    self._bootstrap_inner()
+  File "$HOME/burnin/cache/uv-python/cpython-3.11.18-linux-aarch64-gnu/lib/python3.11/threading.py", line 1045, in _bootstrap_inner
+    self.run()
+  File "$HOME/burnin/cache/uv-python/cpython-3.11.18-linux-aarch64-gnu/lib/python3.11/threading.py", line 982, in run
+    self._target(*self._args, **self._kwargs)
+  File "$HOME/burnin/venv-fa/lib/python3.11/site-packages/anyio/from_thread.py", line 639, in run_blocking_portal
+    run_eventloop(
+  File "$HOME/burnin/venv-fa/lib/python3.11/site-packages/anyio/_core/_eventloop.py", line 83, in run
+    return async_backend.run(func, args, {}, backend_options)
+  File "$HOME/burnin/venv-fa/lib/python3.11/site-packages/anyio/_backends/_asyncio.py", line 2621, in run
+    return runner.run(wrapper())
+  File "$HOME/burnin/cache/uv-python/cpython-3.11.18-linux-aarch64-gnu/lib/python3.11/asyncio/runners.py", line 118, in run
+    return self._loop.run_until_complete(task)
+  File "$HOME/burnin/cache/uv-python/cpython-3.11.18-linux-aarch64-gnu/lib/python3.11/asyncio/base_events.py", line 641, in run_until_complete
+    self.run_forever()
+  File "$HOME/burnin/cache/uv-python/cpython-3.11.18-linux-aarch64-gnu/lib/python3.11/asyncio/base_events.py", line 608, in run_forever
+    self._run_once()
+  File "$HOME/burnin/cache/uv-python/cpython-3.11.18-linux-aarch64-gnu/lib/python3.11/asyncio/base_events.py", line 1936, in _run_once
+    handle._run()
+  File "$HOME/burnin/cache/uv-python/cpython-3.11.18-linux-aarch64-gnu/lib/python3.11/asyncio/events.py", line 84, in _run
+    self._context.run(self._callback, *self._args)
+  File "$HOME/burnin/venv-fa/lib/python3.11/site-packages/anyio/_core/_tasks.py", line 327, in _run_coro
+    retval = await self._coro
+  File "$HOME/burnin/venv-fa/lib/python3.11/site-packages/anyio/from_thread.py", line 272, in _call_func
+    retval = await retval_or_awaitable
+  File "$HOME/burnin/src/fastapi/fastapi/applications.py", line 1224, in __call__
+    await super().__call__(scope, receive, send)
+  File "$HOME/burnin/venv-fa/lib/python3.11/site-packages/starlette/applications.py", line 96, in __call__
+    await self.middleware_stack(scope, receive, send)
+  File "$HOME/burnin/venv-fa/lib/python3.11/site-packages/starlette/middleware/errors.py", line 164, in __call__
+    await self.app(scope, receive, _send)
+  File "$HOME/burnin/src/fastapi/fastapi/telemetry/_asgi.py", line 151, in __call__
+    await self.app(scope, receive, send)
+  File "$HOME/burnin/src/fastapi/fastapi/_body_limit.py", line 80, in __call__
+    await self.app(scope, receive, send)
+  File "$HOME/burnin/venv-fa/lib/python3.11/site-packages/starlette/middleware/exceptions.py", line 63, in __call__
+    await wrap_app_handling_exceptions(self.app, conn)(scope, receive, send)
+  File "$HOME/burnin/venv-fa/lib/python3.11/site-packages/starlette/_exception_handler.py", line 42, in wrapped_app
+    await app(scope, receive, sender)
+  File "$HOME/burnin/src/fastapi/fastapi/middleware/asyncexitstack.py", line 18, in __call__
+    await self.app(scope, receive, send)
+  File "$HOME/burnin/venv-fa/lib/python3.11/site-packages/starlette/routing.py", line 676, in __call__
+    await self.middleware_stack(scope, receive, send)
+  File "$HOME/burnin/src/fastapi/fastapi/routing.py", line 2929, in app
+    await route.handle(scope, receive, send)
+  File "$HOME/burnin/src/fastapi/fastapi/routing.py", line 1375, in handle
+    await super().handle(scope, receive, send)
+  File "$HOME/burnin/venv-fa/lib/python3.11/site-packages/starlette/routing.py", line 282, in handle
+    await self.app(scope, receive, send)
+  File "$HOME/burnin/src/fastapi/fastapi/routing.py", line 175, in app
+    await wrap_app_handling_exceptions(app, request)(scope, receive, send)
+  File "$HOME/burnin/venv-fa/lib/python3.11/site-packages/starlette/_exception_handler.py", line 42, in wrapped_app
+    await app(scope, receive, sender)
+  File "$HOME/burnin/src/fastapi/fastapi/routing.py", line 161, in app
+    response = await f(request)
+  File "$HOME/burnin/src/fastapi/fastapi/routing.py", line 528, in app
+    solved_result = await solve_dependencies(
+  File "$HOME/burnin/src/fastapi/fastapi/dependencies/utils.py", line 800, in solve_dependencies
+    ) = await request_body_to_args(  # body_params checked above
+  File "$HOME/burnin/src/fastapi/fastapi/dependencies/utils.py", line 1252, in request_body_to_args
+    value = await _extract_form_model(field, models, received_body)
+  File "$HOME/burnin/src/fastapi/fastapi/dependencies/utils.py", line 1197, in _extract_form_model
+    model_fields = get_cached_model_fields(models[0]) if len(models) == 1 else []
+  File "$HOME/burnin/src/fastapi/fastapi/_compat/v2.py", line 444, in get_cached_model_fields
+    return get_model_fields(model)
+  File "$HOME/burnin/src/fastapi/fastapi/_compat/v2.py", line 433, in get_model_fields
+    ModelField(
+  File "<string>", line 7, in __init__
+  File "$HOME/burnin/src/fastapi/fastapi/_compat/v2.py", line 163, in __post_init__
+    self._type_adapter: TypeAdapter[Any] = TypeAdapter(
+  File "$HOME/burnin/venv-fa/lib/python3.11/site-packages/pydantic/type_adapter.py", line 208, in __init__
+    self._init_core_attrs(
+  File "$HOME/burnin/venv-fa/lib/python3.11/site-packages/pydantic/type_adapter.py", line 285, in _init_core_attrs
+    self.validator = create_schema_validator(
+  File "$HOME/burnin/venv-fa/lib/python3.11/site-packages/pydantic/plugin/_schema_validator.py", line 42, in create_schema_validator
+    return PluggableSchemaValidator(
+  File "$HOME/burnin/venv-fa/lib/python3.11/site-packages/pydantic/plugin/_loader.py", line 56, in get_plugins
+    return _plugins.values()
++++++++++++++++++++++++++++++++++++ Timeout ++++++++++++++++++++++++++++++++++++
+F....................................................................... [ 13%]
+........................................................................ [ 15%]
+........................................................................ [ 16%]
+........................................................................ [ 17%]
+........................................................................ [ 19%]
+........................................................................ [ 20%]
+........................................................................ [ 21%]
+........................................................................ [ 23%]
+........................................................................ [ 24%]
+........................................................................ [ 26%]
+........................................................................ [ 27%]
+........................................................................ [ 28%]
+........................................................................ [ 30%]
+........................................................................ [ 31%]
+........................................................................ [ 33%]
+........................................................................ [ 34%]
+........................................................................ [ 35%]
+........................................................................ [ 37%]
+........................................................................ [ 38%]
+........................................................................ [ 39%]
+...................................................................sss.. [ 41%]
+........................................................................ [ 42%]
+........................................................................ [ 44%]
+........................................................................ [ 45%]
+........................................................................ [ 46%]
+........................................................................ [ 48%]
+........................................................................ [ 49%]
+........................................................................ [ 50%]
+........................................................................ [ 52%]
+........................................................................ [ 53%]
+........................................................................ [ 55%]
+........................................................................ [ 56%]
+........................................................................ [ 57%]
+........................................................................ [ 59%]
+........................................................................ [ 60%]
+........................................................................ [ 61%]
+........................................................................ [ 63%]
+........................................................................ [ 64%]
+........................................................................ [ 66%]
+...s.................................................................... [ 67%]
+........................................................................ [ 68%]
+........................................................................ [ 70%]
+........................................................................ [ 71%]
+........................................................................ [ 73%]
+........................................................................ [ 74%]
+........................................................................ [ 75%]
+........................................................................ [ 77%]
+........................................................................ [ 78%]
+...x.................................................................... [ 79%]
+........................................................................ [ 81%]
+........................................................................ [ 82%]
+........................................................................ [ 84%]
+........................................................................ [ 85%]
+........................................................................ [ 86%]
+........................................................................ [ 88%]
+........................................................................ [ 89%]
+........................................................................ [ 90%]
+........................................................................ [ 92%]
+........................................................................ [ 93%]
+........................................................................ [ 95%]
+........................................................................ [ 96%]
+........................................................................ [ 97%]
+........................................................................ [ 99%]
+........................................                                 [100%]
+
+═══════════════════════════════ inline-snapshot ════════════════════════════════
+INFO: CI run was detected because environment variable "CI" was defined. 
+inline-snapshot runs with --inline-snapshot=disable by default in CI. This means
+that tests with snapshots will continue to run, but snapshot(x) will only return
+x and inline-snapshot will not be able to fix snapshots or generate reports. You
+can change this by using --inline-snapshot=report for example.
+
+
+=================================== FAILURES ===================================
+_______________ test_composed_form_models_forbid_extras[/-True] ________________
+
+multipart = True, path = '/'
+
+    @pytest.mark.parametrize("multipart", [False, True])
+    @pytest.mark.parametrize("path", ["/", "/dependency"])
+    def test_composed_form_models_forbid_extras(multipart, path):
+        app = FastAPI()
+    
+        class Profile(BaseModel):
+            model_config = ConfigDict(extra="forbid")
+            name: str
+    
+        class Preferences(BaseModel):
+            model_config = ConfigDict(extra="forbid")
+            limit: int = 10
+            tags: list[str] = Field(default_factory=list)
+    
+        @app.post("/")
+        def submit(
+            profile: Annotated[Profile, Form()],
+            preferences: Annotated[Preferences, Form()],
+            token: Annotated[str, Form()],
+        ):
+            pytest.fail("Invalid form data reached the endpoint")  # pragma: no cover
+    
+        def profile_dependency(profile: Annotated[Profile, Form()]):
+            pytest.fail("Invalid form data reached the dependency")  # pragma: no cover
+    
+        @app.post("/dependency")
+        def submit_dependency(
+            profile: Annotated[Profile, Depends(profile_dependency)],
+            preferences: Annotated[Preferences, Form()],
+            token: Annotated[str, Form()],
+        ):
+            pytest.fail("Invalid form data reached the endpoint")  # pragma: no cover
+    
+>       response = post_form(
+            TestClient(app),
+            path,
+            [
+                ("name", "Rick"),
+                ("token", "secret"),
+                ("limit", "2"),
+                ("tags", "a"),
+                ("tags", "b"),
+            ],
+            multipart,
+        )
+
+tests/test_forms_multiple_models.py:208: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+tests/test_forms_multiple_models.py:19: in post_form
+    return client.post(path, files=[(key, (None, value)) for key, value in fields])
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+../../venv-fa/lib/python3.11/site-packages/httpx2/_client.py:1198: in post
+    return self.request(
+../../venv-fa/lib/python3.11/site-packages/starlette/testclient.py:463: in request
+    return super().request(
+../../venv-fa/lib/python3.11/site-packages/httpx2/_client.py:791: in request
+    return self.send(request, auth=auth, follow_redirects=follow_redirects)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+../../venv-fa/lib/python3.11/site-packages/httpx2/_client.py:974: in send
+    response = self._send_handling_auth(
+../../venv-fa/lib/python3.11/site-packages/httpx2/_client.py:1002: in _send_handling_auth
+    response = self._send_handling_redirects(
+../../venv-fa/lib/python3.11/site-packages/httpx2/_client.py:1037: in _send_handling_redirects
+    response = self._send_single_request(request)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+../../venv-fa/lib/python3.11/site-packages/httpx2/_client.py:1070: in _send_single_request
+    response = transport.handle_request(request)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+../../venv-fa/lib/python3.11/site-packages/starlette/testclient.py:360: in handle_request
+    raise exc
+../../venv-fa/lib/python3.11/site-packages/starlette/testclient.py:357: in handle_request
+    portal.call(self.app, scope, receive, send)
+../../venv-fa/lib/python3.11/site-packages/anyio/from_thread.py:347: in call
+    return cast(T_Retval, self.start_task_soon(func, *args).result())
+                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+../../cache/uv-python/cpython-3.11.18-linux-aarch64-gnu/lib/python3.11/concurrent/futures/_base.py:451: in result
+    self._condition.wait(timeout)
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+self = <Condition(<unlocked _thread.RLock object owner=0 count=0 at 0xe6eadf69f4c0>, 0)>
+timeout = None
+
+    def wait(self, timeout=None):
+        """Wait until notified or until a timeout occurs.
+    
+        If the calling thread has not acquired the lock when this method is
+        called, a RuntimeError is raised.
+    
+        This method releases the underlying lock, and then blocks until it is
+        awakened by a notify() or notify_all() call for the same condition
+        variable in another thread, or until the optional timeout occurs. Once
+        awakened or timed out, it re-acquires the lock and returns.
+    
+        When the timeout argument is present and not None, it should be a
+        floating point number specifying a timeout for the operation in seconds
+        (or fractions thereof).
+    
+        When the underlying lock is an RLock, it is not released using its
+        release() method, since this may not actually unlock the lock when it
+        was acquired multiple times recursively. Instead, an internal interface
+        of the RLock class is used, which really unlocks it even when it has
+        been recursively acquired several times. Another internal interface is
+        then used to restore the recursion level when the lock is reacquired.
+    
+        """
+        if not self._is_owned():
+            raise RuntimeError("cannot wait on un-acquired lock")
+        waiter = _allocate_lock()
+        waiter.acquire()
+        self._waiters.append(waiter)
+        saved_state = self._release_save()
+        gotit = False
+        try:    # restore state no matter what (e.g., KeyboardInterrupt)
+            if timeout is None:
+>               waiter.acquire()
+E               Failed: Timeout (>20.0s) from pytest-timeout.
+
+../../cache/uv-python/cpython-3.11.18-linux-aarch64-gnu/lib/python3.11/threading.py:327: Failed
+=========================== short test summary info ============================
+FAILED tests/test_forms_multiple_models.py::test_composed_form_models_forbid_extras[/-True] - Failed: Timeout (>20.0s) from pytest-timeout.
+1 failed, 5206 passed, 20 skipped, 1 xfailed in 402.83s (0:06:42)

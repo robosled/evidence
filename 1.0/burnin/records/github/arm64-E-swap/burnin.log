@@ -1,0 +1,4 @@
+[2026-12-14T06:03:35Z] step E-swap
+[2026-12-14T06:05:53Z] E swap trial 1: hog 7626 MiB, exits 0,0,0, attempts $HOME/burnin/out/arm64-E-swap/E-swap-1/hog-1.log:1 $HOME/burnin/out/arm64-E-swap/E-swap-1/hog-2.log:1 $HOME/burnin/out/arm64-E-swap/E-swap-1/hog-3.log:2 
+[2026-12-14T06:09:10Z] E swap trial 2: hog 7636 MiB, exits 0,0,0, attempts $HOME/burnin/out/arm64-E-swap/E-swap-2/hog-1.log:1 $HOME/burnin/out/arm64-E-swap/E-swap-2/hog-2.log:1 $HOME/burnin/out/arm64-E-swap/E-swap-2/hog-3.log:2 
+[2026-12-14T06:12:25Z] E swap trial 3: hog 7640 MiB, exits 0,0,0, attempts $HOME/burnin/out/arm64-E-swap/E-swap-3/hog-1.log:1 $HOME/burnin/out/arm64-E-swap/E-swap-3/hog-2.log:1 $HOME/burnin/out/arm64-E-swap/E-swap-3/hog-3.log:2 

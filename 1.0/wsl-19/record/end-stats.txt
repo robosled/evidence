@@ -1,0 +1,48 @@
+check:cargo-rg  11 runs
+  window  11 runs 2026-12-14
+  need  560 MiB sustained (mem = "622M")
+  reserve  follows use over a 120 s window
+  waited  151s
+  current  none
+check:go-prom  21 runs
+  window  20 runs 2026-12-14
+  need  1.8 GiB sustained (mem = "2630M")
+  reserve  follows use over a 225 s window
+  waited  1311s
+  current  none
+check:lint-vscode  31 runs
+  window  20 runs 2026-12-14
+  need  4.9 GiB sustained (mem = "5396M")
+  reserve  follows use over a 120 s window
+  waited  1895s
+  current  none
+check:mypy-fa  11 runs
+  window  11 runs 2026-12-14
+  need  286 MiB sustained (mem = "331M")
+  reserve  follows use over a 120 s window
+  waited  128s
+  current  none
+check:pytest-fa  11 runs
+  window  11 runs 2026-12-14
+  need  244 MiB sustained (mem = "318M")
+  reserve  follows use over a 120 s window
+  waited  1194s
+  current  none
+check:pytest-sa  11 runs
+  window  11 runs 2026-12-14
+  need  748 MiB sustained (mem = "775M")
+  reserve  follows use over a 120 s window
+  waited  597s
+  current  none
+check:tsc-vscode  71 runs
+  window  20 runs 2026-12-14
+  need  6.8 GiB sustained (mem = "7175M")
+  reserve  follows use over a 417 s window
+  waited  2990s
+  current  none
+check:vitest-vue  31 runs
+  window  20 runs 2026-12-14
+  need  1.4 GiB sustained (mem = "1890M")
+  reserve  follows use over a 120 s window
+  waited  421s
+  current  none

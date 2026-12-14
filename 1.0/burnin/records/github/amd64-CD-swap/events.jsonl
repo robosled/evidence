@@ -1,0 +1,2 @@
+{"t": 1797228659.6407394, "step": "D", "what": "mode", "mode": "swap", "mix": "tsc-vscode tsc-vscode tsc-vscode tsc-vscode tsc-vscode vitest-vue go-prom pytest-sa pytest-fa mypy-fa"}
+{"t": 1797230249.3814363, "step": "D", "what": "rc", "name": "doctor-after-D-swap", "rc": 0}

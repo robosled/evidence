@@ -1,0 +1,428 @@
+
+[1m[30m[46m RUN [49m[39m[22m [36mv4.1.12 [39m[90m<stand>/vue-core[39m
+
+ [32m✓[39m [30m[42m unit [49m[39m packages/compiler-core/__tests__/parse.spec.ts [2m([22m[2m154 tests[22m[2m)[22m[32m 232[2mms[22m[39m
+ [32m✓[39m [30m[42m unit [49m[39m packages/compiler-core/__tests__/transforms/vFor.spec.ts [2m([22m[2m56 tests[22m[2m)[22m[32m 171[2mms[22m[39m
+ [32m✓[39m [30m[42m unit [49m[39m packages/compiler-core/__tests__/transforms/transformElement.spec.ts [2m([22m[2m135 tests[22m[2m)[22m[32m 244[2mms[22m[39m
+ [32m✓[39m [30m[42m unit [49m[39m packages/runtime-core/__tests__/rendererOptimizedMode.spec.ts [2m([22m[2m37 tests[22m[2m)[22m[32m 204[2mms[22m[39m
+ [32m✓[39m [30m[42m unit [49m[39m packages/runtime-core/__tests__/components/BaseTransition.spec.ts [2m([22m[2m84 tests[22m[2m)[22m[33m 783[2mms[22m[39m
+ [32m✓[39m [30m[42m unit [49m[39m packages/compiler-sfc/__tests__/compileScript.spec.ts [2m([22m[2m93 tests[22m[2m)[22m[33m 661[2mms[22m[39m
+ [32m✓[39m [30m[42m unit [49m[39m packages/runtime-core/__tests__/hmr.spec.ts [2m([22m[2m30 tests[22m[2m)[22m[33m 575[2mms[22m[39m
+ [32m✓[39m [30m[42m unit [49m[39m packages/runtime-core/__tests__/components/KeepAlive.spec.ts [2m([22m[2m34 tests[22m[2m)[22m[32m 221[2mms[22m[39m
+ [32m✓[39m [30m[42m unit [49m[39m packages/compiler-sfc/__tests__/compileScript/resolveType.spec.ts [2m([22m[2m135 tests[22m[2m | [22m[33m1 skipped[39m[2m)[22m[33m 1397[2mms[22m[39m
+ [32m✓[39m [30m[42m unit [49m[39m packages/server-renderer/__tests__/render.spec.ts [2m([22m[2m219 tests[22m[2m)[22m[33m 1622[2mms[22m[39m
+ [32m✓[39m [30m[42m unit [49m[39m packages/reactivity/__tests__/effect.spec.ts [2m([22m[2m70 tests[22m[2m)[22m[32m 191[2mms[22m[39m
+ [32m✓[39m [30m[42m unit [49m[39m packages/compiler-core/__tests__/transforms/vSlot.spec.ts [2m([22m[2m31 tests[22m[2m)[22m[33m 693[2mms[22m[39m
+ [32m✓[39m [30m[42m unit [49m[39m packages/compiler-core/__tests__/transforms/vIf.spec.ts [2m([22m[2m33 tests[22m[2m)[22m[32m 276[2mms[22m[39m
+ [32m✓[39m [30m[42m unit [49m[39m packages/runtime-core/__tests__/apiCreateApp.spec.ts [2m([22m[2m36 tests[22m[2m)[22m[33m 405[2mms[22m[39m
+ [32m✓[39m [30m[42m unit [49m[39m packages/runtime-core/__tests__/apiOptions.spec.ts [2m([22m[2m48 tests[22m[2m)[22m[33m 675[2mms[22m[39m
+ [32m✓[39m [30m[42m unit [49m[39m packages/runtime-core/__tests__/components/Teleport.spec.ts [2m([22m[2m60 tests[22m[2m)[22m[33m 1948[2mms[22m[39m
+       [33m[2m✓[22m[39m move cached text nodes [33m 341[2mms[22m[39m
+ [32m✓[39m [30m[42m unit [49m[39m packages/reactivity/__tests__/reactiveArray.spec.ts [2m([22m[2m40 tests[22m[2m)[22m[32m 142[2mms[22m[39m
+ [32m✓[39m [30m[42m unit [49m[39m packages/compiler-sfc/__tests__/compileScript/definePropsDestructure.spec.ts [2m([22m[2m49 tests[22m[2m)[22m[33m 2181[2mms[22m[39m
+     [33m[2m✓[22m[39m basic usage [33m 316[2mms[22m[39m
+     [33m[2m✓[22m[39m named class expression decorators use the outer scope [33m 490[2mms[22m[39m
+ [32m✓[39m [30m[42m unit [49m[39m packages/compiler-sfc/__tests__/compileScript/defineProps.spec.ts [2m([22m[2m37 tests[22m[2m)[22m[33m 1215[2mms[22m[39m
+     [33m[2m✓[22m[39m basic usage [33m 315[2mms[22m[39m
+ [31m❯[39m [30m[42m unit [49m[39m packages/reactivity/__tests__/computed.spec.ts [2m([22m[2m49 tests[22m[2m | [22m[31m1 failed[39m[2m)[22m[33m 1301[2mms[22m[39m
+     [32m✓[39m should return updated value[32m 4[2mms[22m[39m
+     [32m✓[39m pass oldValue to computed getter[32m 1[2mms[22m[39m
+     [32m✓[39m should compute lazily[32m 1[2mms[22m[39m
+     [32m✓[39m should trigger effect[32m 1[2mms[22m[39m
+     [32m✓[39m should work when chained[32m 0[2mms[22m[39m
+     [32m✓[39m should trigger effect when chained[32m 1[2mms[22m[39m
+     [32m✓[39m should trigger effect when chained (mixed invocations)[32m 140[2mms[22m[39m
+     [32m✓[39m should support setter[32m 1[2mms[22m[39m
+     [32m✓[39m should trigger effect w/ setter[32m 0[2mms[22m[39m
+     [32m✓[39m should invalidate before non-computed effects[32m 27[2mms[22m[39m
+     [32m✓[39m should warn if trying to set a readonly computed[32m 1[2mms[22m[39m
+     [32m✓[39m should be readonly[32m 0[2mms[22m[39m
+     [32m✓[39m debug: onTrack[32m 1[2mms[22m[39m
+     [32m✓[39m debug: onTrigger (reactive)[32m 1[2mms[22m[39m
+     [32m✓[39m should query deps dirty sequentially[32m 7[2mms[22m[39m
+     [32m✓[39m chained computed dirty reallocation after querying dirty[32m 1[2mms[22m[39m
+     [32m✓[39m chained computed dirty reallocation after trigger computed getter[32m 0[2mms[22m[39m
+     [32m✓[39m deps order should be consistent with the last time get value[32m 0[2mms[22m[39m
+     [32m✓[39m should trigger by the second computed that maybe dirty[32m 0[2mms[22m[39m
+     [32m✓[39m should trigger the second effect[32m 0[2mms[22m[39m
+     [32m✓[39m should chained recursive effects clear dirty after trigger[32m 0[2mms[22m[39m
+     [32m✓[39m should chained computeds dirtyLevel update with first computed effect[32m 0[2mms[22m[39m
+     [32m✓[39m should work when chained(ref+computed)[32m 0[2mms[22m[39m
+     [32m✓[39m should trigger effect even computed already dirty[32m 0[2mms[22m[39m
+     [32m✓[39m should not override queried MaybeDirty result[32m 65[2mms[22m[39m
+     [32m✓[39m should be not dirty after deps mutate (mutate deps in computed)[32m 152[2mms[22m[39m
+     [32m✓[39m should not trigger effect scheduler by recursive computed effect[32m 118[2mms[22m[39m
+     [32m✓[39m should not trigger if value did not change[32m 0[2mms[22m[39m
+     [32m✓[39m chained computed trigger[32m 1[2mms[22m[39m
+     [32m✓[39m chained computed avoid re-compute[32m 1[2mms[22m[39m
+     [32m✓[39m chained computed value invalidation[32m 1[2mms[22m[39m
+     [32m✓[39m sync access of invalidated chained computed should not prevent final effect from running[32m 0[2mms[22m[39m
+     [32m✓[39m computed should force track in untracked zone[32m 0[2mms[22m[39m
+     [32m✓[39m computed side effect should be able trigger[32m 0[2mms[22m[39m
+     [32m✓[39m chained computed should work when accessed before having subs[32m 0[2mms[22m[39m
+     [32m✓[39m chained computed should still refresh after owner component unmount[32m 2[2mms[22m[39m
+     [32m✓[39m computed deps should only be refreshed when the subscribing effect is run, not when scheduled[32m 2[2mms[22m[39m
+     [32m✓[39m should chained computeds keep reactivity when computed effect happens[32m 1[2mms[22m[39m
+     [32m✓[39m should keep dirty level when side effect computed value changed[32m 1[2mms[22m[39m
+     [32m✓[39m should be recomputed without being affected by side effects[32m 0[2mms[22m[39m
+     [32m✓[39m debug: onTrigger (ref)[32m 60[2mms[22m[39m
+     [32m✓[39m should prevent endless recursion in self-referencing computed getters[32m 2[2mms[22m[39m
+     [32m✓[39m manual trigger computed[32m 0[2mms[22m[39m
+     [32m✓[39m should not recompute if computed does not track reactive data[32m 0[2mms[22m[39m
+     [32m✓[39m computed should remain live after losing all subscribers[32m 0[2mms[22m[39m
+     [32m✓[39m computed dep cleanup should not cause property dep to be deleted[32m 0[2mms[22m[39m
+     [32m✓[39m computed value updates correctly after dep cleanup[32m 0[2mms[22m[39m
+[31m     [31m×[31m should not lead to exponential perf cost with deeply chained computed[39m[33m 631[2mms[22m[39m
+     [32m✓[39m performance when removing dependencies from deeply nested computeds[32m 27[2mms[22m[39m
+ [32m✓[39m [30m[42m unit [49m[39m packages/runtime-core/__tests__/components/Suspense.spec.ts [2m([22m[2m136 tests[22m[2m)[22m[33m 7017[2mms[22m[39m
+     [33m[2m✓[22m[39m pending dep of a re-entered kept-alive branch resolves after the branch is re-entered [33m 397[2mms[22m[39m
+     [33m[2m✓[22m[39m keeps the timeout counting when the root is switched again while pending [33m 725[2mms[22m[39m
+ [32m✓[39m [30m[42m unit [49m[39m packages/runtime-core/__tests__/vnode.spec.ts [2m([22m[2m56 tests[22m[2m)[22m[33m 1412[2mms[22m[39m
+ [32m✓[39m [30m[42m unit [49m[39m packages/compiler-core/__tests__/transforms/cacheStatic.spec.ts [2m([22m[2m34 tests[22m[2m)[22m[33m 1032[2mms[22m[39m
+ [32m✓[39m [30m[42m unit [49m[39m packages/runtime-core/__tests__/apiAsyncComponent.spec.ts [2m([22m[2m25 tests[22m[2m)[22m[33m 1456[2mms[22m[39m
+ [32m✓[39m [30m[42m unit [49m[39m packages/compiler-ssr/__tests__/ssrVModel.spec.ts [2m([22m[2m19 tests[22m[2m)[22m[33m 1054[2mms[22m[39m
+     [33m[2m✓[22m[39m <input> (text types) [33m 419[2mms[22m[39m
+     [33m[2m✓[22m[39m <select v-model> [33m 388[2mms[22m[39m
+ [32m✓[39m [30m[42m unit [49m[39m packages/compiler-core/__tests__/transforms/vOn.spec.ts [2m([22m[2m33 tests[22m[2m)[22m[33m 572[2mms[22m[39m
+     [33m[2m✓[22m[39m basic [33m 318[2mms[22m[39m
+ [32m✓[39m [30m[42m unit [49m[39m packages/reactivity/__tests__/readonly.spec.ts [2m([22m[2m67 tests[22m[2m)[22m[33m 552[2mms[22m[39m
+ [32m✓[39m [30m[42m unit [49m[39m packages/compiler-core/__tests__/transforms/transformExpressions.spec.ts [2m([22m[2m47 tests[22m[2m)[22m[33m 1077[2mms[22m[39m
+     [33m[2m✓[22m[39m should not prefix reserved literals [33m 372[2mms[22m[39m
+ [32m✓[39m [30m[42m unit [49m[39m packages/runtime-core/__tests__/helpers/useModel.spec.ts [2m([22m[2m15 tests[22m[2m)[22m[33m 888[2mms[22m[39m
+     [33m[2m✓[22m[39m set no change value [33m 317[2mms[22m[39m
+ [32m✓[39m [30m[42m unit [49m[39m packages/compiler-core/__tests__/codegen.spec.ts [2m([22m[2m34 tests[22m[2m)[22m[33m 736[2mms[22m[39m
+     [33m[2m✓[22m[39m TemplateLiteral [33m 411[2mms[22m[39m
+ [32m✓[39m [30m[42m unit [49m[39m packages/compiler-dom/__tests__/transforms/stringifyStatic.spec.ts [2m([22m[2m46 tests[22m[2m)[22m[33m 1920[2mms[22m[39m
+     [33m[2m✓[22m[39m serializing constant bindings [33m 517[2mms[22m[39m
+ [32m✓[39m [30m[42m unit [49m[39m packages/runtime-core/__tests__/componentProps.spec.ts [2m([22m[2m28 tests[22m[2m)[22m[33m 1331[2mms[22m[39m
+     [33m[2m✓[22m[39m stateful [33m 356[2mms[22m[39m
+     [33m[2m✓[22m[39m warn absent required props [33m 552[2mms[22m[39m
+ [32m✓[39m [30m[42m unit [49m[39m packages/runtime-core/__tests__/hydration.spec.ts [2m([22m[2m181 tests[22m[2m)[22m[33m 18193[2mms[22m[39m
+     [33m[2m✓[22m[39m element with elements children [33m 431[2mms[22m[39m
+     [33m[2m✓[22m[39m Teleport (nested) [33m 406[2mms[22m[39m
+       [33m[2m✓[22m[39m nested content is a comment (v-if) [33m 425[2mms[22m[39m
+     [33m[2m✓[22m[39m with data-allow-mismatch component when using onServerPrefetch [33m 395[2mms[22m[39m
+     [33m[2m✓[22m[39m Teleport unmount (full integration) [33m 307[2mms[22m[39m
+     [33m[2m✓[22m[39m full compiler integration [33m 556[2mms[22m[39m
+     [33m[2m✓[22m[39m Suspense: finish out-in transition from a fragment hydration placeholder [33m 306[2mms[22m[39m
+     [33m[2m✓[22m[39m Suspense: remove an unresolved async component after an update during hydration [33m 378[2mms[22m[39m
+     [33m[2m✓[22m[39m skip lazy hydration when the SSR root is detached [33m 1329[2mms[22m[39m
+     [33m[2m✓[22m[39m skip lazy hydration when the SSR ancestor is detached [33m 376[2mms[22m[39m
+     [33m[2m✓[22m[39m hydrate safely when property used by async setup changed before render [33m 350[2mms[22m[39m
+     [33m[2m✓[22m[39m empty text node [33m 327[2mms[22m[39m
+     [33m[2m✓[22m[39m transition appear [33m 330[2mms[22m[39m
+     [33m[2m✓[22m[39m cached transition child in prod: 'appear' [33m 322[2mms[22m[39m
+       [33m[2m✓[22m[39m should not warn css v-bind [33m 450[2mms[22m[39m
+     [33m[2m✓[22m[39m root mismatch with pending Suspense should preserve the component el [33m 561[2mms[22m[39m
+       [33m[2m✓[22m[39m fragment not enough children [33m 306[2mms[22m[39m
+       [33m[2m✓[22m[39m force patch dynamic props when hydrating [33m 411[2mms[22m[39m
+     [33m[2m✓[22m[39m stop observing nested display: contents roots after hydration [33m 744[2mms[22m[39m
+     [33m[2m✓[22m[39m Teleport without SSR anchors mounts empty text before the target anchor [33m 425[2mms[22m[39m
+     [33m[2m✓[22m[39m hydrates css vars on 'root v-for' [33m 375[2mms[22m[39m
+     [33m[2m✓[22m[39m hydrates css vars on 'template v-for nested in v-for' [33m 328[2mms[22m[39m
+     [33m[2m✓[22m[39m hydrates css vars on Teleport roots (disabled: false, mismatches: 1) [33m 504[2mms[22m[39m
+ [32m✓[39m [30m[42m unit [49m[39m packages/compiler-ssr/__tests__/ssrElement.spec.ts [2m([22m[2m51 tests[22m[2m)[22m[33m 1425[2mms[22m[39m
+       [33m[2m✓[22m[39m custom dir with object v-bind + normal bindings [33m 464[2mms[22m[39m
+ [32m✓[39m [30m[42m unit [49m[39m packages/compiler-ssr/__tests__/ssrComponent.spec.ts [2m([22m[2m18 tests[22m[2m)[22m[32m 204[2mms[22m[39m
+ [32m✓[39m [30m[42m unit [49m[39m packages/server-renderer/__tests__/ssrDirectives.spec.ts [2m([22m[2m79 tests[22m[2m)[22m[33m 2226[2mms[22m[39m
+       [33m[2m✓[22m[39m basic [33m 393[2mms[22m[39m
+       [33m[2m✓[22m[39m select [33m 544[2mms[22m[39m
+     [33m[2m✓[22m[39m template checkbox with true-value on the root [33m 329[2mms[22m[39m
+ [32m✓[39m [30m[42m unit [49m[39m packages/reactivity/__tests__/ref.spec.ts [2m([22m[2m38 tests[22m[2m)[22m[33m 615[2mms[22m[39m
+     [33m[2m✓[22m[39m toRef for shallowReadonly around reactive [33m 392[2mms[22m[39m
+ [32m✓[39m [30m[42m unit [49m[39m packages/runtime-core/__tests__/rendererAttrsFallthrough.spec.ts [2m([22m[2m22 tests[22m[2m)[22m[33m 2321[2mms[22m[39m
+     [33m[2m✓[22m[39m should allow attrs to fallthrough [33m 927[2mms[22m[39m
+     [33m[2m✓[22m[39m should allow all attrs on functional component with declared props [33m 304[2mms[22m[39m
+     [33m[2m✓[22m[39m should warn when fallthrough fails on teleport root node [33m 422[2mms[22m[39m
+     [33m[2m✓[22m[39m should not fallthrough v-model listeners with corresponding declared prop [33m 425[2mms[22m[39m
+ [32m✓[39m [30m[42m unit [49m[39m packages/runtime-core/__tests__/errorHandling.spec.ts [2m([22m[2m25 tests[22m[2m)[22m[33m 815[2mms[22m[39m
+ [32m✓[39m [30m[42m unit [49m[39m packages/runtime-core/__tests__/componentPublicInstance.spec.ts [2m([22m[2m20 tests[22m[2m)[22m[32m 46[2mms[22m[39m
+ [32m✓[39m [30m[42m unit [49m[39m packages/compiler-dom/__tests__/parse.spec.ts [2m([22m[2m33 tests[22m[2m)[22m[32m 61[2mms[22m[39m
+ [32m✓[39m [30m[42m unit [49m[39m packages/runtime-core/__tests__/rendererTemplateRef.spec.ts [2m([22m[2m24 tests[22m[2m)[22m[33m 1697[2mms[22m[39m
+     [33m[2m✓[22m[39m ref in v-for [33m 481[2mms[22m[39m
+     [33m[2m✓[22m[39m named ref in v-for [33m 354[2mms[22m[39m
+ [32m✓[39m [30m[42m unit [49m[39m packages/runtime-core/__tests__/rendererChildren.spec.ts [2m([22m[2m38 tests[22m[2m)[22m[33m 585[2mms[22m[39m
+ [32m✓[39m [30m[42m unit [49m[39m packages/runtime-core/__tests__/apiSetupHelpers.spec.ts [2m([22m[2m20 tests[22m[2m)[22m[33m 1116[2mms[22m[39m
+       [33m[2m✓[22m[39m basic [33m 789[2mms[22m[39m
+ [32m✓[39m [30m[42m unit [49m[39m packages/compiler-core/__tests__/transforms/vModel.spec.ts [2m([22m[2m21 tests[22m[2m)[22m[33m 1380[2mms[22m[39m
+     [33m[2m✓[22m[39m simple expression [33m 351[2mms[22m[39m
+     [33m[2m✓[22m[39m compound expression (with prefixIdentifiers) [33m 554[2mms[22m[39m
+ [32m✓[39m [30m[42m unit [49m[39m packages/runtime-core/__tests__/componentEmits.spec.ts [2m([22m[2m28 tests[22m[2m)[22m[33m 828[2mms[22m[39m
+ [32m✓[39m [30m[42m unit [49m[39m packages/runtime-core/__tests__/directives.spec.ts [2m([22m[2m10 tests[22m[2m)[22m[33m 951[2mms[22m[39m
+     [33m[2m✓[22m[39m should not throw with unknown directive [33m 322[2mms[22m[39m
+ [32m✓[39m [30m[42m unit [49m[39m packages/reactivity/__tests__/reactive.spec.ts [2m([22m[2m39 tests[22m[2m)[22m[33m 827[2mms[22m[39m
+     [33m[2m✓[22m[39m Object [33m 354[2mms[22m[39m
+ [32m✓[39m [30m[42m unit [49m[39m packages/runtime-core/__tests__/rendererComponent.spec.ts [2m([22m[2m19 tests[22m[2m)[22m[33m 1160[2mms[22m[39m
+     [33m[2m✓[22m[39m component child updating parent state in pre-flush should trigger parent re-render [33m 394[2mms[22m[39m
+     [33m[2m✓[22m[39m should not update child component if style is not changed [33m 374[2mms[22m[39m
+ [31m❯[39m [30m[42m unit [49m[39m packages/runtime-core/__tests__/scheduler.spec.ts [2m([22m[2m40 tests[22m[2m | [22m[31m2 failed[39m[2m)[22m[33m 35391[2mms[22m[39m
+     [32m✓[39m nextTick[32m 2[2mms[22m[39m
+       [32m✓[39m basic usage[32m 0[2mms[22m[39m
+       [32m✓[39m should insert jobs in ascending order of job's id when flushing[32m 0[2mms[22m[39m
+       [32m✓[39m should dedupe queued jobs[32m 0[2mms[22m[39m
+       [32m✓[39m queueJob while flushing[32m 0[2mms[22m[39m
+       [32m✓[39m queueJob inside preFlushCb[32m 0[2mms[22m[39m
+       [32m✓[39m queueJob & preFlushCb inside preFlushCb[32m 0[2mms[22m[39m
+       [32m✓[39m should insert jobs after pre jobs with the same id[32m 0[2mms[22m[39m
+       [32m✓[39m preFlushCb inside queueJob[32m 0[2mms[22m[39m
+       [32m✓[39m should insert pre jobs without ids first during flushing[32m 0[2mms[22m[39m
+       [32m✓[39m queue preFlushCb inside postFlushCb[32m 4[2mms[22m[39m
+       [32m✓[39m basic usage[32m 0[2mms[22m[39m
+[31m       [31m×[31m should not overflow the call stack with a very large cb array[39m[33m 15711[2mms[22m[39m
+[31m       [31m×[31m should not overflow the call stack when merging a very large cb array into an active flush[39m[33m 19254[2mms[22m[39m
+       [32m✓[39m should dedupe queued postFlushCb[32m 260[2mms[22m[39m
+       [32m✓[39m queuePostFlushCb while flushing[32m 10[2mms[22m[39m
+       [32m✓[39m queueJob inside postFlushCb[32m 1[2mms[22m[39m
+       [32m✓[39m queueJob & postFlushCb inside postFlushCb[32m 0[2mms[22m[39m
+       [32m✓[39m postFlushCb inside queueJob[32m 2[2mms[22m[39m
+       [32m✓[39m queueJob & postFlushCb inside queueJob[32m 3[2mms[22m[39m
+       [32m✓[39m nested queueJob w/ postFlushCb[32m 0[2mms[22m[39m
+       [32m✓[39m jobs added during post flush are ordered correctly[32m 0[2mms[22m[39m
+     [32m✓[39m sort job based on id[32m 84[2mms[22m[39m
+     [32m✓[39m sort SchedulerCbs based on id[32m 0[2mms[22m[39m
+     [32m✓[39m avoid duplicate postFlushCb invocation[32m 0[2mms[22m[39m
+     [32m✓[39m nextTick should capture scheduler flush errors[32m 30[2mms[22m[39m
+     [32m✓[39m jobs can be re-queued after an error[32m 1[2mms[22m[39m
+     [32m✓[39m should prevent self-triggering jobs by default[32m 0[2mms[22m[39m
+     [32m✓[39m should allow explicitly marked jobs to trigger itself[32m 0[2mms[22m[39m
+     [32m✓[39m recursive jobs can only be queued once non-recursively[32m 0[2mms[22m[39m
+     [32m✓[39m recursive jobs can only be queued once recursively[32m 0[2mms[22m[39m
+     [32m✓[39m recursive jobs can't be re-queued by other jobs[32m 0[2mms[22m[39m
+     [32m✓[39m jobs are de-duplicated correctly when calling flushPreFlushCbs[32m 0[2mms[22m[39m
+     [32m✓[39m flushPostFlushCbs[32m 0[2mms[22m[39m
+     [32m✓[39m should not run stopped reactive effects[32m 0[2mms[22m[39m
+     [32m✓[39m flushOnAppMount recovers from a throwing pre job[32m 16[2mms[22m[39m
+     [32m✓[39m flushPreFlushCbs inside a pre job[32m 1[2mms[22m[39m
+     [32m✓[39m flushPreFlushCbs inside a post job[32m 1[2mms[22m[39m
+     [32m✓[39m nextTick should return promise[32m 3[2mms[22m[39m
+     [32m✓[39m nested flushPostFlushCbs[32m 0[2mms[22m[39m
+ [32m✓[39m [30m[42m unit [49m[39m packages/reactivity/__tests__/collections/Map.spec.ts [2m([22m[2m32 tests[22m[2m)[22m[33m 701[2mms[22m[39m
+ [32m✓[39m [30m[42m unit [49m[39m packages/reactivity/__tests__/collections/Set.spec.ts [2m([22m[2m34 tests[22m[2m)[22m[33m 329[2mms[22m[39m
+ [32m✓[39m [30m[42m unit [49m[39m packages/reactivity/__tests__/watch.spec.ts [2m([22m[2m24 tests[22m[2m)[22m[33m 455[2mms[22m[39m
+ [32m✓[39m [30m[42m unit [49m[39m packages/compiler-sfc/__tests__/compileTemplate.spec.ts [2m([22m[2m25 tests[22m[2m)[22m[33m 2931[2mms[22m[39m
+   [33m[2m✓[22m[39m preprocess pug [33m 1603[2mms[22m[39m
+   [33m[2m✓[22m[39m template errors [33m 402[2mms[22m[39m
+ [32m✓[39m [30m[42m unit [49m[39m packages/compiler-sfc/__tests__/compileStyle.spec.ts [2m([22m[2m26 tests[22m[2m)[22m[33m 7157[2mms[22m[39m
+     [33m[2m✓[22m[39m ::v-deep [33m 493[2mms[22m[39m
+     [33m[2m✓[22m[39m postcss-modules options [33m 331[2mms[22m[39m
+     [33m[2m✓[22m[39m scss @import [33m 4577[2mms[22m[39m
+     [33m[2m✓[22m[39m scss respect user-defined function options.additionalData [33m 404[2mms[22m[39m
+ [32m✓[39m [30m[42m unit [49m[39m packages/runtime-core/__tests__/rendererFragment.spec.ts [2m([22m[2m13 tests[22m[2m)[22m[33m 338[2mms[22m[39m
+     [33m[2m✓[22m[39m should allow returning multiple component root nodes [33m 307[2mms[22m[39m
+ [32m✓[39m [30m[42m unit [49m[39m packages/compiler-sfc/__tests__/parse.spec.ts [2m([22m[2m28 tests[22m[2m)[22m[33m 510[2mms[22m[39m
+ [32m✓[39m [30m[42m unit [49m[39m packages/compiler-core/__tests__/transforms/vBind.spec.ts [2m([22m[2m19 tests[22m[2m)[22m[32m 190[2mms[22m[39m
+ [32m✓[39m [30m[42m unit [49m[39m packages/shared/__tests__/looseEqual.spec.ts [2m([22m[2m28 tests[22m[2m)[22m[32m 172[2mms[22m[39m
+ [32m✓[39m [30m[42m unit [49m[39m packages/compiler-sfc/__tests__/compileScript/defineModel.spec.ts [2m([22m[2m19 tests[22m[2m)[22m[33m 1662[2mms[22m[39m
+     [33m[2m✓[22m[39m basic usage [33m 339[2mms[22m[39m
+     [33m[2m✓[22m[39m w/ array props [33m 458[2mms[22m[39m
+     [33m[2m✓[22m[39m v-model on model prop name should hint at the returned ref [33m 317[2mms[22m[39m
+ [32m✓[39m [30m[42m unit [49m[39m packages/runtime-core/__tests__/componentSlots.spec.ts [2m([22m[2m17 tests[22m[2m)[22m[33m 707[2mms[22m[39m
+     [33m[2m✓[22m[39m initSlots: should normalize object slots (when value is function) [33m 347[2mms[22m[39m
+ [32m✓[39m [30m[42m unit [49m[39m packages/reactivity/__tests__/effectScope.spec.ts [2m([22m[2m23 tests[22m[2m)[22m[33m 542[2mms[22m[39m
+ [32m✓[39m [30m[42m unit [49m[39m packages/compiler-core/__tests__/transform.spec.ts [2m([22m[2m21 tests[22m[2m)[22m[33m 391[2mms[22m[39m
+ [32m✓[39m [30m[42m unit [49m[39m packages/compiler-core/__tests__/transforms/transformSlotOutlet.spec.ts [2m([22m[2m14 tests[22m[2m)[22m[33m 443[2mms[22m[39m
+ [32m✓[39m [30m[42m unit [49m[39m packages/runtime-core/__tests__/apiLifecycle.spec.ts [2m([22m[2m14 tests[22m[2m)[22m[33m 401[2mms[22m[39m
+ [32m✓[39m [30m[42m unit [49m[39m packages/compiler-sfc/__tests__/cssVars.spec.ts [2m([22m[2m22 tests[22m[2m)[22m[33m 985[2mms[22m[39m
+     [33m[2m✓[22m[39m should rewrite CSS vars in compileStyle [33m 412[2mms[22m[39m
+ [32m✓[39m [30m[42m unit [49m[39m packages/compiler-sfc/__tests__/templateTransformAssetUrl.spec.ts [2m([22m[2m22 tests[22m[2m)[22m[33m 895[2mms[22m[39m
+ [32m✓[39m [30m[42m unit [49m[39m packages/runtime-core/__tests__/scopeId.spec.ts [2m([22m[2m12 tests[22m[2m)[22m[33m 798[2mms[22m[39m
+ [32m✓[39m [30m[42m unit [49m[39m packages/runtime-core/__tests__/apiInject.spec.ts [2m([22m[2m19 tests[22m[2m)[22m[33m 310[2mms[22m[39m
+ [32m✓[39m [30m[42m unit [49m[39m packages/compiler-core/__tests__/compile.spec.ts [2m([22m[2m3 tests[22m[2m)[22m[33m 541[2mms[22m[39m
+     [33m[2m✓[22m[39m function mode w/ prefixIdentifiers: true [33m 440[2mms[22m[39m
+ [32m✓[39m [30m[42m unit [49m[39m packages/compiler-ssr/__tests__/ssrInjectCssVars.spec.ts [2m([22m[2m13 tests[22m[2m)[22m[33m 859[2mms[22m[39m
+     [33m[2m✓[22m[39m basic [33m 377[2mms[22m[39m
+     [33m[2m✓[22m[39m w/ teleport [33m 402[2mms[22m[39m
+ [32m✓[39m [30m[42m unit [49m[39m packages/runtime-core/__tests__/helpers/useTemplateRef.spec.ts [2m([22m[2m15 tests[22m[2m)[22m[32m 240[2mms[22m[39m
+ [32m✓[39m [30m[42m unit [49m[39m packages/compiler-sfc/__tests__/templateTransformSrcset.spec.ts [2m([22m[2m33 tests[22m[2m)[22m[33m 432[2mms[22m[39m
+ [32m✓[39m [30m[42m unit [49m[39m packages/compiler-dom/__tests__/transforms/vOn.spec.ts [2m([22m[2m12 tests[22m[2m)[22m[33m 308[2mms[22m[39m
+ [32m✓[39m [30m[42m unit [49m[39m packages/compiler-core/__tests__/transforms/transformText.spec.ts [2m([22m[2m9 tests[22m[2m)[22m[32m 92[2mms[22m[39m
+ [32m✓[39m [30m[42m unit [49m[39m packages/server-renderer/__tests__/ssrRenderAttrs.spec.ts [2m([22m[2m35 tests[22m[2m)[22m[32m 93[2mms[22m[39m
+ [32m✓[39m [30m[42m unit [49m[39m packages/shared/__tests__/normalizeProp.spec.ts [2m([22m[2m31 tests[22m[2m)[22m[33m 544[2mms[22m[39m
+     [33m[2m✓[22m[39m parse multi-line inline style [33m 333[2mms[22m[39m
+ [32m✓[39m [30m[42m unit [49m[39m packages/server-renderer/__tests__/ssrSlot.spec.ts [2m([22m[2m13 tests[22m[2m)[22m[33m 948[2mms[22m[39m
+     [33m[2m✓[22m[39m text slot [33m 346[2mms[22m[39m
+ [32m✓[39m [30m[42m unit [49m[39m packages/compiler-sfc/__tests__/rewriteDefault.spec.ts [2m([22m[2m16 tests[22m[2m)[22m[33m 458[2mms[22m[39m
+ [32m✓[39m [30m[42m unit [49m[39m packages/reactivity/__tests__/shallowReadonly.spec.ts [2m([22m[2m16 tests[22m[2m)[22m[33m 346[2mms[22m[39m
+ [32m✓[39m [30m[42m unit [49m[39m packages/server-renderer/__tests__/ssrScopeId.spec.ts [2m([22m[2m7 tests[22m[2m)[22m[32m 36[2mms[22m[39m
+ [32m✓[39m [30m[42m unit [49m[39m packages/runtime-core/__tests__/helpers/resolveAssets.spec.ts [2m([22m[2m7 tests[22m[2m)[22m[32m 10[2mms[22m[39m
+ [32m✓[39m [30m[42m unit [49m[39m packages/compiler-dom/__tests__/transforms/validateHtmlNesting.spec.ts [2m([22m[2m17 tests[22m[2m)[22m[32m 272[2mms[22m[39m
+ [32m✓[39m [30m[42m unit [49m[39m packages/reactivity/__tests__/arrayIterator.spec.ts [2m([22m[2m7 tests[22m[2m)[22m[32m 271[2mms[22m[39m
+ [32m✓[39m [30m[42m unit [49m[39m packages/compiler-sfc/__tests__/compileScript/importUsageCheck.spec.ts [2m([22m[2m16 tests[22m[2m)[22m[33m 1360[2mms[22m[39m
+   [33m[2m✓[22m[39m components [33m 355[2mms[22m[39m
+   [33m[2m✓[22m[39m attribute expressions [33m 369[2mms[22m[39m
+ [32m✓[39m [30m[42m unit [49m[39m packages/runtime-core/__tests__/apiExpose.spec.ts [2m([22m[2m11 tests[22m[2m)[22m[32m 174[2mms[22m[39m
+ [32m✓[39m [30m[42m unit [49m[39m packages/runtime-core/__tests__/helpers/useId.spec.ts [2m([22m[2m8 tests[22m[2m)[22m[33m 1632[2mms[22m[39m
+     [33m[2m✓[22m[39m basic [33m 341[2mms[22m[39m
+     [33m[2m✓[22m[39m async component [33m 393[2mms[22m[39m
+ [32m✓[39m [30m[42m unit [49m[39m packages/runtime-core/__tests__/apiSetupContext.spec.ts [2m([22m[2m8 tests[22m[2m)[22m[33m 705[2mms[22m[39m
+     [33m[2m✓[22m[39m should expose return values to template render context [33m 314[2mms[22m[39m
+ [32m✓[39m [30m[42m unit [49m[39m packages/runtime-core/__tests__/helpers/renderSlot.spec.ts [2m([22m[2m14 tests[22m[2m)[22m[32m 172[2mms[22m[39m
+ [32m✓[39m [30m[42m unit [49m[39m packages/compiler-dom/__tests__/transforms/vModel.spec.ts [2m([22m[2m18 tests[22m[2m)[22m[32m 148[2mms[22m[39m
+ [32m✓[39m [30m[42m unit [49m[39m packages/compiler-sfc/__tests__/compileScript/defineEmits.spec.ts [2m([22m[2m19 tests[22m[2m)[22m[33m 1111[2mms[22m[39m
+ [32m✓[39m [30m[42m unit [49m[39m packages/runtime-core/__tests__/helpers/withMemo.spec.ts [2m([22m[2m9 tests[22m[2m)[22m[33m 925[2mms[22m[39m
+     [33m[2m✓[22m[39m on component [33m 363[2mms[22m[39m
+ [32m✓[39m [30m[42m unit [49m[39m packages/server-renderer/__tests__/ssrTeleport.spec.ts [2m([22m[2m9 tests[22m[2m)[22m[33m 794[2mms[22m[39m
+     [33m[2m✓[22m[39m css vars of the owner reach the teleported content (compiled) [33m 401[2mms[22m[39m
+ [32m✓[39m [30m[42m unit [49m[39m packages/reactivity/__tests__/collections/shallowReadonly.spec.ts [2m([22m[2m10 tests[22m[2m)[22m[32m 205[2mms[22m[39m
+ [32m✓[39m [30m[42m unit [49m[39m packages/reactivity/__tests__/shallowReactive.spec.ts [2m([22m[2m18 tests[22m[2m)[22m[33m 474[2mms[22m[39m
+ [32m✓[39m [30m[42m unit [49m[39m packages/compiler-ssr/__tests__/ssrScopeId.spec.ts [2m([22m[2m5 tests[22m[2m)[22m[32m 181[2mms[22m[39m
+ [32m✓[39m [30m[42m unit [49m[39m packages/compiler-ssr/__tests__/ssrSlotOutlet.spec.ts [2m([22m[2m11 tests[22m[2m)[22m[33m 1079[2mms[22m[39m
+ [32m✓[39m [30m[42m unit [49m[39m packages/server-renderer/__tests__/ssrCompilerOptions.spec.ts [2m([22m[2m12 tests[22m[2m)[22m[33m 665[2mms[22m[39m
+     [33m[2m✓[22m[39m component.delimiters (deprecated) [33m 391[2mms[22m[39m
+ [32m✓[39m [30m[42m unit [49m[39m packages/compiler-ssr/__tests__/ssrVIf.spec.ts [2m([22m[2m10 tests[22m[2m)[22m[32m 97[2mms[22m[39m
+ [32m✓[39m [30m[42m unit [49m[39m packages/compiler-ssr/__tests__/ssrTransitionGroup.spec.ts [2m([22m[2m8 tests[22m[2m)[22m[33m 605[2mms[22m[39m
+ [32m✓[39m [30m[42m unit [49m[39m packages/compiler-sfc/__tests__/compileScript/hoistStatic.spec.ts [2m([22m[2m10 tests[22m[2m)[22m[33m 1335[2mms[22m[39m
+     [33m[2m✓[22m[39m should hoist literal value [33m 498[2mms[22m[39m
+ [32m✓[39m [30m[42m unit [49m[39m packages/compiler-core/__tests__/transforms/vOnce.spec.ts [2m([22m[2m8 tests[22m[2m)[22m[33m 350[2mms[22m[39m
+ [32m✓[39m [30m[42m unit [49m[39m packages/compiler-dom/__tests__/transforms/Transition.spec.ts [2m([22m[2m15 tests[22m[2m)[22m[33m 778[2mms[22m[39m
+   [33m[2m✓[22m[39m inject persisted when child has v-show in production [33m 413[2mms[22m[39m
+ [32m✓[39m [30m[42m unit [49m[39m packages/compiler-ssr/__tests__/ssrVShow.spec.ts [2m([22m[2m7 tests[22m[2m)[22m[33m 742[2mms[22m[39m
+     [33m[2m✓[22m[39m with dynamic style [33m 395[2mms[22m[39m
+ [32m✓[39m [30m[42m unit [49m[39m packages/runtime-core/__tests__/component.spec.ts [2m([22m[2m9 tests[22m[2m)[22m[33m 371[2mms[22m[39m
+     [33m[2m✓[22m[39m default name [33m 358[2mms[22m[39m
+ [32m✓[39m [30m[42m unit [49m[39m packages/reactivity/__tests__/collections/WeakMap.spec.ts [2m([22m[2m11 tests[22m[2m)[22m[32m 133[2mms[22m[39m
+ [32m✓[39m [30m[42m unit [49m[39m packages/compiler-core/__tests__/utils.spec.ts [2m([22m[2m7 tests[22m[2m)[22m[33m 698[2mms[22m[39m
+     [33m[2m✓[22m[39m node [33m 353[2mms[22m[39m
+ [32m✓[39m [30m[42m unit [49m[39m packages/server-renderer/__tests__/ssrAttrFallthrough.spec.ts [2m([22m[2m10 tests[22m[2m)[22m[33m 802[2mms[22m[39m
+     [33m[2m✓[22m[39m nested fallthrough [33m 358[2mms[22m[39m
+ [32m✓[39m [30m[42m unit [49m[39m packages/shared/__tests__/toDisplayString.spec.ts [2m([22m[2m12 tests[22m[2m)[22m[32m 278[2mms[22m[39m
+ [32m✓[39m [30m[42m unit [49m[39m packages/runtime-test/__tests__/testRuntime.spec.ts [2m([22m[2m5 tests[22m[2m)[22m[32m 192[2mms[22m[39m
+ [32m✓[39m [30m[42m unit [49m[39m packages/compiler-ssr/__tests__/ssrVFor.spec.ts [2m([22m[2m7 tests[22m[2m)[22m[33m 575[2mms[22m[39m
+     [33m[2m✓[22m[39m template v-for (multi element) [33m 400[2mms[22m[39m
+ [32m✓[39m [30m[42m unit [49m[39m packages/shared/__tests__/codeframe.spec.ts [2m([22m[2m7 tests[22m[2m)[22m[32m 11[2mms[22m[39m
+ [32m✓[39m [30m[42m unit [49m[39m packages/server-renderer/__tests__/ssrVModelHelpers.spec.ts [2m([22m[2m3 tests[22m[2m)[22m[32m 52[2mms[22m[39m
+ [32m✓[39m [30m[42m unit [49m[39m packages/reactivity/__tests__/collections/WeakSet.spec.ts [2m([22m[2m9 tests[22m[2m)[22m[32m 45[2mms[22m[39m
+ [32m✓[39m [30m[42m unit [49m[39m packages/server-renderer/__tests__/ssrRenderList.spec.ts [2m([22m[2m14 tests[22m[2m)[22m[32m 105[2mms[22m[39m
+ [32m✓[39m [30m[42m unit [49m[39m packages/runtime-core/__tests__/helpers/renderList.spec.ts [2m([22m[2m14 tests[22m[2m)[22m[32m 218[2mms[22m[39m
+ [32m✓[39m [30m[42m unit [49m[39m packages/runtime-core/__tests__/vnodeHooks.spec.ts [2m([22m[2m2 tests[22m[2m)[22m[32m 33[2mms[22m[39m
+ [32m✓[39m [30m[42m unit [49m[39m packages/compiler-ssr/__tests__/ssrFallthroughAttrs.spec.ts [2m([22m[2m7 tests[22m[2m)[22m[33m 818[2mms[22m[39m
+     [33m[2m✓[22m[39m with static style [33m 529[2mms[22m[39m
+ [32m✓[39m [30m[42m unit [49m[39m packages/server-renderer/__tests__/ssrSuspense.spec.ts [2m([22m[2m7 tests[22m[2m)[22m[33m 580[2mms[22m[39m
+     [33m[2m✓[22m[39m passing suspense in failing suspense [33m 397[2mms[22m[39m
+ [32m✓[39m [30m[42m unit [49m[39m packages/compiler-dom/__tests__/transforms/transformStyle.spec.ts [2m([22m[2m3 tests[22m[2m)[22m[32m 25[2mms[22m[39m
+ [32m✓[39m [30m[42m unit [49m[39m packages/compiler-core/__tests__/transforms/vMemo.spec.ts [2m([22m[2m11 tests[22m[2m)[22m[33m 1060[2mms[22m[39m
+     [33m[2m✓[22m[39m on root element [33m 494[2mms[22m[39m
+     [33m[2m✓[22m[39m on template v-for [33m 476[2mms[22m[39m
+ [32m✓[39m [30m[42m unit [49m[39m packages/compiler-sfc/__tests__/compileScript/defineOptions.spec.ts [2m([22m[2m7 tests[22m[2m)[22m[32m 209[2mms[22m[39m
+ [32m✓[39m [30m[42m unit [49m[39m packages/runtime-core/__tests__/h.spec.ts [2m([22m[2m6 tests[22m[2m)[22m[32m 238[2mms[22m[39m
+ [32m✓[39m [30m[42m unit [49m[39m packages/runtime-core/__tests__/helpers/createSlots.spec.ts [2m([22m[2m6 tests[22m[2m)[22m[32m 214[2mms[22m[39m
+ [2m[90m↓[39m[22m [30m[42m unit [49m[39m packages/reactivity/__tests__/gc.spec.ts [2m([22m[2m4 tests[22m[2m | [22m[33m4 skipped[39m[2m)[22m
+ [32m✓[39m [30m[42m unit [49m[39m packages/compiler-sfc/__tests__/templateUtils.spec.ts [2m([22m[2m9 tests[22m[2m)[22m[32m 95[2mms[22m[39m
+ [32m✓[39m [30m[42m unit [49m[39m packages/compiler-ssr/__tests__/ssrText.spec.ts [2m([22m[2m8 tests[22m[2m)[22m[33m 1006[2mms[22m[39m
+     [33m[2m✓[22m[39m static text [33m 375[2mms[22m[39m
+     [33m[2m✓[22m[39m static text escape [33m 355[2mms[22m[39m
+ [32m✓[39m [30m[42m unit [49m[39m packages/compiler-dom/__tests__/transforms/vText.spec.ts [2m([22m[2m3 tests[22m[2m)[22m[32m 284[2mms[22m[39m
+ [32m✓[39m [30m[42m unit [49m[39m packages/compiler-dom/__tests__/transforms/vHtml.spec.ts [2m([22m[2m3 tests[22m[2m)[22m[32m 209[2mms[22m[39m
+ [32m✓[39m [30m[42m unit [49m[39m packages/server-renderer/__tests__/ssrComputed.spec.ts [2m([22m[2m2 tests[22m[2m)[22m[32m 71[2mms[22m[39m
+ [32m✓[39m [30m[42m unit [49m[39m packages/server-renderer/__tests__/ssrDynamicComponent.spec.ts [2m([22m[2m5 tests[22m[2m)[22m[32m 272[2mms[22m[39m
+ [32m✓[39m [30m[42m unit [49m[39m packages/compiler-core/__tests__/scopeId.spec.ts [2m([22m[2m4 tests[22m[2m)[22m[32m 217[2mms[22m[39m
+ [32m✓[39m [30m[42m unit [49m[39m packages/runtime-core/__tests__/rendererElement.spec.ts [2m([22m[2m6 tests[22m[2m)[22m[32m 107[2mms[22m[39m
+ [32m✓[39m [30m[42m unit [49m[39m packages/shared/__tests__/escapeHtml.spec.ts [2m([22m[2m5 tests[22m[2m)[22m[32m 178[2mms[22m[39m
+ [32m✓[39m [30m[42m unit [49m[39m packages/compiler-ssr/__tests__/ssrSuspense.spec.ts [2m([22m[2m2 tests[22m[2m)[22m[32m 72[2mms[22m[39m
+ [32m✓[39m [30m[42m unit [49m[39m packages/compiler-ssr/__tests__/ssrPortal.spec.ts [2m([22m[2m2 tests[22m[2m)[22m[33m 371[2mms[22m[39m
+     [33m[2m✓[22m[39m should work [33m 320[2mms[22m[39m
+ [32m✓[39m [30m[42m unit [49m[39m packages/shared/__tests__/cssVars.spec.ts [2m([22m[2m2 tests[22m[2m)[22m[32m 24[2mms[22m[39m
+ [32m✓[39m [30m[42m unit [49m[39m packages/server-renderer/__tests__/webStream.spec.ts [2m([22m[2m2 tests[22m[2m)[22m[32m 44[2mms[22m[39m
+ [32m✓[39m [30m[42m unit [49m[39m packages/compiler-dom/__tests__/transforms/vShow.spec.ts [2m([22m[2m2 tests[22m[2m)[22m[32m 83[2mms[22m[39m
+ [32m✓[39m [30m[42m unit [49m[39m packages/compiler-dom/__tests__/decoderHtmlBrowser.spec.ts [2m([22m[2m1 test[22m[2m)[22m[33m 309[2mms[22m[39m
+ [32m✓[39m [30m[42m unit [49m[39m packages/server-renderer/__tests__/ssrInterpolate.spec.ts [2m([22m[2m1 test[22m[2m)[22m[32m 13[2mms[22m[39m
+ [32m✓[39m [30m[42m unit [49m[39m packages/compiler-core/__tests__/transforms/noopDirectiveTransform.spec.ts [2m([22m[2m1 test[22m[2m)[22m[32m 13[2mms[22m[39m
+ [32m✓[39m [30m[42m unit [49m[39m packages/compiler-dom/__tests__/transforms/ignoreSideEffectTags.spec.ts [2m([22m[2m2 tests[22m[2m)[22m[32m 44[2mms[22m[39m
+ [32m✓[39m [30m[42m unit [49m[39m packages/compiler-ssr/__tests__/ssrTransition.spec.ts [2m([22m[2m2 tests[22m[2m)[22m[33m 388[2mms[22m[39m
+ [32m✓[39m [30m[42m unit [49m[39m packages/runtime-core/__tests__/helpers/toHandlers.spec.ts [2m([22m[2m2 tests[22m[2m)[22m[32m 35[2mms[22m[39m
+ [32m✓[39m [30m[42m unit [49m[39m packages/compiler-sfc/__tests__/compileScript/defineExpose.spec.ts [2m([22m[2m2 tests[22m[2m)[22m[32m 111[2mms[22m[39m
+ [32m✓[39m [30m[42m unit [49m[39m packages/runtime-core/__tests__/misc.spec.ts [2m([22m[2m1 test[22m[2m)[22m[32m 49[2mms[22m[39m
+ [32m✓[39m [30m[42m unit [49m[39m packages/compiler-sfc/__tests__/compileScript/defineSlots.spec.ts [2m([22m[2m3 tests[22m[2m)[22m[33m 1110[2mms[22m[39m
+     [33m[2m✓[22m[39m basic usage [33m 1001[2mms[22m[39m
+ [32m✓[39m [30m[42m unit [49m[39m packages/compiler-dom/__tests__/index.spec.ts [2m([22m[2m1 test[22m[2m)[22m[32m 210[2mms[22m[39m
+ [31m❯[39m [30m[42m unit [49m[39m packages/shared/__tests__/general.spec.ts [2m([22m[2m3 tests[22m[2m | [22m[31m2 failed[39m[2m)[22m[33m 49183[2mms[22m[39m
+     [32m✓[39m cache empty string results without evicting other entries[32m 146[2mms[22m[39m
+[31m     [31m×[31m evict entries after many distinct inputs (0)[39m[33m 24185[2mms[22m[39m
+[31m     [31m×[31m evict entries after many distinct inputs (1)[39m[33m 24842[2mms[22m[39m
+ [32m✓[39m [30m[45m unit-jsdom [49m[39m packages/runtime-dom/__tests__/directives/vShow.spec.ts [2m([22m[2m21 tests[22m[2m)[22m[33m 2226[2mms[22m[39m
+     [33m[2m✓[22m[39m should respect the display value when v-show value is true [33m 560[2mms[22m[39m
+ [32m✓[39m [30m[45m unit-jsdom [49m[39m packages/vue/__tests__/index.spec.ts [2m([22m[2m44 tests[22m[2m)[22m[33m 2911[2mms[22m[39m
+     [33m[2m✓[22m[39m should support runtime template via CSS ID selector [33m 464[2mms[22m[39m
+       [33m[2m✓[22m[39m keeps nested Vue custom elements enabled with disabled=`false` [33m 437[2mms[22m[39m
+ [32m✓[39m [30m[45m unit-jsdom [49m[39m packages/runtime-dom/__tests__/helpers/useCssVars.spec.ts [2m([22m[2m34 tests[22m[2m)[22m[33m 3953[2mms[22m[39m
+     [33m[2m✓[22m[39m basic [33m 643[2mms[22m[39m
+     [33m[2m✓[22m[39m with teleport(change subTree) [33m 331[2mms[22m[39m
+       [33m[2m✓[22m[39m memoized teleport into the shadow root of a custom element [33m 400[2mms[22m[39m
+     [33m[2m✓[22m[39m with delay mount child [33m 1221[2mms[22m[39m
+ [32m✓[39m [30m[45m unit-jsdom [49m[39m packages/runtime-dom/__tests__/customElement.spec.ts [2m([22m[2m85 tests[22m[2m | [22m[33m1 skipped[39m[2m)[22m[33m 4011[2mms[22m[39m
+       [33m[2m✓[22m[39m renders custom element w/ correct object prop value [33m 446[2mms[22m[39m
+       [33m[2m✓[22m[39m inject nested child component styles [33m 303[2mms[22m[39m
+ [32m✓[39m [30m[45m unit-jsdom [49m[39m packages/runtime-dom/__tests__/patchProps.spec.ts [2m([22m[2m26 tests[22m[2m)[22m[33m 914[2mms[22m[39m
+ [32m✓[39m [30m[45m unit-jsdom [49m[39m packages/runtime-dom/__tests__/directives/vModel.spec.ts [2m([22m[2m52 tests[22m[2m)[22m[33m 4423[2mms[22m[39m
+     [33m[2m✓[22m[39m should preserve unresolved trimmed text while focused in nested shadow roots [33m 1286[2mms[22m[39m
+     [33m[2m✓[22m[39m v-model.number should work with multiple select [33m 315[2mms[22m[39m
+ [32m✓[39m [30m[43m unit-gc [49m[39m packages/server-renderer/__tests__/ssrWatch.spec.ts [2m([22m[2m12 tests[22m[2m)[22m[33m 3039[2mms[22m[39m
+     [33m[2m✓[22m[39m should work w/ flush:sync [33m 990[2mms[22m[39m
+     [33m[2m✓[22m[39m should not retain apps when a watcher stop handle is registered with onScopeDispose after async context restore [33m 1412[2mms[22m[39m
+ [32m✓[39m [30m[43m unit-gc [49m[39m packages/server-renderer/__tests__/ssrRender.spec.ts [2m([22m[2m2 tests[22m[2m)[22m[33m 3964[2mms[22m[39m
+     [33m[2m✓[22m[39m should GC apps created after a render error in a forwarded slot [33m 3178[2mms[22m[39m
+     [33m[2m✓[22m[39m should GC apps created after a render error in an inline block (`v-if`) [33m 733[2mms[22m[39m
+ [32m✓[39m [30m[43m unit-gc [49m[39m packages/runtime-core/__tests__/apiWatch.spec.ts [2m([22m[2m100 tests[22m[2m)[22m[33m 4102[2mms[22m[39m
+     [33m[2m✓[22m[39m watching single source: ref [33m 648[2mms[22m[39m
+       [33m[2m✓[22m[39m releases the removed owner of a watch in a longer-lived scope (flush: pre) [33m 566[2mms[22m[39m
+       [33m[2m✓[22m[39m releases the removed owner of a watch in its own scope [33m 641[2mms[22m[39m
+ [32m✓[39m [30m[45m unit-jsdom [49m[39m packages/runtime-dom/__tests__/patchEvents.spec.ts [2m([22m[2m17 tests[22m[2m)[22m[33m 1478[2mms[22m[39m
+     [33m[2m✓[22m[39m should assign event handler [33m 326[2mms[22m[39m
+ [32m✓[39m [30m[45m unit-jsdom [49m[39m packages/runtime-dom/__tests__/directives/vOn.spec.ts [2m([22m[2m12 tests[22m[2m)[22m[33m 2367[2mms[22m[39m
+     [33m[2m✓[22m[39m it should support "stop" and "prevent" [33m 318[2mms[22m[39m
+     [33m[2m✓[22m[39m should support mixed mouse and key modifiers on dynamic event names [33m 379[2mms[22m[39m
+ [32m✓[39m [30m[45m unit-jsdom [49m[39m packages/vue-compat/__tests__/global.spec.ts [2m([22m[2m30 tests[22m[2m)[22m[33m 1603[2mms[22m[39m
+     [33m[2m✓[22m[39m new Vue() with el [33m 823[2mms[22m[39m
+ [32m✓[39m [30m[45m unit-jsdom [49m[39m packages/vue-compat/__tests__/instance.spec.ts [2m([22m[2m26 tests[22m[2m)[22m[33m 2215[2mms[22m[39m
+     [33m[2m✓[22m[39m direct $mount [33m 687[2mms[22m[39m
+   [33m[2m✓[22m[39m INSTANCE_ATTR_CLASS_STYLE [33m 371[2mms[22m[39m
+ [32m✓[39m [30m[45m unit-jsdom [49m[39m packages/vue-compat/__tests__/filters.spec.ts [2m([22m[2m17 tests[22m[2m)[22m[33m 7261[2mms[22m[39m
+     [33m[2m✓[22m[39m global registration [33m 4717[2mms[22m[39m
+     [33m[2m✓[22m[39m in v-bind [33m 496[2mms[22m[39m
+     [33m[2m✓[22m[39m handle division with hash values [33m 311[2mms[22m[39m
+ [32m✓[39m [30m[45m unit-jsdom [49m[39m packages/vue-compat/__tests__/misc.spec.ts [2m([22m[2m10 tests[22m[2m)[22m[33m 1335[2mms[22m[39m
+   [33m[2m✓[22m[39m mode as function [33m 1135[2mms[22m[39m
+ [32m✓[39m [30m[45m unit-jsdom [49m[39m packages/runtime-dom/__tests__/patchStyle.spec.ts [2m([22m[2m19 tests[22m[2m)[22m[33m 1396[2mms[22m[39m
+     [33m[2m✓[22m[39m string [33m 654[2mms[22m[39m
+ [32m✓[39m [30m[45m unit-jsdom [49m[39m packages/vue-compat/__tests__/renderFn.spec.ts [2m([22m[2m11 tests[22m[2m)[22m[33m 620[2mms[22m[39m
+     [33m[2m✓[22m[39m string component lookup [33m 302[2mms[22m[39m
+ [32m✓[39m [30m[45m unit-jsdom [49m[39m packages/runtime-dom/__tests__/nodeOps.spec.ts [2m([22m[2m8 tests[22m[2m)[22m[32m 258[2mms[22m[39m
+ [32m✓[39m [30m[45m unit-jsdom [49m[39m packages/runtime-dom/__tests__/patchAttrs.spec.ts [2m([22m[2m12 tests[22m[2m)[22m[32m 100[2mms[22m[39m
+ [32m✓[39m [30m[45m unit-jsdom [49m[39m packages/vue/__tests__/svgNamespace.spec.ts [2m([22m[2m4 tests[22m[2m)[22m[33m 756[2mms[22m[39m
+     [33m[2m✓[22m[39m should mount async setup() resolved under Suspense with the namespace of its own position [33m 375[2mms[22m[39m
+ [32m✓[39m [30m[45m unit-jsdom [49m[39m packages/vue-compat/__tests__/componentVModel.spec.ts [2m([22m[2m5 tests[22m[2m)[22m[33m 1262[2mms[22m[39m
+     [33m[2m✓[22m[39m basic usage [33m 1221[2mms[22m[39m
+ [32m✓[39m [30m[45m unit-jsdom [49m[39m packages/vue-compat/__tests__/compiler.spec.ts [2m([22m[2m9 tests[22m[2m)[22m[33m 1446[2mms[22m[39m
+   [33m[2m✓[22m[39m COMPILER_IS_ON_ELEMENT [33m 388[2mms[22m[39m
+   [33m[2m✓[22m[39m COMPILER_V_BIND_SYNC [33m 666[2mms[22m[39m
+ [32m✓[39m [30m[45m unit-jsdom [49m[39m packages/vue/__tests__/mathmlNamespace.spec.ts [2m([22m[2m2 tests[22m[2m)[22m[33m 1111[2mms[22m[39m
+     [33m[2m✓[22m[39m should mount elements with correct html namespace [33m 1097[2mms[22m[39m
+ [32m✓[39m [30m[45m unit-jsdom [49m[39m packages/vue-compat/__tests__/options.spec.ts [2m([22m[2m5 tests[22m[2m)[22m[33m 516[2mms[22m[39m
+   [33m[2m✓[22m[39m root data plain object [33m 458[2mms[22m[39m
+ [32m✓[39m [30m[45m unit-jsdom [49m[39m packages/vue/__tests__/runtimeCompilerOptions.spec.ts [2m([22m[2m8 tests[22m[2m)[22m[33m 1755[2mms[22m[39m
+     [33m[2m✓[22m[39m isCustomElement [33m 534[2mms[22m[39m
+     [33m[2m✓[22m[39m comments [33m 497[2mms[22m[39m
+ [32m✓[39m [30m[45m unit-jsdom [49m[39m packages/vue-compat/__tests__/componentFunctional.spec.ts [2m([22m[2m2 tests[22m[2m)[22m[33m 1373[2mms[22m[39m
+     [33m[2m✓[22m[39m basic usage [33m 982[2mms[22m[39m
+     [33m[2m✓[22m[39m copies compatConfig option [33m 384[2mms[22m[39m
+ [32m✓[39m [30m[45m unit-jsdom [49m[39m packages/vue-compat/__tests__/componentAsync.spec.ts [2m([22m[2m3 tests[22m[2m)[22m[33m 826[2mms[22m[39m
+     [33m[2m✓[22m[39m resolve/reject [33m 356[2mms[22m[39m
+ [32m✓[39m [30m[45m unit-jsdom [49m[39m packages/runtime-dom/__tests__/helpers/useCssModule.spec.ts [2m([22m[2m5 tests[22m[2m)[22m[32m 146[2mms[22m[39m
+ [32m✓[39m [30m[45m unit-jsdom [49m[39m packages/runtime-dom/__tests__/rendererStaticNode.spec.ts [2m([22m[2m5 tests[22m[2m)[22m[33m 446[2mms[22m[39m
+     [33m[2m✓[22m[39m should remove [33m 312[2mms[22m[39m
+ [32m✓[39m [30m[45m unit-jsdom [49m[39m packages/runtime-dom/__tests__/createApp.spec.ts [2m([22m[2m2 tests[22m[2m)[22m[33m 513[2mms[22m[39m
+     [33m[2m✓[22m[39m mount to SVG container [33m 480[2mms[22m[39m
+ [32m✓[39m [30m[45m unit-jsdom [49m[39m packages/vue-compat/__tests__/globalConfig.spec.ts [2m([22m[2m4 tests[22m[2m)[22m[33m 1274[2mms[22m[39m
+   [33m[2m✓[22m[39m GLOBAL_KEY_CODES [33m 902[2mms[22m[39m
+ [32m✓[39m [30m[45m unit-jsdom [49m[39m packages/runtime-dom/__tests__/patchClass.spec.ts [2m([22m[2m3 tests[22m[2m)[22m[32m 23[2mms[22m[39m
+ [32m✓[39m [30m[45m unit-jsdom [49m[39m packages/runtime-dom/__tests__/customizedBuiltIn.spec.ts [2m([22m[2m1 test[22m[2m)[22m[32m 16[2mms[22m[39m
+ [32m✓[39m [30m[45m unit-jsdom [49m[39m packages/vue/__tests__/customElementCasing.spec.ts [2m([22m[2m1 test[22m[2m)[22m[33m 350[2mms[22m[39m
+   [33m[2m✓[22m[39m custom element event casing [33m 348[2mms[22m[39m
+ [32m✓[39m [30m[45m unit-jsdom [49m[39m packages/runtime-dom/__tests__/directives/vCloak.spec.ts [2m([22m[2m1 test[22m[2m)[22m[33m 331[2mms[22m[39m
+
+[2m Test Files [22m [1m[31m3 failed[39m[22m[2m | [22m[1m[32m181 passed[39m[22m[2m | [22m[33m1 skipped[39m[90m (185)[39m
+[2m      Tests [22m [1m[31m5 failed[39m[22m[2m | [22m[1m[32m4370 passed[39m[22m[2m | [22m[33m6 skipped[39m[90m (4381)[39m
+[2m   Start at [22m 08:20:39
+[2m   Duration [22m 293.11s[2m (transform 437.48s, setup 49.06s, import 1356.42s, tests 264.40s, environment 536.66s)[22m
+
+JSON report written to <out>/logs/pair-4-F/05-vue-vitest.vitest.json

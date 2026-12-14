@@ -1,0 +1,3 @@
+robosled: waiting for mem 329 MiB: position 4 (0s); needs 329 MiB, 138 MiB free; holders: check:tsc-vscode pid 44378 mem 6.5 GiB (18s), check:tsc-vscode pid 44394 mem 6.5 GiB (15s), check:go-prom pid 44411 mem 623 MiB (12s); if your tool has a time limit, run this in the background or raise the limit
+Success: no issues found in 54 source files
+robosled: check:mypy-fa peaked at 325 MiB; its next run reserves 329 MiB

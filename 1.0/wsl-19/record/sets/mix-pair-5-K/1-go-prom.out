@@ -1,0 +1,13 @@
+ok  	github.com/prometheus/prometheus/tsdb	141.275s
+ok  	github.com/prometheus/prometheus/tsdb/agent	92.673s
+ok  	github.com/prometheus/prometheus/tsdb/chunkenc	0.258s
+ok  	github.com/prometheus/prometheus/tsdb/chunks	7.536s
+?   	github.com/prometheus/prometheus/tsdb/compression	[no test files]
+?   	github.com/prometheus/prometheus/tsdb/encoding	[no test files]
+ok  	github.com/prometheus/prometheus/tsdb/fileutil	0.035s
+ok  	github.com/prometheus/prometheus/tsdb/goversion	0.004s
+ok  	github.com/prometheus/prometheus/tsdb/index	12.490s
+ok  	github.com/prometheus/prometheus/tsdb/record	0.212s
+ok  	github.com/prometheus/prometheus/tsdb/tombstones	0.039s
+ok  	github.com/prometheus/prometheus/tsdb/tsdbutil	0.058s
+ok  	github.com/prometheus/prometheus/tsdb/wlog	106.685s

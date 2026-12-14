@@ -1,0 +1,14 @@
+state directory: $HOME/burnin/out/arm64-CD-noswap/state (ROBOSLED_STATE_DIR)
+filesystem: host-local
+permissions: every entry of the layout is the user's, a regular file or directory, not group- or world-writable
+format: 8
+configuration: $HOME/burnin/out/arm64-CD-noswap/state/config.toml (present)
+mem: reserved 0 MiB, free 14.6 GiB
+local record: on, for runs started from now on
+degraded: no
+reading of paging counters, swap and clocks: readable
+reading of free memory: readable
+reading of process times: readable
+reading of page wait: not reported by this system (optional)
+newest machine sample: 3s old, level green
+no problems found

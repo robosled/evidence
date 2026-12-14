@@ -1,0 +1,3 @@
+robosled: waiting for mem 731 MiB: position 5 (0s); needs 731 MiB, 0 MiB free; holders: check:fastapi2-tests pid 95600 mem 2.4 GiB (13s), check:vscode2-typecheck pid 95636 mem 8.6 GiB (11s), check:fastapi-mypy pid 95657 mem 355 MiB (7s); if your tool has a time limit, run this in the background or raise the limit
+robosled: waiting for mem 731 MiB: position 1 (30s); needs 731 MiB, 0 MiB free; holders: check:caddy-ctr-build pid 95664 mem 15 MiB (30s), check:vscode-typecheck pid 95699 mem 8.6 GiB (24s), check:caddy-gotest pid 95732 mem 1.4 GiB (24s)
+robosled: check:sqlalchemy-engine peaked at 733 MiB; its next run reserves 732 MiB

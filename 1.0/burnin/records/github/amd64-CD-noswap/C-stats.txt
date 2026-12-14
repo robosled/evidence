@@ -1,0 +1,48 @@
+check:cargo-rg  1 run
+  window  1 run 2026-12-14
+  need  398 MiB sustained (mem = "617M")
+  reserve  follows use over a 600 s window (default)
+  waited  0s
+  current  none
+check:go-prom  1 run
+  window  1 run 2026-12-14
+  need  448 MiB sustained (mem = "1472M")
+  reserve  follows use over a 600 s window (default)
+  waited  0s
+  current  none
+check:lint-vscode  1 run
+  window  1 run 2026-12-14
+  need  2.6 GiB sustained (mem = "3037M")
+  reserve  follows use over a 600 s window (default)
+  waited  0s
+  current  none
+check:mypy-fa  1 run
+  window  1 run 2026-12-14
+  need  329 MiB (mem = "329M")
+  reserve  follows use over a 600 s window (default)
+  waited  0s
+  current  none
+check:pytest-fa  1 run
+  window  1 run 2026-12-14
+  need  256 MiB sustained (mem = "318M")
+  reserve  follows use over a 600 s window (default)
+  waited  0s
+  current  none
+check:pytest-sa  1 run
+  window  1 run 2026-12-14
+  need  721 MiB sustained (mem = "745M")
+  reserve  follows use over a 600 s window (default)
+  waited  0s
+  current  none
+check:tsc-vscode  1 run
+  window  1 run 2026-12-14
+  need  6.3 GiB sustained (mem = "7068M")
+  reserve  follows use over a 600 s window (default)
+  waited  0s
+  current  none
+check:vitest-vue  1 run
+  window  1 run 2026-12-14
+  need  872 MiB sustained (mem = "1244M")
+  reserve  follows use over a 600 s window (default)
+  waited  0s
+  current  none

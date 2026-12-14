@@ -1,0 +1,683 @@
+=========================== sqlalchemy installation ============================
+SQLAlchemy 2.1.10 (user site loaded)
+Path: ~/burnin/src/sqlalchemy/lib/sqlalchemy/__init__.py
+compiled extension not enabled; Modules sqlalchemy.util._collections_cy, sqlalchemy.util._immutabledict_cy, sqlalchemy.engine._processors_cy, sqlalchemy.engine._result_cy, sqlalchemy.engine._row_cy, sqlalchemy.engine._util_cy, sqlalchemy.sql._cache_key_cy, sqlalchemy.sql._util_cy are not compiled
+============================= test session starts ==============================
+platform linux -- Python 3.13.18, pytest-9.2.0, pluggy-1.7.0
+rootdir: ~/burnin/src/sqlalchemy
+configfile: pyproject.toml
+plugins: xdist-3.9.0
+created: 4/4 workers
+4 workers [10876 items]
+
+........................................................................ [  0%]
+........................................................................ [  1%]
+........................................................................ [  1%]
+........................................................................ [  2%]
+........................................................................ [  3%]
+..............s......................................................... [  3%]
+........................................................................ [  4%]
+........................................................................ [  5%]
+........................................................................ [  5%]
+........................................................................ [  6%]
+........................................................................ [  7%]
+........................................................................ [  7%]
+...................................................................ss... [  8%]
+........................................................................ [  9%]
+........................................................................ [  9%]
+........................................................................ [ 10%]
+........................................................................ [ 11%]
+..............................ss...................ss................... [ 11%]
+....................s..................................s................ [ 12%]
+...s.s.................................................................. [ 13%]
+.................................................s.s.................... [ 13%]
+........................................................................ [ 14%]
+..........s.........s......s..s.ss..sss..sss.s.ss.ssss.ssss.ss...sssssss [ 15%]
+s.sssss..ss..s.ss...ssss.s.ss..ss.s..s...sss..s..ss..s.ss.s.s.ssssssssss [ 15%]
+sssssssss.ssssss.ssssssss..s.s..ss....ss..ss...ss....ss...ss...s..ssssss [ 16%]
+ss..s....s.ss...ss..ss.sssss..ss...ss.sss.ss..ss....ss....ss....s.s.s..s [ 17%]
+..s...ss..ss.sssss..ss..ss.ss..ss.sss..s.s.s.s.sssss...ss..ss...ss.s.... [ 17%]
+....ssss.ss..ss..ssss................................................... [ 18%]
+.........................F.............................................. [ 19%]
+........................................................................ [ 19%]
+............................................s.s..s..s..s..s.s.s.s.s..s.. [ 20%]
+.ss..s..s...s.....s.s..ss...ss...ssss.s.s..ss.s.....ss..s.s...s.s.ss..ss [ 21%]
+......ss...s....ss....s....s.s.s.s...s.ss..s...s.....s....s.s......s.... [ 21%]
+.s..s...s...s.......................................................ss.. [ 22%]
+........................................................................ [ 23%]
+........................................................................ [ 23%]
+........................................................................ [ 24%]
+........................................................................ [ 25%]
+s..s......s...s...s.ss......s.........s.........s.......s........s.s.... [ 25%]
+...........s..s........s....s..s.................s.s.s..s.......s.ssssss [ 26%]
+ssssssssssssss....s.s.s..s.s...ssss.....sssss..s.ss.s................... [ 27%]
+..s...s.ss.............................................................. [ 27%]
+.............................................ss......................... [ 28%]
+.......................................................................s [ 29%]
+........................................................................ [ 29%]
+.........................................................ss............. [ 30%]
+........................................................................ [ 31%]
+........................................................................ [ 31%]
+........................................................................ [ 32%]
+......sss.......s....................................................... [ 33%]
+........................................................................ [ 33%]
+........................................................................ [ 34%]
+........................................................................ [ 35%]
+........................................................................ [ 35%]
+........................................................................ [ 36%]
+........................................................................ [ 37%]
+........................................................................ [ 37%]
+........................................................................ [ 38%]
+........................................................................ [ 39%]
+........................................................................ [ 39%]
+........................................................................ [ 40%]
+........................................................................ [ 41%]
+........................................................................ [ 41%]
+........................................................................ [ 42%]
+........................................................................ [ 43%]
+........................................................................ [ 43%]
+........................................................................ [ 44%]
+........................................................................ [ 45%]
+........................................................................ [ 45%]
+........................................................................ [ 46%]
+........................................................................ [ 47%]
+........................................................................ [ 47%]
+........................................................................ [ 48%]
+........................................................................ [ 48%]
+........................................................................ [ 49%]
+....................................................................s... [ 50%]
+..ss..........................s......................................... [ 50%]
+...........................s..................s....................s.... [ 51%]
+.....................................................s.................. [ 52%]
+........................................................................ [ 52%]
+........................................................s............... [ 53%]
+...........................................s............................ [ 54%]
+........................................................................ [ 54%]
+.................................s.s..s..s.s...s..s...s.s...sss.ss...... [ 55%]
+..................s......s.......ss..s.......s.....s........ss....s..s.. [ 56%]
+....s.s........ss.......s.s.......s.s........s...s...s....s..s...s.s.... [ 56%]
+....s.s...s................s......ss...ss.ss.s..ss.s..s..s...s.....s.... [ 57%]
+...ss..................................................s................ [ 58%]
+........................................................................ [ 58%]
+........................................................................ [ 59%]
+........................................................................ [ 60%]
+........................................................................ [ 60%]
+........................................................................ [ 61%]
+........................................................................ [ 62%]
+........................................................................ [ 62%]
+........................................................................ [ 63%]
+.................................................................s...... [ 64%]
+........................................................................ [ 64%]
+........................................................................ [ 65%]
+........................................................................ [ 66%]
+........................................................................ [ 66%]
+........................................................................ [ 67%]
+........................................................................ [ 68%]
+........................................................................ [ 68%]
+........................................................................ [ 69%]
+........................................................................ [ 70%]
+........................................................................ [ 70%]
+........................................................................ [ 71%]
+........................................................................ [ 72%]
+........................................................................ [ 72%]
+........................................................................ [ 73%]
+........................................................................ [ 74%]
+........................................................................ [ 74%]
+........................................................................ [ 75%]
+........................................................................ [ 76%]
+........................................................................ [ 76%]
+........................................................................ [ 77%]
+........................................................................ [ 78%]
+........................................................................ [ 78%]
+........................................................................ [ 79%]
+........................................................................ [ 80%]
+........................................................................ [ 80%]
+........................................................................ [ 81%]
+........................................................................ [ 82%]
+........................................................................ [ 82%]
+........................................................................ [ 83%]
+........................................................................ [ 84%]
+........................................................................ [ 84%]
+........................................................................ [ 85%]
+........................................................................ [ 86%]
+........................................................................ [ 86%]
+........................................................................ [ 87%]
+........................................................................ [ 88%]
+........................................................................ [ 88%]
+................sss..................................................... [ 89%]
+........................................................................ [ 90%]
+...........s............................................................ [ 90%]
+....ssssss.............................................................. [ 91%]
+.........................................ssssssssss..................... [ 92%]
+.................s.ss................................................... [ 92%]
+........................................................................ [ 93%]
+........................................................................ [ 94%]
+........................................................................ [ 94%]
+...............................s.s...................................... [ 95%]
+........................................................................ [ 95%]
+.................................................sssssssssssssssssssssss [ 96%]
+sssssssssssssss......................................................... [ 97%]
+........................................................................ [ 97%]
+........................................................................ [ 98%]
+........................................................................ [ 99%]
+........................................................................ [ 99%]
+....                                                                     [100%]
+=================================== FAILURES ===================================
+_ GreenletImportTests.test_concurrency_fn[greenlet_setup_in_ext-_exclusions_01] _
+[gw1] linux -- Python 3.13.18 ~/burnin/venv-sa/bin/python
+Traceback (most recent call last):
+  File "~/burnin/venv-sa/lib/python3.13/site-packages/_pytest/runner.py", line 361, in from_call
+    result: TResult | None = func()
+                             ~~~~^^
+  File "~/burnin/venv-sa/lib/python3.13/site-packages/_pytest/runner.py", line 250, in <lambda>
+    lambda: runtest_hook(item=item, **kwds),
+            ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^
+  File "~/burnin/venv-sa/lib/python3.13/site-packages/pluggy/_caller.py", line 197, in __call__
+    return self._hookexec(
+           ~~~~~~~~~~~~~~^
+        self.name, self._hookimpls.copy(), call_kwargs, firstresult
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "~/burnin/venv-sa/lib/python3.13/site-packages/pluggy/_manager.py", line 183, in _hookexec
+    return self._inner_hookexec(hook_name, methods, kwargs, firstresult)
+           ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "~/burnin/venv-sa/lib/python3.13/site-packages/pluggy/_execution.py", line 195, in _multicall
+    raise exception
+  File "~/burnin/venv-sa/lib/python3.13/site-packages/pluggy/_execution.py", line 167, in _multicall
+    teardown.throw(exception)
+    ~~~~~~~~~~~~~~^^^^^^^^^^^
+  File "~/burnin/venv-sa/lib/python3.13/site-packages/_pytest/logging.py", line 878, in pytest_runtest_call
+    yield
+  File "~/burnin/venv-sa/lib/python3.13/site-packages/pluggy/_execution.py", line 167, in _multicall
+    teardown.throw(exception)
+    ~~~~~~~~~~~~~~^^^^^^^^^^^
+  File "~/burnin/venv-sa/lib/python3.13/site-packages/_pytest/capture.py", line 906, in pytest_runtest_call
+    return (yield)
+            ^^^^^
+  File "~/burnin/venv-sa/lib/python3.13/site-packages/pluggy/_execution.py", line 167, in _multicall
+    teardown.throw(exception)
+    ~~~~~~~~~~~~~~^^^^^^^^^^^
+  File "~/burnin/venv-sa/lib/python3.13/site-packages/_pytest/skipping.py", line 268, in pytest_runtest_call
+    return (yield)
+            ^^^^^
+  File "~/burnin/venv-sa/lib/python3.13/site-packages/pluggy/_execution.py", line 147, in _multicall
+    res = hook_impl.function(*args)
+  File "~/burnin/venv-sa/lib/python3.13/site-packages/_pytest/runner.py", line 184, in pytest_runtest_call
+    item.runtest()
+    ~~~~~~~~~~~~^^
+  File "~/burnin/venv-sa/lib/python3.13/site-packages/_pytest/python.py", line 1798, in runtest
+    self.ihook.pytest_pyfunc_call(pyfuncitem=self)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "~/burnin/venv-sa/lib/python3.13/site-packages/pluggy/_caller.py", line 197, in __call__
+    return self._hookexec(
+           ~~~~~~~~~~~~~~^
+        self.name, self._hookimpls.copy(), call_kwargs, firstresult
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "~/burnin/venv-sa/lib/python3.13/site-packages/pluggy/_manager.py", line 183, in _hookexec
+    return self._inner_hookexec(hook_name, methods, kwargs, firstresult)
+           ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "~/burnin/venv-sa/lib/python3.13/site-packages/pluggy/_execution.py", line 195, in _multicall
+    raise exception
+  File "~/burnin/venv-sa/lib/python3.13/site-packages/pluggy/_execution.py", line 147, in _multicall
+    res = hook_impl.function(*args)
+  File "~/burnin/venv-sa/lib/python3.13/site-packages/_pytest/python.py", line 187, in pytest_pyfunc_call
+    result = testfunction(**testargs)
+  File "<string>", line 2, in test_concurrency_fn
+  File "~/burnin/src/sqlalchemy/test/../lib/sqlalchemy/testing/plugin/pytestplugin.py", line 855, in check_exclusions
+    return fn(*args[:-1], **kw)
+  File "<sqlalchemy generated decorate() wrapper for test.base.test_concurrency.GreenletImportTests.test_concurrency_fn>", line 2, in test_concurrency_fn
+    return target(fn0, self, fn)
+  File "~/burnin/src/sqlalchemy/lib/sqlalchemy/testing/exclusions.py", line 117, in decorate
+    return self._do(config._current, fn, *args, **kw)
+           ~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "~/burnin/src/sqlalchemy/lib/sqlalchemy/testing/exclusions.py", line 164, in _do
+    self._expect_failure(cfg, ex, name=fn.__name__)
+    ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "~/burnin/src/sqlalchemy/lib/sqlalchemy/testing/exclusions.py", line 178, in _expect_failure
+    raise ex.with_traceback(sys.exc_info()[2])
+  File "~/burnin/src/sqlalchemy/lib/sqlalchemy/testing/exclusions.py", line 162, in _do
+    return_value = fn(*args, **kw)
+  File "~/burnin/src/sqlalchemy/test/base/test_concurrency.py", line 323, in test_concurrency_fn
+    self._run_in_process(fn)
+    ~~~~~~~~~~~~~~~~~~~~^^^^
+  File "~/burnin/src/sqlalchemy/test/base/test_concurrency.py", line 313, in _run_in_process
+    eq_(process.exitcode, 0)
+    ~~~^^^^^^^^^^^^^^^^^^^^^
+  File "~/burnin/src/sqlalchemy/lib/sqlalchemy/testing/assertions.py", line 292, in eq_
+    assert a == b, msg or "%r != %r" % (a, b)
+AssertionError: None != 0
+assert None == 0
+=========================== short test summary info ============================
+SKIPPED [1] lib/sqlalchemy/testing/config.py:436: 'test.base.test_concurrency.GracefulNoGreenletTest' unsupported on any DB implementation 'sqlite(3.53.1)+pysqlite'custom function
+SKIPPED [1] lib/sqlalchemy/testing/config.py:436: 'test/sql/test_insert_exec.py::IMVSentinelTest_sqlite+pysqlite_3_53_1::test_fixture_downgraded[downgrade] (call)' : not postgresql >= (13,)
+SKIPPED [1] lib/sqlalchemy/testing/config.py:436: 'test/sql/test_insert_exec.py::IMVSentinelTest_sqlite+pysqlite_3_53_1::test_fixture_downgraded[not_downgrade] (call)' : not postgresql >= (13,)
+SKIPPED [1] lib/sqlalchemy/testing/config.py:436: 'test/engine/test_execute.py::CursorEventErrorTest_sqlite+pysqlite_3_53_1::test_base_exception_invalidates_cursor_execute[after_cursor_execute] (call)' : no sequence support
+SKIPPED [1] lib/sqlalchemy/testing/config.py:436: 'test/engine/test_execute.py::CursorEventErrorTest_sqlite+pysqlite_3_53_1::test_base_exception_invalidates_cursor_execute[before_cursor_execute] (call)' : no sequence support
+SKIPPED [1] lib/sqlalchemy/testing/config.py:436: 'test/engine/test_execute.py::CursorEventErrorTest_sqlite+pysqlite_3_53_1::test_dbapi_error_cursor_execute[after_cursor_execute] (call)' : no sequence support
+SKIPPED [1] lib/sqlalchemy/testing/config.py:436: 'test/engine/test_execute.py::CursorEventErrorTest_sqlite+pysqlite_3_53_1::test_dbapi_error_cursor_execute[before_cursor_execute] (call)' : no sequence support
+SKIPPED [1] lib/sqlalchemy/testing/config.py:436: 'test/engine/test_execute.py::EngineEventsTest::test_cursor_execute (call)' : no sequence support
+SKIPPED [1] lib/sqlalchemy/testing/config.py:436: 'test/engine/test_execute.py::EngineEventsTest::test_transactional_advanced (call)' : savepoints not supported
+SKIPPED [1] lib/sqlalchemy/testing/config.py:436: 'test/engine/test_execute.py::ExecuteDriverTest_sqlite+pysqlite_3_53_1::test_raw_python (call)' : not postgresql+psycopg and not postgresql+psycopg2 and not postgresql+psycopg2cffi and not mysql+mysqlconnector and not mysql+pymysql and not mysql+cymysql and not mariadb+mysqlconnector and not mariadb+pymysql and not mariadb+cymysql and not mssql+pymssql
+SKIPPED [1] lib/sqlalchemy/testing/config.py:436: 'test/engine/test_execute.py::ExecuteDriverTest_sqlite+pysqlite_3_53_1::test_raw_sprintf (call)' : not mysql+mysqldb and not mysql+pymysql and not mysql+cymysql and not mysql+mysqlconnector and not mariadb+mysqldb and not mariadb+pymysql and not mariadb+cymysql and not mariadb+mysqlconnector and not postgresql+pg8000
+SKIPPED [1] lib/sqlalchemy/testing/config.py:436: 'test/engine/test_execute.py::HandleErrorTest_sqlite+pysqlite_3_53_1::test_alter_invalidate_pool_stays_true (call)' : sqlite
+SKIPPED [1] lib/sqlalchemy/testing/config.py:436: 'test/engine/test_execute.py::HandleErrorTest_sqlite+pysqlite_3_53_1::test_alter_invalidate_pool_to_false (call)' : sqlite
+SKIPPED [1] lib/sqlalchemy/testing/config.py:436: 'test/sql/test_insert_exec.py::IMVSentinelTest_sqlite+pysqlite_3_53_1::test_inserts_w_all_nulls[not_sort_by_parameter_order-datatype2-_exclusions_02] (call)' : custom function
+SKIPPED [1] lib/sqlalchemy/testing/config.py:436: 'test/sql/test_insert_exec.py::IMVSentinelTest_sqlite+pysqlite_3_53_1::test_inserts_w_all_nulls[sort_by_parameter_order-datatype2-_exclusions_02] (call)' : custom function
+SKIPPED [1] lib/sqlalchemy/testing/config.py:436: 'test/sql/test_insert_exec.py::IMVSentinelTest_sqlite+pysqlite_3_53_1::test_invalid_identities[not_warn_for_downgrades-not_randomize_returning-not_sort_by_parameter_order-explicit_sentinel-implicit-identity] (call)' : not postgresql >= (10,) and not oracle >= (12,) and not mssql
+SKIPPED [1] lib/sqlalchemy/testing/config.py:436: 'test/sql/test_insert_exec.py::IMVSentinelTest_sqlite+pysqlite_3_53_1::test_invalid_identities[not_warn_for_downgrades-not_randomize_returning-not_sort_by_parameter_order-explicit_sentinel-implicit-sequence] (call)' : no sequence support
+SKIPPED [1] lib/sqlalchemy/testing/config.py:436: 'test/sql/test_insert_exec.py::IMVSentinelTest_sqlite+pysqlite_3_53_1::test_invalid_identities[not_warn_for_downgrades-not_randomize_returning-not_sort_by_parameter_order-explicit_sentinel-negative-identity] (call)' : not postgresql >= (10,) and not oracle >= (12,) and not mssql
+SKIPPED [1] lib/sqlalchemy/testing/config.py:436: 'test/sql/test_insert_exec.py::IMVSentinelTest_sqlite+pysqlite_3_53_1::test_invalid_identities[not_warn_for_downgrades-not_randomize_returning-not_sort_by_parameter_order-explicit_sentinel-negative-sequence] (call)' : no sequence support
+SKIPPED [1] lib/sqlalchemy/testing/config.py:436: 'test/sql/test_insert_exec.py::IMVSentinelTest_sqlite+pysqlite_3_53_1::test_invalid_identities[not_warn_for_downgrades-not_randomize_returning-not_sort_by_parameter_order-explicit_sentinel-positive-identity] (call)' : not postgresql >= (10,) and not oracle >= (12,) and not mssql
+SKIPPED [1] lib/sqlalchemy/testing/config.py:436: 'test/sql/test_insert_exec.py::IMVSentinelTest_sqlite+pysqlite_3_53_1::test_invalid_identities[not_warn_for_downgrades-not_randomize_returning-not_sort_by_parameter_order-explicit_sentinel-positive-sequence] (call)' : no sequence support
+SKIPPED [1] lib/sqlalchemy/testing/config.py:436: 'test/sql/test_insert_exec.py::IMVSentinelTest_sqlite+pysqlite_3_53_1::test_invalid_identities[not_warn_for_downgrades-not_randomize_returning-not_sort_by_parameter_order-not_explicit_sentinel-implicit-identity] (call)' : not postgresql >= (10,) and not oracle >= (12,) and not mssql
+SKIPPED [1] lib/sqlalchemy/testing/config.py:436: 'test/sql/test_insert_exec.py::IMVSentinelTest_sqlite+pysqlite_3_53_1::test_invalid_identities[not_warn_for_downgrades-not_randomize_returning-not_sort_by_parameter_order-not_explicit_sentinel-implicit-sequence] (call)' : no sequence support
+SKIPPED [1] lib/sqlalchemy/testing/config.py:436: 'test/sql/test_insert_exec.py::IMVSentinelTest_sqlite+pysqlite_3_53_1::test_invalid_identities[not_warn_for_downgrades-not_randomize_returning-not_sort_by_parameter_order-not_explicit_sentinel-negative-identity] (call)' : not postgresql >= (10,) and not oracle >= (12,) and not mssql
+SKIPPED [1] lib/sqlalchemy/testing/config.py:436: 'test/sql/test_insert_exec.py::IMVSentinelTest_sqlite+pysqlite_3_53_1::test_invalid_identities[not_warn_for_downgrades-not_randomize_returning-not_sort_by_parameter_order-not_explicit_sentinel-negative-sequence] (call)' : no sequence support
+SKIPPED [1] lib/sqlalchemy/testing/config.py:436: 'test/sql/test_insert_exec.py::IMVSentinelTest_sqlite+pysqlite_3_53_1::test_invalid_identities[not_warn_for_downgrades-not_randomize_returning-not_sort_by_parameter_order-not_explicit_sentinel-positive-identity] (call)' : not postgresql >= (10,) and not oracle >= (12,) and not mssql
+SKIPPED [1] lib/sqlalchemy/testing/config.py:436: 'test/sql/test_insert_exec.py::IMVSentinelTest_sqlite+pysqlite_3_53_1::test_invalid_identities[not_warn_for_downgrades-not_randomize_returning-not_sort_by_parameter_order-not_explicit_sentinel-positive-sequence] (call)' : no sequence support
+SKIPPED [1] lib/sqlalchemy/testing/config.py:436: 'test/sql/test_insert_exec.py::IMVSentinelTest_sqlite+pysqlite_3_53_1::test_invalid_identities[not_warn_for_downgrades-not_randomize_returning-sort_by_parameter_order-explicit_sentinel-implicit-identity] (call)' : not postgresql >= (10,) and not oracle >= (12,) and not mssql
+SKIPPED [1] lib/sqlalchemy/testing/config.py:436: 'test/sql/test_insert_exec.py::IMVSentinelTest_sqlite+pysqlite_3_53_1::test_invalid_identities[not_warn_for_downgrades-not_randomize_returning-sort_by_parameter_order-explicit_sentinel-implicit-sequence] (call)' : no sequence support
+SKIPPED [1] lib/sqlalchemy/testing/config.py:436: 'test/sql/test_insert_exec.py::IMVSentinelTest_sqlite+pysqlite_3_53_1::test_invalid_identities[not_warn_for_downgrades-not_randomize_returning-sort_by_parameter_order-explicit_sentinel-negative-identity] (call)' : not postgresql >= (10,) and not oracle >= (12,) and not mssql
+SKIPPED [1] lib/sqlalchemy/testing/config.py:436: 'test/sql/test_insert_exec.py::IMVSentinelTest_sqlite+pysqlite_3_53_1::test_invalid_identities[not_warn_for_downgrades-not_randomize_returning-sort_by_parameter_order-explicit_sentinel-negative-sequence] (call)' : no sequence support
+SKIPPED [1] lib/sqlalchemy/testing/config.py:436: 'test/sql/test_insert_exec.py::IMVSentinelTest_sqlite+pysqlite_3_53_1::test_invalid_identities[not_warn_for_downgrades-not_randomize_returning-sort_by_parameter_order-explicit_sentinel-positive-identity] (call)' : not postgresql >= (10,) and not oracle >= (12,) and not mssql
+SKIPPED [1] lib/sqlalchemy/testing/config.py:436: 'test/sql/test_insert_exec.py::IMVSentinelTest_sqlite+pysqlite_3_53_1::test_invalid_identities[not_warn_for_downgrades-not_randomize_returning-sort_by_parameter_order-explicit_sentinel-positive-sequence] (call)' : no sequence support
+SKIPPED [1] lib/sqlalchemy/testing/config.py:436: 'test/sql/test_insert_exec.py::IMVSentinelTest_sqlite+pysqlite_3_53_1::test_invalid_identities[not_warn_for_downgrades-not_randomize_returning-sort_by_parameter_order-not_explicit_sentinel-implicit-identity] (call)' : not postgresql >= (10,) and not oracle >= (12,) and not mssql
+SKIPPED [1] lib/sqlalchemy/testing/config.py:436: 'test/sql/test_insert_exec.py::IMVSentinelTest_sqlite+pysqlite_3_53_1::test_invalid_identities[not_warn_for_downgrades-not_randomize_returning-sort_by_parameter_order-not_explicit_sentinel-implicit-sequence] (call)' : no sequence support
+SKIPPED [1] lib/sqlalchemy/testing/config.py:436: 'test/sql/test_insert_exec.py::IMVSentinelTest_sqlite+pysqlite_3_53_1::test_invalid_identities[not_warn_for_downgrades-not_randomize_returning-sort_by_parameter_order-not_explicit_sentinel-negative-identity] (call)' : not postgresql >= (10,) and not oracle >= (12,) and not mssql
+SKIPPED [1] lib/sqlalchemy/testing/config.py:436: 'test/sql/test_insert_exec.py::IMVSentinelTest_sqlite+pysqlite_3_53_1::test_invalid_identities[not_warn_for_downgrades-not_randomize_returning-sort_by_parameter_order-not_explicit_sentinel-negative-sequence] (call)' : no sequence support
+SKIPPED [1] lib/sqlalchemy/testing/config.py:436: 'test/sql/test_insert_exec.py::IMVSentinelTest_sqlite+pysqlite_3_53_1::test_invalid_identities[not_warn_for_downgrades-not_randomize_returning-sort_by_parameter_order-not_explicit_sentinel-positive-identity] (call)' : not postgresql >= (10,) and not oracle >= (12,) and not mssql
+SKIPPED [1] lib/sqlalchemy/testing/config.py:436: 'test/sql/test_insert_exec.py::IMVSentinelTest_sqlite+pysqlite_3_53_1::test_invalid_identities[not_warn_for_downgrades-not_randomize_returning-sort_by_parameter_order-not_explicit_sentinel-positive-sequence] (call)' : no sequence support
+SKIPPED [1] lib/sqlalchemy/testing/config.py:436: 'test/sql/test_insert_exec.py::IMVSentinelTest_sqlite+pysqlite_3_53_1::test_invalid_identities[not_warn_for_downgrades-randomize_returning-not_sort_by_parameter_order-explicit_sentinel-implicit-identity] (call)' : not postgresql >= (10,) and not oracle >= (12,) and not mssql
+SKIPPED [1] lib/sqlalchemy/testing/config.py:436: 'test/sql/test_insert_exec.py::IMVSentinelTest_sqlite+pysqlite_3_53_1::test_invalid_identities[not_warn_for_downgrades-randomize_returning-not_sort_by_parameter_order-explicit_sentinel-implicit-sequence] (call)' : no sequence support
+SKIPPED [1] lib/sqlalchemy/testing/config.py:436: 'test/sql/test_insert_exec.py::IMVSentinelTest_sqlite+pysqlite_3_53_1::test_invalid_identities[not_warn_for_downgrades-randomize_returning-not_sort_by_parameter_order-explicit_sentinel-negative-identity] (call)' : not postgresql >= (10,) and not oracle >= (12,) and not mssql
+SKIPPED [1] lib/sqlalchemy/testing/config.py:436: 'test/sql/test_insert_exec.py::IMVSentinelTest_sqlite+pysqlite_3_53_1::test_invalid_identities[not_warn_for_downgrades-randomize_returning-not_sort_by_parameter_order-explicit_sentinel-negative-sequence] (call)' : no sequence support
+SKIPPED [1] lib/sqlalchemy/testing/config.py:436: 'test/sql/test_insert_exec.py::IMVSentinelTest_sqlite+pysqlite_3_53_1::test_invalid_identities[not_warn_for_downgrades-randomize_returning-not_sort_by_parameter_order-explicit_sentinel-positive-identity] (call)' : not postgresql >= (10,) and not oracle >= (12,) and not mssql
+SKIPPED [1] lib/sqlalchemy/testing/config.py:436: 'test/sql/test_insert_exec.py::IMVSentinelTest_sqlite+pysqlite_3_53_1::test_invalid_identities[not_warn_for_downgrades-randomize_returning-not_sort_by_parameter_order-explicit_sentinel-positive-sequence] (call)' : no sequence support
+SKIPPED [1] lib/sqlalchemy/testing/config.py:436: 'test/sql/test_insert_exec.py::IMVSentinelTest_sqlite+pysqlite_3_53_1::test_invalid_identities[not_warn_for_downgrades-randomize_returning-not_sort_by_parameter_order-not_explicit_sentinel-implicit-identity] (call)' : not postgresql >= (10,) and not oracle >= (12,) and not mssql
+SKIPPED [1] lib/sqlalchemy/testing/config.py:436: 'test/sql/test_insert_exec.py::IMVSentinelTest_sqlite+pysqlite_3_53_1::test_invalid_identities[not_warn_for_downgrades-randomize_returning-not_sort_by_parameter_order-not_explicit_sentinel-implicit-sequence] (call)' : no sequence support
+SKIPPED [1] lib/sqlalchemy/testing/config.py:436: 'test/sql/test_insert_exec.py::IMVSentinelTest_sqlite+pysqlite_3_53_1::test_invalid_identities[not_warn_for_downgrades-randomize_returning-not_sort_by_parameter_order-not_explicit_sentinel-negative-identity] (call)' : not postgresql >= (10,) and not oracle >= (12,) and not mssql
+SKIPPED [1] lib/sqlalchemy/testing/config.py:436: 'test/sql/test_insert_exec.py::IMVSentinelTest_sqlite+pysqlite_3_53_1::test_invalid_identities[not_warn_for_downgrades-randomize_returning-not_sort_by_parameter_order-not_explicit_sentinel-negative-sequence] (call)' : no sequence support
+SKIPPED [1] lib/sqlalchemy/testing/config.py:436: 'test/sql/test_insert_exec.py::IMVSentinelTest_sqlite+pysqlite_3_53_1::test_invalid_identities[not_warn_for_downgrades-randomize_returning-not_sort_by_parameter_order-not_explicit_sentinel-positive-identity] (call)' : not postgresql >= (10,) and not oracle >= (12,) and not mssql
+SKIPPED [1] lib/sqlalchemy/testing/config.py:436: 'test/sql/test_insert_exec.py::IMVSentinelTest_sqlite+pysqlite_3_53_1::test_invalid_identities[not_warn_for_downgrades-randomize_returning-not_sort_by_parameter_order-not_explicit_sentinel-positive-sequence] (call)' : no sequence support
+SKIPPED [1] lib/sqlalchemy/testing/config.py:436: 'test/sql/test_insert_exec.py::IMVSentinelTest_sqlite+pysqlite_3_53_1::test_invalid_identities[not_warn_for_downgrades-randomize_returning-sort_by_parameter_order-explicit_sentinel-implicit-identity] (call)' : not postgresql >= (10,) and not oracle >= (12,) and not mssql
+SKIPPED [1] lib/sqlalchemy/testing/config.py:436: 'test/sql/test_insert_exec.py::IMVSentinelTest_sqlite+pysqlite_3_53_1::test_invalid_identities[not_warn_for_downgrades-randomize_returning-sort_by_parameter_order-explicit_sentinel-implicit-sequence] (call)' : no sequence support
+SKIPPED [1] lib/sqlalchemy/testing/config.py:436: 'test/sql/test_insert_exec.py::IMVSentinelTest_sqlite+pysqlite_3_53_1::test_invalid_identities[not_warn_for_downgrades-randomize_returning-sort_by_parameter_order-explicit_sentinel-negative-identity] (call)' : not postgresql >= (10,) and not oracle >= (12,) and not mssql
+SKIPPED [1] lib/sqlalchemy/testing/config.py:436: 'test/sql/test_insert_exec.py::IMVSentinelTest_sqlite+pysqlite_3_53_1::test_invalid_identities[not_warn_for_downgrades-randomize_returning-sort_by_parameter_order-explicit_sentinel-negative-sequence] (call)' : no sequence support
+SKIPPED [1] lib/sqlalchemy/testing/config.py:436: 'test/sql/test_insert_exec.py::IMVSentinelTest_sqlite+pysqlite_3_53_1::test_invalid_identities[not_warn_for_downgrades-randomize_returning-sort_by_parameter_order-explicit_sentinel-positive-identity] (call)' : not postgresql >= (10,) and not oracle >= (12,) and not mssql
+SKIPPED [1] lib/sqlalchemy/testing/config.py:436: 'test/sql/test_insert_exec.py::IMVSentinelTest_sqlite+pysqlite_3_53_1::test_invalid_identities[not_warn_for_downgrades-randomize_returning-sort_by_parameter_order-explicit_sentinel-positive-sequence] (call)' : no sequence support
+SKIPPED [1] lib/sqlalchemy/testing/config.py:436: 'test/sql/test_insert_exec.py::IMVSentinelTest_sqlite+pysqlite_3_53_1::test_invalid_identities[not_warn_for_downgrades-randomize_returning-sort_by_parameter_order-not_explicit_sentinel-implicit-identity] (call)' : not postgresql >= (10,) and not oracle >= (12,) and not mssql
+SKIPPED [1] lib/sqlalchemy/testing/config.py:436: 'test/sql/test_insert_exec.py::IMVSentinelTest_sqlite+pysqlite_3_53_1::test_invalid_identities[not_warn_for_downgrades-randomize_returning-sort_by_parameter_order-not_explicit_sentinel-implicit-sequence] (call)' : no sequence support
+SKIPPED [1] lib/sqlalchemy/testing/config.py:436: 'test/sql/test_insert_exec.py::IMVSentinelTest_sqlite+pysqlite_3_53_1::test_invalid_identities[not_warn_for_downgrades-randomize_returning-sort_by_parameter_order-not_explicit_sentinel-negative-identity] (call)' : not postgresql >= (10,) and not oracle >= (12,) and not mssql
+SKIPPED [1] lib/sqlalchemy/testing/config.py:436: 'test/sql/test_insert_exec.py::IMVSentinelTest_sqlite+pysqlite_3_53_1::test_invalid_identities[not_warn_for_downgrades-randomize_returning-sort_by_parameter_order-not_explicit_sentinel-negative-sequence] (call)' : no sequence support
+SKIPPED [1] lib/sqlalchemy/testing/config.py:436: 'test/sql/test_insert_exec.py::IMVSentinelTest_sqlite+pysqlite_3_53_1::test_invalid_identities[not_warn_for_downgrades-randomize_returning-sort_by_parameter_order-not_explicit_sentinel-positive-identity] (call)' : not postgresql >= (10,) and not oracle >= (12,) and not mssql
+SKIPPED [1] lib/sqlalchemy/testing/config.py:436: 'test/sql/test_insert_exec.py::IMVSentinelTest_sqlite+pysqlite_3_53_1::test_invalid_identities[not_warn_for_downgrades-randomize_returning-sort_by_parameter_order-not_explicit_sentinel-positive-sequence] (call)' : no sequence support
+SKIPPED [1] lib/sqlalchemy/testing/config.py:436: 'test/sql/test_insert_exec.py::IMVSentinelTest_sqlite+pysqlite_3_53_1::test_invalid_identities[warn_for_downgrades-not_randomize_returning-not_sort_by_parameter_order-explicit_sentinel-implicit-identity] (call)' : not postgresql >= (10,) and not oracle >= (12,) and not mssql
+SKIPPED [1] lib/sqlalchemy/testing/config.py:436: 'test/sql/test_insert_exec.py::IMVSentinelTest_sqlite+pysqlite_3_53_1::test_invalid_identities[warn_for_downgrades-not_randomize_returning-not_sort_by_parameter_order-explicit_sentinel-implicit-sequence] (call)' : no sequence support
+SKIPPED [1] lib/sqlalchemy/testing/config.py:436: 'test/sql/test_insert_exec.py::IMVSentinelTest_sqlite+pysqlite_3_53_1::test_invalid_identities[warn_for_downgrades-not_randomize_returning-not_sort_by_parameter_order-explicit_sentinel-negative-identity] (call)' : not postgresql >= (10,) and not oracle >= (12,) and not mssql
+SKIPPED [1] lib/sqlalchemy/testing/config.py:436: 'test/sql/test_insert_exec.py::IMVSentinelTest_sqlite+pysqlite_3_53_1::test_invalid_identities[warn_for_downgrades-not_randomize_returning-not_sort_by_parameter_order-explicit_sentinel-negative-sequence] (call)' : no sequence support
+SKIPPED [1] lib/sqlalchemy/testing/config.py:436: 'test/sql/test_insert_exec.py::IMVSentinelTest_sqlite+pysqlite_3_53_1::test_invalid_identities[warn_for_downgrades-not_randomize_returning-not_sort_by_parameter_order-explicit_sentinel-positive-identity] (call)' : not postgresql >= (10,) and not oracle >= (12,) and not mssql
+SKIPPED [1] lib/sqlalchemy/testing/config.py:436: 'test/sql/test_insert_exec.py::IMVSentinelTest_sqlite+pysqlite_3_53_1::test_invalid_identities[warn_for_downgrades-not_randomize_returning-not_sort_by_parameter_order-explicit_sentinel-positive-sequence] (call)' : no sequence support
+SKIPPED [1] lib/sqlalchemy/testing/config.py:436: 'test/sql/test_insert_exec.py::IMVSentinelTest_sqlite+pysqlite_3_53_1::test_invalid_identities[warn_for_downgrades-not_randomize_returning-not_sort_by_parameter_order-not_explicit_sentinel-implicit-identity] (call)' : not postgresql >= (10,) and not oracle >= (12,) and not mssql
+SKIPPED [1] lib/sqlalchemy/testing/config.py:436: 'test/sql/test_insert_exec.py::IMVSentinelTest_sqlite+pysqlite_3_53_1::test_invalid_identities[warn_for_downgrades-not_randomize_returning-not_sort_by_parameter_order-not_explicit_sentinel-implicit-sequence] (call)' : no sequence support
+SKIPPED [1] lib/sqlalchemy/testing/config.py:436: 'test/sql/test_insert_exec.py::IMVSentinelTest_sqlite+pysqlite_3_53_1::test_invalid_identities[warn_for_downgrades-not_randomize_returning-not_sort_by_parameter_order-not_explicit_sentinel-negative-identity] (call)' : not postgresql >= (10,) and not oracle >= (12,) and not mssql
+SKIPPED [1] lib/sqlalchemy/testing/config.py:436: 'test/sql/test_insert_exec.py::IMVSentinelTest_sqlite+pysqlite_3_53_1::test_invalid_identities[warn_for_downgrades-not_randomize_returning-not_sort_by_parameter_order-not_explicit_sentinel-negative-sequence] (call)' : no sequence support
+SKIPPED [1] lib/sqlalchemy/testing/config.py:436: 'test/sql/test_insert_exec.py::IMVSentinelTest_sqlite+pysqlite_3_53_1::test_invalid_identities[warn_for_downgrades-not_randomize_returning-not_sort_by_parameter_order-not_explicit_sentinel-positive-identity] (call)' : not postgresql >= (10,) and not oracle >= (12,) and not mssql
+SKIPPED [1] lib/sqlalchemy/testing/config.py:436: 'test/sql/test_insert_exec.py::IMVSentinelTest_sqlite+pysqlite_3_53_1::test_invalid_identities[warn_for_downgrades-not_randomize_returning-not_sort_by_parameter_order-not_explicit_sentinel-positive-sequence] (call)' : no sequence support
+SKIPPED [1] lib/sqlalchemy/testing/config.py:436: 'test/sql/test_insert_exec.py::IMVSentinelTest_sqlite+pysqlite_3_53_1::test_invalid_identities[warn_for_downgrades-not_randomize_returning-sort_by_parameter_order-explicit_sentinel-implicit-identity] (call)' : not postgresql >= (10,) and not oracle >= (12,) and not mssql
+SKIPPED [1] lib/sqlalchemy/testing/config.py:436: 'test/sql/test_insert_exec.py::IMVSentinelTest_sqlite+pysqlite_3_53_1::test_invalid_identities[warn_for_downgrades-not_randomize_returning-sort_by_parameter_order-explicit_sentinel-implicit-sequence] (call)' : no sequence support
+SKIPPED [1] lib/sqlalchemy/testing/config.py:436: 'test/sql/test_insert_exec.py::IMVSentinelTest_sqlite+pysqlite_3_53_1::test_invalid_identities[warn_for_downgrades-not_randomize_returning-sort_by_parameter_order-explicit_sentinel-negative-identity] (call)' : not postgresql >= (10,) and not oracle >= (12,) and not mssql
+SKIPPED [1] lib/sqlalchemy/testing/config.py:436: 'test/sql/test_insert_exec.py::IMVSentinelTest_sqlite+pysqlite_3_53_1::test_invalid_identities[warn_for_downgrades-not_randomize_returning-sort_by_parameter_order-explicit_sentinel-negative-sequence] (call)' : no sequence support
+SKIPPED [1] lib/sqlalchemy/testing/config.py:436: 'test/sql/test_insert_exec.py::IMVSentinelTest_sqlite+pysqlite_3_53_1::test_invalid_identities[warn_for_downgrades-not_randomize_returning-sort_by_parameter_order-explicit_sentinel-positive-identity] (call)' : not postgresql >= (10,) and not oracle >= (12,) and not mssql
+SKIPPED [1] lib/sqlalchemy/testing/config.py:436: 'test/sql/test_insert_exec.py::IMVSentinelTest_sqlite+pysqlite_3_53_1::test_invalid_identities[warn_for_downgrades-not_randomize_returning-sort_by_parameter_order-explicit_sentinel-positive-sequence] (call)' : no sequence support
+SKIPPED [1] lib/sqlalchemy/testing/config.py:436: 'test/sql/test_insert_exec.py::IMVSentinelTest_sqlite+pysqlite_3_53_1::test_invalid_identities[warn_for_downgrades-not_randomize_returning-sort_by_parameter_order-not_explicit_sentinel-implicit-identity] (call)' : not postgresql >= (10,) and not oracle >= (12,) and not mssql
+SKIPPED [1] lib/sqlalchemy/testing/config.py:436: 'test/sql/test_insert_exec.py::IMVSentinelTest_sqlite+pysqlite_3_53_1::test_invalid_identities[warn_for_downgrades-not_randomize_returning-sort_by_parameter_order-not_explicit_sentinel-implicit-sequence] (call)' : no sequence support
+SKIPPED [1] lib/sqlalchemy/testing/config.py:436: 'test/sql/test_insert_exec.py::IMVSentinelTest_sqlite+pysqlite_3_53_1::test_invalid_identities[warn_for_downgrades-not_randomize_returning-sort_by_parameter_order-not_explicit_sentinel-negative-identity] (call)' : not postgresql >= (10,) and not oracle >= (12,) and not mssql
+SKIPPED [1] lib/sqlalchemy/testing/config.py:436: 'test/sql/test_insert_exec.py::IMVSentinelTest_sqlite+pysqlite_3_53_1::test_invalid_identities[warn_for_downgrades-not_randomize_returning-sort_by_parameter_order-not_explicit_sentinel-negative-sequence] (call)' : no sequence support
+SKIPPED [1] lib/sqlalchemy/testing/config.py:436: 'test/sql/test_insert_exec.py::IMVSentinelTest_sqlite+pysqlite_3_53_1::test_invalid_identities[warn_for_downgrades-not_randomize_returning-sort_by_parameter_order-not_explicit_sentinel-positive-identity] (call)' : not postgresql >= (10,) and not oracle >= (12,) and not mssql
+SKIPPED [1] lib/sqlalchemy/testing/config.py:436: 'test/sql/test_insert_exec.py::IMVSentinelTest_sqlite+pysqlite_3_53_1::test_invalid_identities[warn_for_downgrades-not_randomize_returning-sort_by_parameter_order-not_explicit_sentinel-positive-sequence] (call)' : no sequence support
+SKIPPED [1] lib/sqlalchemy/testing/config.py:436: 'test/sql/test_insert_exec.py::IMVSentinelTest_sqlite+pysqlite_3_53_1::test_invalid_identities[warn_for_downgrades-randomize_returning-not_sort_by_parameter_order-explicit_sentinel-implicit-identity] (call)' : not postgresql >= (10,) and not oracle >= (12,) and not mssql
+SKIPPED [1] lib/sqlalchemy/testing/config.py:436: 'test/sql/test_insert_exec.py::IMVSentinelTest_sqlite+pysqlite_3_53_1::test_invalid_identities[warn_for_downgrades-randomize_returning-not_sort_by_parameter_order-explicit_sentinel-implicit-sequence] (call)' : no sequence support
+SKIPPED [1] lib/sqlalchemy/testing/config.py:436: 'test/sql/test_insert_exec.py::IMVSentinelTest_sqlite+pysqlite_3_53_1::test_invalid_identities[warn_for_downgrades-randomize_returning-not_sort_by_parameter_order-explicit_sentinel-negative-identity] (call)' : not postgresql >= (10,) and not oracle >= (12,) and not mssql
+SKIPPED [1] lib/sqlalchemy/testing/config.py:436: 'test/sql/test_insert_exec.py::IMVSentinelTest_sqlite+pysqlite_3_53_1::test_invalid_identities[warn_for_downgrades-randomize_returning-not_sort_by_parameter_order-explicit_sentinel-negative-sequence] (call)' : no sequence support
+SKIPPED [1] lib/sqlalchemy/testing/config.py:436: 'test/sql/test_insert_exec.py::IMVSentinelTest_sqlite+pysqlite_3_53_1::test_invalid_identities[warn_for_downgrades-randomize_returning-not_sort_by_parameter_order-explicit_sentinel-positive-identity] (call)' : not postgresql >= (10,) and not oracle >= (12,) and not mssql
+SKIPPED [1] lib/sqlalchemy/testing/config.py:436: 'test/sql/test_insert_exec.py::IMVSentinelTest_sqlite+pysqlite_3_53_1::test_invalid_identities[warn_for_downgrades-randomize_returning-not_sort_by_parameter_order-explicit_sentinel-positive-sequence] (call)' : no sequence support
+SKIPPED [1] lib/sqlalchemy/testing/config.py:436: 'test/sql/test_insert_exec.py::IMVSentinelTest_sqlite+pysqlite_3_53_1::test_invalid_identities[warn_for_downgrades-randomize_returning-not_sort_by_parameter_order-not_explicit_sentinel-implicit-identity] (call)' : not postgresql >= (10,) and not oracle >= (12,) and not mssql
+SKIPPED [1] lib/sqlalchemy/testing/config.py:436: 'test/sql/test_insert_exec.py::IMVSentinelTest_sqlite+pysqlite_3_53_1::test_invalid_identities[warn_for_downgrades-randomize_returning-not_sort_by_parameter_order-not_explicit_sentinel-implicit-sequence] (call)' : no sequence support
+SKIPPED [1] lib/sqlalchemy/testing/config.py:436: 'test/sql/test_insert_exec.py::IMVSentinelTest_sqlite+pysqlite_3_53_1::test_invalid_identities[warn_for_downgrades-randomize_returning-not_sort_by_parameter_order-not_explicit_sentinel-negative-identity] (call)' : not postgresql >= (10,) and not oracle >= (12,) and not mssql
+SKIPPED [1] lib/sqlalchemy/testing/config.py:436: 'test/sql/test_insert_exec.py::IMVSentinelTest_sqlite+pysqlite_3_53_1::test_invalid_identities[warn_for_downgrades-randomize_returning-not_sort_by_parameter_order-not_explicit_sentinel-negative-sequence] (call)' : no sequence support
+SKIPPED [1] lib/sqlalchemy/testing/config.py:436: 'test/sql/test_insert_exec.py::IMVSentinelTest_sqlite+pysqlite_3_53_1::test_invalid_identities[warn_for_downgrades-randomize_returning-not_sort_by_parameter_order-not_explicit_sentinel-positive-identity] (call)' : not postgresql >= (10,) and not oracle >= (12,) and not mssql
+SKIPPED [1] lib/sqlalchemy/testing/config.py:436: 'test/sql/test_insert_exec.py::IMVSentinelTest_sqlite+pysqlite_3_53_1::test_invalid_identities[warn_for_downgrades-randomize_returning-not_sort_by_parameter_order-not_explicit_sentinel-positive-sequence] (call)' : no sequence support
+SKIPPED [1] lib/sqlalchemy/testing/config.py:436: 'test/sql/test_insert_exec.py::IMVSentinelTest_sqlite+pysqlite_3_53_1::test_invalid_identities[warn_for_downgrades-randomize_returning-sort_by_parameter_order-explicit_sentinel-implicit-identity] (call)' : not postgresql >= (10,) and not oracle >= (12,) and not mssql
+SKIPPED [1] lib/sqlalchemy/testing/config.py:436: 'test/sql/test_insert_exec.py::IMVSentinelTest_sqlite+pysqlite_3_53_1::test_invalid_identities[warn_for_downgrades-randomize_returning-sort_by_parameter_order-explicit_sentinel-implicit-sequence] (call)' : no sequence support
+SKIPPED [1] lib/sqlalchemy/testing/config.py:436: 'test/sql/test_insert_exec.py::IMVSentinelTest_sqlite+pysqlite_3_53_1::test_invalid_identities[warn_for_downgrades-randomize_returning-sort_by_parameter_order-explicit_sentinel-negative-identity] (call)' : not postgresql >= (10,) and not oracle >= (12,) and not mssql
+SKIPPED [1] lib/sqlalchemy/testing/config.py:436: 'test/sql/test_insert_exec.py::IMVSentinelTest_sqlite+pysqlite_3_53_1::test_invalid_identities[warn_for_downgrades-randomize_returning-sort_by_parameter_order-explicit_sentinel-negative-sequence] (call)' : no sequence support
+SKIPPED [1] lib/sqlalchemy/testing/config.py:436: 'test/sql/test_insert_exec.py::IMVSentinelTest_sqlite+pysqlite_3_53_1::test_invalid_identities[warn_for_downgrades-randomize_returning-sort_by_parameter_order-explicit_sentinel-positive-identity] (call)' : not postgresql >= (10,) and not oracle >= (12,) and not mssql
+SKIPPED [1] lib/sqlalchemy/testing/config.py:436: 'test/sql/test_insert_exec.py::IMVSentinelTest_sqlite+pysqlite_3_53_1::test_invalid_identities[warn_for_downgrades-randomize_returning-sort_by_parameter_order-explicit_sentinel-positive-sequence] (call)' : no sequence support
+SKIPPED [1] lib/sqlalchemy/testing/config.py:436: 'test/sql/test_insert_exec.py::IMVSentinelTest_sqlite+pysqlite_3_53_1::test_invalid_identities[warn_for_downgrades-randomize_returning-sort_by_parameter_order-not_explicit_sentinel-implicit-identity] (call)' : not postgresql >= (10,) and not oracle >= (12,) and not mssql
+SKIPPED [1] lib/sqlalchemy/testing/config.py:436: 'test/sql/test_insert_exec.py::IMVSentinelTest_sqlite+pysqlite_3_53_1::test_invalid_identities[warn_for_downgrades-randomize_returning-sort_by_parameter_order-not_explicit_sentinel-implicit-sequence] (call)' : no sequence support
+SKIPPED [1] lib/sqlalchemy/testing/config.py:436: 'test/sql/test_insert_exec.py::IMVSentinelTest_sqlite+pysqlite_3_53_1::test_invalid_identities[warn_for_downgrades-randomize_returning-sort_by_parameter_order-not_explicit_sentinel-negative-identity] (call)' : not postgresql >= (10,) and not oracle >= (12,) and not mssql
+SKIPPED [1] lib/sqlalchemy/testing/config.py:436: 'test/sql/test_insert_exec.py::IMVSentinelTest_sqlite+pysqlite_3_53_1::test_invalid_identities[warn_for_downgrades-randomize_returning-sort_by_parameter_order-not_explicit_sentinel-negative-sequence] (call)' : no sequence support
+SKIPPED [1] lib/sqlalchemy/testing/config.py:436: 'test/sql/test_insert_exec.py::IMVSentinelTest_sqlite+pysqlite_3_53_1::test_invalid_identities[warn_for_downgrades-randomize_returning-sort_by_parameter_order-not_explicit_sentinel-positive-identity] (call)' : not postgresql >= (10,) and not oracle >= (12,) and not mssql
+SKIPPED [1] lib/sqlalchemy/testing/config.py:436: 'test/sql/test_insert_exec.py::IMVSentinelTest_sqlite+pysqlite_3_53_1::test_invalid_identities[warn_for_downgrades-randomize_returning-sort_by_parameter_order-not_explicit_sentinel-positive-sequence] (call)' : no sequence support
+SKIPPED [1] lib/sqlalchemy/testing/config.py:436: 'test/sql/test_insert_exec.py::IMVSentinelTest_sqlite+pysqlite_3_53_1::test_no_pk[not_randomize_returning-not_sort_by_parameter_order-not_warn_for_downgrades-set_identity-add_sentinel] (call)' : not postgresql >= (10,) and not oracle >= (12,) and not mssql
+SKIPPED [1] lib/sqlalchemy/testing/config.py:436: 'test/sql/test_insert_exec.py::IMVSentinelTest_sqlite+pysqlite_3_53_1::test_no_pk[not_randomize_returning-not_sort_by_parameter_order-not_warn_for_downgrades-set_identity-not_add_sentinel] (call)' : not postgresql >= (10,) and not oracle >= (12,) and not mssql
+SKIPPED [1] lib/sqlalchemy/testing/config.py:436: 'test/sql/test_insert_exec.py::IMVSentinelTest_sqlite+pysqlite_3_53_1::test_no_pk[not_randomize_returning-not_sort_by_parameter_order-warn_for_downgrades-set_identity-add_sentinel] (call)' : not postgresql >= (10,) and not oracle >= (12,) and not mssql
+SKIPPED [1] lib/sqlalchemy/testing/config.py:436: 'test/sql/test_insert_exec.py::IMVSentinelTest_sqlite+pysqlite_3_53_1::test_no_pk[not_randomize_returning-not_sort_by_parameter_order-warn_for_downgrades-set_identity-not_add_sentinel] (call)' : not postgresql >= (10,) and not oracle >= (12,) and not mssql
+SKIPPED [1] lib/sqlalchemy/testing/config.py:436: 'test/sql/test_insert_exec.py::IMVSentinelTest_sqlite+pysqlite_3_53_1::test_no_pk[not_randomize_returning-sort_by_parameter_order-not_warn_for_downgrades-set_identity-add_sentinel] (call)' : not postgresql >= (10,) and not oracle >= (12,) and not mssql
+SKIPPED [1] lib/sqlalchemy/testing/config.py:436: 'test/sql/test_insert_exec.py::IMVSentinelTest_sqlite+pysqlite_3_53_1::test_no_pk[not_randomize_returning-sort_by_parameter_order-not_warn_for_downgrades-set_identity-not_add_sentinel] (call)' : not postgresql >= (10,) and not oracle >= (12,) and not mssql
+SKIPPED [1] lib/sqlalchemy/testing/config.py:436: 'test/sql/test_insert_exec.py::IMVSentinelTest_sqlite+pysqlite_3_53_1::test_no_pk[not_randomize_returning-sort_by_parameter_order-warn_for_downgrades-set_identity-add_sentinel] (call)' : not postgresql >= (10,) and not oracle >= (12,) and not mssql
+SKIPPED [1] lib/sqlalchemy/testing/config.py:436: 'test/sql/test_insert_exec.py::IMVSentinelTest_sqlite+pysqlite_3_53_1::test_no_pk[not_randomize_returning-sort_by_parameter_order-warn_for_downgrades-set_identity-not_add_sentinel] (call)' : not postgresql >= (10,) and not oracle >= (12,) and not mssql
+SKIPPED [1] lib/sqlalchemy/testing/config.py:436: 'test/sql/test_insert_exec.py::IMVSentinelTest_sqlite+pysqlite_3_53_1::test_no_pk[randomize_returning-not_sort_by_parameter_order-not_warn_for_downgrades-set_identity-add_sentinel] (call)' : not postgresql >= (10,) and not oracle >= (12,) and not mssql
+SKIPPED [1] lib/sqlalchemy/testing/config.py:436: 'test/sql/test_insert_exec.py::IMVSentinelTest_sqlite+pysqlite_3_53_1::test_no_pk[randomize_returning-not_sort_by_parameter_order-not_warn_for_downgrades-set_identity-not_add_sentinel] (call)' : not postgresql >= (10,) and not oracle >= (12,) and not mssql
+SKIPPED [1] lib/sqlalchemy/testing/config.py:436: 'test/sql/test_insert_exec.py::IMVSentinelTest_sqlite+pysqlite_3_53_1::test_no_pk[randomize_returning-not_sort_by_parameter_order-warn_for_downgrades-set_identity-add_sentinel] (call)' : not postgresql >= (10,) and not oracle >= (12,) and not mssql
+SKIPPED [1] lib/sqlalchemy/testing/config.py:436: 'test/sql/test_insert_exec.py::IMVSentinelTest_sqlite+pysqlite_3_53_1::test_no_pk[randomize_returning-not_sort_by_parameter_order-warn_for_downgrades-set_identity-not_add_sentinel] (call)' : not postgresql >= (10,) and not oracle >= (12,) and not mssql
+SKIPPED [1] lib/sqlalchemy/testing/config.py:436: 'test/sql/test_insert_exec.py::IMVSentinelTest_sqlite+pysqlite_3_53_1::test_no_pk[randomize_returning-sort_by_parameter_order-not_warn_for_downgrades-set_identity-add_sentinel] (call)' : not postgresql >= (10,) and not oracle >= (12,) and not mssql
+SKIPPED [1] lib/sqlalchemy/testing/config.py:436: 'test/sql/test_insert_exec.py::IMVSentinelTest_sqlite+pysqlite_3_53_1::test_no_pk[randomize_returning-sort_by_parameter_order-not_warn_for_downgrades-set_identity-not_add_sentinel] (call)' : not postgresql >= (10,) and not oracle >= (12,) and not mssql
+SKIPPED [1] lib/sqlalchemy/testing/config.py:436: 'test/sql/test_insert_exec.py::IMVSentinelTest_sqlite+pysqlite_3_53_1::test_no_pk[randomize_returning-sort_by_parameter_order-warn_for_downgrades-set_identity-add_sentinel] (call)' : not postgresql >= (10,) and not oracle >= (12,) and not mssql
+SKIPPED [1] lib/sqlalchemy/testing/config.py:436: 'test/sql/test_insert_exec.py::IMVSentinelTest_sqlite+pysqlite_3_53_1::test_no_pk[randomize_returning-sort_by_parameter_order-warn_for_downgrades-set_identity-not_add_sentinel] (call)' : not postgresql >= (10,) and not oracle >= (12,) and not mssql
+SKIPPED [1] lib/sqlalchemy/testing/config.py:436: 'test/sql/test_insert_exec.py::IMVSentinelTest_sqlite+pysqlite_3_53_1::test_no_sentinel_on_non_int_ss_function[not_sort_by_parameter_order-add_insert_sentinel-client_side] (call)' : not postgresql >= (13,)
+SKIPPED [1] lib/sqlalchemy/testing/config.py:436: 'test/sql/test_insert_exec.py::IMVSentinelTest_sqlite+pysqlite_3_53_1::test_no_sentinel_on_non_int_ss_function[not_sort_by_parameter_order-add_insert_sentinel-server_side] (call)' : not postgresql >= (13,)
+SKIPPED [1] lib/sqlalchemy/testing/config.py:436: 'test/sql/test_insert_exec.py::IMVSentinelTest_sqlite+pysqlite_3_53_1::test_no_sentinel_on_non_int_ss_function[not_sort_by_parameter_order-not_add_insert_sentinel-client_side] (call)' : not postgresql >= (13,)
+SKIPPED [1] lib/sqlalchemy/testing/config.py:436: 'test/sql/test_insert_exec.py::IMVSentinelTest_sqlite+pysqlite_3_53_1::test_no_sentinel_on_non_int_ss_function[not_sort_by_parameter_order-not_add_insert_sentinel-server_side] (call)' : not postgresql >= (13,)
+SKIPPED [1] lib/sqlalchemy/testing/config.py:436: 'test/sql/test_insert_exec.py::IMVSentinelTest_sqlite+pysqlite_3_53_1::test_no_sentinel_on_non_int_ss_function[sort_by_parameter_order-add_insert_sentinel-client_side] (call)' : not postgresql >= (13,)
+SKIPPED [1] lib/sqlalchemy/testing/config.py:436: 'test/sql/test_insert_exec.py::IMVSentinelTest_sqlite+pysqlite_3_53_1::test_no_sentinel_on_non_int_ss_function[sort_by_parameter_order-add_insert_sentinel-server_side] (call)' : not postgresql >= (13,)
+SKIPPED [1] lib/sqlalchemy/testing/config.py:436: 'test/sql/test_insert_exec.py::IMVSentinelTest_sqlite+pysqlite_3_53_1::test_no_sentinel_on_non_int_ss_function[sort_by_parameter_order-not_add_insert_sentinel-client_side] (call)' : not postgresql >= (13,)
+SKIPPED [1] lib/sqlalchemy/testing/config.py:436: 'test/sql/test_insert_exec.py::IMVSentinelTest_sqlite+pysqlite_3_53_1::test_no_sentinel_on_non_int_ss_function[sort_by_parameter_order-not_add_insert_sentinel-server_side] (call)' : not postgresql >= (13,)
+SKIPPED [1] lib/sqlalchemy/testing/config.py:436: 'test/sql/test_insert_exec.py::IMVSentinelTest_sqlite+pysqlite_3_53_1::test_sentinel_col_configurations[not_sort_by_parameter_order-not_randomize_returning-default_string_uuid-identity] (call)' : not postgresql >= (10,) and not oracle >= (12,) and not mssql
+SKIPPED [1] lib/sqlalchemy/testing/config.py:436: 'test/sql/test_insert_exec.py::IMVSentinelTest_sqlite+pysqlite_3_53_1::test_sentinel_col_configurations[not_sort_by_parameter_order-not_randomize_returning-default_string_uuid-sequence] (call)' : no sequence support
+SKIPPED [1] lib/sqlalchemy/testing/config.py:436: 'test/sql/test_insert_exec.py::IMVSentinelTest_sqlite+pysqlite_3_53_1::test_sentinel_col_configurations[not_sort_by_parameter_order-not_randomize_returning-default_uuid-identity] (call)' : not postgresql >= (10,) and not oracle >= (12,) and not mssql
+SKIPPED [1] lib/sqlalchemy/testing/config.py:436: 'test/sql/test_insert_exec.py::IMVSentinelTest_sqlite+pysqlite_3_53_1::test_sentinel_col_configurations[not_sort_by_parameter_order-not_randomize_returning-default_uuid-sequence] (call)' : no sequence support
+SKIPPED [1] lib/sqlalchemy/testing/config.py:436: 'test/sql/test_insert_exec.py::IMVSentinelTest_sqlite+pysqlite_3_53_1::test_sentinel_col_configurations[not_sort_by_parameter_order-not_randomize_returning-explicit-identity] (call)' : not postgresql >= (10,) and not oracle >= (12,) and not mssql
+SKIPPED [1] lib/sqlalchemy/testing/config.py:436: 'test/sql/test_insert_exec.py::IMVSentinelTest_sqlite+pysqlite_3_53_1::test_sentinel_col_configurations[not_sort_by_parameter_order-not_randomize_returning-explicit-sequence] (call)' : no sequence support
+SKIPPED [1] lib/sqlalchemy/testing/config.py:436: 'test/sql/test_insert_exec.py::IMVSentinelTest_sqlite+pysqlite_3_53_1::test_sentinel_col_configurations[not_sort_by_parameter_order-not_randomize_returning-explicit_but_nullable-identity] (call)' : not postgresql >= (10,) and not oracle >= (12,) and not mssql
+SKIPPED [1] lib/sqlalchemy/testing/config.py:436: 'test/sql/test_insert_exec.py::IMVSentinelTest_sqlite+pysqlite_3_53_1::test_sentinel_col_configurations[not_sort_by_parameter_order-not_randomize_returning-explicit_but_nullable-sequence] (call)' : no sequence support
+SKIPPED [1] lib/sqlalchemy/testing/config.py:436: 'test/sql/test_insert_exec.py::IMVSentinelTest_sqlite+pysqlite_3_53_1::test_sentinel_col_configurations[not_sort_by_parameter_order-not_randomize_returning-identity-identity] (call)' : not postgresql >= (10,) and not oracle >= (12,) and not mssql
+SKIPPED [1] lib/sqlalchemy/testing/config.py:436: 'test/sql/test_insert_exec.py::IMVSentinelTest_sqlite+pysqlite_3_53_1::test_sentinel_col_configurations[not_sort_by_parameter_order-not_randomize_returning-identity-plain_autoinc] (call)' : not postgresql >= (10,)
+SKIPPED [1] lib/sqlalchemy/testing/config.py:436: 'test/sql/test_insert_exec.py::IMVSentinelTest_sqlite+pysqlite_3_53_1::test_sentinel_col_configurations[not_sort_by_parameter_order-not_randomize_returning-identity-sequence] (call)' : no sequence support
+SKIPPED [1] lib/sqlalchemy/testing/config.py:436: 'test/sql/test_insert_exec.py::IMVSentinelTest_sqlite+pysqlite_3_53_1::test_sentinel_col_configurations[not_sort_by_parameter_order-not_randomize_returning-implicit_not_omitted-identity] (call)' : not postgresql >= (10,) and not oracle >= (12,) and not mssql
+SKIPPED [1] lib/sqlalchemy/testing/config.py:436: 'test/sql/test_insert_exec.py::IMVSentinelTest_sqlite+pysqlite_3_53_1::test_sentinel_col_configurations[not_sort_by_parameter_order-not_randomize_returning-implicit_not_omitted-sequence] (call)' : no sequence support
+SKIPPED [1] lib/sqlalchemy/testing/config.py:436: 'test/sql/test_insert_exec.py::IMVSentinelTest_sqlite+pysqlite_3_53_1::test_sentinel_col_configurations[not_sort_by_parameter_order-not_randomize_returning-implicit_omitted-identity] (call)' : not postgresql >= (10,) and not oracle >= (12,) and not mssql
+SKIPPED [1] lib/sqlalchemy/testing/config.py:436: 'test/sql/test_insert_exec.py::IMVSentinelTest_sqlite+pysqlite_3_53_1::test_sentinel_col_configurations[not_sort_by_parameter_order-not_randomize_returning-implicit_omitted-sequence] (call)' : no sequence support
+SKIPPED [1] lib/sqlalchemy/testing/config.py:436: 'test/sql/test_insert_exec.py::IMVSentinelTest_sqlite+pysqlite_3_53_1::test_sentinel_col_configurations[not_sort_by_parameter_order-not_randomize_returning-none-identity] (call)' : not postgresql >= (10,) and not oracle >= (12,) and not mssql
+SKIPPED [1] lib/sqlalchemy/testing/config.py:436: 'test/sql/test_insert_exec.py::IMVSentinelTest_sqlite+pysqlite_3_53_1::test_sentinel_col_configurations[not_sort_by_parameter_order-not_randomize_returning-none-sequence] (call)' : no sequence support
+SKIPPED [1] lib/sqlalchemy/testing/config.py:436: 'test/sql/test_insert_exec.py::IMVSentinelTest_sqlite+pysqlite_3_53_1::test_sentinel_col_configurations[not_sort_by_parameter_order-not_randomize_returning-sequence-identity] (call)' : not postgresql >= (10,) and not oracle >= (12,) and not mssql
+SKIPPED [1] lib/sqlalchemy/testing/config.py:436: 'test/sql/test_insert_exec.py::IMVSentinelTest_sqlite+pysqlite_3_53_1::test_sentinel_col_configurations[not_sort_by_parameter_order-not_randomize_returning-sequence-plain_autoinc] (call)' : no sequence support
+SKIPPED [1] lib/sqlalchemy/testing/config.py:436: 'test/sql/test_insert_exec.py::IMVSentinelTest_sqlite+pysqlite_3_53_1::test_sentinel_col_configurations[not_sort_by_parameter_order-not_randomize_returning-sequence-sequence] (call)' : no sequence support
+SKIPPED [1] lib/sqlalchemy/testing/config.py:436: 'test/sql/test_insert_exec.py::IMVSentinelTest_sqlite+pysqlite_3_53_1::test_sentinel_col_configurations[not_sort_by_parameter_order-randomize_returning-default_string_uuid-identity] (call)' : not postgresql >= (10,) and not oracle >= (12,) and not mssql
+SKIPPED [1] lib/sqlalchemy/testing/config.py:436: 'test/sql/test_insert_exec.py::IMVSentinelTest_sqlite+pysqlite_3_53_1::test_sentinel_col_configurations[not_sort_by_parameter_order-randomize_returning-default_string_uuid-sequence] (call)' : no sequence support
+SKIPPED [1] lib/sqlalchemy/testing/config.py:436: 'test/sql/test_insert_exec.py::IMVSentinelTest_sqlite+pysqlite_3_53_1::test_sentinel_col_configurations[not_sort_by_parameter_order-randomize_returning-default_uuid-identity] (call)' : not postgresql >= (10,) and not oracle >= (12,) and not mssql
+SKIPPED [1] lib/sqlalchemy/testing/config.py:436: 'test/sql/test_insert_exec.py::IMVSentinelTest_sqlite+pysqlite_3_53_1::test_sentinel_col_configurations[not_sort_by_parameter_order-randomize_returning-default_uuid-sequence] (call)' : no sequence support
+SKIPPED [1] lib/sqlalchemy/testing/config.py:436: 'test/sql/test_insert_exec.py::IMVSentinelTest_sqlite+pysqlite_3_53_1::test_sentinel_col_configurations[not_sort_by_parameter_order-randomize_returning-explicit-identity] (call)' : not postgresql >= (10,) and not oracle >= (12,) and not mssql
+SKIPPED [1] lib/sqlalchemy/testing/config.py:436: 'test/sql/test_insert_exec.py::IMVSentinelTest_sqlite+pysqlite_3_53_1::test_sentinel_col_configurations[not_sort_by_parameter_order-randomize_returning-explicit-sequence] (call)' : no sequence support
+SKIPPED [1] lib/sqlalchemy/testing/config.py:436: 'test/sql/test_insert_exec.py::IMVSentinelTest_sqlite+pysqlite_3_53_1::test_sentinel_col_configurations[not_sort_by_parameter_order-randomize_returning-explicit_but_nullable-identity] (call)' : not postgresql >= (10,) and not oracle >= (12,) and not mssql
+SKIPPED [1] lib/sqlalchemy/testing/config.py:436: 'test/sql/test_insert_exec.py::IMVSentinelTest_sqlite+pysqlite_3_53_1::test_sentinel_col_configurations[not_sort_by_parameter_order-randomize_returning-explicit_but_nullable-sequence] (call)' : no sequence support
+SKIPPED [1] lib/sqlalchemy/testing/config.py:436: 'test/sql/test_insert_exec.py::IMVSentinelTest_sqlite+pysqlite_3_53_1::test_sentinel_col_configurations[not_sort_by_parameter_order-randomize_returning-identity-identity] (call)' : not postgresql >= (10,) and not oracle >= (12,) and not mssql
+SKIPPED [1] lib/sqlalchemy/testing/config.py:436: 'test/sql/test_insert_exec.py::IMVSentinelTest_sqlite+pysqlite_3_53_1::test_sentinel_col_configurations[not_sort_by_parameter_order-randomize_returning-identity-plain_autoinc] (call)' : not postgresql >= (10,)
+SKIPPED [1] lib/sqlalchemy/testing/config.py:436: 'test/sql/test_insert_exec.py::IMVSentinelTest_sqlite+pysqlite_3_53_1::test_sentinel_col_configurations[not_sort_by_parameter_order-randomize_returning-identity-sequence] (call)' : no sequence support
+SKIPPED [1] lib/sqlalchemy/testing/config.py:436: 'test/sql/test_insert_exec.py::IMVSentinelTest_sqlite+pysqlite_3_53_1::test_sentinel_col_configurations[not_sort_by_parameter_order-randomize_returning-implicit_not_omitted-identity] (call)' : not postgresql >= (10,) and not oracle >= (12,) and not mssql
+SKIPPED [1] lib/sqlalchemy/testing/config.py:436: 'test/sql/test_insert_exec.py::IMVSentinelTest_sqlite+pysqlite_3_53_1::test_sentinel_col_configurations[not_sort_by_parameter_order-randomize_returning-implicit_not_omitted-sequence] (call)' : no sequence support
+SKIPPED [1] lib/sqlalchemy/testing/config.py:436: 'test/sql/test_insert_exec.py::IMVSentinelTest_sqlite+pysqlite_3_53_1::test_sentinel_col_configurations[not_sort_by_parameter_order-randomize_returning-implicit_omitted-identity] (call)' : not postgresql >= (10,) and not oracle >= (12,) and not mssql
+SKIPPED [1] lib/sqlalchemy/testing/config.py:436: 'test/sql/test_insert_exec.py::IMVSentinelTest_sqlite+pysqlite_3_53_1::test_sentinel_col_configurations[not_sort_by_parameter_order-randomize_returning-implicit_omitted-sequence] (call)' : no sequence support
+SKIPPED [1] lib/sqlalchemy/testing/config.py:436: 'test/sql/test_insert_exec.py::IMVSentinelTest_sqlite+pysqlite_3_53_1::test_sentinel_col_configurations[not_sort_by_parameter_order-randomize_returning-none-identity] (call)' : not postgresql >= (10,) and not oracle >= (12,) and not mssql
+SKIPPED [1] lib/sqlalchemy/testing/config.py:436: 'test/sql/test_insert_exec.py::IMVSentinelTest_sqlite+pysqlite_3_53_1::test_sentinel_col_configurations[not_sort_by_parameter_order-randomize_returning-none-sequence] (call)' : no sequence support
+SKIPPED [1] lib/sqlalchemy/testing/config.py:436: 'test/sql/test_insert_exec.py::IMVSentinelTest_sqlite+pysqlite_3_53_1::test_sentinel_col_configurations[not_sort_by_parameter_order-randomize_returning-sequence-identity] (call)' : not postgresql >= (10,) and not oracle >= (12,) and not mssql
+SKIPPED [1] lib/sqlalchemy/testing/config.py:436: 'test/sql/test_insert_exec.py::IMVSentinelTest_sqlite+pysqlite_3_53_1::test_sentinel_col_configurations[not_sort_by_parameter_order-randomize_returning-sequence-plain_autoinc] (call)' : no sequence support
+SKIPPED [1] lib/sqlalchemy/testing/config.py:436: 'test/sql/test_insert_exec.py::IMVSentinelTest_sqlite+pysqlite_3_53_1::test_sentinel_col_configurations[not_sort_by_parameter_order-randomize_returning-sequence-sequence] (call)' : no sequence support
+SKIPPED [1] lib/sqlalchemy/testing/config.py:436: 'test/sql/test_insert_exec.py::IMVSentinelTest_sqlite+pysqlite_3_53_1::test_sentinel_col_configurations[sort_by_parameter_order-not_randomize_returning-default_string_uuid-identity] (call)' : not postgresql >= (10,) and not oracle >= (12,) and not mssql
+SKIPPED [1] lib/sqlalchemy/testing/config.py:436: 'test/sql/test_insert_exec.py::IMVSentinelTest_sqlite+pysqlite_3_53_1::test_sentinel_col_configurations[sort_by_parameter_order-not_randomize_returning-default_string_uuid-sequence] (call)' : no sequence support
+SKIPPED [1] lib/sqlalchemy/testing/config.py:436: 'test/sql/test_insert_exec.py::IMVSentinelTest_sqlite+pysqlite_3_53_1::test_sentinel_col_configurations[sort_by_parameter_order-not_randomize_returning-default_uuid-identity] (call)' : not postgresql >= (10,) and not oracle >= (12,) and not mssql
+SKIPPED [1] lib/sqlalchemy/testing/config.py:436: 'test/sql/test_insert_exec.py::IMVSentinelTest_sqlite+pysqlite_3_53_1::test_sentinel_col_configurations[sort_by_parameter_order-not_randomize_returning-default_uuid-sequence] (call)' : no sequence support
+SKIPPED [1] lib/sqlalchemy/testing/config.py:436: 'test/sql/test_insert_exec.py::IMVSentinelTest_sqlite+pysqlite_3_53_1::test_sentinel_col_configurations[sort_by_parameter_order-not_randomize_returning-explicit-identity] (call)' : not postgresql >= (10,) and not oracle >= (12,) and not mssql
+SKIPPED [1] lib/sqlalchemy/testing/config.py:436: 'test/sql/test_insert_exec.py::IMVSentinelTest_sqlite+pysqlite_3_53_1::test_sentinel_col_configurations[sort_by_parameter_order-not_randomize_returning-explicit-sequence] (call)' : no sequence support
+SKIPPED [1] lib/sqlalchemy/testing/config.py:436: 'test/sql/test_insert_exec.py::IMVSentinelTest_sqlite+pysqlite_3_53_1::test_sentinel_col_configurations[sort_by_parameter_order-not_randomize_returning-explicit_but_nullable-identity] (call)' : not postgresql >= (10,) and not oracle >= (12,) and not mssql
+SKIPPED [1] lib/sqlalchemy/testing/config.py:436: 'test/sql/test_insert_exec.py::IMVSentinelTest_sqlite+pysqlite_3_53_1::test_sentinel_col_configurations[sort_by_parameter_order-not_randomize_returning-explicit_but_nullable-sequence] (call)' : no sequence support
+SKIPPED [1] lib/sqlalchemy/testing/config.py:436: 'test/sql/test_insert_exec.py::IMVSentinelTest_sqlite+pysqlite_3_53_1::test_sentinel_col_configurations[sort_by_parameter_order-not_randomize_returning-identity-identity] (call)' : not postgresql >= (10,) and not oracle >= (12,) and not mssql
+SKIPPED [1] lib/sqlalchemy/testing/config.py:436: 'test/sql/test_insert_exec.py::IMVSentinelTest_sqlite+pysqlite_3_53_1::test_sentinel_col_configurations[sort_by_parameter_order-not_randomize_returning-identity-plain_autoinc] (call)' : not postgresql >= (10,)
+SKIPPED [1] lib/sqlalchemy/testing/config.py:436: 'test/sql/test_insert_exec.py::IMVSentinelTest_sqlite+pysqlite_3_53_1::test_sentinel_col_configurations[sort_by_parameter_order-not_randomize_returning-identity-sequence] (call)' : no sequence support
+SKIPPED [1] lib/sqlalchemy/testing/config.py:436: 'test/sql/test_insert_exec.py::IMVSentinelTest_sqlite+pysqlite_3_53_1::test_sentinel_col_configurations[sort_by_parameter_order-not_randomize_returning-implicit_not_omitted-identity] (call)' : not postgresql >= (10,) and not oracle >= (12,) and not mssql
+SKIPPED [1] lib/sqlalchemy/testing/config.py:436: 'test/sql/test_insert_exec.py::IMVSentinelTest_sqlite+pysqlite_3_53_1::test_sentinel_col_configurations[sort_by_parameter_order-not_randomize_returning-implicit_not_omitted-sequence] (call)' : no sequence support
+SKIPPED [1] lib/sqlalchemy/testing/config.py:436: 'test/sql/test_insert_exec.py::IMVSentinelTest_sqlite+pysqlite_3_53_1::test_sentinel_col_configurations[sort_by_parameter_order-not_randomize_returning-implicit_omitted-identity] (call)' : not postgresql >= (10,) and not oracle >= (12,) and not mssql
+SKIPPED [1] lib/sqlalchemy/testing/config.py:436: 'test/sql/test_insert_exec.py::IMVSentinelTest_sqlite+pysqlite_3_53_1::test_sentinel_col_configurations[sort_by_parameter_order-not_randomize_returning-implicit_omitted-sequence] (call)' : no sequence support
+SKIPPED [1] lib/sqlalchemy/testing/config.py:436: 'test/sql/test_insert_exec.py::IMVSentinelTest_sqlite+pysqlite_3_53_1::test_sentinel_col_configurations[sort_by_parameter_order-not_randomize_returning-none-identity] (call)' : not postgresql >= (10,) and not oracle >= (12,) and not mssql
+SKIPPED [1] lib/sqlalchemy/testing/config.py:436: 'test/sql/test_insert_exec.py::IMVSentinelTest_sqlite+pysqlite_3_53_1::test_sentinel_col_configurations[sort_by_parameter_order-not_randomize_returning-none-sequence] (call)' : no sequence support
+SKIPPED [1] lib/sqlalchemy/testing/config.py:436: 'test/sql/test_insert_exec.py::IMVSentinelTest_sqlite+pysqlite_3_53_1::test_sentinel_col_configurations[sort_by_parameter_order-not_randomize_returning-sequence-identity] (call)' : not postgresql >= (10,) and not oracle >= (12,) and not mssql
+SKIPPED [1] lib/sqlalchemy/testing/config.py:436: 'test/sql/test_insert_exec.py::IMVSentinelTest_sqlite+pysqlite_3_53_1::test_sentinel_col_configurations[sort_by_parameter_order-not_randomize_returning-sequence-plain_autoinc] (call)' : no sequence support
+SKIPPED [1] lib/sqlalchemy/testing/config.py:436: 'test/sql/test_insert_exec.py::IMVSentinelTest_sqlite+pysqlite_3_53_1::test_sentinel_col_configurations[sort_by_parameter_order-not_randomize_returning-sequence-sequence] (call)' : no sequence support
+SKIPPED [1] lib/sqlalchemy/testing/config.py:436: 'test/sql/test_insert_exec.py::IMVSentinelTest_sqlite+pysqlite_3_53_1::test_sentinel_col_configurations[sort_by_parameter_order-randomize_returning-default_string_uuid-identity] (call)' : not postgresql >= (10,) and not oracle >= (12,) and not mssql
+SKIPPED [1] lib/sqlalchemy/testing/config.py:436: 'test/sql/test_insert_exec.py::IMVSentinelTest_sqlite+pysqlite_3_53_1::test_sentinel_col_configurations[sort_by_parameter_order-randomize_returning-default_string_uuid-sequence] (call)' : no sequence support
+SKIPPED [1] lib/sqlalchemy/testing/config.py:436: 'test/sql/test_insert_exec.py::IMVSentinelTest_sqlite+pysqlite_3_53_1::test_sentinel_col_configurations[sort_by_parameter_order-randomize_returning-default_uuid-identity] (call)' : not postgresql >= (10,) and not oracle >= (12,) and not mssql
+SKIPPED [1] lib/sqlalchemy/testing/config.py:436: 'test/sql/test_insert_exec.py::IMVSentinelTest_sqlite+pysqlite_3_53_1::test_sentinel_col_configurations[sort_by_parameter_order-randomize_returning-default_uuid-sequence] (call)' : no sequence support
+SKIPPED [1] lib/sqlalchemy/testing/config.py:436: 'test/sql/test_insert_exec.py::IMVSentinelTest_sqlite+pysqlite_3_53_1::test_sentinel_col_configurations[sort_by_parameter_order-randomize_returning-explicit-identity] (call)' : not postgresql >= (10,) and not oracle >= (12,) and not mssql
+SKIPPED [1] lib/sqlalchemy/testing/config.py:436: 'test/sql/test_insert_exec.py::IMVSentinelTest_sqlite+pysqlite_3_53_1::test_sentinel_col_configurations[sort_by_parameter_order-randomize_returning-explicit-sequence] (call)' : no sequence support
+SKIPPED [1] lib/sqlalchemy/testing/config.py:436: 'test/sql/test_insert_exec.py::IMVSentinelTest_sqlite+pysqlite_3_53_1::test_sentinel_col_configurations[sort_by_parameter_order-randomize_returning-explicit_but_nullable-identity] (call)' : not postgresql >= (10,) and not oracle >= (12,) and not mssql
+SKIPPED [1] lib/sqlalchemy/testing/config.py:436: 'test/sql/test_insert_exec.py::IMVSentinelTest_sqlite+pysqlite_3_53_1::test_sentinel_col_configurations[sort_by_parameter_order-randomize_returning-explicit_but_nullable-sequence] (call)' : no sequence support
+SKIPPED [1] lib/sqlalchemy/testing/config.py:436: 'test/sql/test_insert_exec.py::IMVSentinelTest_sqlite+pysqlite_3_53_1::test_sentinel_col_configurations[sort_by_parameter_order-randomize_returning-identity-identity] (call)' : not postgresql >= (10,) and not oracle >= (12,) and not mssql
+SKIPPED [1] lib/sqlalchemy/testing/config.py:436: 'test/sql/test_insert_exec.py::IMVSentinelTest_sqlite+pysqlite_3_53_1::test_sentinel_col_configurations[sort_by_parameter_order-randomize_returning-identity-plain_autoinc] (call)' : not postgresql >= (10,)
+SKIPPED [1] lib/sqlalchemy/testing/config.py:436: 'test/sql/test_insert_exec.py::IMVSentinelTest_sqlite+pysqlite_3_53_1::test_sentinel_col_configurations[sort_by_parameter_order-randomize_returning-identity-sequence] (call)' : no sequence support
+SKIPPED [1] lib/sqlalchemy/testing/config.py:436: 'test/sql/test_insert_exec.py::IMVSentinelTest_sqlite+pysqlite_3_53_1::test_sentinel_col_configurations[sort_by_parameter_order-randomize_returning-implicit_not_omitted-identity] (call)' : not postgresql >= (10,) and not oracle >= (12,) and not mssql
+SKIPPED [1] lib/sqlalchemy/testing/config.py:436: 'test/sql/test_insert_exec.py::IMVSentinelTest_sqlite+pysqlite_3_53_1::test_sentinel_col_configurations[sort_by_parameter_order-randomize_returning-implicit_not_omitted-sequence] (call)' : no sequence support
+SKIPPED [1] lib/sqlalchemy/testing/config.py:436: 'test/sql/test_insert_exec.py::IMVSentinelTest_sqlite+pysqlite_3_53_1::test_sentinel_col_configurations[sort_by_parameter_order-randomize_returning-implicit_omitted-identity] (call)' : not postgresql >= (10,) and not oracle >= (12,) and not mssql
+SKIPPED [1] lib/sqlalchemy/testing/config.py:436: 'test/sql/test_insert_exec.py::IMVSentinelTest_sqlite+pysqlite_3_53_1::test_sentinel_col_configurations[sort_by_parameter_order-randomize_returning-implicit_omitted-sequence] (call)' : no sequence support
+SKIPPED [1] lib/sqlalchemy/testing/config.py:436: 'test/sql/test_insert_exec.py::IMVSentinelTest_sqlite+pysqlite_3_53_1::test_sentinel_col_configurations[sort_by_parameter_order-randomize_returning-none-identity] (call)' : not postgresql >= (10,) and not oracle >= (12,) and not mssql
+SKIPPED [1] lib/sqlalchemy/testing/config.py:436: 'test/sql/test_insert_exec.py::IMVSentinelTest_sqlite+pysqlite_3_53_1::test_sentinel_col_configurations[sort_by_parameter_order-randomize_returning-none-sequence] (call)' : no sequence support
+SKIPPED [1] lib/sqlalchemy/testing/config.py:436: 'test/sql/test_insert_exec.py::IMVSentinelTest_sqlite+pysqlite_3_53_1::test_sentinel_col_configurations[sort_by_parameter_order-randomize_returning-sequence-identity] (call)' : not postgresql >= (10,) and not oracle >= (12,) and not mssql
+SKIPPED [1] lib/sqlalchemy/testing/config.py:436: 'test/sql/test_insert_exec.py::IMVSentinelTest_sqlite+pysqlite_3_53_1::test_sentinel_col_configurations[sort_by_parameter_order-randomize_returning-sequence-plain_autoinc] (call)' : no sequence support
+SKIPPED [1] lib/sqlalchemy/testing/config.py:436: 'test/sql/test_insert_exec.py::IMVSentinelTest_sqlite+pysqlite_3_53_1::test_sentinel_col_configurations[sort_by_parameter_order-randomize_returning-sequence-sequence] (call)' : no sequence support
+SKIPPED [1] lib/sqlalchemy/testing/config.py:436: 'test/sql/test_insert_exec.py::IMVSentinelTest_sqlite+pysqlite_3_53_1::test_sequence_schema_translate[not_warn_for_downgrades-not_randomize_returning-not_sort_by_parameter_order-not_the_table_translates-not_sequence_actually_translates-explicit_sentinel] (call)' : no sequence support
+SKIPPED [1] lib/sqlalchemy/testing/config.py:436: 'test/sql/test_insert_exec.py::IMVSentinelTest_sqlite+pysqlite_3_53_1::test_sequence_schema_translate[not_warn_for_downgrades-not_randomize_returning-not_sort_by_parameter_order-not_the_table_translates-not_sequence_actually_translates-not_explicit_sentinel] (call)' : no sequence support
+SKIPPED [1] lib/sqlalchemy/testing/config.py:436: 'test/sql/test_insert_exec.py::IMVSentinelTest_sqlite+pysqlite_3_53_1::test_sequence_schema_translate[not_warn_for_downgrades-not_randomize_returning-not_sort_by_parameter_order-not_the_table_translates-sequence_actually_translates-explicit_sentinel] (call)' : no sequence support
+SKIPPED [1] lib/sqlalchemy/testing/config.py:436: 'test/sql/test_insert_exec.py::IMVSentinelTest_sqlite+pysqlite_3_53_1::test_sequence_schema_translate[not_warn_for_downgrades-not_randomize_returning-not_sort_by_parameter_order-not_the_table_translates-sequence_actually_translates-not_explicit_sentinel] (call)' : no sequence support
+SKIPPED [1] lib/sqlalchemy/testing/config.py:436: 'test/sql/test_insert_exec.py::IMVSentinelTest_sqlite+pysqlite_3_53_1::test_sequence_schema_translate[not_warn_for_downgrades-not_randomize_returning-not_sort_by_parameter_order-the_table_translates-not_sequence_actually_translates-explicit_sentinel] (call)' : no sequence support
+SKIPPED [1] lib/sqlalchemy/testing/config.py:436: 'test/sql/test_insert_exec.py::IMVSentinelTest_sqlite+pysqlite_3_53_1::test_sequence_schema_translate[not_warn_for_downgrades-not_randomize_returning-not_sort_by_parameter_order-the_table_translates-not_sequence_actually_translates-not_explicit_sentinel] (call)' : no sequence support
+SKIPPED [1] lib/sqlalchemy/testing/config.py:436: 'test/sql/test_insert_exec.py::IMVSentinelTest_sqlite+pysqlite_3_53_1::test_sequence_schema_translate[not_warn_for_downgrades-not_randomize_returning-not_sort_by_parameter_order-the_table_translates-sequence_actually_translates-explicit_sentinel] (call)' : no sequence support
+SKIPPED [1] lib/sqlalchemy/testing/config.py:436: 'test/sql/test_insert_exec.py::IMVSentinelTest_sqlite+pysqlite_3_53_1::test_sequence_schema_translate[not_warn_for_downgrades-not_randomize_returning-not_sort_by_parameter_order-the_table_translates-sequence_actually_translates-not_explicit_sentinel] (call)' : no sequence support
+SKIPPED [1] lib/sqlalchemy/testing/config.py:436: 'test/sql/test_insert_exec.py::IMVSentinelTest_sqlite+pysqlite_3_53_1::test_sequence_schema_translate[not_warn_for_downgrades-not_randomize_returning-sort_by_parameter_order-not_the_table_translates-not_sequence_actually_translates-explicit_sentinel] (call)' : no sequence support
+SKIPPED [1] lib/sqlalchemy/testing/config.py:436: 'test/sql/test_insert_exec.py::IMVSentinelTest_sqlite+pysqlite_3_53_1::test_sequence_schema_translate[not_warn_for_downgrades-not_randomize_returning-sort_by_parameter_order-not_the_table_translates-not_sequence_actually_translates-not_explicit_sentinel] (call)' : no sequence support
+SKIPPED [1] lib/sqlalchemy/testing/config.py:436: 'test/sql/test_insert_exec.py::IMVSentinelTest_sqlite+pysqlite_3_53_1::test_sequence_schema_translate[not_warn_for_downgrades-not_randomize_returning-sort_by_parameter_order-not_the_table_translates-sequence_actually_translates-explicit_sentinel] (call)' : no sequence support
+SKIPPED [1] lib/sqlalchemy/testing/config.py:436: 'test/sql/test_insert_exec.py::IMVSentinelTest_sqlite+pysqlite_3_53_1::test_sequence_schema_translate[not_warn_for_downgrades-not_randomize_returning-sort_by_parameter_order-not_the_table_translates-sequence_actually_translates-not_explicit_sentinel] (call)' : no sequence support
+SKIPPED [1] lib/sqlalchemy/testing/config.py:436: 'test/sql/test_insert_exec.py::IMVSentinelTest_sqlite+pysqlite_3_53_1::test_sequence_schema_translate[not_warn_for_downgrades-not_randomize_returning-sort_by_parameter_order-the_table_translates-not_sequence_actually_translates-explicit_sentinel] (call)' : no sequence support
+SKIPPED [1] lib/sqlalchemy/testing/config.py:436: 'test/sql/test_insert_exec.py::IMVSentinelTest_sqlite+pysqlite_3_53_1::test_sequence_schema_translate[not_warn_for_downgrades-not_randomize_returning-sort_by_parameter_order-the_table_translates-not_sequence_actually_translates-not_explicit_sentinel] (call)' : no sequence support
+SKIPPED [1] lib/sqlalchemy/testing/config.py:436: 'test/sql/test_insert_exec.py::IMVSentinelTest_sqlite+pysqlite_3_53_1::test_sequence_schema_translate[not_warn_for_downgrades-not_randomize_returning-sort_by_parameter_order-the_table_translates-sequence_actually_translates-explicit_sentinel] (call)' : no sequence support
+SKIPPED [1] lib/sqlalchemy/testing/config.py:436: 'test/sql/test_insert_exec.py::IMVSentinelTest_sqlite+pysqlite_3_53_1::test_sequence_schema_translate[not_warn_for_downgrades-not_randomize_returning-sort_by_parameter_order-the_table_translates-sequence_actually_translates-not_explicit_sentinel] (call)' : no sequence support
+SKIPPED [1] lib/sqlalchemy/testing/config.py:436: 'test/sql/test_insert_exec.py::IMVSentinelTest_sqlite+pysqlite_3_53_1::test_sequence_schema_translate[not_warn_for_downgrades-randomize_returning-not_sort_by_parameter_order-not_the_table_translates-not_sequence_actually_translates-explicit_sentinel] (call)' : no sequence support
+SKIPPED [1] lib/sqlalchemy/testing/config.py:436: 'test/sql/test_insert_exec.py::IMVSentinelTest_sqlite+pysqlite_3_53_1::test_sequence_schema_translate[not_warn_for_downgrades-randomize_returning-not_sort_by_parameter_order-not_the_table_translates-not_sequence_actually_translates-not_explicit_sentinel] (call)' : no sequence support
+SKIPPED [1] lib/sqlalchemy/testing/config.py:436: 'test/sql/test_insert_exec.py::IMVSentinelTest_sqlite+pysqlite_3_53_1::test_sequence_schema_translate[not_warn_for_downgrades-randomize_returning-not_sort_by_parameter_order-not_the_table_translates-sequence_actually_translates-explicit_sentinel] (call)' : no sequence support
+SKIPPED [1] lib/sqlalchemy/testing/config.py:436: 'test/sql/test_insert_exec.py::IMVSentinelTest_sqlite+pysqlite_3_53_1::test_sequence_schema_translate[not_warn_for_downgrades-randomize_returning-not_sort_by_parameter_order-not_the_table_translates-sequence_actually_translates-not_explicit_sentinel] (call)' : no sequence support
+SKIPPED [1] lib/sqlalchemy/testing/config.py:436: 'test/sql/test_insert_exec.py::IMVSentinelTest_sqlite+pysqlite_3_53_1::test_sequence_schema_translate[not_warn_for_downgrades-randomize_returning-not_sort_by_parameter_order-the_table_translates-not_sequence_actually_translates-explicit_sentinel] (call)' : no sequence support
+SKIPPED [1] lib/sqlalchemy/testing/config.py:436: 'test/sql/test_insert_exec.py::IMVSentinelTest_sqlite+pysqlite_3_53_1::test_sequence_schema_translate[not_warn_for_downgrades-randomize_returning-not_sort_by_parameter_order-the_table_translates-not_sequence_actually_translates-not_explicit_sentinel] (call)' : no sequence support
+SKIPPED [1] lib/sqlalchemy/testing/config.py:436: 'test/sql/test_insert_exec.py::IMVSentinelTest_sqlite+pysqlite_3_53_1::test_sequence_schema_translate[not_warn_for_downgrades-randomize_returning-not_sort_by_parameter_order-the_table_translates-sequence_actually_translates-explicit_sentinel] (call)' : no sequence support
+SKIPPED [1] lib/sqlalchemy/testing/config.py:436: 'test/sql/test_insert_exec.py::IMVSentinelTest_sqlite+pysqlite_3_53_1::test_sequence_schema_translate[not_warn_for_downgrades-randomize_returning-not_sort_by_parameter_order-the_table_translates-sequence_actually_translates-not_explicit_sentinel] (call)' : no sequence support
+SKIPPED [1] lib/sqlalchemy/testing/config.py:436: 'test/sql/test_insert_exec.py::IMVSentinelTest_sqlite+pysqlite_3_53_1::test_sequence_schema_translate[not_warn_for_downgrades-randomize_returning-sort_by_parameter_order-not_the_table_translates-not_sequence_actually_translates-explicit_sentinel] (call)' : no sequence support
+SKIPPED [1] lib/sqlalchemy/testing/config.py:436: 'test/sql/test_insert_exec.py::IMVSentinelTest_sqlite+pysqlite_3_53_1::test_sequence_schema_translate[not_warn_for_downgrades-randomize_returning-sort_by_parameter_order-not_the_table_translates-not_sequence_actually_translates-not_explicit_sentinel] (call)' : no sequence support
+SKIPPED [1] lib/sqlalchemy/testing/config.py:436: 'test/sql/test_insert_exec.py::IMVSentinelTest_sqlite+pysqlite_3_53_1::test_sequence_schema_translate[not_warn_for_downgrades-randomize_returning-sort_by_parameter_order-not_the_table_translates-sequence_actually_translates-explicit_sentinel] (call)' : no sequence support
+SKIPPED [1] lib/sqlalchemy/testing/config.py:436: 'test/sql/test_insert_exec.py::IMVSentinelTest_sqlite+pysqlite_3_53_1::test_sequence_schema_translate[not_warn_for_downgrades-randomize_returning-sort_by_parameter_order-not_the_table_translates-sequence_actually_translates-not_explicit_sentinel] (call)' : no sequence support
+SKIPPED [1] lib/sqlalchemy/testing/config.py:436: 'test/sql/test_insert_exec.py::IMVSentinelTest_sqlite+pysqlite_3_53_1::test_sequence_schema_translate[not_warn_for_downgrades-randomize_returning-sort_by_parameter_order-the_table_translates-not_sequence_actually_translates-explicit_sentinel] (call)' : no sequence support
+SKIPPED [1] lib/sqlalchemy/testing/config.py:436: 'test/sql/test_insert_exec.py::IMVSentinelTest_sqlite+pysqlite_3_53_1::test_sequence_schema_translate[not_warn_for_downgrades-randomize_returning-sort_by_parameter_order-the_table_translates-not_sequence_actually_translates-not_explicit_sentinel] (call)' : no sequence support
+SKIPPED [1] lib/sqlalchemy/testing/config.py:436: 'test/sql/test_insert_exec.py::IMVSentinelTest_sqlite+pysqlite_3_53_1::test_sequence_schema_translate[not_warn_for_downgrades-randomize_returning-sort_by_parameter_order-the_table_translates-sequence_actually_translates-explicit_sentinel] (call)' : no sequence support
+SKIPPED [1] lib/sqlalchemy/testing/config.py:436: 'test/sql/test_insert_exec.py::IMVSentinelTest_sqlite+pysqlite_3_53_1::test_sequence_schema_translate[not_warn_for_downgrades-randomize_returning-sort_by_parameter_order-the_table_translates-sequence_actually_translates-not_explicit_sentinel] (call)' : no sequence support
+SKIPPED [1] lib/sqlalchemy/testing/config.py:436: 'test/sql/test_insert_exec.py::IMVSentinelTest_sqlite+pysqlite_3_53_1::test_sequence_schema_translate[warn_for_downgrades-not_randomize_returning-not_sort_by_parameter_order-not_the_table_translates-not_sequence_actually_translates-explicit_sentinel] (call)' : no sequence support
+SKIPPED [1] lib/sqlalchemy/testing/config.py:436: 'test/sql/test_insert_exec.py::IMVSentinelTest_sqlite+pysqlite_3_53_1::test_sequence_schema_translate[warn_for_downgrades-not_randomize_returning-not_sort_by_parameter_order-not_the_table_translates-not_sequence_actually_translates-not_explicit_sentinel] (call)' : no sequence support
+SKIPPED [1] lib/sqlalchemy/testing/config.py:436: 'test/sql/test_insert_exec.py::IMVSentinelTest_sqlite+pysqlite_3_53_1::test_sequence_schema_translate[warn_for_downgrades-not_randomize_returning-not_sort_by_parameter_order-not_the_table_translates-sequence_actually_translates-explicit_sentinel] (call)' : no sequence support
+SKIPPED [1] lib/sqlalchemy/testing/config.py:436: 'test/sql/test_insert_exec.py::IMVSentinelTest_sqlite+pysqlite_3_53_1::test_sequence_schema_translate[warn_for_downgrades-not_randomize_returning-not_sort_by_parameter_order-not_the_table_translates-sequence_actually_translates-not_explicit_sentinel] (call)' : no sequence support
+SKIPPED [1] lib/sqlalchemy/testing/config.py:436: 'test/sql/test_insert_exec.py::IMVSentinelTest_sqlite+pysqlite_3_53_1::test_sequence_schema_translate[warn_for_downgrades-not_randomize_returning-not_sort_by_parameter_order-the_table_translates-not_sequence_actually_translates-explicit_sentinel] (call)' : no sequence support
+SKIPPED [1] lib/sqlalchemy/testing/config.py:436: 'test/sql/test_insert_exec.py::IMVSentinelTest_sqlite+pysqlite_3_53_1::test_sequence_schema_translate[warn_for_downgrades-not_randomize_returning-not_sort_by_parameter_order-the_table_translates-not_sequence_actually_translates-not_explicit_sentinel] (call)' : no sequence support
+SKIPPED [1] lib/sqlalchemy/testing/config.py:436: 'test/sql/test_insert_exec.py::IMVSentinelTest_sqlite+pysqlite_3_53_1::test_sequence_schema_translate[warn_for_downgrades-not_randomize_returning-not_sort_by_parameter_order-the_table_translates-sequence_actually_translates-explicit_sentinel] (call)' : no sequence support
+SKIPPED [1] lib/sqlalchemy/testing/config.py:436: 'test/sql/test_insert_exec.py::IMVSentinelTest_sqlite+pysqlite_3_53_1::test_sequence_schema_translate[warn_for_downgrades-not_randomize_returning-not_sort_by_parameter_order-the_table_translates-sequence_actually_translates-not_explicit_sentinel] (call)' : no sequence support
+SKIPPED [1] lib/sqlalchemy/testing/config.py:436: 'test/sql/test_insert_exec.py::IMVSentinelTest_sqlite+pysqlite_3_53_1::test_sequence_schema_translate[warn_for_downgrades-not_randomize_returning-sort_by_parameter_order-not_the_table_translates-not_sequence_actually_translates-explicit_sentinel] (call)' : no sequence support
+SKIPPED [1] lib/sqlalchemy/testing/config.py:436: 'test/sql/test_insert_exec.py::IMVSentinelTest_sqlite+pysqlite_3_53_1::test_sequence_schema_translate[warn_for_downgrades-not_randomize_returning-sort_by_parameter_order-not_the_table_translates-not_sequence_actually_translates-not_explicit_sentinel] (call)' : no sequence support
+SKIPPED [1] lib/sqlalchemy/testing/config.py:436: 'test/sql/test_insert_exec.py::IMVSentinelTest_sqlite+pysqlite_3_53_1::test_sequence_schema_translate[warn_for_downgrades-not_randomize_returning-sort_by_parameter_order-not_the_table_translates-sequence_actually_translates-explicit_sentinel] (call)' : no sequence support
+SKIPPED [1] lib/sqlalchemy/testing/config.py:436: 'test/sql/test_insert_exec.py::IMVSentinelTest_sqlite+pysqlite_3_53_1::test_sequence_schema_translate[warn_for_downgrades-not_randomize_returning-sort_by_parameter_order-not_the_table_translates-sequence_actually_translates-not_explicit_sentinel] (call)' : no sequence support
+SKIPPED [1] lib/sqlalchemy/testing/config.py:436: 'test/sql/test_insert_exec.py::IMVSentinelTest_sqlite+pysqlite_3_53_1::test_sequence_schema_translate[warn_for_downgrades-not_randomize_returning-sort_by_parameter_order-the_table_translates-not_sequence_actually_translates-explicit_sentinel] (call)' : no sequence support
+SKIPPED [1] lib/sqlalchemy/testing/config.py:436: 'test/sql/test_insert_exec.py::IMVSentinelTest_sqlite+pysqlite_3_53_1::test_sequence_schema_translate[warn_for_downgrades-not_randomize_returning-sort_by_parameter_order-the_table_translates-not_sequence_actually_translates-not_explicit_sentinel] (call)' : no sequence support
+SKIPPED [1] lib/sqlalchemy/testing/config.py:436: 'test/sql/test_insert_exec.py::IMVSentinelTest_sqlite+pysqlite_3_53_1::test_sequence_schema_translate[warn_for_downgrades-not_randomize_returning-sort_by_parameter_order-the_table_translates-sequence_actually_translates-explicit_sentinel] (call)' : no sequence support
+SKIPPED [1] lib/sqlalchemy/testing/config.py:436: 'test/sql/test_insert_exec.py::IMVSentinelTest_sqlite+pysqlite_3_53_1::test_sequence_schema_translate[warn_for_downgrades-not_randomize_returning-sort_by_parameter_order-the_table_translates-sequence_actually_translates-not_explicit_sentinel] (call)' : no sequence support
+SKIPPED [1] lib/sqlalchemy/testing/config.py:436: 'test/sql/test_insert_exec.py::IMVSentinelTest_sqlite+pysqlite_3_53_1::test_sequence_schema_translate[warn_for_downgrades-randomize_returning-not_sort_by_parameter_order-not_the_table_translates-not_sequence_actually_translates-explicit_sentinel] (call)' : no sequence support
+SKIPPED [1] lib/sqlalchemy/testing/config.py:436: 'test/sql/test_insert_exec.py::IMVSentinelTest_sqlite+pysqlite_3_53_1::test_sequence_schema_translate[warn_for_downgrades-randomize_returning-not_sort_by_parameter_order-not_the_table_translates-not_sequence_actually_translates-not_explicit_sentinel] (call)' : no sequence support
+SKIPPED [1] lib/sqlalchemy/testing/config.py:436: 'test/sql/test_insert_exec.py::IMVSentinelTest_sqlite+pysqlite_3_53_1::test_sequence_schema_translate[warn_for_downgrades-randomize_returning-not_sort_by_parameter_order-not_the_table_translates-sequence_actually_translates-explicit_sentinel] (call)' : no sequence support
+SKIPPED [1] lib/sqlalchemy/testing/config.py:436: 'test/sql/test_insert_exec.py::IMVSentinelTest_sqlite+pysqlite_3_53_1::test_sequence_schema_translate[warn_for_downgrades-randomize_returning-not_sort_by_parameter_order-not_the_table_translates-sequence_actually_translates-not_explicit_sentinel] (call)' : no sequence support
+SKIPPED [1] lib/sqlalchemy/testing/config.py:436: 'test/sql/test_insert_exec.py::IMVSentinelTest_sqlite+pysqlite_3_53_1::test_sequence_schema_translate[warn_for_downgrades-randomize_returning-not_sort_by_parameter_order-the_table_translates-not_sequence_actually_translates-explicit_sentinel] (call)' : no sequence support
+SKIPPED [1] lib/sqlalchemy/testing/config.py:436: 'test/sql/test_insert_exec.py::IMVSentinelTest_sqlite+pysqlite_3_53_1::test_sequence_schema_translate[warn_for_downgrades-randomize_returning-not_sort_by_parameter_order-the_table_translates-not_sequence_actually_translates-not_explicit_sentinel] (call)' : no sequence support
+SKIPPED [1] lib/sqlalchemy/testing/config.py:436: 'test/sql/test_insert_exec.py::IMVSentinelTest_sqlite+pysqlite_3_53_1::test_sequence_schema_translate[warn_for_downgrades-randomize_returning-not_sort_by_parameter_order-the_table_translates-sequence_actually_translates-explicit_sentinel] (call)' : no sequence support
+SKIPPED [1] lib/sqlalchemy/testing/config.py:436: 'test/sql/test_insert_exec.py::IMVSentinelTest_sqlite+pysqlite_3_53_1::test_sequence_schema_translate[warn_for_downgrades-randomize_returning-not_sort_by_parameter_order-the_table_translates-sequence_actually_translates-not_explicit_sentinel] (call)' : no sequence support
+SKIPPED [1] lib/sqlalchemy/testing/config.py:436: 'test/sql/test_insert_exec.py::IMVSentinelTest_sqlite+pysqlite_3_53_1::test_sequence_schema_translate[warn_for_downgrades-randomize_returning-sort_by_parameter_order-not_the_table_translates-not_sequence_actually_translates-explicit_sentinel] (call)' : no sequence support
+SKIPPED [1] lib/sqlalchemy/testing/config.py:436: 'test/sql/test_insert_exec.py::IMVSentinelTest_sqlite+pysqlite_3_53_1::test_sequence_schema_translate[warn_for_downgrades-randomize_returning-sort_by_parameter_order-not_the_table_translates-not_sequence_actually_translates-not_explicit_sentinel] (call)' : no sequence support
+SKIPPED [1] lib/sqlalchemy/testing/config.py:436: 'test/sql/test_insert_exec.py::IMVSentinelTest_sqlite+pysqlite_3_53_1::test_sequence_schema_translate[warn_for_downgrades-randomize_returning-sort_by_parameter_order-not_the_table_translates-sequence_actually_translates-explicit_sentinel] (call)' : no sequence support
+SKIPPED [1] lib/sqlalchemy/testing/config.py:436: 'test/sql/test_insert_exec.py::IMVSentinelTest_sqlite+pysqlite_3_53_1::test_sequence_schema_translate[warn_for_downgrades-randomize_returning-sort_by_parameter_order-not_the_table_translates-sequence_actually_translates-not_explicit_sentinel] (call)' : no sequence support
+SKIPPED [1] lib/sqlalchemy/testing/config.py:436: 'test/sql/test_insert_exec.py::IMVSentinelTest_sqlite+pysqlite_3_53_1::test_sequence_schema_translate[warn_for_downgrades-randomize_returning-sort_by_parameter_order-the_table_translates-not_sequence_actually_translates-explicit_sentinel] (call)' : no sequence support
+SKIPPED [1] lib/sqlalchemy/testing/config.py:436: 'test/sql/test_insert_exec.py::IMVSentinelTest_sqlite+pysqlite_3_53_1::test_sequence_schema_translate[warn_for_downgrades-randomize_returning-sort_by_parameter_order-the_table_translates-not_sequence_actually_translates-not_explicit_sentinel] (call)' : no sequence support
+SKIPPED [1] lib/sqlalchemy/testing/config.py:436: 'test/sql/test_insert_exec.py::IMVSentinelTest_sqlite+pysqlite_3_53_1::test_sequence_schema_translate[warn_for_downgrades-randomize_returning-sort_by_parameter_order-the_table_translates-sequence_actually_translates-explicit_sentinel] (call)' : no sequence support
+SKIPPED [1] lib/sqlalchemy/testing/config.py:436: 'test/sql/test_insert_exec.py::IMVSentinelTest_sqlite+pysqlite_3_53_1::test_sequence_schema_translate[warn_for_downgrades-randomize_returning-sort_by_parameter_order-the_table_translates-sequence_actually_translates-not_explicit_sentinel] (call)' : no sequence support
+SKIPPED [1] lib/sqlalchemy/testing/config.py:436: 'test/sql/test_constraints.py::ConstraintGenTest_sqlite+pysqlite_3_53_1::test_fk_column_use_alter_drop_constraint[False] (call)' : does not support ALTER
+SKIPPED [1] lib/sqlalchemy/testing/config.py:436: 'test/sql/test_constraints.py::ConstraintGenTest_sqlite+pysqlite_3_53_1::test_fk_column_use_alter_drop_constraint[True] (call)' : does not support ALTER
+SKIPPED [1] lib/sqlalchemy/testing/config.py:436: 'test/sql/test_insert_exec.py::IMVSentinelTest_sqlite+pysqlite_3_53_1::test_upsert_downgrades[not_sort_by_parameter_order-not_randomize_returning-not_warn_for_downgrades-use_pk_explicit-clientside] (call)' : sqlite
+SKIPPED [1] lib/sqlalchemy/testing/config.py:436: 'test/sql/test_insert_exec.py::IMVSentinelTest_sqlite+pysqlite_3_53_1::test_upsert_downgrades[not_sort_by_parameter_order-not_randomize_returning-not_warn_for_downgrades-use_pk_explicit-serverside] (call)' : sqlite
+SKIPPED [1] lib/sqlalchemy/testing/config.py:436: 'test/sql/test_insert_exec.py::IMVSentinelTest_sqlite+pysqlite_3_53_1::test_upsert_downgrades[not_sort_by_parameter_order-not_randomize_returning-warn_for_downgrades-separate_sentinel-clientside] (call)' : sqlite
+SKIPPED [1] lib/sqlalchemy/testing/config.py:436: 'test/sql/test_insert_exec.py::IMVSentinelTest_sqlite+pysqlite_3_53_1::test_upsert_downgrades[not_sort_by_parameter_order-not_randomize_returning-warn_for_downgrades-separate_sentinel-serverside] (call)' : sqlite
+SKIPPED [1] lib/sqlalchemy/testing/config.py:436: 'test/sql/test_insert_exec.py::IMVSentinelTest_sqlite+pysqlite_3_53_1::test_upsert_downgrades[not_sort_by_parameter_order-not_randomize_returning-warn_for_downgrades-separate_uuid-clientside] (call)' : sqlite
+SKIPPED [1] lib/sqlalchemy/testing/config.py:436: 'test/sql/test_insert_exec.py::IMVSentinelTest_sqlite+pysqlite_3_53_1::test_upsert_downgrades[not_sort_by_parameter_order-not_randomize_returning-warn_for_downgrades-separate_uuid-serverside] (call)' : sqlite
+SKIPPED [1] lib/sqlalchemy/testing/config.py:436: 'test/sql/test_insert_exec.py::IMVSentinelTest_sqlite+pysqlite_3_53_1::test_upsert_downgrades[not_sort_by_parameter_order-not_randomize_returning-warn_for_downgrades-use_pk-clientside] (call)' : sqlite
+SKIPPED [1] lib/sqlalchemy/testing/config.py:436: 'test/sql/test_insert_exec.py::IMVSentinelTest_sqlite+pysqlite_3_53_1::test_upsert_downgrades[not_sort_by_parameter_order-not_randomize_returning-warn_for_downgrades-use_pk-serverside] (call)' : sqlite
+SKIPPED [1] lib/sqlalchemy/testing/config.py:436: 'test/sql/test_insert_exec.py::IMVSentinelTest_sqlite+pysqlite_3_53_1::test_upsert_downgrades[not_sort_by_parameter_order-not_randomize_returning-warn_for_downgrades-use_pk_explicit-clientside] (call)' : sqlite
+SKIPPED [1] lib/sqlalchemy/testing/config.py:436: 'test/sql/test_insert_exec.py::IMVSentinelTest_sqlite+pysqlite_3_53_1::test_upsert_downgrades[not_sort_by_parameter_order-not_randomize_returning-warn_for_downgrades-use_pk_explicit-serverside] (call)' : sqlite
+SKIPPED [1] lib/sqlalchemy/testing/config.py:436: 'test/sql/test_insert_exec.py::IMVSentinelTest_sqlite+pysqlite_3_53_1::test_upsert_downgrades[not_sort_by_parameter_order-randomize_returning-not_warn_for_downgrades-separate_sentinel-clientside] (call)' : sqlite
+SKIPPED [1] lib/sqlalchemy/testing/config.py:436: 'test/sql/test_insert_exec.py::IMVSentinelTest_sqlite+pysqlite_3_53_1::test_upsert_downgrades[not_sort_by_parameter_order-randomize_returning-not_warn_for_downgrades-separate_sentinel-serverside] (call)' : sqlite
+SKIPPED [1] lib/sqlalchemy/testing/config.py:436: 'test/sql/test_insert_exec.py::IMVSentinelTest_sqlite+pysqlite_3_53_1::test_upsert_downgrades[not_sort_by_parameter_order-randomize_returning-not_warn_for_downgrades-separate_uuid-clientside] (call)' : sqlite
+SKIPPED [1] lib/sqlalchemy/testing/config.py:436: 'test/sql/test_insert_exec.py::IMVSentinelTest_sqlite+pysqlite_3_53_1::test_upsert_downgrades[not_sort_by_parameter_order-randomize_returning-not_warn_for_downgrades-separate_uuid-serverside] (call)' : sqlite
+SKIPPED [1] lib/sqlalchemy/testing/config.py:436: 'test/sql/test_insert_exec.py::IMVSentinelTest_sqlite+pysqlite_3_53_1::test_upsert_downgrades[not_sort_by_parameter_order-randomize_returning-not_warn_for_downgrades-use_pk-clientside] (call)' : sqlite
+SKIPPED [1] lib/sqlalchemy/testing/config.py:436: 'test/sql/test_insert_exec.py::IMVSentinelTest_sqlite+pysqlite_3_53_1::test_upsert_downgrades[not_sort_by_parameter_order-randomize_returning-not_warn_for_downgrades-use_pk-serverside] (call)' : sqlite
+SKIPPED [1] lib/sqlalchemy/testing/config.py:436: 'test/sql/test_insert_exec.py::IMVSentinelTest_sqlite+pysqlite_3_53_1::test_upsert_downgrades[not_sort_by_parameter_order-randomize_returning-not_warn_for_downgrades-use_pk_explicit-clientside] (call)' : sqlite
+SKIPPED [1] lib/sqlalchemy/testing/config.py:436: 'test/sql/test_insert_exec.py::IMVSentinelTest_sqlite+pysqlite_3_53_1::test_upsert_downgrades[not_sort_by_parameter_order-randomize_returning-not_warn_for_downgrades-use_pk_explicit-serverside] (call)' : sqlite
+SKIPPED [1] lib/sqlalchemy/testing/config.py:436: 'test/sql/test_from_linter.py::TestLinterRoundTrip_sqlite+pysqlite_3_53_1::test_warn_dml[False-False-delete] (call)' : Backend does not support DELETE..USING or equivalent and Backend does not support DELETE..USING or equivalent and Backend does not support DELETE..USING or equivalent and Backend does not support DELETE..USING or equivalent
+SKIPPED [1] lib/sqlalchemy/testing/config.py:436: 'test/sql/test_from_linter.py::TestLinterRoundTrip_sqlite+pysqlite_3_53_1::test_warn_dml[True-False-delete] (call)' : Backend does not support DELETE..USING or equivalent and Backend does not support DELETE..USING or equivalent and Backend does not support DELETE..USING or equivalent and Backend does not support DELETE..USING or equivalent
+SKIPPED [1] lib/sqlalchemy/testing/config.py:436: 'test/sql/test_from_linter.py::TestLinterRoundTrip_sqlite+pysqlite_3_53_1::test_warn_dml[True-True-delete] (call)' : Backend does not support DELETE..USING or equivalent and Backend does not support DELETE..USING or equivalent and Backend does not support DELETE..USING or equivalent and Backend does not support DELETE..USING or equivalent
+SKIPPED [1] lib/sqlalchemy/testing/config.py:436: 'test/sql/test_insert_exec.py::IMVSentinelTest_sqlite+pysqlite_3_53_1::test_upsert_downgrades[not_sort_by_parameter_order-randomize_returning-warn_for_downgrades-separate_sentinel-clientside] (call)' : sqlite
+SKIPPED [1] lib/sqlalchemy/testing/config.py:436: 'test/sql/test_insert_exec.py::IMVSentinelTest_sqlite+pysqlite_3_53_1::test_upsert_downgrades[not_sort_by_parameter_order-randomize_returning-warn_for_downgrades-separate_sentinel-serverside] (call)' : sqlite
+SKIPPED [1] lib/sqlalchemy/testing/config.py:436: 'test/sql/test_insert_exec.py::IMVSentinelTest_sqlite+pysqlite_3_53_1::test_upsert_downgrades[not_sort_by_parameter_order-randomize_returning-warn_for_downgrades-separate_uuid-clientside] (call)' : sqlite
+SKIPPED [1] lib/sqlalchemy/testing/config.py:436: 'test/sql/test_insert_exec.py::IMVSentinelTest_sqlite+pysqlite_3_53_1::test_upsert_downgrades[not_sort_by_parameter_order-randomize_returning-warn_for_downgrades-separate_uuid-serverside] (call)' : sqlite
+SKIPPED [1] lib/sqlalchemy/testing/config.py:436: 'test/sql/test_insert_exec.py::IMVSentinelTest_sqlite+pysqlite_3_53_1::test_upsert_downgrades[not_sort_by_parameter_order-randomize_returning-warn_for_downgrades-use_pk-clientside] (call)' : sqlite
+SKIPPED [1] lib/sqlalchemy/testing/config.py:436: 'test/sql/test_insert_exec.py::IMVSentinelTest_sqlite+pysqlite_3_53_1::test_upsert_downgrades[not_sort_by_parameter_order-randomize_returning-warn_for_downgrades-use_pk-serverside] (call)' : sqlite
+SKIPPED [1] lib/sqlalchemy/testing/config.py:436: 'test/sql/test_insert_exec.py::IMVSentinelTest_sqlite+pysqlite_3_53_1::test_upsert_downgrades[not_sort_by_parameter_order-randomize_returning-warn_for_downgrades-use_pk_explicit-clientside] (call)' : sqlite
+SKIPPED [1] lib/sqlalchemy/testing/config.py:436: 'test/sql/test_insert_exec.py::IMVSentinelTest_sqlite+pysqlite_3_53_1::test_upsert_downgrades[not_sort_by_parameter_order-randomize_returning-warn_for_downgrades-use_pk_explicit-serverside] (call)' : sqlite
+SKIPPED [1] lib/sqlalchemy/testing/config.py:436: 'test/sql/test_insert_exec.py::IMVSentinelTest_sqlite+pysqlite_3_53_1::test_upsert_downgrades[sort_by_parameter_order-not_randomize_returning-not_warn_for_downgrades-separate_sentinel-clientside] (call)' : sqlite
+SKIPPED [1] lib/sqlalchemy/testing/config.py:436: 'test/sql/test_insert_exec.py::IMVSentinelTest_sqlite+pysqlite_3_53_1::test_upsert_downgrades[sort_by_parameter_order-not_randomize_returning-not_warn_for_downgrades-separate_sentinel-serverside] (call)' : sqlite
+SKIPPED [1] lib/sqlalchemy/testing/config.py:436: 'test/sql/test_insert_exec.py::IMVSentinelTest_sqlite+pysqlite_3_53_1::test_upsert_downgrades[sort_by_parameter_order-not_randomize_returning-not_warn_for_downgrades-separate_uuid-clientside] (call)' : sqlite
+SKIPPED [1] lib/sqlalchemy/testing/config.py:436: 'test/sql/test_insert_exec.py::IMVSentinelTest_sqlite+pysqlite_3_53_1::test_upsert_downgrades[sort_by_parameter_order-not_randomize_returning-not_warn_for_downgrades-separate_uuid-serverside] (call)' : sqlite
+SKIPPED [1] lib/sqlalchemy/testing/config.py:436: 'test/sql/test_insert_exec.py::IMVSentinelTest_sqlite+pysqlite_3_53_1::test_upsert_downgrades[sort_by_parameter_order-not_randomize_returning-not_warn_for_downgrades-use_pk-clientside] (call)' : sqlite
+SKIPPED [1] lib/sqlalchemy/testing/config.py:436: 'test/sql/test_insert_exec.py::IMVSentinelTest_sqlite+pysqlite_3_53_1::test_upsert_downgrades[sort_by_parameter_order-not_randomize_returning-not_warn_for_downgrades-use_pk-serverside] (call)' : sqlite
+SKIPPED [1] lib/sqlalchemy/testing/config.py:436: 'test/sql/test_insert_exec.py::IMVSentinelTest_sqlite+pysqlite_3_53_1::test_upsert_downgrades[sort_by_parameter_order-not_randomize_returning-not_warn_for_downgrades-use_pk_explicit-clientside] (call)' : sqlite
+SKIPPED [1] lib/sqlalchemy/testing/config.py:436: 'test/sql/test_insert_exec.py::IMVSentinelTest_sqlite+pysqlite_3_53_1::test_upsert_downgrades[sort_by_parameter_order-not_randomize_returning-not_warn_for_downgrades-use_pk_explicit-serverside] (call)' : sqlite
+SKIPPED [1] lib/sqlalchemy/testing/config.py:436: 'test/sql/test_insert_exec.py::IMVSentinelTest_sqlite+pysqlite_3_53_1::test_upsert_downgrades[sort_by_parameter_order-not_randomize_returning-warn_for_downgrades-separate_sentinel-clientside] (call)' : sqlite
+SKIPPED [1] lib/sqlalchemy/testing/config.py:436: 'test/sql/test_insert_exec.py::IMVSentinelTest_sqlite+pysqlite_3_53_1::test_upsert_downgrades[sort_by_parameter_order-not_randomize_returning-warn_for_downgrades-separate_sentinel-serverside] (call)' : sqlite
+SKIPPED [1] lib/sqlalchemy/testing/config.py:436: 'test/sql/test_insert_exec.py::IMVSentinelTest_sqlite+pysqlite_3_53_1::test_upsert_downgrades[sort_by_parameter_order-not_randomize_returning-warn_for_downgrades-separate_uuid-clientside] (call)' : sqlite
+SKIPPED [1] lib/sqlalchemy/testing/config.py:436: 'test/sql/test_insert_exec.py::IMVSentinelTest_sqlite+pysqlite_3_53_1::test_upsert_downgrades[sort_by_parameter_order-not_randomize_returning-warn_for_downgrades-separate_uuid-serverside] (call)' : sqlite
+SKIPPED [1] lib/sqlalchemy/testing/config.py:436: 'test/sql/test_insert_exec.py::IMVSentinelTest_sqlite+pysqlite_3_53_1::test_upsert_downgrades[sort_by_parameter_order-not_randomize_returning-warn_for_downgrades-use_pk-clientside] (call)' : sqlite
+SKIPPED [1] lib/sqlalchemy/testing/config.py:436: 'test/sql/test_insert_exec.py::IMVSentinelTest_sqlite+pysqlite_3_53_1::test_upsert_downgrades[sort_by_parameter_order-not_randomize_returning-warn_for_downgrades-use_pk-serverside] (call)' : sqlite
+SKIPPED [1] lib/sqlalchemy/testing/config.py:436: 'test/sql/test_insert_exec.py::IMVSentinelTest_sqlite+pysqlite_3_53_1::test_upsert_downgrades[sort_by_parameter_order-not_randomize_returning-warn_for_downgrades-use_pk_explicit-clientside] (call)' : sqlite
+SKIPPED [1] lib/sqlalchemy/testing/config.py:436: 'test/sql/test_insert_exec.py::IMVSentinelTest_sqlite+pysqlite_3_53_1::test_upsert_downgrades[sort_by_parameter_order-not_randomize_returning-warn_for_downgrades-use_pk_explicit-serverside] (call)' : sqlite
+SKIPPED [1] lib/sqlalchemy/testing/config.py:436: 'test/sql/test_insert_exec.py::IMVSentinelTest_sqlite+pysqlite_3_53_1::test_upsert_downgrades[sort_by_parameter_order-randomize_returning-not_warn_for_downgrades-separate_sentinel-clientside] (call)' : sqlite
+SKIPPED [1] lib/sqlalchemy/testing/config.py:436: 'test/sql/test_insert_exec.py::IMVSentinelTest_sqlite+pysqlite_3_53_1::test_upsert_downgrades[sort_by_parameter_order-randomize_returning-not_warn_for_downgrades-separate_sentinel-serverside] (call)' : sqlite
+SKIPPED [1] lib/sqlalchemy/testing/config.py:436: 'test/sql/test_insert_exec.py::IMVSentinelTest_sqlite+pysqlite_3_53_1::test_upsert_downgrades[sort_by_parameter_order-randomize_returning-not_warn_for_downgrades-separate_uuid-clientside] (call)' : sqlite
+SKIPPED [1] lib/sqlalchemy/testing/config.py:436: 'test/sql/test_insert_exec.py::IMVSentinelTest_sqlite+pysqlite_3_53_1::test_upsert_downgrades[sort_by_parameter_order-randomize_returning-not_warn_for_downgrades-separate_uuid-serverside] (call)' : sqlite
+SKIPPED [1] lib/sqlalchemy/testing/config.py:436: 'test/sql/test_insert_exec.py::IMVSentinelTest_sqlite+pysqlite_3_53_1::test_upsert_downgrades[sort_by_parameter_order-randomize_returning-not_warn_for_downgrades-use_pk-clientside] (call)' : sqlite
+SKIPPED [1] lib/sqlalchemy/testing/config.py:436: 'test/sql/test_insert_exec.py::IMVSentinelTest_sqlite+pysqlite_3_53_1::test_upsert_downgrades[sort_by_parameter_order-randomize_returning-not_warn_for_downgrades-use_pk-serverside] (call)' : sqlite
+SKIPPED [1] lib/sqlalchemy/testing/config.py:436: 'test/sql/test_insert_exec.py::IMVSentinelTest_sqlite+pysqlite_3_53_1::test_upsert_downgrades[sort_by_parameter_order-randomize_returning-not_warn_for_downgrades-use_pk_explicit-clientside] (call)' : sqlite
+SKIPPED [1] lib/sqlalchemy/testing/config.py:436: 'test/sql/test_insert_exec.py::IMVSentinelTest_sqlite+pysqlite_3_53_1::test_upsert_downgrades[sort_by_parameter_order-randomize_returning-not_warn_for_downgrades-use_pk_explicit-serverside] (call)' : sqlite
+SKIPPED [1] lib/sqlalchemy/testing/config.py:436: 'test/sql/test_insert_exec.py::IMVSentinelTest_sqlite+pysqlite_3_53_1::test_upsert_downgrades[sort_by_parameter_order-randomize_returning-warn_for_downgrades-separate_sentinel-clientside] (call)' : sqlite
+SKIPPED [1] lib/sqlalchemy/testing/config.py:436: 'test/sql/test_insert_exec.py::IMVSentinelTest_sqlite+pysqlite_3_53_1::test_upsert_downgrades[sort_by_parameter_order-randomize_returning-warn_for_downgrades-separate_sentinel-serverside] (call)' : sqlite
+SKIPPED [1] lib/sqlalchemy/testing/config.py:436: 'test/sql/test_insert_exec.py::IMVSentinelTest_sqlite+pysqlite_3_53_1::test_upsert_downgrades[sort_by_parameter_order-randomize_returning-warn_for_downgrades-separate_uuid-clientside] (call)' : sqlite
+SKIPPED [1] lib/sqlalchemy/testing/config.py:436: 'test/sql/test_insert_exec.py::IMVSentinelTest_sqlite+pysqlite_3_53_1::test_upsert_downgrades[sort_by_parameter_order-randomize_returning-warn_for_downgrades-separate_uuid-serverside] (call)' : sqlite
+SKIPPED [1] lib/sqlalchemy/testing/config.py:436: 'test/sql/test_insert_exec.py::IMVSentinelTest_sqlite+pysqlite_3_53_1::test_upsert_downgrades[sort_by_parameter_order-randomize_returning-warn_for_downgrades-use_pk-clientside] (call)' : sqlite
+SKIPPED [1] lib/sqlalchemy/testing/config.py:436: 'test/sql/test_insert_exec.py::IMVSentinelTest_sqlite+pysqlite_3_53_1::test_upsert_downgrades[sort_by_parameter_order-randomize_returning-warn_for_downgrades-use_pk-serverside] (call)' : sqlite
+SKIPPED [1] lib/sqlalchemy/testing/config.py:436: 'test/sql/test_insert_exec.py::IMVSentinelTest_sqlite+pysqlite_3_53_1::test_upsert_downgrades[sort_by_parameter_order-randomize_returning-warn_for_downgrades-use_pk_explicit-clientside] (call)' : sqlite
+SKIPPED [1] lib/sqlalchemy/testing/config.py:436: 'test/sql/test_insert_exec.py::IMVSentinelTest_sqlite+pysqlite_3_53_1::test_upsert_downgrades[sort_by_parameter_order-randomize_returning-warn_for_downgrades-use_pk_explicit-serverside] (call)' : sqlite
+SKIPPED [1] lib/sqlalchemy/testing/config.py:436: 'test/sql/test_insert_exec.py::InsertExecTest_sqlite+pysqlite_3_53_1::test_lastrow_accessor_four[False-_exclusions_01] (call)' : no sequence support
+SKIPPED [1] lib/sqlalchemy/testing/config.py:436: 'test/sql/test_insert_exec.py::InsertExecTest_sqlite+pysqlite_3_53_1::test_lastrow_accessor_four[True-_exclusions_00] (call)' : no sequence support
+SKIPPED [1] lib/sqlalchemy/testing/config.py:436: 'test/sql/test_insert_exec.py::InsertExecTest_sqlite+pysqlite_3_53_1::test_lastrow_accessor_four_a[False-_exclusions_01] (call)' : no sequence support
+SKIPPED [1] lib/sqlalchemy/testing/config.py:436: 'test/sql/test_insert_exec.py::InsertExecTest_sqlite+pysqlite_3_53_1::test_lastrow_accessor_four_a[True-_exclusions_00] (call)' : no sequence support
+SKIPPED [1] lib/sqlalchemy/testing/config.py:436: 'test/sql/test_insert_exec.py::InsertManyValuesTest_sqlite+pysqlite_3_53_1::test_insert_w_bindparam_in_nested_insert[add_expr_returning] (call)' : not postgresql
+SKIPPED [1] lib/sqlalchemy/testing/config.py:436: 'test/sql/test_insert_exec.py::InsertManyValuesTest_sqlite+pysqlite_3_53_1::test_insert_w_bindparam_in_nested_insert[not_add_expr_returning] (call)' : not postgresql
+SKIPPED [1] lib/sqlalchemy/testing/config.py:436: 'test/sql/test_insert_exec.py::TableInsertTest_sqlite+pysqlite_3_53_1::test_explicit_sequence (call)' : no sequence support
+SKIPPED [2] lib/sqlalchemy/testing/config.py:436: 'test.engine.test_ddlevents.SequenceDDLEventTest' unsupported on any DB implementation 'sqlite(3.53.1)+pysqlite'no sequence support
+SKIPPED [1] lib/sqlalchemy/testing/config.py:436: 'test/sql/test_delete.py::DeleteFromRoundTripTest_sqlite+pysqlite_3_53_1::test_exec_alias_plus_table (call)' : Backend does not support DELETE..USING or equivalent and Backend does not support DELETE..USING or equivalent and Backend does not support DELETE..USING or equivalent and Backend does not support DELETE..USING or equivalent
+SKIPPED [1] lib/sqlalchemy/testing/config.py:436: 'test/sql/test_delete.py::DeleteFromRoundTripTest_sqlite+pysqlite_3_53_1::test_exec_three_table (call)' : Backend does not support DELETE..USING or equivalent and Backend does not support DELETE..USING or equivalent and Backend does not support DELETE..USING or equivalent and Backend does not support DELETE..USING or equivalent
+SKIPPED [1] lib/sqlalchemy/testing/config.py:436: 'test/sql/test_delete.py::DeleteFromRoundTripTest_sqlite+pysqlite_3_53_1::test_exec_two_table (call)' : Backend does not support DELETE..USING or equivalent and Backend does not support DELETE..USING or equivalent and Backend does not support DELETE..USING or equivalent and Backend does not support DELETE..USING or equivalent
+SKIPPED [1] lib/sqlalchemy/testing/config.py:436: 'test/sql/test_delete.py::DeleteFromRoundTripTest_sqlite+pysqlite_3_53_1::test_exec_two_table_plus_alias (call)' : Backend does not support DELETE..USING or equivalent and Backend does not support DELETE..USING or equivalent and Backend does not support DELETE..USING or equivalent and Backend does not support DELETE..USING or equivalent
+SKIPPED [1] lib/sqlalchemy/testing/config.py:436: 'test/engine/test_reconnect.py::RealReconnectTest_sqlite+pysqlite_3_53_1::test_multiple_invalidate (call)' : sqlite
+SKIPPED [1] lib/sqlalchemy/testing/config.py:436: 'test/engine/test_reconnect.py::RealReconnectTest_sqlite+pysqlite_3_53_1::test_rollback_on_invalid_savepoint (call)' : savepoints not supported
+SKIPPED [1] lib/sqlalchemy/testing/config.py:436: 'test/engine/test_reconnect.py::RealReconnectTest_sqlite+pysqlite_3_53_1::test_rollback_on_invalid_twophase (call)' : two-phase xact not supported by drivers or two-phase xact not supported by database or prefer oracledb or max_prepared_transactions not available or zero
+SKIPPED [1] lib/sqlalchemy/testing/config.py:436: 'test/engine/test_reflection.py::ReflectionTest_sqlite+pysqlite_3_53_1::test_reflect_fk_with_dotted_names[cross_schema-True] (call)' : not postgresql and not mysql and not mariadb and not mssql
+SKIPPED [1] lib/sqlalchemy/testing/config.py:436: 'test/engine/test_reflection.py::ReflectionTest_sqlite+pysqlite_3_53_1::test_unknown_types (call)' : sqlite
+SKIPPED [1] test/engine/test_reflection.py:2172: 'test/engine/test_reflection.py::ReverseCasingReflectTest_sqlite+pysqlite_3_53_1::test_direct_quoting (setup)' : Backend does not require denormalized names.
+SKIPPED [1] lib/sqlalchemy/testing/config.py:436: 'test/engine/test_reflection.py::SchemaTest_sqlite+pysqlite_3_53_1::test_blank_schema_arg (call)' : not postgresql
+SKIPPED [1] lib/sqlalchemy/testing/config.py:436: 'test/engine/test_reflection.py::SchemaTest_sqlite+pysqlite_3_53_1::test_reflect_all_schemas_default_overlap (call)' : not postgresql and not mysql and not mariadb and not mssql
+SKIPPED [1] lib/sqlalchemy/testing/config.py:436: 'test/engine/test_reflection.py::ReflectionTest_sqlite+pysqlite_3_53_1::test_comment_reflection (call)' : not postgresql and not mysql and not mariadb and not oracle and not mssql
+SKIPPED [1] lib/sqlalchemy/testing/config.py:436: 'test/engine/test_reflection.py::ReflectionTest_sqlite+pysqlite_3_53_1::test_fk_options (call)' : not postgresql and not mysql
+SKIPPED [1] lib/sqlalchemy/testing/config.py:436: 'test/engine/test_transaction.py::ResetAgentTest_sqlite+pysqlite_3_53_1::test_begin_begin_nested_close (call)' : savepoints not supported
+SKIPPED [1] lib/sqlalchemy/testing/config.py:436: 'test/engine/test_transaction.py::ResetAgentTest_sqlite+pysqlite_3_53_1::test_begin_begin_nested_rollback_commit (call)' : savepoints not supported
+SKIPPED [1] lib/sqlalchemy/testing/config.py:436: 'test/engine/test_transaction.py::ResetAgentTest_sqlite+pysqlite_3_53_1::test_begin_begin_nested_rollback_rollback (call)' : savepoints not supported
+SKIPPED [1] lib/sqlalchemy/testing/config.py:436: 'test/base/test_result.py::ResultTupleTest::test_serialize_cy_py_cy[cy_to_py] (call)' : Cython extensions not installed
+SKIPPED [1] lib/sqlalchemy/testing/config.py:436: 'test/base/test_result.py::ResultTupleTest::test_serialize_cy_py_cy[py_to_cy] (call)' : Cython extensions not installed
+SKIPPED [1] lib/sqlalchemy/testing/config.py:436: 'test/engine/test_transaction.py::ResetAgentTest_sqlite+pysqlite_3_53_1::test_begin_nested_close (call)' : savepoints not supported
+SKIPPED [1] lib/sqlalchemy/testing/config.py:436: 'test/engine/test_transaction.py::ResetAgentTest_sqlite+pysqlite_3_53_1::test_begin_nested_trans_close_one (call)' : savepoints not supported
+SKIPPED [1] lib/sqlalchemy/testing/config.py:436: 'test/engine/test_transaction.py::ResetAgentTest_sqlite+pysqlite_3_53_1::test_begin_nested_trans_close_two (call)' : savepoints not supported
+SKIPPED [1] lib/sqlalchemy/testing/config.py:436: 'test/engine/test_transaction.py::ResetAgentTest_sqlite+pysqlite_3_53_1::test_begin_nested_trans_rollback (call)' : savepoints not supported
+SKIPPED [2] lib/sqlalchemy/testing/config.py:436: cython extensions not compiled
+SKIPPED [1] lib/sqlalchemy/testing/config.py:436: 'test/engine/test_transaction.py::ResetAgentTest_sqlite+pysqlite_3_53_1::test_reset_via_agent_begin_twophase (call)' : two-phase xact not supported by drivers or two-phase xact not supported by database or prefer oracledb or max_prepared_transactions not available or zero
+SKIPPED [1] lib/sqlalchemy/testing/config.py:436: 'test/engine/test_transaction.py::ResetAgentTest_sqlite+pysqlite_3_53_1::test_reset_via_agent_begin_twophase_commit (call)' : two-phase xact not supported by drivers or two-phase xact not supported by database or prefer oracledb or max_prepared_transactions not available or zero
+SKIPPED [1] lib/sqlalchemy/testing/config.py:436: 'test/engine/test_transaction.py::ResetAgentTest_sqlite+pysqlite_3_53_1::test_reset_via_agent_begin_twophase_rollback (call)' : two-phase xact not supported by drivers or two-phase xact not supported by database or prefer oracledb or max_prepared_transactions not available or zero
+SKIPPED [1] lib/sqlalchemy/testing/config.py:436: 'test/engine/test_transaction.py::TransactionTest_sqlite+pysqlite_3_53_1::test_commit_inactive (call)' : sqlite
+SKIPPED [1] lib/sqlalchemy/testing/config.py:436: 'test/engine/test_transaction.py::TransactionTest_sqlite+pysqlite_3_53_1::test_ctxmanager_autobegins_real_trans_from_nested (call)' : savepoints not supported
+SKIPPED [1] lib/sqlalchemy/testing/config.py:436: 'test/engine/test_transaction.py::TransactionTest_sqlite+pysqlite_3_53_1::test_ctxmanager_rolls_back_savepoint[False] (call)' : savepoints not supported
+SKIPPED [1] lib/sqlalchemy/testing/config.py:436: 'test/engine/test_transaction.py::TransactionTest_sqlite+pysqlite_3_53_1::test_ctxmanager_rolls_back_savepoint[True] (call)' : savepoints not supported
+SKIPPED [1] lib/sqlalchemy/testing/config.py:436: 'test/engine/test_transaction.py::TransactionTest_sqlite+pysqlite_3_53_1::test_deactivated_savepoint_warning_straight (call)' : savepoints not supported
+SKIPPED [18] lib/sqlalchemy/testing/config.py:436: savepoints not enabled
+SKIPPED [1] lib/sqlalchemy/testing/config.py:436: 'test/engine/test_transaction.py::TransactionTest_sqlite+pysqlite_3_53_1::test_multiple_two_phase (call)' : two-phase xact not supported by drivers or two-phase xact not supported by database or prefer oracledb or max_prepared_transactions not available or zero
+SKIPPED [1] lib/sqlalchemy/testing/config.py:436: 'test/engine/test_transaction.py::TransactionTest_sqlite+pysqlite_3_53_1::test_nested_subtransaction_commit (call)' : savepoints not supported
+SKIPPED [1] lib/sqlalchemy/testing/config.py:436: 'test/engine/test_transaction.py::TransactionTest_sqlite+pysqlite_3_53_1::test_nested_subtransaction_rollback (call)' : savepoints not supported
+SKIPPED [1] lib/sqlalchemy/testing/config.py:436: 'test/engine/test_transaction.py::TransactionTest_sqlite+pysqlite_3_53_1::test_no_rollback_in_deactive (call)' : sqlite
+SKIPPED [1] lib/sqlalchemy/testing/config.py:436: 'test/engine/test_transaction.py::TransactionTest_sqlite+pysqlite_3_53_1::test_no_rollback_in_deactive_savepoint (call)' : sqlite
+SKIPPED [1] lib/sqlalchemy/testing/config.py:436: 'test/engine/test_transaction.py::TransactionTest_sqlite+pysqlite_3_53_1::test_reset_rollback_two_phase_no_rollback (call)' : two-phase xact not supported by drivers or two-phase xact not supported by database or prefer oracledb or max_prepared_transactions not available or zero
+SKIPPED [1] lib/sqlalchemy/testing/config.py:436: 'test/engine/test_transaction.py::TransactionTest_sqlite+pysqlite_3_53_1::test_rollback_inactive (call)' : sqlite
+SKIPPED [1] lib/sqlalchemy/testing/config.py:436: 'test/engine/test_transaction.py::TransactionTest_sqlite+pysqlite_3_53_1::test_savepoint_five (call)' : savepoints not supported
+SKIPPED [1] lib/sqlalchemy/testing/config.py:436: 'test/engine/test_transaction.py::TransactionTest_sqlite+pysqlite_3_53_1::test_savepoint_four (call)' : savepoints not supported
+SKIPPED [1] lib/sqlalchemy/testing/config.py:436: 'test/engine/test_transaction.py::TransactionTest_sqlite+pysqlite_3_53_1::test_savepoint_one (call)' : savepoints not supported
+SKIPPED [1] lib/sqlalchemy/testing/config.py:436: 'test/engine/test_transaction.py::TransactionTest_sqlite+pysqlite_3_53_1::test_savepoint_release_fails_ctxmanager (call)' : savepoints not supported
+SKIPPED [1] lib/sqlalchemy/testing/config.py:436: 'test/engine/test_transaction.py::TransactionTest_sqlite+pysqlite_3_53_1::test_savepoint_release_fails_flat (call)' : savepoints not supported
+SKIPPED [1] lib/sqlalchemy/testing/config.py:436: 'test/engine/test_transaction.py::TransactionTest_sqlite+pysqlite_3_53_1::test_savepoint_rollback_fails_flat (call)' : savepoints not supported
+SKIPPED [1] lib/sqlalchemy/testing/config.py:436: 'test/engine/test_transaction.py::TransactionTest_sqlite+pysqlite_3_53_1::test_savepoint_seven (call)' : savepoints not supported
+SKIPPED [1] lib/sqlalchemy/testing/config.py:436: 'test/engine/test_transaction.py::TransactionTest_sqlite+pysqlite_3_53_1::test_savepoint_six (call)' : savepoints not supported
+SKIPPED [1] lib/sqlalchemy/testing/config.py:436: 'test/engine/test_transaction.py::TransactionTest_sqlite+pysqlite_3_53_1::test_savepoint_three (call)' : savepoints not supported
+SKIPPED [1] lib/sqlalchemy/testing/config.py:436: 'test/engine/test_transaction.py::TransactionTest_sqlite+pysqlite_3_53_1::test_savepoint_two (call)' : savepoints not supported
+SKIPPED [1] lib/sqlalchemy/testing/config.py:436: 'test/engine/test_transaction.py::TransactionTest_sqlite+pysqlite_3_53_1::test_two_phase_recover[commit] (call)' : two-phase xact not supported by drivers or two-phase xact not supported by database or prefer oracledb or max_prepared_transactions not available or zero
+SKIPPED [1] lib/sqlalchemy/testing/config.py:436: 'test/engine/test_transaction.py::TransactionTest_sqlite+pysqlite_3_53_1::test_two_phase_recover[not_commit] (call)' : two-phase xact not supported by drivers or two-phase xact not supported by database or prefer oracledb or max_prepared_transactions not available or zero
+SKIPPED [1] lib/sqlalchemy/testing/config.py:436: 'test/engine/test_transaction.py::TransactionTest_sqlite+pysqlite_3_53_1::test_two_phase_transaction (call)' : two-phase xact not supported by drivers or two-phase xact not supported by database or prefer oracledb or max_prepared_transactions not available or zero
+SKIPPED [1] lib/sqlalchemy/testing/config.py:436: 'test/sql/test_resultset.py::CursorAutoCloseTest_sqlite+pysqlite_3_53_1::test_rows_exhausted[select_stream_results] (call)' : no server side cursors support
+SKIPPED [1] lib/sqlalchemy/testing/config.py:436: 'test/sql/test_resultset.py::CursorAutoCloseTest_sqlite+pysqlite_3_53_1::test_savepoint[commit] (call)' : savepoints not supported
+SKIPPED [1] lib/sqlalchemy/testing/config.py:436: 'test/sql/test_resultset.py::CursorAutoCloseTest_sqlite+pysqlite_3_53_1::test_savepoint[rollback] (call)' : savepoints not supported
+SKIPPED [1] lib/sqlalchemy/testing/config.py:436: missing aiosqile
+SKIPPED [1] lib/sqlalchemy/testing/config.py:436: 'test/sql/test_resultset.py::CursorResultTest_sqlite+pysqlite_3_53_1::test_row_c_sequence_check (call)' : Cython extensions not installed
+SKIPPED [1] lib/sqlalchemy/testing/config.py:436: 'test/sql/test_types.py::LiteralTest_sqlite+pysqlite_3_53_1::test_render_datetime[date] (call)' : custom function
+SKIPPED [1] lib/sqlalchemy/testing/config.py:436: 'test/sql/test_types.py::LiteralTest_sqlite+pysqlite_3_53_1::test_render_datetime[datetime] (call)' : custom function
+SKIPPED [1] lib/sqlalchemy/testing/config.py:436: 'test/sql/test_types.py::LiteralTest_sqlite+pysqlite_3_53_1::test_render_datetime[time] (call)' : custom function
+SKIPPED [1] lib/sqlalchemy/testing/config.py:436: 'test/base/test_typing_utils.py::TestTyping::test_pep649_getfullargspec (call)' : Python 3.14 or above required
+SKIPPED [1] lib/sqlalchemy/testing/config.py:436: 'test/sql/test_update.py::UpdateFromMultiTableUpdateDefaultsTest_sqlite+pysqlite_3_53_1::test_defaults_second_table (call)' : Multi table update and Multi table update
+SKIPPED [1] lib/sqlalchemy/testing/config.py:436: 'test/sql/test_update.py::UpdateFromMultiTableUpdateDefaultsTest_sqlite+pysqlite_3_53_1::test_defaults_second_table_same_name (call)' : Multi table update and Multi table update
+SKIPPED [1] lib/sqlalchemy/testing/config.py:436: 'test/sql/test_update.py::UpdateFromMultiTableUpdateDefaultsTest_sqlite+pysqlite_3_53_1::test_no_defaults_second_table (call)' : Multi table update and Multi table update
+SKIPPED [1] lib/sqlalchemy/testing/config.py:436: 'test/sql/test_update.py::UpdateFromRoundTripTest_sqlite+pysqlite_3_53_1::test_exec_join_multitable (call)' : Multi table update and Multi table update
+SKIPPED [1] lib/sqlalchemy/testing/config.py:436: 'test/sql/test_update.py::UpdateFromRoundTripTest_sqlite+pysqlite_3_53_1::test_exec_multitable (call)' : Multi table update and Multi table update
+SKIPPED [1] lib/sqlalchemy/testing/config.py:436: 'test/sql/test_update.py::UpdateFromRoundTripTest_sqlite+pysqlite_3_53_1::test_exec_multitable_same_name (call)' : Multi table update and Multi table update
+SKIPPED [10] lib/sqlalchemy/testing/config.py:436: 'test.base.test_utils.CyExtensionTest' unsupported on any DB implementation 'sqlite(3.53.1)+pysqlite'Cython extensions not installed
+SKIPPED [1] lib/sqlalchemy/testing/config.py:436: 'test/base/test_utils.py::FreethreadingNoGILTest::test_cython_extensions_dont_enable_gil (call)' : free-threaded build needed
+SKIPPED [1] lib/sqlalchemy/testing/config.py:436: 'test/base/test_utils.py::FreethreadingNoGILTest::test_import_asyncio_doesnt_enable_gil (call)' : free-threaded build needed
+SKIPPED [1] lib/sqlalchemy/testing/config.py:436: 'test/base/test_utils.py::FreethreadingNoGILTest::test_import_sqlalchemy_doesnt_enable_gil (call)' : free-threaded build needed
+SKIPPED [1] lib/sqlalchemy/testing/config.py:436: 'test/sql/test_types.py::TypeDecoratorSpecialCasesTest_sqlite+pysqlite_3_53_1::test_typedec_of_array (call)' : custom function
+SKIPPED [1] lib/sqlalchemy/testing/config.py:436: 'test/sql/test_types.py::TypeDecoratorSpecialCasesTest_sqlite+pysqlite_3_53_1::test_typedec_of_array_modified (call)' : custom function
+SKIPPED [5] lib/sqlalchemy/testing/config.py:436: 'test.engine.test_processors.CyBooleanProcessorTest' unsupported on any DB implementation 'sqlite(3.53.1)+pysqlite'Cython extensions not installed
+SKIPPED [12] lib/sqlalchemy/testing/config.py:436: 'test.engine.test_processors.CyDateProcessorTest' unsupported on any DB implementation 'sqlite(3.53.1)+pysqlite'Cython extensions not installed
+SKIPPED [21] lib/sqlalchemy/testing/config.py:436: 'test.engine.test_processors.CyDistillArgsTest' unsupported on any DB implementation 'sqlite(3.53.1)+pysqlite'Cython extensions not installed
+FAILED test/base/test_concurrency.py::GreenletImportTests::test_concurrency_fn[greenlet_setup_in_ext-_exclusions_01] - AssertionError: None != 0
+assert None == 0
+=========== 1 failed, 10385 passed, 490 skipped in 207.06s (0:03:27) ===========

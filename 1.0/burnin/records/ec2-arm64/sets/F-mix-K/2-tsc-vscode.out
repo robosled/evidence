@@ -1,0 +1,5 @@
+robosled: waiting for mem 6.6 GiB: position 1 (0s); needs 6.6 GiB, 1.1 GiB free; holders: check:tsc-vscode pid 1514443 mem 6.6 GiB (2s); if your tool has a time limit, run this in the background or raise the limit
+robosled: waiting for mem 6.6 GiB: position 1 (30s); needs 6.6 GiB, 0 MiB free; holders: check:tsc-vscode pid 1514443 mem 6.6 GiB (33s), check:mypy-fa pid 1514552 mem 330 MiB (3s), check:pytest-sa pid 1514520 mem 734 MiB (3s)
+robosled: waiting for mem 6.6 GiB: position 1 (1m00s); needs 6.6 GiB, 255 MiB free; holders: check:tsc-vscode pid 1514443 mem 6.6 GiB (1m03s), check:pytest-sa pid 1514520 mem 734 MiB (33s)
+robosled: waiting for mem 6.6 GiB: position 1 (1m30s); needs 6.6 GiB, 969 MiB free; holders: check:tsc-vscode pid 1514443 mem 6.6 GiB (1m33s)
+robosled: check:tsc-vscode peaked at 6.9 GiB; its next run reserves 6.6 GiB

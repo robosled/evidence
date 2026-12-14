@@ -1,0 +1,15 @@
+robosled: waiting for mem 1.1 GiB: position 1 (0s); needs 1.1 GiB, 846 MiB free; holders: check:tsc-vscode pid 1430771 mem 6.6 GiB (6s), check:tsc-vscode pid 1430856 mem 6.6 GiB (2s); if your tool has a time limit, run this in the background or raise the limit
+ok  	github.com/prometheus/prometheus/tsdb	69.253s
+ok  	github.com/prometheus/prometheus/tsdb/agent	41.396s
+ok  	github.com/prometheus/prometheus/tsdb/chunkenc	0.477s
+ok  	github.com/prometheus/prometheus/tsdb/chunks	9.126s
+?   	github.com/prometheus/prometheus/tsdb/compression	[no test files]
+?   	github.com/prometheus/prometheus/tsdb/encoding	[no test files]
+ok  	github.com/prometheus/prometheus/tsdb/fileutil	0.041s
+ok  	github.com/prometheus/prometheus/tsdb/goversion	0.004s
+ok  	github.com/prometheus/prometheus/tsdb/index	10.432s
+ok  	github.com/prometheus/prometheus/tsdb/record	0.106s
+ok  	github.com/prometheus/prometheus/tsdb/tombstones	0.027s
+ok  	github.com/prometheus/prometheus/tsdb/tsdbutil	0.015s
+ok  	github.com/prometheus/prometheus/tsdb/wlog	60.638s
+robosled: check:go-prom peaked at 1.5 GiB; its next run reserves 1.1 GiB
