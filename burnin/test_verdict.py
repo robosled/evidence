@@ -113,5 +113,15 @@ class Verdict(unittest.TestCase):
             got = {s["tag"]: s["agents"][0]["memory_stops"] for s in verdict.jl(os.path.join(out, "sets.jsonl"))}
             self.assertEqual(got, {"robosled": 1, "coreslot": 0})
 
+    def test_swap_trial_youngest_first_at_least_one_stop(self):
+        ok = [0, 0, 0]
+        self.assertEqual(verdict.swap_trial([1, 1, 2], ok, None), (True, False))
+        self.assertEqual(verdict.swap_trial([1, 2, 2], ok, None), (True, True))
+        self.assertEqual(verdict.swap_trial([1, 2, 1], ok, None), (False, False))  # an older hog stopped, a younger kept
+        self.assertEqual(verdict.swap_trial([1, 1, 1], ok, None), (False, False))  # no stop
+        self.assertEqual(verdict.swap_trial([2, 2, 2], ok, None), (False, False))  # the oldest stopped
+        self.assertEqual(verdict.swap_trial([1, 1, 2], [0, 0, 137], None), (False, False))
+
+
 if __name__ == "__main__":
     unittest.main()

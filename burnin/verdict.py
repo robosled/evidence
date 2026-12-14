@@ -131,12 +131,24 @@ def hog_attempts(path):
         return 0
 
 
+def swap_trial(att, rc, guard):
+    """(amended, original) verdicts of one swap trial; hogs start in order, so a higher index is younger.
+    Amended 2026-12-14: the watchdog stops the youngest first and only as many as needed, so at least one of
+    hogs 2 and 3 is stopped and rerun, every stopped hog is younger than every unstopped one, hog 1 runs once."""
+    base = min(att) >= 1 and att[0] == 1 and rc == [0, 0, 0] and not guard
+    stopped = [i for i, a in enumerate(att) if a >= 2]
+    kept = [i for i, a in enumerate(att) if a == 1]
+    amended = base and bool(stopped) and min(stopped) > max(kept)
+    return amended, base and min(att[1:]) >= 2
+
+
 def e_trial(mode, tr, out):
     d = os.path.join(out, f"E-{mode}-{tr['n']}")
     att = [hog_attempts(os.path.join(d, f"hog-{i}.log")) for i in (1, 2, 3)]
     fact = f"trial {tr['n']}: attempts {att}, exits {tr['rc']}" + (f", GUARD {tr['guard']}" if tr["guard"] else "")
-    if mode == "swap":  # the watchdog stops hogs 2 and 3, each reruns to exit 0; the oldest is never stopped
-        return (att[0] == 1 and min(att[1:]) >= 2 and tr["rc"] == [0, 0, 0] and not tr["guard"]), fact
+    if mode == "swap":
+        ok, orig = swap_trial(att, tr["rc"], tr["guard"])
+        return ok, fact + f"; under the original wording (hogs 2 and 3 both stopped): {'pass' if orig else 'fail'}"
     try:
         with open(os.path.join(d, "dmesg.txt"), errors="replace") as f:
             kills = VICTIM.findall(f.read())
@@ -158,6 +170,10 @@ def step_e(mode, ev, out):
     res = [e_trial(mode, tr, out) for tr in trials]
     good = sum(ok for ok, _ in res)
     facts = [f"{good} of {len(res)} trials pass (needs 3 of 3); label taught a normal: {taught}"]
+    if mode == "swap":
+        orig = sum(1 for _, f in res if f.endswith(": pass"))
+        facts.append(f"criterion amended 2026-12-14 (the pre-registered rule: at least one stop); "
+                     f"under the original wording, hogs 2 and 3 both stopped: {orig} of {len(res)} ({'PASS' if orig == len(res) == 3 else 'FAIL'})")
     return ("PASS" if good == len(res) == 3 else "FAIL"), facts + [f for _, f in res]
 
 

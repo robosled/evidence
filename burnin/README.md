@@ -37,8 +37,13 @@ checks the kit, not Linux. `rm -rf ~/burnin` removes everything it fetched.
 | B PSI baseline | 10 min idle, 10 min of `nproc` busy loops, 10 min of ripgrep's `cargo test` in a loop, no client running | memory PSI `some` unchanged in ≥ 95 % of 2 s periods |
 | C learning | each of the eight checks alone under the client, from an empty state | none: reports how many exited 0 and how many labels learned a normal (a `tick_share`) |
 | D admission | a 16 GiB mix of real checks (vscode's typecheck, vue's vitest, prometheus's `go test`, sqlalchemy's and fastapi's pytest, fastapi's mypy), typechecks added until the peaks of the checks run alone sum to ~2 × memory + swap; arrivals 3 s apart, 600 s limit; 3 pairs, with the client (K) and without (F), F first in odd pairs | per pair: K has no kernel OOM kill, no guard, no failure but a timeout, and no timeout with > 5 s of PSI `some`; F overloads (an OOM kill, the guard, a failure, or ≥ 1 GiB of swap growth); a queue forms in some K set; `doctor` exits 0 after |
-| E watchdog | 3 trials, each from a fresh state: the label `burnin:hog` taught a 256 MiB normal (up to 3 teaching runs), then three hogs of 40 % of `MemAvailable + SwapFree` each, 1 s apart, `--restart=yes`, held hot 60 s | with swap: hog 1 runs once, hogs 2 and 3 are stopped and rerun, all exit 0, 3 of 3. Without swap: every kernel OOM victim in `dmesg` is a hog (`python3`, score 500), at least one; no sshd process lost; sshd's banner within 60 s all trial; 3 of 3 |
+| E watchdog | 3 trials, each from a fresh state: the label `burnin:hog` taught a 256 MiB normal (up to 3 teaching runs), then three hogs of 40 % of `MemAvailable + SwapFree` each, 1 s apart, `--restart=yes`, held hot 60 s | with swap: hog 1 runs once, at least one of hogs 2 and 3 is stopped and rerun, every stopped hog is younger than every unstopped one, all exit 0, 3 of 3 (amended, see below). Without swap: every kernel OOM victim in `dmesg` is a hog (`python3`, score 500), at least one; no sshd process lost; sshd's banner within 60 s all trial; 3 of 3 |
 | F cgroup | one K set of a smaller mix inside `sudo systemd-run --scope -p MemoryMax=8G` | `headroom_mib` never above `memory.max`; no OOM kill in the scope's `memory.events`; no failure; a queue forms |
+
+**E with swap, criterion amended 2026-12-14 05:15 UTC.** The original wording was "hog 1 runs once, hogs 2 and 3 are
+stopped and rerun, all exit 0, 3 of 3". It misstated the pre-registered rule (at least one stop, hog 1 never stopped)
+and the client's documented behaviour (stop the youngest first, only as many as needed). `verdict.md` gives both
+verdicts for every swap trial.
 
 Without `--skip-swap` the machine must start with no swap: D and E run swapless, then again with a 4 GiB swapfile
 the kit makes with sudo and removes at the end. With `--skip-swap` they run once, on the swap the machine has.
