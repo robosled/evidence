@@ -1,6 +1,6 @@
 # Linux burn-in of Robosled 1.0.0
 
-The 1.0.0 candidate (`C` in the [top README](../../README.md)) ran the burn-in kit in [`kit/`](kit/) on four Linux
+The 1.0.0 candidate (`C` in the [top README](../../README.md)) ran the burn-in kit in [`kit/`](kit/) on five Linux
 machines on 2026-12-14. The kit checks, on a stock Ubuntu 24.04 machine with 4 vCPU and 16 GiB of memory, whether
 Robosled's admission queue, its watchdog and the kernel's out-of-memory order behave as designed. It runs once
 without swap and once with a 4 GiB swapfile. `kit/README.md` describes every step, what it runs and its pass rule.
@@ -12,7 +12,7 @@ amended afterwards. The amendment is disclosed below, with the verdicts under bo
 ## Machines and binaries
 
 Each record's machine, as its `meta.txt` (`uname`, `free -m`) and its kernel log's DMI line give it. Every
-machine has 4 vCPU and runs Ubuntu 24.04.
+machine but the WSL2 PC has 4 vCPU and runs Ubuntu 24.04.
 
 | Records | Machine | Kernel | Memory |
 |---|---|---|---|
@@ -21,6 +21,7 @@ machine has 4 vCPU and runs Ubuntu 24.04.
 | `github/arm64-*` (all five jobs) | GitHub-hosted `ubuntu-24.04-arm`: Microsoft Hyper-V virtual machine, arm64 | 7.0.0-1020-azure | 15941 MiB |
 | `ec2-x86_64` | EC2 m7i.xlarge, x86_64 | 7.0.0-1021-aws | 15701 MiB |
 | `ec2-arm64` | EC2 m8g.xlarge, arm64 | 7.0.0-1021-aws | 15665 MiB |
+| `wsl-x86_64` | WSL2 on a Windows PC, the machine of [`../wsl-19/`](../wsl-19/): 12 CPUs, an 8 GiB swap partition, x86_64 | 6.18.58.1-microsoft-standard-WSL2 | 32098 MiB |
 
 The same runner label gave GitHub's x86_64 jobs two kinds of machine: four ran on EC2 hardware with an AWS kernel
 (`-aws`), and the E-with-swap job on a Hyper-V virtual machine with an Azure kernel (`-azure`), as did all five arm64
@@ -55,17 +56,27 @@ boot and then with the kit's swapfile.
     - `verdict.py`'s amendment note named the rule differently. The records carry the reworded note too (see
       Records).
 
+**WSL2.** One run, after the [wsl-19](../wsl-19/) run on the same boot, steps A to E with `--skip-swap --unshare`:
+- There was no sudo. So the kit made no swapfile: D and E ran once each, with the machine's own 8 GiB swap
+  partition. F, which needs sudo, did not run, and neither did D and E without swap. With `--unshare` the kit ran in
+  a user and pid namespace of its own, so none of its signals could reach a process outside it.
+- The kit's file hashes in `meta.txt` are those of the EC2 hosts' files, but for `setup-ubuntu.sh`, which built the
+  stand of both WSL2 runs. It installs vscode's dependencies with `--ignore-scripts`, under a two-line comment saying
+  why (see [`../wsl-19/`](../wsl-19/)). The differences from `kit/` are otherwise the EC2 list above.
+
 **Settings.** Every client state the kit creates holds a `config.toml` with `[telemetry] enabled = true` and
 nothing else (`kit/burnin.sh:86` and `:176`). Every other setting is 1.0's default.
 
 **The preflight.** Before any step the kit runs `robosled run --mem 64M -- true` and refuses to go on if the client
 reports that it cannot budget. The call passes no `--restart`, which robosled 1.0.0 requires unless stdin is a
 terminal. On the EC2 hosts the kit ran in a terminal, under ssh, and the preflight ran (`state/log/runs.jsonl`'s
-first line). On the GitHub runners it had none: the call ended with robosled's usage error (`preflight.err`), so the
-preflight checked nothing there. Every later client call in the kit passes `--restart`, and the K sets were
+first line). On the GitHub runners and the WSL2 PC it had none: the call ended with robosled's usage error
+(`preflight.err`), so the preflight checked nothing there. Every later client call in the kit passes `--restart`, and the K sets were
 admitted and queued on every machine.
 
-**The kit's own scope.** On every machine the kit ran in its own systemd scope with `OOMPolicy=continue`. systemd's
+**The kit's own scope.** On every machine but the WSL2 PC the kit ran in its own systemd scope with
+`OOMPolicy=continue`. On the WSL2 PC it ran outside any systemd unit (`meta.txt`: cgroup `/non-systemd`), so no unit
+could be stopped. systemd's
 default, `OOMPolicy=stop`, stops a whole unit when the kernel kills any process in it for memory. That would end
 the run at the first kill the test provokes:
 - On a GitHub runner, the job lives in the runner agent's service.
@@ -76,22 +87,22 @@ kills; it only decides whether systemd stops everything else in the unit afterwa
 
 ## Verdicts
 
-| Step | GitHub x86_64 | GitHub arm64 | EC2 x86_64 | EC2 arm64 |
-|---|---|---|---|---|
-| A smoke | PASS | PASS | PASS | PASS |
-| B PSI baseline (no client) | FAIL | FAIL | not run | not run |
-| C learning | 8 of 8 | 8 of 8 | 8 of 8 | 8 of 8 |
-| D admission, no swap | PASS | PASS | PASS | PASS |
-| D admission, swap | PASS | PASS | PASS | PASS |
-| E watchdog, no swap | PASS | PASS | PASS | PASS |
-| E watchdog, swap (amended rule) | PASS | PASS | PASS | PASS |
-| E watchdog, swap (original wording) | PASS | FAIL | FAIL | FAIL |
-| F cgroup | PASS | PASS | PASS | PASS |
+| Step | GitHub x86_64 | GitHub arm64 | EC2 x86_64 | EC2 arm64 | WSL2 x86_64 |
+|---|---|---|---|---|---|
+| A smoke | PASS | PASS | PASS | PASS | PASS |
+| B PSI baseline (no client) | FAIL | FAIL | not run | not run | PASS |
+| C learning | 8 of 8 | 8 of 8 | 8 of 8 | 8 of 8 | 8 of 8 |
+| D admission, no swap | PASS | PASS | PASS | PASS | not run |
+| D admission, swap | PASS | PASS | PASS | PASS | PASS |
+| E watchdog, no swap | PASS | PASS | PASS | PASS | not run |
+| E watchdog, swap (amended rule) | PASS | PASS | PASS | PASS | PASS |
+| E watchdog, swap (original wording) | PASS | FAIL | FAIL | FAIL | PASS |
+| F cgroup | PASS | PASS | PASS | PASS | not run |
 
 In the GitHub x86_64 column, the E-with-swap rows come from the Hyper-V machine and the other rows from EC2 m8id.xlarge
 machines (see the machine table). The facts behind each cell are in the records' `verdict.md` files. In brief:
 
-- **D.** In all 24 pairs the set run with Robosled (K) failed no check, timed out no check and had no kernel OOM
+- **D.** In all 27 pairs the set run with Robosled (K) failed no check, timed out no check and had no kernel OOM
   kill. What the set run without it (F) showed differs by machine, and each is the overload the rule asks of F:
   - **GitHub:** the workflow's guard (`--f-guard 2048,5`, see `kit/README.md`) ended all 12 F sets early, once
     `MemAvailable` had stayed under 2048 MiB for 5 s, and killed the 7 to 9 checks still running. Those kills are
@@ -104,6 +115,9 @@ machines (see the machine table). The facts behind each cell are in the records'
   - **EC2 with swap:** F's swap grew by 4030 to 4095 MiB, memory PSI `some` reached 146 to 482 s per set, and 4 to 7
     checks failed. The kit's 128 MiB guard ended 4 of the 6 sets, and 4 to 6 of the failures in each of those were
     its kills.
+  - **WSL2, with its swap partition:** the kit's 128 MiB guard ended all 3 F sets, after F's swap had grown by 8098
+    to 8117 MiB and memory PSI `some` had reached 69.8 to 153.3 s, and killed the 13 checks still running in each; the
+    other 2 had exited 0. Those kills are all of F's failures there: no check failed by itself and the kernel killed nothing.
 - **E without swap.** Each of the 12 trials had exactly one kernel OOM victim, always a hog: a `python3` whose
   `oom_score_adj` is 500, the score Robosled gives a command run with `--restart=yes`. No sshd process was lost, and
   sshd's banner came within 0.09 s throughout.
@@ -113,8 +127,10 @@ machines (see the machine table). The facts behind each cell are in the records'
   - So these trials show the kernel picking the hog that Robosled marked, among processes whose scores the kit set.
     They do not show what happens to an sshd left at its default score.
 - **E with swap.** In every trial all three hogs exited 0. The watchdog's stops differed by machine:
-  - GitHub's x86_64 job, on its Hyper-V machine: hogs 2 and 3 were each stopped once and rerun, in every trial
-    (`[1, 2, 2]` attempts).
+  - GitHub's x86_64 job, on its Hyper-V machine, and the WSL2 PC: hogs 2 and 3 were each stopped once and rerun,
+    in every trial (`[1, 2, 2]` attempts). These two are the machines where the original wording also passes.
+  - The WSL2 PC's E-with-swap kernel logs also hold an out-of-memory kill from the wsl-19 run, about two hours
+    before the first trial on the same boot. `verdict.py` counts only the lines stamped after each trial began.
   - The other three: only hog 3, the youngest, was stopped and rerun (`[1, 1, 2]`). That one stop left
     enough memory for hogs 1 and 2 to finish.
 - **F.** Inside a scope with `MemoryMax=8G`, Robosled's `headroom_mib` stayed within 244 to 8184 MiB, never above
@@ -138,7 +154,8 @@ step. The table above gives both.
 
 B runs without Robosled. It measures the machine, not the tool, and it is not part of the 1.0 release gates. Its
 rule counts any 2 s period in which the kernel's memory PSI `some` counter moved, however little. It passes if at
-least 95 % of periods show no movement. Both runners fail it as written:
+least 95 % of periods show no movement. The WSL2 PC passes it, with 891 of 897 periods at 0. Both GitHub runners
+fail it as written:
 
 | | idle | busy loops | ripgrep's `cargo test` |
 |---|---|---|---|
@@ -156,16 +173,20 @@ causes stalls of a few microseconds that the kernel accounts as memory pressure.
 - `records/github/<arch>-<part>/` holds one job's record. `records/github/SUMMARY.md` tabulates the ten jobs, with the
   binary sha256 each printed, checked against `C`'s.
 - `records/ec2-x86_64/` and `records/ec2-arm64/` hold one host's record each.
+- `records/wsl-x86_64/` holds the WSL2 PC's record.
 
-Every record is the kit's output tarball, extracted, then put through one scripted pass. The table gives each
+Every record is the kit's output directory, from its tarball where the kit made one, put through one scripted
+pass: one for GitHub's and the EC2 hosts' records, a second for the WSL2 PC's. The table gives each
 replacement and how many times it was made:
 
 | Replaced | By | Count |
 |---|---|---|
-| the user's home directory, on every machine | `$HOME` | 781 |
+| the user's home directory, on every machine | `$HOME` | 825 |
+| the kit's directory on the WSL2 PC | `$HOME/burnin-1.0`, as on the EC2 hosts | 15 |
 | the EC2 hosts' names | `ec2-m7i-xlarge`, `ec2-m8g-xlarge` | 2 |
-| the set runner's earlier file name, in `meta.txt` | `setrun` | 2 |
-| the earlier wording of the amendment note | "the pre-registered rule" | 2 |
+| the WSL2 PC's host name, in `meta.txt` | `wsl-pc` | 2 |
+| the set runner's earlier file name, in `meta.txt` | `setrun` | 3 |
+| the earlier wording of the amendment note | "the pre-registered rule" | 3 |
 | network interfaces' MAC addresses, in the kernel log | `<mac>` | 21 |
 
 The GitHub records' `verdict.md` is the file the runner uploaded, byte for byte. It is followed by a footer that
@@ -178,5 +199,5 @@ To recompute a verdict, run `verdict.py` on a copy of a record. It writes `verdi
 cp -R 1.0/burnin/records/ec2-arm64 /tmp/r && python3 1.0/burnin/kit/verdict.py /tmp/r
 ```
 
-For every record of this run, the output matches the published table byte for byte. The EC2 output differs in its
-title, which names the output directory.
+For every record of this run, the output matches the published table byte for byte. The EC2 and WSL2 outputs
+differ in their title, which names the output directory.

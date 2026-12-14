@@ -1,0 +1,54 @@
+burnin:smoke  3 runs
+  window  3 runs 2026-12-14
+  need  2 MiB (mem = "2M")
+  reserve  follows use over a 600 s window (default)
+  waited  0s
+  current  none
+check:cargo-rg  1 run
+  window  1 run 2026-12-14
+  need  375 MiB sustained (mem = "562M")
+  reserve  follows use over a 600 s window (default)
+  waited  0s
+  current  none
+check:go-prom  1 run
+  window  1 run 2026-12-14
+  need  1 GiB sustained (mem = "2G")
+  reserve  follows use over a 600 s window (default)
+  waited  0s
+  current  none
+check:lint-vscode  1 run
+  window  1 run 2026-12-14
+  need  3.9 GiB sustained (mem = "5015M")
+  reserve  follows use over a 600 s window (default)
+  waited  0s
+  current  none
+check:mypy-fa  1 run
+  window  1 run 2026-12-14
+  need  330 MiB (mem = "330M")
+  reserve  follows use over a 600 s window (default)
+  waited  0s
+  current  none
+check:pytest-fa  1 run
+  window  1 run 2026-12-14
+  need  228 MiB sustained (mem = "316M")
+  reserve  follows use over a 600 s window (default)
+  waited  0s
+  current  none
+check:pytest-sa  1 run
+  window  1 run 2026-12-14
+  need  728 MiB sustained (mem = "767M")
+  reserve  follows use over a 600 s window (default)
+  waited  0s
+  current  none
+check:tsc-vscode  1 run
+  window  1 run 2026-12-14
+  need  6.5 GiB sustained (mem = "7130M")
+  reserve  follows use over a 600 s window (default)
+  waited  0s
+  current  none
+check:vitest-vue  1 run
+  window  1 run 2026-12-14
+  need  1.3 GiB sustained (mem = "1914M")
+  reserve  follows use over a 600 s window (default)
+  waited  0s
+  current  none

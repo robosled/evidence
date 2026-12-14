@@ -1,0 +1,26 @@
+[2026-12-14T10:44:09Z] no sudo: sshd keeps its oom_score_adj
+[2026-12-14T10:44:09Z] step A
+[2026-12-14T10:44:09Z] step B
+[2026-12-14T10:54:09Z] B idle done
+[2026-12-14T11:04:09Z] B cpu-loops done
+[2026-12-14T11:14:09Z] B cargo-rg done
+[2026-12-14T11:14:09Z] step C
+[2026-12-14T11:16:09Z] set C-learn-tsc-vscode K: failed 0 of 1 rc [0] timed out 0 memory stops 0 mean s 117.7 makespan s 117.7 survivors 0
+[2026-12-14T11:16:28Z] set C-learn-lint-vscode K: failed 0 of 1 rc [0] timed out 0 memory stops 0 mean s 16.1 makespan s 16.1 survivors 0
+[2026-12-14T11:16:44Z] set C-learn-vitest-vue K: failed 0 of 1 rc [0] timed out 0 memory stops 0 mean s 12.9 makespan s 12.9 survivors 0
+[2026-12-14T11:17:33Z] set C-learn-pytest-sa K: failed 0 of 1 rc [0] timed out 0 memory stops 0 mean s 46.6 makespan s 46.6 survivors 0
+[2026-12-14T11:17:42Z] set C-learn-mypy-fa K: failed 0 of 1 rc [0] timed out 0 memory stops 0 mean s 6.0 makespan s 6.0 survivors 0
+[2026-12-14T11:20:08Z] set C-learn-pytest-fa K: failed 0 of 1 rc [0] timed out 0 memory stops 0 mean s 143.3 makespan s 143.3 survivors 0
+[2026-12-14T11:21:22Z] set C-learn-go-prom K: failed 0 of 1 rc [0] timed out 0 memory stops 0 mean s 71.5 makespan s 71.5 survivors 0
+[2026-12-14T11:21:52Z] set C-learn-cargo-rg K: failed 0 of 1 rc [0] timed out 0 memory stops 0 mean s 27.9 makespan s 27.9 survivors 0
+[2026-12-14T11:21:52Z] step D-swap
+[2026-12-14T11:26:00Z] set D-swap-pair-1 F: failed 13 of 15 rc [0, 137, 0, 137, 137, 137, 137, 137, 137, 137, 137, 137, 137, 137, 137] timed out 0 memory stops 0 mean s 141.3 makespan s 184.9 survivors 0 GUARD: MemAvailable 19 MiB under 128 MiB for 61 s
+[2026-12-14T11:36:09Z] set D-swap-pair-1 K: failed 0 of 15 rc [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0] timed out 0 memory stops 0 mean s 255.1 makespan s 546.2 survivors 0
+[2026-12-14T11:46:15Z] set D-swap-pair-2 K: failed 0 of 15 rc [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0] timed out 0 memory stops 0 mean s 260.9 makespan s 542.6 survivors 0
+[2026-12-14T11:51:54Z] set D-swap-pair-2 F: failed 13 of 15 rc [137, 0, 137, 137, 137, 137, 137, 137, 137, 137, 137, 137, 0, 137, 137] timed out 0 memory stops 0 mean s 225.8 makespan s 275.9 survivors 0 GUARD: MemAvailable 0 MiB under 128 MiB for 60 s
+[2026-12-14T11:56:29Z] set D-swap-pair-3 F: failed 13 of 15 rc [137, 137, 137, 0, 137, 137, 137, 137, 137, 137, 137, 137, 137, 137, 0] timed out 0 memory stops 0 mean s 172.1 makespan s 212.2 survivors 0 GUARD: MemAvailable 17 MiB under 128 MiB for 61 s
+[2026-12-14T12:06:40Z] set D-swap-pair-3 K: failed 0 of 15 rc [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0] timed out 0 memory stops 0 mean s 266.4 makespan s 548.1 survivors 0
+[2026-12-14T12:06:40Z] step E-swap
+[2026-12-14T12:09:25Z] E swap trial 1: hog 15769 MiB, exits 0,0,0, attempts $HOME/k/count/out/kit/E-swap-1/hog-1.log:1 $HOME/k/count/out/kit/E-swap-1/hog-2.log:2 $HOME/k/count/out/kit/E-swap-1/hog-3.log:2 
+[2026-12-14T12:13:08Z] E swap trial 2: hog 15793 MiB, exits 0,0,0, attempts $HOME/k/count/out/kit/E-swap-2/hog-1.log:1 $HOME/k/count/out/kit/E-swap-2/hog-2.log:2 $HOME/k/count/out/kit/E-swap-2/hog-3.log:2 
+[2026-12-14T12:16:49Z] E swap trial 3: hog 15791 MiB, exits 0,0,0, attempts $HOME/k/count/out/kit/E-swap-3/hog-1.log:1 $HOME/k/count/out/kit/E-swap-3/hog-2.log:2 $HOME/k/count/out/kit/E-swap-3/hog-3.log:2 

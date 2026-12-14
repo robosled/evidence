@@ -1,0 +1,4 @@
+robosled: memory stop 1 of 3: `python3 -I $HOME/burnin-1.0/hog.py $HOME/k/count/out/kit/E-swap-1/hog-2.log 15769 60` was stopped (memory red, at 15.3 GiB, 97% of its time went to memory stalls against its normal 0.0%). This is not a failure of its code: it was declared restartable (--restart=yes), so robosled runs it again by itself; do not run it again
+robosled: waiting for mem 15.3 GiB: position 1 (0s); memory is red; holders: burnin:hog pid 2584593 mem 260 MiB (36s); if your tool has a time limit, run this in the background or raise the limit
+robosled: waiting for mem 15.3 GiB: position 1 (30s); memory is red; holders: burnin:hog pid 2584593 mem 260 MiB (1m06s)
+robosled: burnin:hog peaked at 267 MiB; its next run reserves 15.3 GiB
