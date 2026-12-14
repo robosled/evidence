@@ -117,6 +117,8 @@ jobs:
           ps -eo pid,rss,comm --sort=-rss | head -25 || true
 
       - name: Set up the projects and tools
+        env:
+          GITHUB_TOKEN: ${{ github.token }}  # vscode's ripgrep download calls api.github.com, rate-limited per runner IP
         run: ./burnin/setup-ubuntu.sh --install-tools
 
       - name: A ${{ matrix.swap }} GiB swapfile
