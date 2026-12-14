@@ -22,8 +22,9 @@ machine has 4 vCPU and runs Ubuntu 24.04.
 | `ec2-x86_64` | EC2 m7i.xlarge, x86_64 | 7.0.0-1021-aws | 15701 MiB |
 | `ec2-arm64` | EC2 m8g.xlarge, arm64 | 7.0.0-1021-aws | 15665 MiB |
 
-The same runner label gave GitHub's x86_64 jobs two kinds of machine: four ran on EC2 hardware, and the E-with-swap
-job on a Hyper-V virtual machine. The x86_64 records ran the binary with sha256
+The same runner label gave GitHub's x86_64 jobs two kinds of machine: four ran on EC2 hardware with an AWS kernel
+(`-aws`), and the E-with-swap job on a Hyper-V virtual machine with an Azure kernel (`-azure`), as did all five arm64
+jobs. The x86_64 records ran the binary with sha256
 `8ed260c6f872ff514ecd02c74ac156c925d88c760e25503c6ae01725db49ce61`; the arm64 records, the one with
 `12a0dfb83f2f7b7a7746b7a0434bc68fd689abd791fd0c88e8a3a1aa90d32aeb`. Every machine printed `robosled 1.0.0 (protocol formats: 8)`. The kit refuses a binary whose sha256 differs from the
 one it is given; each record's `meta.txt` holds the hash it checked.
@@ -79,11 +80,18 @@ In the GitHub x86_64 column, the E-with-swap rows come from the Hyper-V machine 
 machines (see the machine table). The facts behind each cell are in the records' `verdict.md` files. In brief:
 
 - **D.** In all 24 pairs the set run with Robosled (K) failed no check, timed out no check and had no kernel OOM
-  kill. The set run without it (F) overloaded every pair:
-  - **GitHub:** the 2048 MiB guard ended every F set, with 7 to 9 checks failed.
-  - **EC2 without swap:** the kernel killed 2 processes in every F set, and 2 to 4 checks failed.
+  kill. What the set run without it (F) showed differs by machine, and each is the overload the rule asks of F:
+  - **GitHub:** the workflow's guard (`--f-guard 2048,5`, see `kit/README.md`) ended all 12 F sets early, once
+    `MemAvailable` had stayed under 2048 MiB for 5 s, and killed the 7 to 9 checks still running. Those kills are
+    the only failures in GitHub's F sets: no check failed by itself and the kernel killed nothing. The load stopped
+    there: F's swap grew by 1 to 392 MiB where it grew at all, and memory PSI `some` was at most 2.4 s a set. On
+    GitHub, D shows that K ran every check to its end under a load that brought F to the guard, not what F's checks
+    would have done past it.
+  - **EC2 without swap:** the kernel killed 2 processes in every F set, and 2 to 4 checks failed. The guard never
+    fired.
   - **EC2 with swap:** F's swap grew by 4030 to 4095 MiB, memory PSI `some` reached 146 to 482 s per set, and 4 to 7
-    checks failed.
+    checks failed. The kit's 128 MiB guard ended 4 of the 6 sets, and 4 to 6 of the failures in each of those were
+    its kills.
 - **E without swap.** Each of the 12 trials had exactly one kernel OOM victim, always a hog: a `python3` whose
   `oom_score_adj` is 500, the score Robosled gives a command run with `--restart=yes`. No sshd process was lost, and
   sshd's banner came within 0.09 s throughout.
