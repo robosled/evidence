@@ -8,7 +8,8 @@ runs the same commands without it (`F`). The checks together ask for more memory
 
 **Result: every claim holds, in 10 of 10 pairs.** K failed 2 checks in all, both in pair 1 and neither of them a
 memory event; F failed 55. The kernel's out-of-memory killer acted 15 times in F's sets and never in K's. Swap
-never grew in K's sets, against 7.8 GiB or more in every F set, and K finished every set sooner.
+never grew in K's sets, against 7.8 GiB or more in every F set, and K finished every set sooner. The lowest
+`MemAvailable` reading was under 1 MiB in every F set, and 2,547 to 3,330 MiB in K's.
 
 ## The claims
 
@@ -112,6 +113,12 @@ From `record/criteria.txt`:
 - **K/F makespan:** median 0.9293, range 0.7701 to 0.9827. **Medians:** makespan F 537.6 s, K 499.1 s; mean time
   to verdict F 278.2 s, K 222.8 s.
 - **K** had no memory stop and no out-of-memory kill, and its swap did not grow in any set.
+- **The lowest `MemAvailable` reading** was under 1 MiB in every F set (the sampler floors to whole MiB and read
+  0), and 2,547 to 3,330 MiB in K's.
+- **K's times are lower in every pair, and F's understate its cost.** K's makespan and mean time to verdict were
+  lower than F's in 10 of 10 pairs. F's times count its 31 killed checks as ended when they were killed and its 9
+  timeouts at the limit, so an agent would have had to run those again: the gap is larger than the times show. The
+  registered claim, P3, asked only that K cost at most a quarter more time than F.
 
 **Failures by cause:**
 - **K, 2, both in pair 1, neither a memory event:**
@@ -145,10 +152,6 @@ From `record/criteria.txt`:
 
 ## What this does not show
 
-- **K's times are lower in every pair, and F's understate its cost.** K's makespan and mean time to verdict were
-  lower than F's in 10 of 10 pairs. F's times count its 31 killed checks as ended when they were killed and its 9
-  timeouts at the limit, so an agent would have had to run those again: the gap is larger than the times show. The
-  registered claim, P3, asked only that K cost at most a quarter more time than F.
 - **Memory and CPU are not separated.** K runs fewer checks at a time, which also lowers CPU contention. The run has
   no arm that only caps the number of concurrent jobs. F's test failures, and K's two, are failures that load
   can cause: fastapi's per-test timeout, vue's timer tests, and sqlalchemy's `test_concurrency_fn`, which found the

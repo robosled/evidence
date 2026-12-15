@@ -8,7 +8,9 @@ agents together ask for more memory than the machine has.
 
 **Result: every claim holds, in 10 of 10 pairs.** K's sets had no failed check; F's had 2 to 4 each, 30 in all.
 K also finished every set sooner and, at the median, more than twice as fast: its makespan was a median 0.46 of
-F's (0.33 to 0.54), under half in 7 of the 10 pairs. K never grew swap.
+F's (0.33 to 0.54), under half in 7 of the 10 pairs. Its agents' mean time to verdict was lower in every pair
+too, a median 0.33 of F's (0.22 to 0.44). K never grew swap and spent no second at macOS's warn memory pressure
+level or above; F's sets spent 256 to 525 s there, and reached critical in 8 of 10.
 
 ## The claims
 

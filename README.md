@@ -49,8 +49,12 @@ same as `C`'s.
     and `evidence/`, the agent skill and an integration's README), two images removed and one added,
     and a new workflow, `.github/workflows/smoke.yml`, which the release workflow does not run.
 - **The released binaries are byte for byte the ones measured.** The `robosled` binary in each of the three
-  archives has the sha256 of `C`'s in the table above. The archives' own sha256 values differ from `C`'s; only the
-  binaries inside are identical. The release's `checksums.txt` gives the archives:
+  archives has the sha256 of `C`'s in the table above. The other files in each archive, the three shell
+  completions, `LICENSE`, `PROTOCOL.md` and `THIRD_PARTY_LICENSES.md`, are unchanged from `C` to `R` too. Only
+  `README.md` and `CHANGELOG.md` changed, and the release workflow copies both into every archive. The archives'
+  own sha256 values would differ from `C`'s in any case: the workflow does not build archives reproducibly (its
+  `cp` and `tar` keep no fixed times, order or owners), so two runs give different archive hashes even from
+  identical files. The binaries inside are what is identical. The release's `checksums.txt` gives the archives:
 
   | Target | Archive sha256 | Binary sha256 |
   |---|---|---|
