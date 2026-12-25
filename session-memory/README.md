@@ -36,7 +36,7 @@ include MCP servers.
 | Session | State | Agent's process | Its helpers |
 |---|---|---|---|
 | Claude Code, `claude -p`, 3 sessions | at work | 63 to 65 MiB | none |
-| | idle after the task | 65 to 67 MiB | at most 2 MiB |
+| | idle after the task | 65 to 67 MiB | at most 2.5 MiB |
 | Codex, `codex exec`, 3 sessions | at work | 420 to 426 MiB | median 74 MiB |
 | One Codex server, 1 session | at work | median 514 MiB, at most 515 MiB | median 91 MiB |
 | | idle after the task | median 140 MiB | median 78 MiB |
@@ -86,8 +86,10 @@ include MCP servers.
 - `record/codex-server.csv`: 169 readings of the Codex server.
 - `sample.py`, `clean.py`, `codex_server.py`: the scripts that made them. `summary.py` computes the figures above.
 
-In the records, the time is in seconds from the file's first row, and sessions have numbers instead of names. No
-project, path, title or command was recorded.
+In the records, sessions have numbers instead of names. No project, path, title or command was recorded. The scripts
+write clock times, and `sample.py` also a label for the machine. A separate step, which is not in this directory,
+turned the clock times into seconds from each file's first row and removed the machine's label; it changed nothing
+else.
 
 ```bash
 python3 session-memory/summary.py

@@ -1,9 +1,8 @@
 #!/usr/bin/env python3
 """Read-only sampler: physical footprint of coding agent sessions on a Mac.
 
-One round reads every session at the start and at the end of a window (default 60 s, a reading each 10 s)
-and appends one row per session. Nothing is started, signalled or changed. No name, path, argument or title
-is written: sessions get a random label, helpers are only counted by kind.
+One round reads every session about every 10 s for a window (default 60 s) and appends one row per session. Nothing is started, signalled or changed. No name, path, argument or title
+is written: sessions get a number, helpers are only counted by kind.
 usage: sample.py OUT.csv MACHINE ROUNDS EVERY_SECONDS [WINDOW_SECONDS]
 """
 import collections, csv, ctypes, datetime, os, re, subprocess, sys, time
