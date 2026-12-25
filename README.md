@@ -13,6 +13,7 @@ verdicts.
 | [`1.0/demo/`](1.0/demo/) | The watchdog demo on the same MacBook Air: three 6 GiB programs under one label, three times |
 | [`1.0/cost/`](1.0/cost/) | The watchdog's own CPU cost on the same MacBook Air, for 1, 4 and 8 concurrent runs |
 | [`air-v04/`](air-v04/) | coreslot 0.4's three acceptance runs, 2026-11-02 and 2026-11-03: the records, the harness, the criteria and the write-up (see below) |
+| [`session-memory/`](session-memory/) | The memory of one Claude Code or Codex session on a MacBook Pro (M4 Pro, 48 GB), without the commands it runs, 2026-12-25: exploratory, no criteria fixed beforehand |
 
 ## The 1.0.0 candidate and release
 
